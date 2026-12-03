@@ -1,6 +1,5 @@
 {
  "seen": [
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3mysifpvex22y",
   "01M5X2P6CQYMNAESRJ922DG5J3",
   "hn:50252159",
   "TheNextWeb=5c0c25e50873e5ced87b46dd37b98e22",
@@ -2999,18 +2998,19 @@
   "tg:hacker_news_feed/134128",
   "hn:50632883",
   "hn:50638647",
-  "tg:hacker_news_feed/134131"
+  "tg:hacker_news_feed/134131",
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3r3sugt4u2j"
  ],
  "posted": {
-  "viral": 969,
+  "viral": 970,
   "editorial": 1080
  },
  "recent_labels": [
   "Hacker News",
-  "Hacker News",
   "Hacker News Feed",
   "Hacker News",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Filippo Valsorda"
  ],
  "last_digest": "2026-11-20",
  "history": [
@@ -5617,22 +5617,21 @@
     "VULNERABILITY"
    ],
    "at": "2026-11-25T08:04:59.032838+00:00"
+  },
+  {
+   "title": "اخذ گواهی‌نامه FIPS 140-3 برای ماژول رمزنگاری زبان Go",
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3r3sugt4u2j",
+   "source": "Filippo Valsorda",
+   "label": "Filippo Valsorda",
+   "pool": "viral",
+   "score": 0.4507,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-03T12:04:46.174903+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "amid",
-    "attempt",
-    "confirms",
-    "data",
-    "extortion",
-    "maersk",
-    "million",
-    "theft"
-   ],
-   "at": "2026-11-12T08:56:25.319967+00:00"
-  },
   {
    "sig": [
     "anymore",
@@ -9808,113 +9807,31 @@
    ],
    "at": "2026-11-25T08:04:59.032838+00:00",
    "url": "grafana.com/grafana/download"
+  },
+  {
+   "sig": [
+    "1.27",
+    "140-3",
+    "both",
+    "certified",
+    "fips",
+    "folks",
+    "fully",
+    "includes",
+    "might",
+    "ml-dsa",
+    "ml-kem",
+    "module",
+    "planning",
+    "relevant",
+    "since",
+    "v1.26.0"
+   ],
+   "at": "2026-12-03T12:04:46.174903+00:00",
+   "url": "bsky.app/profile/filippo.abyssdomain.expert/post/3n3r3sugt4u2j"
   }
  ],
  "snapshots": {
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n2jchuqtfk2r": [
-   58,
-   "2026-11-17T15:53:59.812094+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n2jdvrcm6k2j": [
-   31,
-   "2026-11-17T15:53:59.812094+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2j7yvfats2r": [
-   261,
-   "2026-11-17T16:53:46.372820+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n2jaicvghc2r": [
-   173,
-   "2026-11-17T16:53:46.372820+00:00"
-  ],
-  "hn:50530163": [
-   1710,
-   "2026-11-17T17:53:57.037471+00:00"
-  ],
-  "hn:50529612": [
-   464,
-   "2026-11-17T17:53:57.037471+00:00"
-  ],
-  "lobsters:kseyz1": [
-   41,
-   "2026-11-17T17:53:57.037471+00:00"
-  ],
-  "lobsters:1dj9w1": [
-   93,
-   "2026-11-17T17:53:57.037471+00:00"
-  ],
-  "hn:50532191": [
-   319,
-   "2026-11-17T17:53:57.037471+00:00"
-  ],
-  "hn:50532086": [
-   812,
-   "2026-11-18T01:53:49.405107+00:00"
-  ],
-  "hn:50531751": [
-   663,
-   "2026-11-18T01:53:49.405107+00:00"
-  ],
-  "hn:50531484": [
-   236,
-   "2026-11-18T01:53:49.405107+00:00"
-  ],
-  "hn:50532118": [
-   203,
-   "2026-11-18T01:53:49.405107+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2k2wyibvd2t": [
-   421,
-   "2026-11-18T01:53:49.405107+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2k2i7uao22z": [
-   1300,
-   "2026-11-18T01:53:49.405107+00:00"
-  ],
-  "hn:50532849": [
-   1617,
-   "2026-11-18T02:53:47.953783+00:00"
-  ],
-  "hn:50532385": [
-   245,
-   "2026-11-18T02:53:47.953783+00:00"
-  ],
-  "hn:50532322": [
-   159,
-   "2026-11-18T02:53:47.953783+00:00"
-  ],
-  "hn:50532315": [
-   267,
-   "2026-11-18T02:53:47.953783+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2jf3odzfs2r": [
-   141,
-   "2026-11-18T02:53:47.953783+00:00"
-  ],
-  "hn:50539747": [
-   166,
-   "2026-11-18T02:53:47.953783+00:00"
-  ],
-  "hn:50532773": [
-   74,
-   "2026-11-18T02:53:47.953783+00:00"
-  ],
-  "lobsters:yqmfzq": [
-   40,
-   "2026-11-18T02:53:47.953783+00:00"
-  ],
-  "lobsters:oj87qu": [
-   33,
-   "2026-11-18T02:53:47.953783+00:00"
-  ],
-  "hn:50534044": [
-   464,
-   "2026-11-18T03:53:48.052780+00:00"
-  ],
-  "hn:50538240": [
-   946,
-   "2026-11-18T03:53:48.052780+00:00"
-  ],
   "hn:50533366": [
    105,
    "2026-11-18T03:53:48.052780+00:00"
@@ -12091,10 +12008,6 @@
    145,
    "2026-11-25T06:54:30.378011+00:00"
   ],
-  "gh:cursor/plugins": [
-   360,
-   "2026-11-25T07:54:06.593636+00:00"
-  ],
   "hn:50634933": [
    217,
    "2026-11-25T07:54:06.593636+00:00"
@@ -12210,6 +12123,114 @@
   "tg:hacker_news_feed/134134": [
    154,
    "2026-11-25T07:54:06.593636+00:00"
+  ],
+  "gh:cursor/plugins": [
+   287,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "hn:50742379": [
+   110,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "hn:50740755": [
+   213,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "hn:50740554": [
+   1076,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "hn:50740535": [
+   270,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "hn:50740295": [
+   73,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "hn:50739428": [
+   121,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "hn:50739205": [
+   215,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "lobsters:cytisv": [
+   25,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134395": [
+   153,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134396": [
+   165,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134397": [
+   155,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134398": [
+   153,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134399": [
+   153,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134400": [
+   161,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134401": [
+   173,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134402": [
+   151,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134403": [
+   169,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134404": [
+   155,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134405": [
+   156,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134406": [
+   154,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134407": [
+   160,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134408": [
+   160,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "tg:hacker_news_feed/134409": [
+   159,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "gh:XiaoYouChR/Ghost-Downloader-3": [
+   834,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3pzci2ri22t": [
+   31,
+   "2026-12-03T11:53:53.716312+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3r3sugt4u2j": [
+   52,
+   "2026-12-03T11:53:53.716312+00:00"
   ]
  },
  "skips": {
@@ -12271,7 +12292,7 @@
   "SecurityWeek": 18,
   "Hi-Tech Mail": 51,
   "MIT Tech Review": 1,
-  "Filippo Valsorda": 1,
+  "Filippo Valsorda": 2,
   "Dan Luu": 1,
   "CNews": 52,
   "Emily M. Bender": 6,
@@ -12317,7 +12338,7 @@
   "SecurityWeek": "2026-11-13T15:54:47.415043+00:00",
   "Hi-Tech Mail": "2026-11-22T09:53:04.153449+00:00",
   "MIT Tech Review": "2026-11-02T13:54:53.911216+00:00",
-  "Filippo Valsorda": "2026-11-02T16:54:10.732895+00:00",
+  "Filippo Valsorda": "2026-12-03T12:04:46.175015+00:00",
   "Dan Luu": "2026-11-03T05:54:58.391973+00:00",
   "CNews": "2026-11-13T11:54:14.744898+00:00",
   "Emily M. Bender": "2026-11-22T01:53:58.115263+00:00",
@@ -14754,8 +14775,21 @@
    "votes": {},
    "message_id": 1778,
    "chat_id": -1004399820759
+  },
+  "173": {
+   "label": "Filippo Valsorda",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "اخذ گواهی‌نامه FIPS 140-3 برای ماژول رمزنگاری زبان Go",
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3r3sugt4u2j",
+   "at": "2026-12-03T11:53:55.193887+00:00",
+   "votes": {},
+   "message_id": 1779,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 173,
+ "next_post_id": 174,
  "last_update_id": 276814760
 }
