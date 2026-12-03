@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50252457",
-  "https://www.theregister.com/a/5305574",
   "https://www.neowin.net/news/openai-releases-gpt-61-terra-with-impressive-performance-at-massively-reduced-costs/",
   "https://9to5mac.com/?p=1075885",
   "TheNextWeb=c76d18d98f9d3b4672384ea2fab217f0",
@@ -2999,18 +2997,20 @@
   "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n3r5pdj33t2v",
   "tg:hacker_news_feed/134410",
   "hn:50743564",
-  "lobsters:pqbxd3"
+  "lobsters:pqbxd3",
+  "hn:50745275",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3rhfafmkk27"
  ],
  "posted": {
-  "viral": 972,
+  "viral": 973,
   "editorial": 1080
  },
  "recent_labels": [
-  "Hacker News",
   "Hacker News Feed",
   "Filippo Valsorda",
   "Hacker News Feed",
-  "Lobsters"
+  "Lobsters",
+  "404 Media"
  ],
  "last_digest": "2026-11-20",
  "history": [
@@ -5656,25 +5656,23 @@
     "OPENSOURCE"
    ],
    "at": "2026-12-03T14:09:10.789734+00:00"
+  },
+  {
+   "title": "بدافزار دولتی UltraMob در اپ استور اپل کشف شد",
+   "url": "https://bsky.app/profile/404media.co/post/3n3rhfafmkk27",
+   "source": "404 Media",
+   "label": "404 Media",
+   "pool": "viral",
+   "score": 0.6826,
+   "topics": [
+    "SECURITY",
+    "APPLE",
+    "MALWARE"
+   ],
+   "at": "2026-12-03T14:55:50.558145+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "admin",
-    "behind",
-    "booking",
-    "desk",
-    "front",
-    "hotel",
-    "login",
-    "london",
-    "put",
-    "website",
-    "whiteboard"
-   ],
-   "at": "2026-11-12T09:53:57.397814+00:00"
-  },
   {
    "sig": [
     "airlines",
@@ -9859,21 +9857,36 @@
    ],
    "at": "2026-12-03T14:09:10.789734+00:00",
    "url": "nixos.org/blog/announcements/2026/nixos-2611"
+  },
+  {
+   "sig": [
+    "access",
+    "app",
+    "apple",
+    "call",
+    "cases",
+    "chats",
+    "could",
+    "found",
+    "government",
+    "josephcox.bsky.social",
+    "location",
+    "malware",
+    "mic",
+    "phone",
+    "piece",
+    "researchers",
+    "store",
+    "track",
+    "turn",
+    "ultramob",
+    "whatsapp"
+   ],
+   "at": "2026-12-03T14:55:50.558145+00:00",
+   "url": "bsky.app/profile/404media.co/post/3n3rhfafmkk27"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2jvmvnjkc27": [
-   1172,
-   "2026-11-18T04:53:46.985854+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2ju4aridk2r": [
-   1071,
-   "2026-11-18T04:53:46.985854+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2jlhapz522o": [
-   37,
-   "2026-11-18T04:53:46.985854+00:00"
-  ],
   "hn:50536031": [
    290,
    "2026-11-18T05:53:45.649617+00:00"
@@ -12158,34 +12171,6 @@
    16,
    "2026-12-03T12:54:22.423065+00:00"
   ],
-  "gh:cursor/plugins": [
-   287,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "hn:50742379": [
-   194,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "hn:50740755": [
-   224,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "hn:50740554": [
-   1175,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "hn:50740535": [
-   319,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "hn:50740295": [
-   74,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "lobsters:cytisv": [
-   30,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
   "tg:hacker_news_feed/134397": [
    155,
    "2026-12-03T13:54:10.619532+00:00"
@@ -12198,58 +12183,6 @@
    153,
    "2026-12-03T13:54:10.619532+00:00"
   ],
-  "tg:hacker_news_feed/134400": [
-   163,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "tg:hacker_news_feed/134401": [
-   174,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "tg:hacker_news_feed/134402": [
-   151,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "tg:hacker_news_feed/134403": [
-   171,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "tg:hacker_news_feed/134404": [
-   155,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "tg:hacker_news_feed/134405": [
-   161,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "tg:hacker_news_feed/134406": [
-   158,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "tg:hacker_news_feed/134407": [
-   161,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "tg:hacker_news_feed/134408": [
-   161,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "tg:hacker_news_feed/134409": [
-   170,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "gh:XiaoYouChR/Ghost-Downloader-3": [
-   834,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "hn:50744609": [
-   429,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "tg:hacker_news_feed/134411": [
-   157,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
   "hn:50743564": [
    144,
    "2026-12-03T13:54:10.619532+00:00"
@@ -12258,9 +12191,101 @@
    25,
    "2026-12-03T13:54:10.619532+00:00"
   ],
+  "gh:cursor/plugins": [
+   287,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "hn:50742379": [
+   216,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "hn:50740755": [
+   230,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "hn:50740554": [
+   1206,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "hn:50740535": [
+   332,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "hn:50740295": [
+   74,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "lobsters:cytisv": [
+   32,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "tg:hacker_news_feed/134400": [
+   163,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "tg:hacker_news_feed/134401": [
+   174,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "tg:hacker_news_feed/134402": [
+   151,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "tg:hacker_news_feed/134403": [
+   171,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "tg:hacker_news_feed/134404": [
+   155,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "tg:hacker_news_feed/134405": [
+   161,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "tg:hacker_news_feed/134406": [
+   159,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "tg:hacker_news_feed/134407": [
+   161,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "tg:hacker_news_feed/134408": [
+   162,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "tg:hacker_news_feed/134409": [
+   172,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "gh:XiaoYouChR/Ghost-Downloader-3": [
+   834,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "hn:50744609": [
+   606,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "tg:hacker_news_feed/134411": [
+   159,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
   "tg:hacker_news_feed/134412": [
-   157,
-   "2026-12-03T13:54:10.619532+00:00"
+   160,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "hn:50745275": [
+   243,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "hn:50745141": [
+   262,
+   "2026-12-03T14:54:01.141212+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3rhfafmkk27": [
+   132,
+   "2026-12-03T14:54:01.141212+00:00"
   ]
  },
  "skips": {
@@ -12269,7 +12294,7 @@
   "Wired": 30,
   "TechRadar": 9,
   "Lobsters": 10,
-  "Hacker News": 70,
+  "Hacker News": 71,
   "The Next Web": 1,
   "404 Media": 25,
   "Emily M. Bender": 9,
@@ -12296,7 +12321,7 @@
   "Wired": 27,
   "TechRadar": 37,
   "Slashdot": 32,
-  "404 Media": 63,
+  "404 Media": 64,
   "Xe Iaso": 5,
   "The Verge": 22,
   "Cloudflare": 1,
@@ -12342,7 +12367,7 @@
   "Wired": "2026-11-17T10:53:44.587771+00:00",
   "TechRadar": "2026-11-13T09:54:48.357650+00:00",
   "Slashdot": "2026-11-22T17:04:58.050897+00:00",
-  "404 Media": "2026-11-24T17:57:23.366159+00:00",
+  "404 Media": "2026-12-03T14:55:50.558263+00:00",
   "Xe Iaso": "2026-11-18T17:53:57.797084+00:00",
   "The Verge": "2026-11-11T15:54:22.068826+00:00",
   "Cloudflare": "2026-10-30T18:08:35.724517+00:00",
@@ -14847,8 +14872,23 @@
    "votes": {},
    "message_id": 1781,
    "chat_id": -1004399820759
+  },
+  "176": {
+   "label": "404 Media",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "APPLE",
+    "MALWARE"
+   ],
+   "title": "بدافزار دولتی UltraMob در اپ استور اپل کشف شد",
+   "url": "https://bsky.app/profile/404media.co/post/3n3rhfafmkk27",
+   "at": "2026-12-03T14:55:49.809404+00:00",
+   "votes": {},
+   "message_id": 1782,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 176,
+ "next_post_id": 177,
  "last_update_id": 276814760
 }
