@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50253529",
   "https://techcrunch.com/?p=3181218",
   "https://news.slashdot.org/story/26/10/26/227203/us-designates-helium-as-a-critical-material?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.infoq.com/news/2026/10/atlassian-devex-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -2999,18 +2998,19 @@
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3sl2htb522o",
   "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
   "hn:50756365",
-  "hn:50756729"
+  "hn:50756729",
+  "tg:hacker_news_feed/134439"
  ],
  "posted": {
-  "viral": 982,
+  "viral": 983,
   "editorial": 1080
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Lobsters",
   "Simon Willison",
   "Hacker News",
-  "Hacker News"
+  "Hacker News",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-11-20",
  "history": [
@@ -5787,18 +5787,22 @@
     "BROWSER"
    ],
    "at": "2026-12-04T08:04:56.171075+00:00"
+  },
+  {
+   "title": "راهکار پیشنهادی برای مقابله با تهدید کامپیوترهای کوانتومی در شبکه اتریوم",
+   "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+   "source": "Ethereum Research",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.16755,
+   "topics": [
+    "SECURITY",
+    "CRYPTO"
+   ],
+   "at": "2026-12-04T09:04:57.022844+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "correct",
-    "hard",
-    "software",
-    "writing"
-   ],
-   "at": "2026-11-12T12:55:23.307744+00:00"
-  },
   {
    "sig": [
     "access",
@@ -9984,13 +9988,20 @@
    ],
    "at": "2026-12-04T08:04:56.171075+00:00",
    "url": "blog.google/security/keeping-https-connections-safe-in-chrome"
+  },
+  {
+   "sig": [
+    "emergency",
+    "funds",
+    "hard-fork",
+    "quantum",
+    "save"
+   ],
+   "at": "2026-12-04T09:04:57.022844+00:00",
+   "url": "ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901"
   }
  ],
  "snapshots": {
-  "lobsters:silxsl": [
-   26,
-   "2026-11-19T04:54:00.893833+00:00"
-  ],
   "tg:hacker_news_feed/133938": [
    154,
    "2026-11-19T04:54:00.893833+00:00"
@@ -12287,18 +12298,6 @@
    264,
    "2026-12-04T06:54:15.270896+00:00"
   ],
-  "gh:cursor/plugins": [
-   290,
-   "2026-12-04T07:53:58.201550+00:00"
-  ],
-  "hn:50754174": [
-   61,
-   "2026-12-04T07:53:58.201550+00:00"
-  ],
-  "hn:50753804": [
-   1331,
-   "2026-12-04T07:53:58.201550+00:00"
-  ],
   "hn:50751970": [
    424,
    "2026-12-04T07:53:58.201550+00:00"
@@ -12311,22 +12310,6 @@
    210,
    "2026-12-04T07:53:58.201550+00:00"
   ],
-  "tg:hacker_news_feed/134426": [
-   158,
-   "2026-12-04T07:53:58.201550+00:00"
-  ],
-  "tg:hacker_news_feed/134427": [
-   173,
-   "2026-12-04T07:53:58.201550+00:00"
-  ],
-  "tg:hacker_news_feed/134432": [
-   162,
-   "2026-12-04T07:53:58.201550+00:00"
-  ],
-  "tg:hacker_news_feed/134433": [
-   156,
-   "2026-12-04T07:53:58.201550+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3s3pxw6wr2a": [
    143,
    "2026-12-04T07:53:58.201550+00:00"
@@ -12335,57 +12318,89 @@
    90,
    "2026-12-04T07:53:58.201550+00:00"
   ],
-  "hn:50754860": [
-   973,
-   "2026-12-04T07:53:58.201550+00:00"
-  ],
-  "hn:50752625": [
-   121,
-   "2026-12-04T07:53:58.201550+00:00"
-  ],
-  "tg:hacker_news_feed/134435": [
-   176,
-   "2026-12-04T07:53:58.201550+00:00"
-  ],
-  "tg:hacker_news_feed/134437": [
-   199,
-   "2026-12-04T07:53:58.201550+00:00"
-  ],
-  "hn:50755448": [
-   830,
-   "2026-12-04T07:53:58.201550+00:00"
-  ],
-  "tg:hacker_news_feed/134438": [
-   167,
-   "2026-12-04T07:53:58.201550+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3seh4ypgs2c": [
-   8,
-   "2026-12-04T07:53:58.201550+00:00"
-  ],
   "hn:50756729": [
    269,
    "2026-12-04T07:53:58.201550+00:00"
   ],
+  "gh:cursor/plugins": [
+   290,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
+  "hn:50754174": [
+   61,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
+  "hn:50753804": [
+   1403,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
+  "tg:hacker_news_feed/134426": [
+   158,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
+  "tg:hacker_news_feed/134427": [
+   174,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
+  "tg:hacker_news_feed/134432": [
+   164,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
+  "tg:hacker_news_feed/134433": [
+   157,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
+  "hn:50754860": [
+   1078,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
+  "hn:50752625": [
+   136,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
+  "tg:hacker_news_feed/134435": [
+   181,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
+  "tg:hacker_news_feed/134437": [
+   203,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
+  "hn:50755448": [
+   922,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
+  "tg:hacker_news_feed/134438": [
+   170,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3seh4ypgs2c": [
+   8,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
   "hn:50756380": [
-   78,
-   "2026-12-04T07:53:58.201550+00:00"
+   91,
+   "2026-12-04T08:54:01.318882+00:00"
   ],
   "hn:50752914": [
-   143,
-   "2026-12-04T07:53:58.201550+00:00"
+   145,
+   "2026-12-04T08:54:01.318882+00:00"
   ],
   "tg:hacker_news_feed/134439": [
    150,
-   "2026-12-04T07:53:58.201550+00:00"
+   "2026-12-04T08:54:01.318882+00:00"
   ],
   "hn:50755297": [
-   92,
-   "2026-12-04T07:53:58.201550+00:00"
+   127,
+   "2026-12-04T08:54:01.318882+00:00"
   ],
   "tg:hacker_news_feed/134440": [
-   152,
-   "2026-12-04T07:53:58.201550+00:00"
+   168,
+   "2026-12-04T08:54:01.318882+00:00"
+  ],
+  "hn:50757517": [
+   100,
+   "2026-12-04T08:54:01.318882+00:00"
   ]
  },
  "skips": {
@@ -12459,7 +12474,7 @@
   "Rest of World": 1,
   "LangChain Blog": 1,
   "GitHub Trending": 16,
-  "Hacker News Feed": 48
+  "Hacker News Feed": 49
  },
  "last_post": {
   "Engadget": "2026-11-14T13:54:06.399584+00:00",
@@ -12505,7 +12520,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-11-12T05:53:48.515796+00:00",
   "GitHub Trending": "2026-12-03T16:06:20.164646+00:00",
-  "Hacker News Feed": "2026-12-04T04:05:10.037199+00:00"
+  "Hacker News Feed": "2026-12-04T09:04:57.022969+00:00"
  },
  "posts": {
   "1": {
@@ -15113,8 +15128,22 @@
    "votes": {},
    "message_id": 1791,
    "chat_id": -1004399820759
+  },
+  "186": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "CRYPTO"
+   ],
+   "title": "راهکار پیشنهادی برای مقابله با تهدید کامپیوترهای کوانتومی در شبکه اتریوم",
+   "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+   "at": "2026-12-04T08:54:04.815226+00:00",
+   "votes": {},
+   "message_id": 1792,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 186,
+ "next_post_id": 187,
  "last_update_id": 276814760
 }
