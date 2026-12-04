@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wax: یک نحو کاربرپسند برای WebAssembly</title>
+<meta name="description" content="محیط اجرایی (runtime) پروژه wasm_of_ocaml، یعنی همان کامپایلر OCaml-to-WebAssembly که در کنار js_of_ocaml توسعه یافته است، شامل نزدیک به ۲۷,۰۰۰ خط کد …">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Wax: یک نحو کاربرپسند برای WebAssembly">
+<meta property="og:description" content="محیط اجرایی (runtime) پروژه wasm_of_ocaml، یعنی همان کامپایلر OCaml-to-WebAssembly که در کنار js_of_ocaml توسعه یافته است، شامل نزدیک به ۲۷,۰۰۰ خط کد …">
+<meta property="og:url" content="https://tarides.com/blog/2026-11-26-wax/">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://tarides.com/blog/images/rosetta_stone-1360w.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wax: یک نحو کاربرپسند برای WebAssembly">
+<meta name="twitter:description" content="محیط اجرایی (runtime) پروژه wasm_of_ocaml، یعنی همان کامپایلر OCaml-to-WebAssembly که در کنار js_of_ocaml توسعه یافته است، شامل نزدیک به ۲۷,۰۰۰ خط کد …">
+<meta name="twitter:image" content="https://tarides.com/blog/images/rosetta_stone-1360w.webp">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://tarides.com/blog/images/rosetta_stone-1360w.webp" alt="" loading="lazy">
+<h1>Wax: یک نحو کاربرپسند برای WebAssembly</h1>
+<p class="meta">Hacker News  ·  2026-12-04</p>
+<p>محیط اجرایی (runtime) پروژه wasm_of_ocaml، یعنی همان کامپایلر OCaml-to-WebAssembly که در کنار js_of_ocaml توسعه یافته است، شامل نزدیک به ۲۷,۰۰۰ خط کد WebAssembly است که با دست نوشته شده‌اند. این کتابخانه شامل توابع اولیه‌ای است که کد کامپایل‌شده OCaml برای مواردی مانند رشته‌ها، مقایسه‌های چندریختی (polymorphic)، هش کردن، مارشالینگ و مدیریت اثرات (effect handlers) فراخوانی می‌کند. تلاش‌های ما در سال ۲۰۲۵ برای افزایش سرعت wasm_of_ocaml در پستی دیگر شرح داده شده است.</p>
+<p>من Wax را نوشتم تا راه دیگری برای نوشتن آن کد ارائه دهم: یک نحو (syntax) شبیه به Rust برای WebAssembly که دقیقاً به همان دستورالعمل‌ها کامپایل می‌شود. این ابزار همراه با یک زنجیره ابزار (toolchain) است که با زبان OCaml نوشته شده و می‌تواند بین Wax و فرمت‌های متنی و باینری WebAssembly در هر جهتی تبدیل انجام دهد. اگرچه Wax از دل wasm_of_ocaml بیرون آمد، اما برای هر کسی که WebAssembly را با دست می‌نویسد، در نظر گرفته شده است.</p>
+<p>یک تابع، سه شکل</p>
+<p>WebAssembly (Wasm) یک فرمت دستورالعمل باینری فشرده برای یک ماشین پشته‌ای (stack machine) است: دستورالعمل‌ها عملوندهای خود را از پشته برمی‌دارند و نتایج را دوباره به آن بازمی‌گردانند. تمام مرورگرهای اصلی دارای یک موتور Wasm هستند و موتورهای مستقل مانند Wasmtime آن را خارج از مرورگر اجرا می‌کنند. یک برنامه کامپایل‌شده، ماژول نامیده می‌شود. فرمت باینری برای خواندن توسط انسان طراحی نشده است، بنابراین این استاندارد یک فرمت متنی به نام WAT را نیز تعریف می‌کند.</p>
+<p>در اینجا تابعی را می‌بینید که دو عدد را با هم جمع می‌کند. همان‌طور که در فایل باینری قرار می‌گیرد، بدنه آن هفت بایت است:</p>
+<p>پارامترها به عنوان متغیرهای محلی (locals) محسوب می‌شوند: local.get 0 و local.get 1 دو آرگومان را می‌خوانند و عدد 00 در ابتدا نشان می‌دهد که تابع هیچ متغیر محلی دیگری فراتر از آن‌ها تعریف نمی‌کند.</p>
+<p>در فرمت متنی، همان‌طور که یک دیس‌اسمبلر آن را چاپ می‌کند، همین تابع به این صورت است:</p>
+<p>(func $add (export &quot;add&quot;) (param $x i32) (param $y i32) (result i32)</p>
+<p>(i32.add (local.get $x) (local.get $y)))</p>
+<p>این شکلِ تو در تو (folded form) از فرمت متنی است: هر دستورالعمل عملوندهای خود را در بر می‌گیرد، بنابراین پشته عمدتاً از دید خارج می‌ماند. اما هر شکل پرانتزدار همچنان یک دستورالعمل است. خواندن یک متغیر محلی نیازمند یک local.get است و هر عملگر نوع خود را به همراه دارد: i32.add دو عدد صحیح ۳۲ بیتی را جمع می‌کند. عبارت (export &quot;add&quot;) باعث می‌شود که تابع از خارج از ماژول، مثلاً از JavaScript، با نام add قابل فراخوانی باشد.</p>
+<p>و حالا همین تابع در Wax:</p>
+<p>#[export=&quot;add&quot;]</p>
+<p>fn add(x: i32, y: i32) -&gt; i32 {</p>
+<p>x + y;</p>
+<p>}</p>
+<p>ویژگی #[export = &quot;add&quot;] روشی است که Wax آن خروجی (export) را می‌نویسد. کامپایل کردن نسخه Wax، دقیقاً همان هفت بایت بالا را بایت به بایت تولید می‌کند.</p>
+<p>مشکل ۲۷,۰۰۰ خط کد WAT</p>
+<p>فرمت متنی به گونه‌ای طراحی شده بود که یک ابزار بتواند فایل باینری را چاپ کند و یک انسان بتواند بررسی کند که ابزار چه کاری انجام داده است. این فرمت هرگز برای این طراحی نشده بود که کسی بنشیند و بیست و هفت هزار خط از آن را بنویسد.</p>
+<p>با این حال، محیط اجرایی wasm_of_ocaml این‌گونه نوشته شده است: حدود پنجاه فایل .wat، همگی با دست، به دلایلی که در پایان توضیح می‌دهیم. نگهدارندگان آن، از جمله من، با S-expressionها کار می‌کنیم که در آن هر خواندن متغیر یک local.get و هر حلقه یک loop با یک انشعاب (br) به ابتدای آن است.</p>
+<p>پیشنهاد GC برای WebAssembly که اکنون بخشی از استاندارد است، ساختارها (structs)، آرایه‌ها، ارجاعات تهی‌پذیر (nullable references)، زیرنوع‌ها (subtyping) و downcastها را اضافه کرد که همگی توسط زباله‌روب (garbage collector) موتور مدیریت می‌شوند. آن‌ها به wasm_of_ocaml اجازه می‌دهند تا مقادیر OCaml را مستقیماً نمایش دهد، نه به عنوان بایت‌هایی در یک حافظه خطی (آرایه تخت و واحدی از بایت‌ها که برنامه‌های Wasm در غیر این صورت خودشان مدیریت می‌کنند). آن‌ها همچنین فرمت متنی را پرحرف‌تر می‌کنند. خواندن یک فیلد به این شکل است:</p>
+<p>(struct.get $list $value (local.get $l))</p>
+<p>و در Wax:</p>
+<p>l.value</p>
+<p>هر دو، همان دو دستورالعمل یکسان یعنی local.get و struct.get هستند و Wax می‌تواند بین این دو نحو در هر جهتی تبدیل انجام دهد.</p>
+<p>آنچه می‌نویسید، همان چیزی است که اجرا می‌شود</p>
+<p>در اینجا یک تابع کامل وجود دارد که یک لیست پیوندی را پیمایش کرده و مقادیر آن را جمع می‌کند:</p>
+<p>type list = { value: i32, next: &amp;?list };</p>
+<p>#[export=&quot;sum&quot;]</p>
+<p>fn sum(l: &amp;?list) -&gt; i32 {</p>
+<p>let total: i32 = 0;</p>
+<p>while l is &amp;list {</p>
+<p>total += l.value;</p>
+<p>l = l.next;</p>
+<p>}</p>
+<p>total;</p>
+<p>}</p>
+<p>سه مورد نشانه‌گذاری، بیشتر آنچه را که در کد Wax با آن مواجه می‌شوید پوشش می‌دهد:</p>
+<p>- &amp;t ارجاعی به t است که نمی‌تواند null باشد و &amp;?t ارجاعی است که ممکن است باشد.</p>
+<p>- e is &amp;t یک تست نوع است و e as &amp;t یک تبدیل نوع (cast).</p>
+<p>- انواع همان انواع Wasm هستند: i32، i64، f32، f64 و ارجاعات.</p>
+<p>دستور wax sum.wax -f wat آن را به فرمت متنی کامپایل می‌کند:</p>
+<p>(type $list (struct (field $value i32) (field $next (ref null $list))))</p>
+<p>(func $sum (export &quot;sum&quot;) (param $l (ref null $list)) (result i32)</p>
+<p>(local $total i32)</p>
+<p>(local.set $total (i32.const 0))</p>
+<p>(loop $loop</p>
+<p>(if (ref.test (ref $list) (local.get $l))</p>
+<p>(then</p>
+<p>(local.set $total</p>
+<p>(i32.add (local.get $total)</p>
+<p>(struct.get $list $value (local.get $l))))</p>
+<p>(local.set $l (struct.get $list $next (local.get $l)))</p>
+<p>(br $loop))))</p>
+<p>(local.get $total)</p>
+<p>)</p>
+<p>هر ساختار Wax مستقیماً به دستورالعمل‌ها و انواع Wasm نگاشت می‌شود. دستور while یک loop با یک br به ابتدای آن است، += یک i32.add است که به دنبال آن یک local.set می‌آید و اعلان نوع، همان تعریف struct است.</p>
+<p>شرط حلقه یک تست null است. عبارت l is &amp;list به ref.test در برابر &amp;list تبدیل می‌شود، نوعی که null را مستثنی می‌کند. از آنجا که l به عنوان &amp;?list اعلان شده است، تست تنها زمانی شکست می‌خورد که l برابر با null باشد. Wasm همچنین دستورالعملی دارد که وقتی یک ارجاع null است، true می‌شود (ref.is_null) که در Wax به صورت !l نوشته می‌شود، اما حلقه به تست معکوس نیاز دارد.</p>
+<p>سه فرمت، در هر جهت</p>
+<p>Wax بین هر دو فرمت، در هر دو جهت تبدیل انجام می‌دهد و فرمت‌کننده آن فایل‌های .wax و .wat را در جای خود بازنویسی می‌کند. تبدیل بین دو فرمت متنی، نظرات را حفظ کرده و کد را به همان شکلی که فرمت‌کننده انجام می‌دهد، چیدمان می‌کند. همه این‌ها یک فایل باینری واحد است:</p>
+<p>wax input.wax -o output.wasm    # کامپایل به باینری</p>
+<p>wax input.wax -f wat            # کامپایل به متن</p>
+<p>wax program.wasm                # دی‌کامپایل یک باینری به Wax</p>
+<p>wax input.wat                   # تبدیل WAT به Wax</p>
+<p>wax format -i input.wax         # فرمت‌دهی مجدد در جای خود</p>
+<p>wax check input.wax             # فقط بررسی نوع</p>
+<p>اجرای معکوس کامپایلر</p>
+<p>کامپایلرها معمولاً در یک جهت اجرا می‌شوند. جالب‌ترین بخش مهندسی در Wax، در پیکان معکوس است. برای نشان دادن عملکرد آن، این تابع caml_string_equal از محیط اجرایی wasm_of_ocaml است، همان‌طور که من آن را نوشتم. این تابع String.equal در OCaml را پیاده‌سازی می‌کند:</p>
+<p>(func $caml_string_equal (export &quot;caml_string_equal&quot;)</p>
+<p>(param $p1 (ref eq)) (param $p2 (ref eq)) (result (ref eq))</p>
+<p>(local $s1 (ref $bytes)) (local $s2 (ref $bytes))</p>
+<p>(local $len i32) (local $i i32)</p>
+<p>(if (ref.eq (local.get $p1) (local.get $p2))</p>
+<p>(then (return (ref.i31 (i32.const 1)))))</p>
+<p>(local.set $s1 (ref.cast (ref $bytes) (local.get $p1)))</p>
+<p>(local.set $s2 (ref.cast (ref $bytes) (local.get $p2)))</p>
+<p>(local.set $len (array.len (local.get $s1)))</p>
+<p>(if (i32.ne (local.get $len) (array.len (local.get $s2)))</p>
+<p>(then (return (ref.i31 (i32.const 0)))))</p>
+<p>(local.set $i (i32.const 0))</p>
+<p>(loop $loop</p>
+<p>(if (i32.lt_s (local.get $i) (local.get $len))</p>
+<p>(then</p>
+<p>(if (i32.ne (array.get_u $bytes (local.get $s1) (local.get $i))</p>
+<p>(array.get_u $bytes (local.get $s2) (local.get $i)))</p>
+<p>(then (return (ref.i31 (i32.const 0)))))</p>
+<p>(local.set $i (i32.add (local.get $i) (i32.const 1)))</p>
+<p>(br $loop))))</p>
+<p>(ref.i31 (i32.const 1)))</p>
+<p>اجرای آن از طریق wax خروجی زیر را می‌دهد:</p>
+<p>#[export]</p>
+<p>fn caml_string_equal(p1: &amp;eq, p2: &amp;eq) -&gt; &amp;eq {</p>
+<p>if p1 == p2 {</p>
+<p>return 1 as &amp;i31;</p>
+<p>}</p>
+<p>let s1 = p1 as &amp;bytes;</p>
+<p>let s2 = p2 as &amp;bytes;</p>
+<p>let len = s1.length();</p>
+<p>if len != s2.length() {</p>
+<p>return 0 as &amp;i31;</p>
+<p>}</p>
+<p>let i = 0;</p>
+<p>while i &lt;s len : (i += 1) {</p>
+<p>if s1[i] as i32_u != s2[i] as i32_u {</p>
+<p>return 0 as &amp;i31;</p>
+<p>}</p>
+<p>}</p>
+<p>1 as &amp;i31;</p>
+<p>}</p>
+<p>یک #[export] خالی، تابع را با نام خودش صادر می‌کند. در wasm_of_ocaml، نوع &amp;eq نوع هر مقدار OCaml است. مقادیری که تخصیص داده نمی‌شوند، مانند اعداد صحیح و بولی‌ها، &amp;i31 هستند: اعداد صحیح ۳۱ بیتی که در یک ارجاع بسته‌بندی شده‌اند، بنابراین 1 as &amp;i31 همان true در OCaml است. یک رشته یک &amp;bytes است، آرایه‌ای از اعداد صحیح ۸ بیتی.</p>
+<p>برخی از نشانه‌گذاری‌ها از خود Wasm می‌آیند. یک i32 در Wasm فقط ۳۲ بیت است که می‌تواند به عنوان یک عدد صحیح بدون علامت یا به عنوان یک عدد علامت‌دار در مکمل دو خوانده شود. عملیاتی که نتیجه آن‌ها به نحوه خواندن بستگی دارد، در دو نسخه ارائه می‌شوند: &lt;s به معنای کوچک‌تر از علامت‌دار (i32.lt_s) و &lt;u همتای بدون علامت آن (i32.lt_u) است.</p>
+<p>Wasm هیچ مقدار ۸ بیتی نیز ندارد: یک</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://tarides.com/blog/2026-11-26-wax/">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
