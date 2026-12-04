@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>امن نگه داشتن اتصالات HTTPS در Chrome</title>
+<meta name="description" content="مرورگر Chrome بیش از یک دهه است که پیشرفت‌های قابل‌توجهی در جهت ارتقای PQC در سراسر وب داشته و در تلاش است تا با سرعتی فزاینده، اکوسیستم را برای بازتا…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="امن نگه داشتن اتصالات HTTPS در Chrome">
+<meta property="og:description" content="مرورگر Chrome بیش از یک دهه است که پیشرفت‌های قابل‌توجهی در جهت ارتقای PQC در سراسر وب داشته و در تلاش است تا با سرعتی فزاینده، اکوسیستم را برای بازتا…">
+<meta property="og:url" content="https://blog.google/security/keeping-https-connections-safe-in-chrome/">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="امن نگه داشتن اتصالات HTTPS در Chrome">
+<meta name="twitter:description" content="مرورگر Chrome بیش از یک دهه است که پیشرفت‌های قابل‌توجهی در جهت ارتقای PQC در سراسر وب داشته و در تلاش است تا با سرعتی فزاینده، اکوسیستم را برای بازتا…">
+<meta name="twitter:image" content="https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024" alt="" loading="lazy">
+<h1>امن نگه داشتن اتصالات HTTPS در Chrome</h1>
+<p class="meta">Hacker News  ·  2026-12-04</p>
+<p>مرورگر Chrome بیش از یک دهه است که پیشرفت‌های قابل‌توجهی در جهت ارتقای PQC در سراسر وب داشته و در تلاش است تا با سرعتی فزاینده، اکوسیستم را برای بازتاب فوریتِ بیشترِ این موضوع تغییر دهد.</p>
+<p>از تاریخ ۱۵ مارس ۲۰۲۷، Chrome قصد دارد به اعتماد به کلیدهای مرجع صدور گواهی (CA) که از ECDSA P-256 (secp256r1) استفاده می‌کنند، پایان دهد. وب‌سایت‌هایی که زنجیره گواهی آن‌ها به یک CA با استاندارد P-256 ختم می‌شود، برای اینکه به‌طور پیش‌فرض در Chrome مورد اعتماد باقی بمانند، به گواهی جدیدی نیاز خواهند داشت. گواهی جدید باید توسط یک CA صادر شود که از کلید ECDSA P-256 استفاده نمی‌کند؛ که در حالت ایده‌آل، این CA باید با استاندارد CNSA 1.0 سازگار باشد. پس از آن تاریخ، Chrome برای کاربرانی که از سایت‌هایی با گواهی‌های TLS متصل به یک CA از نوع ECDSA P-256 بازدید می‌کنند، یک صفحه هشدار تمام‌صفحه نمایش خواهد داد.</p>
+<p>ما با تمام CAهایی که از کلیدهای تحت تأثیر استفاده می‌کنند، ارتباط برقرار کرده‌ایم. گردانندگان وب‌سایت‌ها می‌توانند بررسی کنند که آیا هیچ‌یک از گواهی‌های موجود در زنجیره آن‌ها دارای کلید CA از نوع ECDSA P-256 است یا خیر. در صورت وجود، آن‌ها باید برای دریافت و نصب گواهی جایگزین پیش از ۱۵ مارس ۲۰۲۷، با CA یا ارائه‌دهنده خدمات میزبانی (هاستینگ) خود همکاری کنند. ما قویاً به گردانندگان وب‌سایت‌ها توصیه می‌کنیم که کلیدهای سرور خود را از ECDSA P-256 به سمت استفاده از توافق کلید ترکیبی ML-KEM (X25519MLKEM768) مهاجرت دهند تا اطمینان حاصل شود که ترافیک وب‌سایت آن‌ها در برابر حملات نوظهور ایمن است.</p>
+<p>مهاجرت کامل به PQC برای وب، نیازمند پشتیبانی از احراز هویت پساکوانتومی از طریق گواهی‌های درخت مرکل (MTCs) است. همان‌طور که قبلاً اعلام شد، Chrome از MTCها پشتیبانی خواهد کرد و در حال همکاری با CAها است تا از در دسترس بودن آن‌ها در اوایل سال آینده اطمینان حاصل کند؛ همچنین آزمایش‌های تعامل‌پذیری (interop) هم‌اکنون در جریان است. اکثر مرورگرهای بزرگ دیگر نیز پشتیبانی خود را از MTCها اعلام کرده‌اند.</p>
+<p>این طرح نشان‌دهنده تعهد Chrome به حفظ امنیت کاربران به‌صورت پیش‌فرض است.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
