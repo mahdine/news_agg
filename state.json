@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3181218",
   "https://news.slashdot.org/story/26/10/26/227203/us-designates-helium-as-a-critical-material?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.infoq.com/news/2026/10/atlassian-devex-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "3218189",
@@ -2999,18 +2998,19 @@
   "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
   "hn:50756365",
   "hn:50756729",
-  "tg:hacker_news_feed/134439"
+  "tg:hacker_news_feed/134439",
+  "hn:50757517"
  ],
  "posted": {
-  "viral": 983,
+  "viral": 984,
   "editorial": 1080
  },
  "recent_labels": [
-  "Lobsters",
   "Simon Willison",
   "Hacker News",
   "Hacker News",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Hacker News"
  ],
  "last_digest": "2026-11-20",
  "history": [
@@ -5800,25 +5800,23 @@
     "CRYPTO"
    ],
    "at": "2026-12-04T09:04:57.022844+00:00"
+  },
+  {
+   "title": "بدهی فکری: پیامدهای استفاده از هوش مصنوعی در فرآیند تولید دانش",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "source": "noemamag.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.1549,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-04T10:04:57.989584+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "access",
-    "enable",
-    "exploits",
-    "n-central",
-    "patched",
-    "rce",
-    "root",
-    "servers",
-    "system",
-    "windows",
-    "work"
-   ],
-   "at": "2026-11-12T12:55:30.848131+00:00"
-  },
   {
    "sig": [
     "blind",
@@ -9999,17 +9997,18 @@
    ],
    "at": "2026-12-04T09:04:57.022844+00:00",
    "url": "ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901"
+  },
+  {
+   "sig": [
+    "debt",
+    "generative",
+    "intellectual"
+   ],
+   "at": "2026-12-04T10:04:57.989584+00:00",
+   "url": "noemamag.com/intellectual-debt-after-generative-ai"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/133938": [
-   154,
-   "2026-11-19T04:54:00.893833+00:00"
-  ],
-  "tg:hacker_news_feed/133923": [
-   184,
-   "2026-11-19T05:53:58.552475+00:00"
-  ],
   "tg:hacker_news_feed/133924": [
    182,
    "2026-11-19T05:53:58.552475+00:00"
@@ -12322,18 +12321,6 @@
    269,
    "2026-12-04T07:53:58.201550+00:00"
   ],
-  "gh:cursor/plugins": [
-   290,
-   "2026-12-04T08:54:01.318882+00:00"
-  ],
-  "hn:50754174": [
-   61,
-   "2026-12-04T08:54:01.318882+00:00"
-  ],
-  "hn:50753804": [
-   1403,
-   "2026-12-04T08:54:01.318882+00:00"
-  ],
   "tg:hacker_news_feed/134426": [
    158,
    "2026-12-04T08:54:01.318882+00:00"
@@ -12342,44 +12329,8 @@
    174,
    "2026-12-04T08:54:01.318882+00:00"
   ],
-  "tg:hacker_news_feed/134432": [
-   164,
-   "2026-12-04T08:54:01.318882+00:00"
-  ],
-  "tg:hacker_news_feed/134433": [
-   157,
-   "2026-12-04T08:54:01.318882+00:00"
-  ],
-  "hn:50754860": [
-   1078,
-   "2026-12-04T08:54:01.318882+00:00"
-  ],
   "hn:50752625": [
    136,
-   "2026-12-04T08:54:01.318882+00:00"
-  ],
-  "tg:hacker_news_feed/134435": [
-   181,
-   "2026-12-04T08:54:01.318882+00:00"
-  ],
-  "tg:hacker_news_feed/134437": [
-   203,
-   "2026-12-04T08:54:01.318882+00:00"
-  ],
-  "hn:50755448": [
-   922,
-   "2026-12-04T08:54:01.318882+00:00"
-  ],
-  "tg:hacker_news_feed/134438": [
-   170,
-   "2026-12-04T08:54:01.318882+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3seh4ypgs2c": [
-   8,
-   "2026-12-04T08:54:01.318882+00:00"
-  ],
-  "hn:50756380": [
-   91,
    "2026-12-04T08:54:01.318882+00:00"
   ],
   "hn:50752914": [
@@ -12390,17 +12341,73 @@
    150,
    "2026-12-04T08:54:01.318882+00:00"
   ],
+  "gh:cursor/plugins": [
+   290,
+   "2026-12-04T09:53:58.239563+00:00"
+  ],
+  "hn:50754174": [
+   61,
+   "2026-12-04T09:53:58.239563+00:00"
+  ],
+  "hn:50753804": [
+   1473,
+   "2026-12-04T09:53:58.239563+00:00"
+  ],
+  "tg:hacker_news_feed/134432": [
+   166,
+   "2026-12-04T09:53:58.239563+00:00"
+  ],
+  "tg:hacker_news_feed/134433": [
+   157,
+   "2026-12-04T09:53:58.239563+00:00"
+  ],
+  "hn:50754860": [
+   1156,
+   "2026-12-04T09:53:58.239563+00:00"
+  ],
+  "tg:hacker_news_feed/134435": [
+   186,
+   "2026-12-04T09:53:58.239563+00:00"
+  ],
+  "tg:hacker_news_feed/134437": [
+   205,
+   "2026-12-04T09:53:58.239563+00:00"
+  ],
+  "hn:50755448": [
+   996,
+   "2026-12-04T09:53:58.239563+00:00"
+  ],
+  "tg:hacker_news_feed/134438": [
+   171,
+   "2026-12-04T09:53:58.239563+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3seh4ypgs2c": [
+   9,
+   "2026-12-04T09:53:58.239563+00:00"
+  ],
+  "hn:50756380": [
+   95,
+   "2026-12-04T09:53:58.239563+00:00"
+  ],
   "hn:50755297": [
-   127,
-   "2026-12-04T08:54:01.318882+00:00"
+   151,
+   "2026-12-04T09:53:58.239563+00:00"
   ],
   "tg:hacker_news_feed/134440": [
-   168,
-   "2026-12-04T08:54:01.318882+00:00"
+   175,
+   "2026-12-04T09:53:58.239563+00:00"
   ],
   "hn:50757517": [
-   100,
-   "2026-12-04T08:54:01.318882+00:00"
+   371,
+   "2026-12-04T09:53:58.239563+00:00"
+  ],
+  "hn:50757204": [
+   163,
+   "2026-12-04T09:53:58.239563+00:00"
+  ],
+  "tg:hacker_news_feed/134443": [
+   152,
+   "2026-12-04T09:53:58.239563+00:00"
   ]
  },
  "skips": {
@@ -12446,7 +12453,7 @@
   "ZDNet": 6,
   "9to5Mac": 20,
   "EFF": 3,
-  "Hacker News": 210,
+  "Hacker News": 211,
   "TechSpot": 22,
   "The Hacker News": 38,
   "Latent Space": 7,
@@ -12492,7 +12499,7 @@
   "ZDNet": "2026-11-12T14:54:14.140225+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-04T08:04:56.171199+00:00",
+  "Hacker News": "2026-12-04T10:04:57.989727+00:00",
   "TechSpot": "2026-11-13T13:54:31.908780+00:00",
   "The Hacker News": "2026-11-13T12:54:54.280500+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
@@ -15142,8 +15149,23 @@
    "votes": {},
    "message_id": 1792,
    "chat_id": -1004399820759
+  },
+  "187": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "بدهی فکری: پیامدهای استفاده از هوش مصنوعی در فرآیند تولید دانش",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "at": "2026-12-04T09:54:01.349776+00:00",
+   "votes": {},
+   "message_id": 1793,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 187,
+ "next_post_id": 188,
  "last_update_id": 276814760
 }
