@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.infoq.com/news/2026/10/atlassian-devex-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "3218189",
   "3218219",
   "hn:50254836",
@@ -2999,18 +2998,19 @@
   "hn:50756729",
   "tg:hacker_news_feed/134439",
   "hn:50757517",
-  "tg:hacker_news_feed/134440"
+  "tg:hacker_news_feed/134440",
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tlywxnm52j"
  ],
  "posted": {
-  "viral": 985,
+  "viral": 986,
   "editorial": 1080
  },
  "recent_labels": [
   "Hacker News",
-  "Hacker News",
   "Hacker News Feed",
   "Hacker News",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Filippo Valsorda"
  ],
  "last_digest": "2026-11-20",
  "history": [
@@ -5827,28 +5827,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-04T11:04:45.136124+00:00"
+  },
+  {
+   "title": "هشدار فوری NSA برای گذار به رمزنگاری پساکوانتومی و کنار گذاشتن منحنی‌های بیضوی",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "source": "words.filippo.io",
+   "label": "Filippo Valsorda",
+   "pool": "viral",
+   "score": 0.49715,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "at": "2026-12-04T12:04:58.225163+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "across",
-    "amd",
-    "cloud",
-    "could",
-    "cpu",
-    "data",
-    "flaws",
-    "google",
-    "leak",
-    "processes",
-    "three",
-    "turin",
-    "vms",
-    "warns"
-   ],
-   "at": "2026-11-12T12:56:49.543229+00:00"
-  },
   {
    "sig": [
     "according",
@@ -10014,37 +10008,23 @@
    ],
    "at": "2026-12-04T11:04:45.136124+00:00",
    "url": "claude.com/resources/articles/introducing-personal-finance-in-claude"
+  },
+  {
+   "sig": [
+    "advisory",
+    "asked",
+    "being",
+    "interpretation",
+    "nsa",
+    "nsa-advisory",
+    "stand",
+    "words.filippo.io"
+   ],
+   "at": "2026-12-04T12:04:58.225163+00:00",
+   "url": "words.filippo.io/nsa-advisory"
   }
  ],
  "snapshots": {
-  "hn:50555093": [
-   185,
-   "2026-11-19T05:53:58.552475+00:00"
-  ],
-  "tg:hacker_news_feed/133926": [
-   184,
-   "2026-11-19T06:54:10.557060+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n2mcxfyrw22s": [
-   38,
-   "2026-11-19T06:54:10.557060+00:00"
-  ],
-  "hn:50553225": [
-   230,
-   "2026-11-19T06:54:10.557060+00:00"
-  ],
-  "lobsters:zr0hkw": [
-   31,
-   "2026-11-19T06:54:10.557060+00:00"
-  ],
-  "tg:hacker_news_feed/133941": [
-   153,
-   "2026-11-19T06:54:10.557060+00:00"
-  ],
-  "gh:n8n-io/n8n": [
-   325,
-   "2026-11-19T07:54:11.491997+00:00"
-  ],
   "hn:50551398": [
    127,
    "2026-11-19T07:54:11.491997+00:00"
@@ -12345,10 +12325,6 @@
    371,
    "2026-12-04T09:53:58.239563+00:00"
   ],
-  "gh:cursor/plugins": [
-   290,
-   "2026-12-04T10:53:50.634070+00:00"
-  ],
   "hn:50754174": [
    61,
    "2026-12-04T10:53:50.634070+00:00"
@@ -12357,65 +12333,97 @@
    1559,
    "2026-12-04T10:53:50.634070+00:00"
   ],
-  "tg:hacker_news_feed/134432": [
-   166,
-   "2026-12-04T10:53:50.634070+00:00"
-  ],
-  "tg:hacker_news_feed/134433": [
-   157,
-   "2026-12-04T10:53:50.634070+00:00"
-  ],
-  "hn:50754860": [
-   1201,
-   "2026-12-04T10:53:50.634070+00:00"
-  ],
-  "tg:hacker_news_feed/134435": [
-   186,
-   "2026-12-04T10:53:50.634070+00:00"
-  ],
-  "tg:hacker_news_feed/134437": [
-   207,
-   "2026-12-04T10:53:50.634070+00:00"
-  ],
-  "hn:50755448": [
-   1061,
-   "2026-12-04T10:53:50.634070+00:00"
-  ],
-  "tg:hacker_news_feed/134438": [
-   172,
-   "2026-12-04T10:53:50.634070+00:00"
-  ],
-  "hn:50756380": [
-   104,
-   "2026-12-04T10:53:50.634070+00:00"
-  ],
-  "hn:50755297": [
-   167,
-   "2026-12-04T10:53:50.634070+00:00"
-  ],
   "tg:hacker_news_feed/134440": [
    177,
    "2026-12-04T10:53:50.634070+00:00"
   ],
+  "gh:cursor/plugins": [
+   279,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "tg:hacker_news_feed/134432": [
+   166,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "tg:hacker_news_feed/134433": [
+   157,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "hn:50754860": [
+   1241,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "tg:hacker_news_feed/134435": [
+   187,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "tg:hacker_news_feed/134437": [
+   210,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "hn:50755448": [
+   1094,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "tg:hacker_news_feed/134438": [
+   173,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "hn:50756380": [
+   109,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "hn:50755297": [
+   181,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
   "hn:50757204": [
-   227,
-   "2026-12-04T10:53:50.634070+00:00"
+   268,
+   "2026-12-04T11:53:55.149389+00:00"
   ],
   "tg:hacker_news_feed/134443": [
-   155,
-   "2026-12-04T10:53:50.634070+00:00"
+   156,
+   "2026-12-04T11:53:55.149389+00:00"
   ],
   "hn:50758376": [
-   120,
-   "2026-12-04T10:53:50.634070+00:00"
+   155,
+   "2026-12-04T11:53:55.149389+00:00"
   ],
   "hn:50757548": [
-   117,
-   "2026-12-04T10:53:50.634070+00:00"
+   216,
+   "2026-12-04T11:53:55.149389+00:00"
   ],
   "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n3tgae3fe32v": [
-   16,
-   "2026-12-04T10:53:50.634070+00:00"
+   20,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "hn:50758542": [
+   77,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "gh:mattpocock/skills": [
+   743,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "gh:thesysdev/openui": [
+   222,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "gh:ChromeDevTools/chrome-devtools-mcp": [
+   156,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "gh:TauricResearch/TradingAgents": [
+   212,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tmt3wwzv2j": [
+   54,
+   "2026-12-04T11:53:55.149389+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tlywxnm52j": [
+   96,
+   "2026-12-04T11:53:55.149389+00:00"
   ]
  },
  "skips": {
@@ -12477,7 +12485,7 @@
   "SecurityWeek": 18,
   "Hi-Tech Mail": 51,
   "MIT Tech Review": 1,
-  "Filippo Valsorda": 2,
+  "Filippo Valsorda": 3,
   "Dan Luu": 1,
   "CNews": 52,
   "Emily M. Bender": 6,
@@ -12523,7 +12531,7 @@
   "SecurityWeek": "2026-11-13T15:54:47.415043+00:00",
   "Hi-Tech Mail": "2026-11-22T09:53:04.153449+00:00",
   "MIT Tech Review": "2026-11-02T13:54:53.911216+00:00",
-  "Filippo Valsorda": "2026-12-03T12:04:46.175015+00:00",
+  "Filippo Valsorda": "2026-12-04T12:04:58.225304+00:00",
   "Dan Luu": "2026-11-03T05:54:58.391973+00:00",
   "CNews": "2026-11-13T11:54:14.744898+00:00",
   "Emily M. Bender": "2026-11-22T01:53:58.115263+00:00",
@@ -15186,8 +15194,22 @@
    "votes": {},
    "message_id": 1794,
    "chat_id": -1004399820759
+  },
+  "189": {
+   "label": "Filippo Valsorda",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "title": "هشدار فوری NSA برای گذار به رمزنگاری پساکوانتومی و کنار گذاشتن منحنی‌های بیضوی",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "at": "2026-12-04T11:54:02.314440+00:00",
+   "votes": {},
+   "message_id": 1795,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 189,
+ "next_post_id": 190,
  "last_update_id": 276814760
 }
