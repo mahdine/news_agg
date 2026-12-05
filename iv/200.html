@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memtest86+ v9.10 پشتیبانی از NUMA را در سرورهای چند سوکته / چند گره‌ای (تا ۲ برابر سریع‌تر!) اضافه می‌کند.</title>
+<meta name="description" content="این نسخه همچنین از اطلاعات کنترلر حافظه (Memory Controller Information) در بسیاری از پردازنده‌های قدیمی‌تر (پلتفرم‌های پیش از Zen و نسل‌های اول Intel …">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Memtest86+ v9.10 پشتیبانی از NUMA را در سرورهای چند سوکته / چند گره‌ای (تا ۲ برابر سریع‌تر!) اضافه می‌کند.">
+<meta property="og:description" content="این نسخه همچنین از اطلاعات کنترلر حافظه (Memory Controller Information) در بسیاری از پردازنده‌های قدیمی‌تر (پلتفرم‌های پیش از Zen و نسل‌های اول Intel …">
+<meta property="og:url" content="https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/890a644b8b2ac66f28014567bb7bee90729d667631eab4156a1215d473dc0f31/memtest86plus/memtest86plus/releases/tag/v9.10">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Memtest86+ v9.10 پشتیبانی از NUMA را در سرورهای چند سوکته / چند گره‌ای (تا ۲ برابر سریع‌تر!) اضافه می‌کند.">
+<meta name="twitter:description" content="این نسخه همچنین از اطلاعات کنترلر حافظه (Memory Controller Information) در بسیاری از پردازنده‌های قدیمی‌تر (پلتفرم‌های پیش از Zen و نسل‌های اول Intel …">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/890a644b8b2ac66f28014567bb7bee90729d667631eab4156a1215d473dc0f31/memtest86plus/memtest86plus/releases/tag/v9.10">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/890a644b8b2ac66f28014567bb7bee90729d667631eab4156a1215d473dc0f31/memtest86plus/memtest86plus/releases/tag/v9.10" alt="" loading="lazy">
+<h1>Memtest86+ v9.10 پشتیبانی از NUMA را در سرورهای چند سوکته / چند گره‌ای (تا ۲ برابر سریع‌تر!) اضافه می‌کند.</h1>
+<p class="meta">Hacker News Feed  ·  2026-12-05</p>
+<p>این نسخه همچنین از اطلاعات کنترلر حافظه (Memory Controller Information) در بسیاری از پردازنده‌های قدیمی‌تر (پلتفرم‌های پیش از Zen و نسل‌های اول Intel Core و HEDT) پشتیبانی می‌کند و پشتیبانی از ECC را در پردازنده‌های مدرن‌تر AMD فعال می‌سازد. رشته‌های SMT اکنون به‌صورت پیش‌فرض غیرفعال هستند.</p>
+<p>بسیاری از باگ‌ها در ARM64 و کدهای USB برطرف شده‌اند.</p>
+<p>فایل اجرایی نصب‌کننده ویندوز اکنون دارای امضای Extended Validation (EV) Authenticode است. فایل اصلی باینری x86-64 با گواهی ما امضا شده است، اما همچنان نیاز است که گواهی Root CA مربوط به Memtest86+ در پایگاه داده BIOS ثبت شود.</p>
+<p>پیشرفت‌هایی در تعامل با Microsoft برای امضای shim ما حاصل شده است. امیدواریم به نتیجه برسد!</p>
+<p>تغییرات:</p>
+<p>- efi: افزایش فضای حافظه (headroom) برای نقشه‌برداری حافظه به ۱۶ توصیف‌گر توسط @MarsDoge در #656</p>
+<p>- کاهش قابلیت مشاهده نمادها (symbol visibility) برای کاهش حجم باینری mt86plus توسط @debrouxl در #662</p>
+<p>- حذف هسته‌های SMT به‌صورت پیش‌فرض و رفع مشکل اجرای E-Coreها در حالت PAR توسط @x86fr در #669</p>
+<p>- رفع مشکل توقف بوت (hang) با فریم‌ور LPA2/VHE در AARCH64 توسط @x86fr در #671</p>
+<p>- اصلاحات جزئی متعدد برای نسخه v9 که بیشتر آن‌ها از شاخه numa-parallel استخراج شده‌اند توسط @x86fr در #668</p>
+<p>- رفع مشکل پلتفرم‌های aarch64 بدون نگاشت حافظه پایین (کمتر از 4GB) توسط @x86fr در #659</p>
+<p>- به‌روزرسانی README برای SMP و انتخاب تست پیش‌فرض توسط @dennev در #682</p>
+<p>- اجرای موازی در محدوده‌های حافظه مستقل در گره‌های NUMA توسط @debrouxl در #666</p>
+<p>- گسترش پشتیبانی از IMC: خواندن فرکانس، پهنا و/یا زمان‌بندی‌ها در پلتفرم‌های بیشتر توسط @debrouxl در #661</p>
+<p>- اصلاح غلط‌های تایپی در مستندات توسط @hamidzr در #686</p>
+<p>- اصلاحات متنوع نسخه V9.10 توسط @x86fr در #685</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
