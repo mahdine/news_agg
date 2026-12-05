@@ -1,6 +1,5 @@
 {
  "seen": [
-  "38b0a817cb74f8c6c564175c37bf0763",
   "https://www.theverge.com/?p=1019245",
   "https://www.securityweek.com/?p=50316",
   "https://www.phoronix.com/news/NTFS-Linux-7.4-Improvements",
@@ -2999,18 +2998,19 @@
   "hn:50770393",
   "tg:hacker_news_feed/134479",
   "hn:50770970",
-  "tg:hacker_news_feed/134480"
+  "tg:hacker_news_feed/134480",
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wb2soh5q2j"
  ],
  "posted": {
-  "viral": 1002,
+  "viral": 1003,
   "editorial": 1080
  },
  "recent_labels": [
-  "Hacker News",
   "Simon Willison",
   "Hacker News",
   "Hacker News Feed",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Filippo Valsorda"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -3438,20 +3438,22 @@
     "SECURITY"
    ],
    "at": "2026-12-05T12:04:51.703950+00:00"
+  },
+  {
+   "title": "هشدار درباره آسیب‌پذیری احتمالی در رمزنگاری ECC",
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3wb2soh5q2j",
+   "source": "Filippo Valsorda",
+   "label": "Filippo Valsorda",
+   "pool": "viral",
+   "score": 0.52976,
+   "topics": [
+    "SECURITY",
+    "CRYPTO"
+   ],
+   "at": "2026-12-05T12:53:52.873813+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "devices",
-    "llms",
-    "making",
-    "old",
-    "small",
-    "work"
-   ],
-   "at": "2026-11-12T17:54:10.909361+00:00"
-  },
   {
    "sig": [
     "5.2",
@@ -7627,29 +7629,33 @@
    ],
    "at": "2026-12-05T12:04:51.703950+00:00",
    "url": "github.com/nebusec/artexpot"
+  },
+  {
+   "sig": [
+    "256-bit",
+    "attack",
+    "barely",
+    "barely-practical",
+    "because",
+    "bits",
+    "convinced",
+    "days",
+    "difference",
+    "discounting",
+    "ecc",
+    "months",
+    "part",
+    "point",
+    "remember",
+    "security",
+    "taking",
+    "there"
+   ],
+   "at": "2026-12-05T12:53:52.873813+00:00",
+   "url": "bsky.app/profile/filippo.abyssdomain.expert/post/3n3wb2soh5q2j"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/133970": [
-   160,
-   "2026-11-20T05:54:03.024338+00:00"
-  ],
-  "tg:hacker_news_feed/133958": [
-   158,
-   "2026-11-20T06:53:58.550511+00:00"
-  ],
-  "tg:hacker_news_feed/133959": [
-   153,
-   "2026-11-20T06:53:58.550511+00:00"
-  ],
-  "tg:hacker_news_feed/133960": [
-   190,
-   "2026-11-20T06:53:58.550511+00:00"
-  ],
-  "tg:hacker_news_feed/133961": [
-   184,
-   "2026-11-20T06:53:58.550511+00:00"
-  ],
   "tg:hacker_news_feed/133962": [
    272,
    "2026-11-20T06:53:58.550511+00:00"
@@ -9946,89 +9952,109 @@
    157,
    "2026-12-05T10:54:00.024560+00:00"
   ],
-  "gh:ChromeDevTools/chrome-devtools-mcp": [
-   346,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "hn:50769342": [
-   471,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "hn:50769076": [
-   99,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "tg:hacker_news_feed/134471": [
-   150,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "tg:hacker_news_feed/134473": [
-   152,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "hn:50769304": [
-   228,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "hn:50769052": [
-   347,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "tg:hacker_news_feed/134476": [
-   161,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "tg:hacker_news_feed/134477": [
-   150,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "tg:hacker_news_feed/134478": [
-   174,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "lobsters:1xfdnt": [
-   31,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "hn:50770896": [
-   138,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "gh:Niko1221/Strata": [
-   787,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "gh:VoltAgent/awesome-design-md": [
-   687,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "gh:ArnasDon/wacrm": [
-   156,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
-  "hn:50771319": [
-   137,
-   "2026-12-05T11:53:57.149773+00:00"
-  ],
   "tg:hacker_news_feed/134480": [
    153,
    "2026-12-05T11:53:57.149773+00:00"
   ],
-  "tg:hacker_news_feed/134481": [
+  "gh:ChromeDevTools/chrome-devtools-mcp": [
+   346,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "hn:50769342": [
+   487,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "hn:50769076": [
+   99,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "tg:hacker_news_feed/134471": [
+   150,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "tg:hacker_news_feed/134473": [
    152,
-   "2026-12-05T11:53:57.149773+00:00"
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "hn:50769304": [
+   239,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "hn:50769052": [
+   372,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "tg:hacker_news_feed/134476": [
+   161,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "tg:hacker_news_feed/134477": [
+   150,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "tg:hacker_news_feed/134478": [
+   175,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "lobsters:1xfdnt": [
+   31,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "hn:50770896": [
+   158,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "gh:Niko1221/Strata": [
+   787,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "gh:VoltAgent/awesome-design-md": [
+   687,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "gh:ArnasDon/wacrm": [
+   156,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "hn:50771319": [
+   280,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "tg:hacker_news_feed/134481": [
+   154,
+   "2026-12-05T12:53:50.485725+00:00"
   ],
   "gh:Infisical/infisical": [
    513,
-   "2026-12-05T11:53:57.149773+00:00"
+   "2026-12-05T12:53:50.485725+00:00"
   ],
   "gh:bitcoin/bitcoin": [
    309,
-   "2026-12-05T11:53:57.149773+00:00"
+   "2026-12-05T12:53:50.485725+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3vlsgshts2x": [
    5,
-   "2026-12-05T11:53:57.149773+00:00"
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "hn:50772179": [
+   148,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "hn:50770069": [
+   185,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "tg:hacker_news_feed/134482": [
+   154,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wcio46kw2u": [
+   33,
+   "2026-12-05T12:53:50.485725+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wb2soh5q2j": [
+   49,
+   "2026-12-05T12:53:50.485725+00:00"
   ]
  },
  "skips": {
@@ -10090,7 +10116,7 @@
   "SecurityWeek": 18,
   "Hi-Tech Mail": 51,
   "MIT Tech Review": 1,
-  "Filippo Valsorda": 3,
+  "Filippo Valsorda": 4,
   "Dan Luu": 1,
   "CNews": 52,
   "Emily M. Bender": 6,
@@ -10136,7 +10162,7 @@
   "SecurityWeek": "2026-11-13T15:54:47.415043+00:00",
   "Hi-Tech Mail": "2026-11-22T09:53:04.153449+00:00",
   "MIT Tech Review": "2026-11-02T13:54:53.911216+00:00",
-  "Filippo Valsorda": "2026-12-04T12:04:58.225304+00:00",
+  "Filippo Valsorda": "2026-12-05T12:53:52.873959+00:00",
   "Dan Luu": "2026-11-03T05:54:58.391973+00:00",
   "CNews": "2026-11-13T11:54:14.744898+00:00",
   "Emily M. Bender": "2026-11-22T01:53:58.115263+00:00",
@@ -13031,8 +13057,22 @@
    "votes": {},
    "message_id": 1812,
    "chat_id": -1004399820759
+  },
+  "206": {
+   "label": "Filippo Valsorda",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "CRYPTO"
+   ],
+   "title": "هشدار درباره آسیب‌پذیری احتمالی در رمزنگاری ECC",
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3wb2soh5q2j",
+   "at": "2026-12-05T12:53:52.510104+00:00",
+   "votes": {},
+   "message_id": 1813,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 206,
+ "next_post_id": 207,
  "last_update_id": 276814760
 }
