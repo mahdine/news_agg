@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هشدار گوگل درباره ضعف احتمالی در کلیدهای رمزنگاری ECDSA P-256</title>
+<meta name="description" content="احتمالاً قوی‌ترین مدرک مبنی بر وجود یک شکست پرهزینه در منحنی‌های بیضوی ۲۵۶ بیتی، دیروز به دست آمد؛ گوگل اعلام کرد که گواهی‌های CA ریشه و میانی (به اصط…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="هشدار گوگل درباره ضعف احتمالی در کلیدهای رمزنگاری ECDSA P-256">
+<meta property="og:description" content="احتمالاً قوی‌ترین مدرک مبنی بر وجود یک شکست پرهزینه در منحنی‌های بیضوی ۲۵۶ بیتی، دیروز به دست آمد؛ گوگل اعلام کرد که گواهی‌های CA ریشه و میانی (به اصط…">
+<meta property="og:url" content="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://github.com/sethmlarson.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="هشدار گوگل درباره ضعف احتمالی در کلیدهای رمزنگاری ECDSA P-256">
+<meta name="twitter:description" content="احتمالاً قوی‌ترین مدرک مبنی بر وجود یک شکست پرهزینه در منحنی‌های بیضوی ۲۵۶ بیتی، دیروز به دست آمد؛ گوگل اعلام کرد که گواهی‌های CA ریشه و میانی (به اصط…">
+<meta name="twitter:image" content="https://github.com/sethmlarson.png">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://github.com/sethmlarson.png" alt="" loading="lazy">
+<h1>هشدار گوگل درباره ضعف احتمالی در کلیدهای رمزنگاری ECDSA P-256</h1>
+<p class="meta">Hacker News Feed  ·  2026-12-05</p>
+<p>احتمالاً قوی‌ترین مدرک مبنی بر وجود یک شکست پرهزینه در منحنی‌های بیضوی ۲۵۶ بیتی، دیروز به دست آمد؛ گوگل اعلام کرد که گواهی‌های CA ریشه و میانی (به اصطلاح «با عمر طولانی») که از منحنی ECDSA P-256 استفاده می‌کنند، پس از ۱۷ مارس ۲۰۲۷ پذیرفته نخواهند شد. این بازه زمانی حدود ۱۰۰ روز است (مدت‌زمانی بسیار کوتاه برای هر چیزی که «تمام CAها» را تحت تأثیر قرار می‌دهد) و حدود ۲۵ درصد از کل ترافیک وب را تحت تأثیر قرار خواهد داد؛ اقدامی که قطعاً بدون دلیل انجام نمی‌شود.</p>
+<p>در مورد کلیدهای با عمر طولانی، کلیدهای SSH و PGP نیز از این نظر مشابه گواهی‌های CA ریشه و میانی هستند. فکر نمی‌کنم این وضعیت به گونه‌ای باشد که «همه چیز را رها کنید و همین حالا دست به کار شوید»، اما بازه زمانی «سه ماه آینده» منطقی به نظر می‌رسد. در اینجا نحوه یافتن کلیدهایی که باید در سیستم خود ارتقا دهید آمده است:</p>
+<p>ssh-add -L | grep -E &#x27;^[^ ]*(nistp256|25519)&#x27; | grep -vE &#x27;^[^ ]*ml-?dsa&#x27;</p>
+<p>این دستور کلیدهای P-256، ED25519 و Curve25519 را که در SSH agent شما ثبت شده‌اند، پیدا می‌کند. همین موضوع برای کلیدهای PGP نیز صادق است، اگر آن‌ها را در سیستم خود دارید:</p>
+<p>gpg -k --keyid-format long | grep -E &#x27;^(pub|sub|sec|ssb)[#&gt;]? +[^/ ]*(25519|256)&#x27; | grep -viE &#x27;ky[0-9]|dil[0-9]|ml-?kem|ml-?dsa&#x27;</p>
+<p>خروجی اجرای این دستورات روی کامپیوتر من تا صبح امروز به این صورت است:</p>
+<p>ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINzmaKr8fHsDNPeht128GMbA+fe53pjYbPgS0V8dhjfK SSH</p>
+<p>به نظر می‌رسد کلید PGP من از RSA-4096 استفاده می‌کند که فعلاً جای نگرانی ندارد.</p>
+<p>بسیار خب، حالا بیایید کلید SSH را ارتقا دهیم. متأسفانه من هنوز قادر به تولید کلیدهای SSH مقاوم در برابر کوانتوم نیستم (دستور ssh -Q key | grep -i mldsa خالی است)، اوبونتو ۲۶.۰۴.۱ نسخه 10.2p1 را ارائه می‌دهد، اما پشتیبانی از mldsa44-ed25519 در OpenSSH 10.6p2 وجود دارد.</p>
+<p>گیت‌هاب هنوز از ML-DSA برای SSH پشتیبانی نمی‌کند (SSH ML-DSA هنوز یک پیش‌نویس IETF است). اگر در زمانی که این متن را می‌خوانید، گیت‌هاب از کلیدهای SSH با فرمت mldsa44-ed25519 پشتیبانی می‌کند، از دستور ssh-keygen -t mldsa44-ed25519 ... استفاده کنید، در غیر این صورت با P-384 یا RSA-4096 ادامه دهید.</p>
+<p>شما می‌توانید یک کلید SSH با منحنی بیضوی P-384 را به این صورت تولید کنید:</p>
+<p>ssh-keygen -t ecdsa -b 384 -C &#x27;(comment)&#x27; (...options for encryption like &#x27;-a 100&#x27;)</p>
+<p>توجه داشته باشید اگر در حال تولید کلید جدید با یک کلید سخت‌افزاری (پسوند -sk) هستید، لطفاً بررسی کنید که کلید تولید شده واقعاً از P-384 استفاده می‌کند؛ OpenSSH گزینه -b را برای کلیدهای سخت‌افزاری نادیده می‌گیرد. از صفحه راهنمای (manpage) OpenSSH برای گزینه -b:</p>
+<p>«کلیدهای ECDSA-SK، Ed25519 و Ed25519-SK دارای طول ثابت هستند و پرچم -b نادیده گرفته خواهد شد.»</p>
+<p>پس از تولید فایل به صورت محلی، کلید SSH را در مدیریت رمز عبور (password manager) خود ثبت کرده و فایل‌ها را از سیستم فایل خود حذف کنید. جالب اینجاست که من از همین طریق متوجه شدم Bitwarden فقط از کلیدهای SSH با فرمت ED25519 و RSA پشتیبانی می‌کند. گفتن این موضوع برایم دردناک است که داشتن یک کلید RSA-4096 در حال حاضر یک راهکار موقت مناسب است تا زمانی که بتوانید کلید خود را در هر دو بخش کلید سخت‌افزاری/مدیریت رمز عبور و سرویس‌هایی که از کلید استفاده می‌کنند، به یک کلید مقاوم در برابر کوانتوم ارتقا دهید.</p>
+<p>پس از تولید و تست کلید جدید، فراموش نکنید که کلید بلااستفاده قبلی خود را از سرویس‌ها حذف کرده و آن را از SSH agent، کامپیوتر و غیره پاک کنید.</p>
+<p>از William Woodruff برای بازبینی این سند پیش از انتشار سپاسگزارم.</p>
+<p>از اینکه مطالعه کردید متشکرم! برای من ایمیل بفرستید یا در Mastodon یا Bluesky پیام دهید. بهترین راه برای حمایت از نوشته‌های من، به اشتراک‌گذاری لینک‌ها با دوستان یا همکارانتان است. اگر می‌خواهید از انتشارات آینده مطلع شوید، از طریق RSS مشترک شوید یا ایمیل خود را به خبرنامه اضافه کنید.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
