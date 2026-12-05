@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tinybrowser</title>
+<meta name="description" content="این tinybrowser است که مستقیماً در مرورگر شما اجرا می‌شود! هر پیکسل به جای استفاده از iframe، توسط tinybrowser.wasm ترسیم می‌شود.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="tinybrowser">
+<meta property="og:description" content="این tinybrowser است که مستقیماً در مرورگر شما اجرا می‌شود! هر پیکسل به جای استفاده از iframe، توسط tinybrowser.wasm ترسیم می‌شود.">
+<meta property="og:url" content="https://tinybrowser.ericc.ch/">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://tinybrowser.ericc.ch/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="tinybrowser">
+<meta name="twitter:description" content="این tinybrowser است که مستقیماً در مرورگر شما اجرا می‌شود! هر پیکسل به جای استفاده از iframe، توسط tinybrowser.wasm ترسیم می‌شود.">
+<meta name="twitter:image" content="https://tinybrowser.ericc.ch/og.png">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://tinybrowser.ericc.ch/og.png" alt="" loading="lazy">
+<h1>tinybrowser</h1>
+<p class="meta">Hacker News Feed  ·  2026-12-05</p>
+<p>این tinybrowser است که مستقیماً در مرورگر شما اجرا می‌شود! هر پیکسل به جای استفاده از iframe، توسط tinybrowser.wasm ترسیم می‌شود.</p>
+<p>tinybrowser یک مرورگر هدلس (headless) آزمایشی در قالب یک فایل باینری Rust با حجم تقریبی ۱۹ مگابایت است. این مرورگر در حال حاضر ۷۰.۴ درصد از زیرمجموعه تست‌های Web Platform Tests (معادل ۶۲.۵ درصد از فایل‌ها) را با موفقیت پشت سر می‌گذارد.</p>
+<p>این مرورگر از پروتکل Chrome DevTools و W3C WebDriver (نسخه‌های Classic و BiDi) پشتیبانی می‌کند، بنابراین Playwright و Selenium باید با آن کار کنند. همچنین این پروژه به WebAssembly کامپایل می‌شود که نحوه اجرای دمو در بالا، مستقیماً در مرورگر شماست.</p>
+<p>هشدار: این پروژه همچنان بسیار آزمایشی است. هنوز تمام Web APIها پیاده‌سازی نشده‌اند (برای اطلاع از موارد فعال، صفحه WPT را بررسی کنید)، جاوا اسکریپت روی QuickJS-ng بدون JIT اجرا می‌شود (صفحات سنگین از نظر JS کندتر از V8 هستند)، هنوز جداسازی iframe خارج از فرآیند (out-of-process) وجود ندارد، سندباکس سیستم‌عامل به طور کامل تست نشده است و رندرینگ فقط به صورت PNGهای تک‌فریم هدلس انجام می‌شود.</p>
+<p>نصب</p>
+<p>نصب tinybrowser و راه‌اندازی آن برای اتوماسیون مرورگر:</p>
+<p>۱. نصب فایل باینری:</p>
+<p>- npm (بدون نصب سراسری): `npx tinybrowser --help`</p>
+<p>- macOS / Linux: `curl -fsSL https://raw.githubusercontent.com/tinybrowser-dev/tinybrowser/main/install.sh | sh`</p>
+<p>- Windows (PowerShell): `irm https://raw.githubusercontent.com/tinybrowser-dev/tinybrowser/main/install.ps1 | iex`</p>
+<p>- اطمینان حاصل کنید که دایرکتوری نصب (~/.local/bin, %LOCALAPPDATA%\tinybrowser\bin یا $PREFIX/bin در Termux) در PATH قرار دارد، سپس دستورات `tinybrowser --help`، `tinybrowser daemon --help` و `tinybrowser daemon start --help` را برای بررسی تمام دستورات، اندپوینت‌ها، پرچم‌ها و مسیرها اجرا کنید.</p>
+<p>۲. اجرای دیمون (daemon) مرورگر برای هر پروفایل (در تب‌ها و دستورات مختلف باز می‌ماند؛ هم CDP و هم W3C WebDriver را روی یک پورت لوک‌بک ارائه می‌دهد):</p>
+<p>- `tinybrowser daemon start` (یا `tinybrowser daemon start --port 4444`)</p>
+<p>منتظر می‌ماند تا سرور متصل شود و آماده بودن رندر تأیید شود، سپس خروجی `{&quot;profile&quot;,&quot;pid&quot;,&quot;host&quot;,&quot;port&quot;,&quot;url&quot;}` را در stdout چاپ می‌کند.</p>
+<p>- برای بررسی یا توقف صریح از `tinybrowser daemon status` و `tinybrowser daemon stop` استفاده کنید (برای حالت پیش‌زمینه/سرپرست از `tinybrowser daemon serve` استفاده کنید).</p>
+<p>۳. اتصال از طریق CDP (`chromium.connectOverCDP(&quot;http://127.0.0.1:&lt;port&gt;&quot;)` با استفاده از `browser.contexts()[0].pages()[0]`) یا W3C WebDriver (`POST http://127.0.0.1:&lt;port&gt;/session`).</p>
+<p>۴. برای استفاده از نسخه WebAssembly به جای باینری نیتیو: `npm install @tinybrowser/wasm` را اجرا کنید، سپس فایل https://github.com/tinybrowser-dev/tinybrowser/blob/main/packages/wasm/README.md را مطالعه کنید.</p>
+<p>۵. منبع (سورس) را به عنوان مرجع اصلی در نظر بگیرید. راهنمای مستندات (https://tinybrowser.ericc.ch/#documentation) هر موضوع را به فایل مربوطه نگاشت می‌کند: `crates/wasm/wit/browser.wit` برای رابط WIT، `packages/wasm/README.md` برای لودرها و وضعیت ذخیره‌سازی، و `tinybrowser --help` برای پرچم‌ها و مسیرها.</p>
+<p>عوامل (Agents) عاشق tinybrowser هستند!</p>
+<p>دیمون</p>
+<p>`tinybrowser daemon start`</p>
+<p># {&quot;profile&quot;:&quot;default&quot;,&quot;pid&quot;:12345,&quot;host&quot;:&quot;127.0.0.1&quot;,&quot;port&quot;:41234,&quot;url&quot;:&quot;http://127.0.0.1:41234&quot;}</p>
+<p>`tinybrowser daemon status`</p>
+<p>`tinybrowser daemon stop`</p>
+<p>برای اتصال Playwright از طریق CDP، آدرس URL چاپ شده را به chromium.connectOverCDP بدهید.</p>
+<p>```javascript</p>
+<p>import { chromium } from &quot;playwright-core&quot;</p>
+<p>const browser = await chromium.connectOverCDP(&quot;http://127.0.0.1:41234&quot;)</p>
+<p>const page = browser.contexts()[0].pages()[0]</p>
+<p>await page.goto(&quot;https://example.com&quot;)</p>
+<p>console.log(await page.title())</p>
+<p>```</p>
+<p>برای WebDriver Classic، یک درخواست POST /session به همان پورت ارسال کنید. برای BiDi، به ws://127.0.0.1:&lt;port&gt;/session متصل شوید.</p>
+<p>WebAssembly</p>
+<p>بسته @tinybrowser/wasm به عنوان یک کامپوننت WASI Preview 2 عرضه می‌شود. شما کامپوننت، لودر ماژول، شیم‌های (shims) WASI و ترنسپورت را ارسال می‌کنید.</p>
+<p>ورودی Node به Node 22 یا بالاتر نیاز دارد. Bun، مرورگرها و Workerها از لودرهای مخصوص خود استفاده می‌کنند. فایل core.wasm را در کنار دو ماژول همراهش نگه دارید، زیرا glue هر سه را از یک دایرکتوری می‌خواند.</p>
+<p>```javascript</p>
+<p>import { createTinyBrowser } from &quot;@tinybrowser/wasm&quot;</p>
+<p>import { instantiate } from &quot;@tinybrowser/wasm/instantiate&quot;</p>
+<p>import {</p>
+<p>createNodeModuleLoader,</p>
+<p>createNodeTransport,</p>
+<p>createNodeWasi,</p>
+<p>} from &quot;@tinybrowser/wasm/node&quot;</p>
+<p>const browser = await createTinyBrowser({</p>
+<p>instantiate,</p>
+<p>module: createNodeModuleLoader(import.meta.resolve(&quot;@tinybrowser/wasm/core.wasm&quot;)),</p>
+<p>wasi: createNodeWasi(),</p>
+<p>transport: createNodeTransport(),</p>
+<p>})</p>
+<p>const tab = browser.createContext().openTab()</p>
+<p>const result = await tab.goto(&quot;https://example.com/&quot;, { waitUntil: &quot;networkidle&quot; })</p>
+<p>console.log(result.ok, result.reason, tab.title())</p>
+<p>browser.dispose()</p>
+<p>```</p>
+<p>حالت‌های waitUntil</p>
+<p>دستورات goto، mount، back، forward و reload به صورت پیش‌فرض روی load تنظیم شده‌اند. دستورات restoreTabState و waitForIdle به صورت پیش‌فرض روی quiet تنظیم شده‌اند.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://tinybrowser.ericc.ch/">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
