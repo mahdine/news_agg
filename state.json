@@ -1,7 +1,5 @@
 {
  "seen": [
-  "6a7a3ca44b91b47b2ea629a02deb518d",
-  "1c1fd77ceec5f4567929a064d47b19bf",
   "TheNextWeb=4588a5ec9a45d6843293e16757cee7a8",
   "https://www.neowin.net/news/nvidia-buys-3b-meta-stake-as-pair-expand-muse-ai-agent-partnership/",
   "6adb5ab42c4105a738fd25ca",
@@ -2999,18 +2997,20 @@
   "hn:50767641",
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3vjc6kyqs25",
   "gh:cursor/plugins",
-  "gh:thesysdev/openui"
+  "gh:thesysdev/openui",
+  "tg:hacker_news_feed/134475",
+  "https://www.phoronix.com/news/memtest86-9.10"
  ],
  "posted": {
-  "viral": 996,
+  "viral": 997,
   "editorial": 1080
  },
  "recent_labels": [
-  "Hacker News",
   "Hacker News Feed",
   "Hacker News Feed",
   "Hacker News Feed",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -3361,19 +3361,22 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-05T06:04:58.040556+00:00"
+  },
+  {
+   "title": "انتشار نسخه ۹.۱۰ ابزار Memtest86+ با پشتیبانی از NUMA",
+   "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+   "source": "GitHub",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.20689,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-05T07:05:07.630161+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "ads",
-    "hijacking",
-    "hub",
-    "samsung",
-    "smart"
-   ],
-   "at": "2026-11-12T16:56:15.709916+00:00"
-  },
   {
    "sig": [
     "available",
@@ -7535,25 +7538,24 @@
    ],
    "at": "2026-12-05T06:04:58.040556+00:00",
    "url": "github.com/cursor/plugins"
+  },
+  {
+   "sig": [
+    "9.10",
+    "adds",
+    "memtest86",
+    "multi-socket",
+    "numa",
+    "released",
+    "servers",
+    "support",
+    "v9.10"
+   ],
+   "at": "2026-12-05T07:05:07.630161+00:00",
+   "url": "github.com/memtest86plus/memtest86plus/releases/tag/v9.10"
   }
  ],
  "snapshots": {
-  "hn:50561170": [
-   148,
-   "2026-11-20T02:54:12.416682+00:00"
-  ],
-  "lobsters:pqyuhk": [
-   66,
-   "2026-11-20T02:54:12.416682+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2oj4v7s2k24": [
-   183,
-   "2026-11-20T03:53:59.226895+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2ohrokhar2e": [
-   263,
-   "2026-11-20T03:53:59.226895+00:00"
-  ],
   "hn:50562113": [
    1055,
    "2026-11-20T03:53:59.226895+00:00"
@@ -9826,30 +9828,6 @@
    231,
    "2026-12-05T05:53:56.010575+00:00"
   ],
-  "gh:ChromeDevTools/chrome-devtools-mcp": [
-   158,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "gh:TauricResearch/TradingAgents": [
-   215,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "hn:50767519": [
-   168,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "hn:50765708": [
-   200,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "hn:50765700": [
-   313,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "hn:50765213": [
-   345,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
   "hn:50764816": [
    187,
    "2026-12-05T05:53:56.010575+00:00"
@@ -9870,73 +9848,113 @@
    370,
    "2026-12-05T05:53:56.010575+00:00"
   ],
-  "lobsters:xibh7v": [
-   91,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
   "tg:hacker_news_feed/134457": [
    170,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "tg:hacker_news_feed/134461": [
-   179,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "tg:hacker_news_feed/134462": [
-   163,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "tg:hacker_news_feed/134463": [
-   165,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "tg:hacker_news_feed/134464": [
-   170,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "tg:hacker_news_feed/134467": [
-   160,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "tg:hacker_news_feed/134469": [
-   152,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3urrmufr225": [
-   100,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "hn:50769342": [
-   299,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "hn:50769076": [
-   99,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "tg:hacker_news_feed/134471": [
-   150,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "tg:hacker_news_feed/134473": [
-   152,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "hn:50769304": [
-   150,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "hn:50766453": [
-   115,
-   "2026-12-05T05:53:56.010575+00:00"
-  ],
-  "hn:50768261": [
-   89,
    "2026-12-05T05:53:56.010575+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3vjc6kyqs25": [
    180,
    "2026-12-05T05:53:56.010575+00:00"
+  ],
+  "gh:ChromeDevTools/chrome-devtools-mcp": [
+   158,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "gh:TauricResearch/TradingAgents": [
+   215,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "hn:50767519": [
+   195,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "hn:50765708": [
+   204,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "hn:50765700": [
+   324,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "hn:50765213": [
+   360,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "lobsters:xibh7v": [
+   91,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "tg:hacker_news_feed/134461": [
+   179,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "tg:hacker_news_feed/134462": [
+   164,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "tg:hacker_news_feed/134463": [
+   166,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "tg:hacker_news_feed/134464": [
+   170,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "tg:hacker_news_feed/134467": [
+   161,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "tg:hacker_news_feed/134469": [
+   152,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3urrmufr225": [
+   101,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "hn:50769342": [
+   327,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "hn:50769076": [
+   99,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "tg:hacker_news_feed/134471": [
+   150,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "tg:hacker_news_feed/134473": [
+   152,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "hn:50769304": [
+   165,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "hn:50766453": [
+   116,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "hn:50768261": [
+   94,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "hn:50769052": [
+   151,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "tg:hacker_news_feed/134475": [
+   151,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "tg:hacker_news_feed/134476": [
+   150,
+   "2026-12-05T06:54:04.493572+00:00"
+  ],
+  "tg:hacker_news_feed/134477": [
+   150,
+   "2026-12-05T06:54:04.493572+00:00"
   ]
  },
  "skips": {
@@ -10010,7 +10028,7 @@
   "Rest of World": 1,
   "LangChain Blog": 1,
   "GitHub Trending": 18,
-  "Hacker News Feed": 55
+  "Hacker News Feed": 56
  },
  "last_post": {
   "Engadget": "2026-11-14T13:54:06.399584+00:00",
@@ -10056,7 +10074,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-11-12T05:53:48.515796+00:00",
   "GitHub Trending": "2026-12-05T06:04:58.040671+00:00",
-  "Hacker News Feed": "2026-12-05T04:54:08.784474+00:00"
+  "Hacker News Feed": "2026-12-05T07:05:07.630294+00:00"
  },
  "posts": {
   "1": {
@@ -12856,8 +12874,22 @@
    "votes": {},
    "message_id": 1806,
    "chat_id": -1004399820759
+  },
+  "200": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "انتشار نسخه ۹.۱۰ ابزار Memtest86+ با پشتیبانی از NUMA",
+   "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+   "at": "2026-12-05T06:54:14.778639+00:00",
+   "votes": {},
+   "message_id": 1807,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 200,
+ "next_post_id": 201,
  "last_update_id": 276814760
 }
