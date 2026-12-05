@@ -124,5 +124,26 @@ jobs:
         with:
           path: site
 
+      # deploy-pages بلافاصله بعد از upload، metadata آرتیفکت را از API می‌خواند.
+      # اگر قبل از propagation بخواند، run با «No artifacts named "github-pages"
+      # were found» شکست می‌خورد (۴ از ۵ اجرای ۲۵–۰۵ آذر ۱۴۰۵). تا دیدار
+      # آرتیفکت در API (حداکثر ۶۰ ثانیه) صبر می‌کنیم؛ پست و state قبل از این
+      # step ثبت شده‌اند، پس تأخیر هیچ اثری روی محتوا ندارد.
+      - name: wait for pages artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in 1 2 3 4 5 6; do
+            if gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" \
+                 | grep -q '"name": "github-pages"'; then
+              echo "pages artifact visible"
+              exit 0
+            fi
+            echo "waiting for artifact visibility (attempt $i/6)..."
+            sleep 10
+          done
+          echo "artifact did not become visible within 60 seconds"
+          exit 1
+
       - uses: actions/deploy-pages@v4
 
