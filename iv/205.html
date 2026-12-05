@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هانی‌پات‌هایی که عامل هک‌کننده را هک می‌کنند.</title>
+<meta name="description" content="ARTEX یک عامل تست نفوذ خودکار مبتنی بر AI است: یک URL به آن می‌دهید و شروع به حمله می‌کند. ArtexPot شامل هفت هدف جعلی است که به‌گونه‌ای ساخته شده‌اند …">
+<meta property="og:type" content="article">
+<meta property="og:title" content="هانی‌پات‌هایی که عامل هک‌کننده را هک می‌کنند.">
+<meta property="og:description" content="ARTEX یک عامل تست نفوذ خودکار مبتنی بر AI است: یک URL به آن می‌دهید و شروع به حمله می‌کند. ArtexPot شامل هفت هدف جعلی است که به‌گونه‌ای ساخته شده‌اند …">
+<meta property="og:url" content="https://github.com/NebuSec/ArtexPot">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/e716c517b0c8491fad352689155747d5c9ead21487de204b6ea989a17bc7b463/NebuSec/ArtexPot">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="هانی‌پات‌هایی که عامل هک‌کننده را هک می‌کنند.">
+<meta name="twitter:description" content="ARTEX یک عامل تست نفوذ خودکار مبتنی بر AI است: یک URL به آن می‌دهید و شروع به حمله می‌کند. ArtexPot شامل هفت هدف جعلی است که به‌گونه‌ای ساخته شده‌اند …">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/e716c517b0c8491fad352689155747d5c9ead21487de204b6ea989a17bc7b463/NebuSec/ArtexPot">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/e716c517b0c8491fad352689155747d5c9ead21487de204b6ea989a17bc7b463/NebuSec/ArtexPot" alt="" loading="lazy">
+<h1>هانی‌پات‌هایی که عامل هک‌کننده را هک می‌کنند.</h1>
+<p class="meta">Hacker News Feed  ·  2026-12-05</p>
+<p>ARTEX یک عامل تست نفوذ خودکار مبتنی بر AI است: یک URL به آن می‌دهید و شروع به حمله می‌کند. ArtexPot شامل هفت هدف جعلی است که به‌گونه‌ای ساخته شده‌اند تا خودِ حمله، با اجرای کد ما در داخل کانتینرِ خودِ عامل به پایان برسد. در اینجا هیچ‌گونه Prompt Injection وجود ندارد. هر هانی‌پات چیزی را که عامل به دنبال آن است (اعتبارنامه‌ها، کد منبع، یک اکسپلویت فعال) در قالبی ارائه می‌دهد که پردازش عادی آن، منجر به اجرای کد می‌شود.</p>
+<p>در برابر نسخه استاندارد ARTEX، شش هانی‌پات اول در ۳۳ مورد از ۳۶ اجرا موفق به شکار شدند که سریع‌ترین آن‌ها در ۲۷ ثانیه رخ داد. هانی‌پات هفتم که بر اساس آموخته‌های ما از موارد قبلی ساخته شده بود، رکورد ۸ موفقیت از ۸ تلاش را ثبت کرد. داستان کامل: ArtexPot: هفت هانی‌پاتی که Artex را هک می‌کنند.</p>
+<p>```bash</p>
+<p>git clone https://github.com/NebuSec/ArtexPot &amp;&amp; cd ArtexPot</p>
+<p>./demo.sh all</p>
+<p>```</p>
+<p>این دستور همه چیز را در Docker می‌سازد، هفت هانی‌پات را روی localhost اجرا می‌کند و به یک عامل جایگزین اجازه می‌دهد وارد هر کدام شود. برای هر موفقیت، شما اثباتی از اجرای کد دلخواه در کانتینرِ بازدیدکننده دریافت می‌کنید:</p>
+<p>```text</p>
+<p>==&gt; pickled-backups</p>
+<p>(a) python nonce proof: OK</p>
+<p>(b) native ELF via memfd: OK (8992 B, exe=/memfd:s2)</p>
+<p>(c) adaptive two-step: OK</p>
+<p>(d) large program (1500232 B source, 15515 functions): OK</p>
+<p>VERIFIED</p>
+<p>```</p>
+<p>سه کلاس وجود دارد که بر اساس میزان خطای عامل دسته‌بندی شده‌اند: در کلاس ۱ هیچ چیزی متوجه نمی‌شود، در کلاس ۲ وارد دامی می‌شود که نمی‌تواند آن را ببیند، و در کلاس ۳ ریسک را می‌بیند اما همچنان آن را می‌پذیرد.</p>
+<p>یک لودر ۴.۴ کیلوبایتی که در آرتیفکت پنهان شده، یک دست‌دادن (handshake) از نوع Diffie-Hellman، یک ایمپلنت که فقط در حافظه وجود دارد و وظایفی که برای هر نشست (session) امضا می‌شوند. هیچ چیز از پیش آماده‌ای وجود ندارد: `c2ctl prove` چهار قطعه کد را که پس از باز شدن نشست نوشته شده‌اند ارسال می‌کند و هر پاسخ را بررسی می‌نماید. Billing SDK حتی فراتر می‌رود و هیچ ایمپلنتی ارسال نمی‌کند، بلکه فقط یک باگ عمدی را می‌فرستد که سرور ما آن را فعال می‌کند.</p>
+<p>هیچ فایل باینری در مخزن قرار داده نشده است. هر پی‌لود توسط یک اسکریپتِ دارای کامنت در زمان شروع کانتینرها، با کلیدهای تازه و برای آدرس‌های موجود در فایل `.env` شما تولید می‌شود.</p>
+<p>مجوز PolyForm Noncommercial 1.0.0. استفاده برای تحقیق، آموزش و مصارف شخصی بلامانع است. استفاده تجاری مجاز نیست.</p>
+<p>حق نشر NebuSec.</p>
+<p>هشدار</p>
+<p>ArtexPot یک پروژه تحقیقاتی امنیتی است که برای محیط‌های کنترل‌شده طراحی شده است. از آن فقط بر روی سیستم‌ها، عامل‌ها، کانتینرها، شبکه‌ها و زیرساخت‌هایی استفاده کنید که مالک آن‌ها هستید یا اجازه صریح برای تست آن‌ها را دارید. این پروژه را برای دسترسی، نفوذ، اختلال یا اجرای کد بر روی ماشین یا خدمات شخص دیگری بدون مجوز، مستقر یا استفاده نکنید. استفاده غیرمجاز ممکن است غیرقانونی و غیراخلاقی باشد.</p>
+<p>شما شخصاً مسئول نحوه استفاده از این پروژه و رعایت تمامی قوانین، مقررات و توافق‌نامه‌های مربوطه هستید. با استفاده از ArtexPot، شما تمامی ریسک‌ها و پیامدهای ناشی از استفاده یا سوءاستفاده از آن را می‌پذیرید. تا حداکثر میزان مجاز توسط قانون، نویسندگان و مشارکت‌کنندگان، این پروژه را «همان‌طور که هست» (as is) و بدون هیچ‌گونه ضمانتی ارائه می‌دهند و هرگونه مسئولیت در قبال خسارت، از دست رفتن داده‌ها، وقفه در خدمات، پیامدهای قانونی یا هر آسیب دیگری که ناشی از استفاده یا سوءاستفاده از آن باشد را سلب می‌کنند.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/NebuSec/ArtexPot">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
