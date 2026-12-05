@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.phoronix.com/news/Beeper-In-Kernel-Parsing-eBPF",
-  "545cec807d01d49ab009da74666a3a01",
-  "https://www.androidpolice.com/fitbit-edge-best-charge-i-could-ever-buy/",
   "https://www.neowin.net/news/you-will-soon-be-able-to-ask-excel-to-fetch-clean-and-load-data-for-you-using-copilot/",
   "6a91d2bb3ac8cc66a61bfa12",
   "6adf4053447bde6f5610ffe8",
@@ -2999,18 +2996,21 @@
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wb2soh5q2j",
   "gh:Niko1221/Strata",
   "hn:50773224",
-  "hn:50773516"
+  "hn:50773516",
+  "tg:hacker_news_feed/134489",
+  "hn:50772179",
+  "lobsters:zr7ndo"
  ],
  "posted": {
-  "viral": 1006,
+  "viral": 1007,
   "editorial": 1080
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Filippo Valsorda",
   "GitHub Trending",
   "Hacker News",
-  "Hacker News"
+  "Hacker News",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -3491,18 +3491,22 @@
     "PRIVACY"
    ],
    "at": "2026-12-05T16:04:59.846780+00:00"
+  },
+  {
+   "title": "نفوذ به مودم‌های دست‌دوم با بک‌دور Tailscale برای دسترسی به شبکه",
+   "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+   "source": "blog.euhe.eu",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.24855,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "at": "2026-12-05T17:04:59.790484+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "anti-marketing",
-    "aspect",
-    "gemini",
-    "network"
-   ],
-   "at": "2026-11-13T01:53:46.958105+00:00"
-  },
   {
    "sig": [
     "boats",
@@ -7687,21 +7691,21 @@
    ],
    "at": "2026-12-05T16:04:59.846780+00:00",
    "url": "catpassword.com"
+  },
+  {
+   "sig": [
+    "backdoor",
+    "came",
+    "named",
+    "router",
+    "second-hand",
+    "tailscale"
+   ],
+   "at": "2026-12-05T17:04:59.790484+00:00",
+   "url": "blog.euhe.eu/posts/second-hand-router-backdoor"
   }
  ],
  "snapshots": {
-  "hn:50566779": [
-   109,
-   "2026-11-20T08:53:54.114053+00:00"
-  ],
-  "gh:jingyaogong/minimind": [
-   238,
-   "2026-11-20T09:53:52.354199+00:00"
-  ],
-  "hn:50571189": [
-   387,
-   "2026-11-20T09:53:52.354199+00:00"
-  ],
   "hn:50568130": [
    792,
    "2026-11-20T10:53:51.174435+00:00"
@@ -9990,105 +9994,117 @@
    196,
    "2026-12-05T14:54:08.270819+00:00"
   ],
-  "gh:ChromeDevTools/chrome-devtools-mcp": [
-   346,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "tg:hacker_news_feed/134476": [
-   163,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "tg:hacker_news_feed/134477": [
-   150,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "tg:hacker_news_feed/134478": [
-   178,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "hn:50770896": [
-   204,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "gh:VoltAgent/awesome-design-md": [
-   687,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "gh:ArnasDon/wacrm": [
-   156,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "hn:50771319": [
-   770,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "tg:hacker_news_feed/134481": [
-   156,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "gh:Infisical/infisical": [
-   513,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "gh:bitcoin/bitcoin": [
-   309,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3vlsgshts2x": [
-   5,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "hn:50772179": [
-   337,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "tg:hacker_news_feed/134482": [
-   158,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wcio46kw2u": [
-   249,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "tg:hacker_news_feed/134483": [
-   171,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "hn:50772977": [
-   268,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "lobsters:9brqxl": [
-   25,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "tg:hacker_news_feed/134486": [
-   152,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "tg:hacker_news_feed/134488": [
-   157,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "tg:hacker_news_feed/134489": [
-   159,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
-  "hn:50773686": [
-   125,
-   "2026-12-05T15:54:05.801928+00:00"
-  ],
   "hn:50773516": [
    111,
    "2026-12-05T15:54:05.801928+00:00"
   ],
+  "gh:ChromeDevTools/chrome-devtools-mcp": [
+   346,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "tg:hacker_news_feed/134476": [
+   163,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "tg:hacker_news_feed/134477": [
+   150,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "tg:hacker_news_feed/134478": [
+   178,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "hn:50770896": [
+   213,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "gh:VoltAgent/awesome-design-md": [
+   1682,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "gh:ArnasDon/wacrm": [
+   156,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "hn:50771319": [
+   985,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "tg:hacker_news_feed/134481": [
+   158,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "gh:Infisical/infisical": [
+   513,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "gh:bitcoin/bitcoin": [
+   309,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3vlsgshts2x": [
+   5,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "hn:50772179": [
+   348,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "tg:hacker_news_feed/134482": [
+   158,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wcio46kw2u": [
+   306,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "tg:hacker_news_feed/134483": [
+   174,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "hn:50772977": [
+   441,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "lobsters:9brqxl": [
+   31,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "tg:hacker_news_feed/134486": [
+   152,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "tg:hacker_news_feed/134488": [
+   159,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "tg:hacker_news_feed/134489": [
+   162,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "hn:50773686": [
+   251,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
   "lobsters:zr7ndo": [
-   26,
-   "2026-12-05T15:54:05.801928+00:00"
+   35,
+   "2026-12-05T16:54:00.694798+00:00"
   ],
   "tg:hacker_news_feed/134490": [
    150,
-   "2026-12-05T15:54:05.801928+00:00"
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "hn:50773964": [
+   65,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "hn:50772881": [
+   84,
+   "2026-12-05T16:54:00.694798+00:00"
+  ],
+  "tg:hacker_news_feed/134491": [
+   165,
+   "2026-12-05T16:54:00.694798+00:00"
   ]
  },
  "skips": {
@@ -10162,7 +10178,7 @@
   "Rest of World": 1,
   "LangChain Blog": 1,
   "GitHub Trending": 19,
-  "Hacker News Feed": 58
+  "Hacker News Feed": 59
  },
  "last_post": {
   "Engadget": "2026-11-14T13:54:06.399584+00:00",
@@ -10208,7 +10224,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-11-12T05:53:48.515796+00:00",
   "GitHub Trending": "2026-12-05T14:04:53.752462+00:00",
-  "Hacker News Feed": "2026-12-05T12:04:51.704108+00:00"
+  "Hacker News Feed": "2026-12-05T17:04:59.790623+00:00"
  },
  "posts": {
   "1": {
@@ -13148,8 +13164,22 @@
    "votes": {},
    "message_id": 1816,
    "chat_id": -1004399820759
+  },
+  "210": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "title": "نفوذ به مودم‌های دست‌دوم با بک‌دور Tailscale برای دسترسی به شبکه",
+   "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+   "at": "2026-12-05T16:54:03.896994+00:00",
+   "votes": {},
+   "message_id": 1817,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 210,
+ "next_post_id": 211,
  "last_update_id": 276814760
 }
