@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.neowin.net/news/nvidia-buys-3b-meta-stake-as-pair-expand-muse-ai-agent-partnership/",
-  "6adb5ab42c4105a738fd25ca",
   "https://www.theregister.com/a/5305385",
   "https://thehackernews.com/2026/10/australia-gets-into-amadey-malware.html",
   "6adb76b15c99ae9c76783cab",
@@ -2999,18 +2997,20 @@
   "gh:thesysdev/openui",
   "tg:hacker_news_feed/134475",
   "https://www.phoronix.com/news/memtest86-9.10",
-  "hn:50770294"
+  "hn:50770294",
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3vaszbzls27",
+  "https://simonwillison.net/2026/Dec/4/datasette-lite/"
  ],
  "posted": {
-  "viral": 998,
+  "viral": 999,
   "editorial": 1080
  },
  "recent_labels": [
   "Hacker News Feed",
-  "Hacker News Feed",
   "GitHub Trending",
   "Hacker News Feed",
-  "Hacker News"
+  "Hacker News",
+  "Simon Willison"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -3386,20 +3386,22 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-05T07:54:02.629441+00:00"
+  },
+  {
+   "title": "اجرای کامل Datasette در مرورگر با استفاده از WebAssembly",
+   "url": "https://www.youtube.com/watch?v=NbAp4H3FQms",
+   "source": "youtube.com",
+   "label": "Simon Willison",
+   "pool": "viral",
+   "score": 0.09502,
+   "topics": [
+    "PROGRAMMING",
+    "PYTHON"
+   ],
+   "at": "2026-12-05T08:53:56.753784+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "amd",
-    "clark",
-    "in-depth",
-    "mike",
-    "talking",
-    "zen"
-   ],
-   "at": "2026-11-12T16:56:31.366478+00:00"
-  },
   {
    "sig": [
     "affair",
@@ -7565,13 +7567,40 @@
    ],
    "at": "2026-12-05T07:54:02.629441+00:00",
    "url": "nordlenord.github.io/my-shared-notes"
+  },
+  {
+   "sig": [
+    "advent",
+    "application",
+    "browser",
+    "covers",
+    "datasette",
+    "day",
+    "demo",
+    "entirely",
+    "full",
+    "here",
+    "intro",
+    "lite",
+    "lite.datasette.io",
+    "pyodide",
+    "python",
+    "runs",
+    "server-side",
+    "thanks",
+    "today",
+    "useful",
+    "using",
+    "video",
+    "web",
+    "webassembly",
+    "which"
+   ],
+   "at": "2026-12-05T08:53:56.753784+00:00",
+   "url": "youtube.com/watch"
   }
  ],
  "snapshots": {
-  "hn:50562242": [
-   63,
-   "2026-11-20T03:53:59.226895+00:00"
-  ],
   "hn:50562319": [
    136,
    "2026-11-20T03:53:59.226895+00:00"
@@ -9868,18 +9897,6 @@
    151,
    "2026-12-05T06:54:04.493572+00:00"
   ],
-  "gh:ChromeDevTools/chrome-devtools-mcp": [
-   158,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "gh:TauricResearch/TradingAgents": [
-   215,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "hn:50767519": [
-   220,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
   "lobsters:xibh7v": [
    97,
    "2026-12-05T07:54:00.456709+00:00"
@@ -9896,77 +9913,93 @@
    166,
    "2026-12-05T07:54:00.456709+00:00"
   ],
-  "tg:hacker_news_feed/134464": [
-   171,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "tg:hacker_news_feed/134467": [
-   162,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "tg:hacker_news_feed/134469": [
-   153,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3urrmufr225": [
-   102,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "hn:50769342": [
-   365,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "hn:50769076": [
-   99,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "tg:hacker_news_feed/134471": [
-   150,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "tg:hacker_news_feed/134473": [
-   152,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "hn:50769304": [
-   181,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
   "hn:50766453": [
    116,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "hn:50768261": [
-   94,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "hn:50769052": [
-   166,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "tg:hacker_news_feed/134476": [
-   153,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "tg:hacker_news_feed/134477": [
-   150,
-   "2026-12-05T07:54:00.456709+00:00"
-  ],
-  "hn:50770393": [
-   103,
    "2026-12-05T07:54:00.456709+00:00"
   ],
   "hn:50770294": [
    113,
    "2026-12-05T07:54:00.456709+00:00"
   ],
-  "tg:hacker_news_feed/134478": [
+  "gh:ChromeDevTools/chrome-devtools-mcp": [
    158,
-   "2026-12-05T07:54:00.456709+00:00"
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "gh:TauricResearch/TradingAgents": [
+   215,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "hn:50767519": [
+   234,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "tg:hacker_news_feed/134464": [
+   173,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "tg:hacker_news_feed/134467": [
+   164,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "tg:hacker_news_feed/134469": [
+   153,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3urrmufr225": [
+   104,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "hn:50769342": [
+   403,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "hn:50769076": [
+   99,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "tg:hacker_news_feed/134471": [
+   150,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "tg:hacker_news_feed/134473": [
+   152,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "hn:50769304": [
+   193,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "hn:50768261": [
+   94,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "hn:50769052": [
+   219,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "tg:hacker_news_feed/134476": [
+   156,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "tg:hacker_news_feed/134477": [
+   150,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "hn:50770393": [
+   139,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "tg:hacker_news_feed/134478": [
+   162,
+   "2026-12-05T08:53:53.137262+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3vaszbzls27": [
-   30,
-   "2026-12-05T07:54:00.456709+00:00"
+   35,
+   "2026-12-05T08:53:53.137262+00:00"
+  ],
+  "lobsters:1xfdnt": [
+   25,
+   "2026-12-05T08:53:53.137262+00:00"
   ]
  },
  "skips": {
@@ -10022,7 +10055,7 @@
   "The Next Web": 28,
   "Android Police": 20,
   "Ars Technica": 2,
-  "Simon Willison": 5,
+  "Simon Willison": 6,
   "Simon Willison RSS": 6,
   "vc.ru": 16,
   "SecurityWeek": 18,
@@ -10068,7 +10101,7 @@
   "The Next Web": "2026-11-14T12:54:05.753665+00:00",
   "Android Police": "2026-11-11T05:54:23.447205+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
-  "Simon Willison": "2026-12-04T06:05:24.647935+00:00",
+  "Simon Willison": "2026-12-05T08:53:56.753907+00:00",
   "Simon Willison RSS": "2026-11-09T05:54:14.907823+00:00",
   "vc.ru": "2026-11-22T08:55:23.450509+00:00",
   "SecurityWeek": "2026-11-13T15:54:47.415043+00:00",
@@ -12913,8 +12946,22 @@
    "votes": {},
    "message_id": 1808,
    "chat_id": -1004399820759
+  },
+  "202": {
+   "label": "Simon Willison",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING",
+    "PYTHON"
+   ],
+   "title": "اجرای کامل Datasette در مرورگر با استفاده از WebAssembly",
+   "url": "https://www.youtube.com/watch?v=NbAp4H3FQms",
+   "at": "2026-12-05T08:53:56.342846+00:00",
+   "votes": {},
+   "message_id": 1809,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 202,
+ "next_post_id": 203,
  "last_update_id": 276814760
 }
