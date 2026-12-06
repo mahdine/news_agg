@@ -1,6 +1,5 @@
 {
  "seen": [
-  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3mytn3azq3e2o",
   "hn:50257326",
   "hn:50257548",
   "BMSsZkc2oN5bKYCo8RinLL",
@@ -2999,18 +2998,19 @@
   "tg:hacker_news_feed/134512",
   "hn:50778976",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3y2skadno26",
-  "gh:Infisical/infisical"
+  "gh:Infisical/infisical",
+  "hn:50781892"
  ],
  "posted": {
-  "viral": 1016,
+  "viral": 1017,
   "editorial": 1080
  },
  "recent_labels": [
-  "GitHub Trending",
   "Hacker News",
   "Hacker News Feed",
   "Hacker News Feed",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Hacker News"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -3619,22 +3619,22 @@
     "OPENSOURCE"
    ],
    "at": "2026-12-06T09:04:59.948860+00:00"
+  },
+  {
+   "title": "نقص فنی غیرقابل‌اصلاح در قابلیت Hyper-Threading پردازنده‌های اینتل",
+   "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+   "source": "tldrdailynews.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.22742,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-06T10:04:58.864116+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "accept",
-    "chicago",
-    "forced",
-    "google",
-    "lose",
-    "rather",
-    "schools",
-    "search"
-   ],
-   "at": "2026-11-13T03:53:47.498737+00:00"
-  },
   {
    "sig": [
     "aws",
@@ -7859,21 +7859,22 @@
    ],
    "at": "2026-12-06T09:04:59.948860+00:00",
    "url": "github.com/infisical/infisical"
+  },
+  {
+   "sig": [
+    "confirms",
+    "cpus",
+    "flaw",
+    "hyper-threading",
+    "intel",
+    "several",
+    "unfixable"
+   ],
+   "at": "2026-12-06T10:04:58.864116+00:00",
+   "url": "tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
   }
  ],
  "snapshots": {
-  "hn:50579331": [
-   788,
-   "2026-11-21T05:53:57.133896+00:00"
-  ],
-  "lobsters:o5coeq": [
-   58,
-   "2026-11-21T05:53:57.133896+00:00"
-  ],
-  "tg:hacker_news_feed/133991": [
-   157,
-   "2026-11-21T05:53:57.133896+00:00"
-  ],
   "tg:hacker_news_feed/133992": [
    160,
    "2026-11-21T05:53:57.133896+00:00"
@@ -10154,16 +10155,8 @@
    154,
    "2026-12-06T07:54:05.021710+00:00"
   ],
-  "gh:ArnasDon/wacrm": [
-   167,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
   "gh:Infisical/infisical": [
    499,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "gh:bitcoin/bitcoin": [
-   307,
    "2026-12-06T08:53:59.091338+00:00"
   ],
   "hn:50778049": [
@@ -10190,77 +10183,97 @@
    167,
    "2026-12-06T08:53:59.091338+00:00"
   ],
-  "tg:hacker_news_feed/134498": [
-   188,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "tg:hacker_news_feed/134499": [
-   158,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "tg:hacker_news_feed/134501": [
-   177,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "tg:hacker_news_feed/134502": [
-   157,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "tg:hacker_news_feed/134503": [
-   160,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "tg:hacker_news_feed/134504": [
-   179,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3xa42bcrc2a": [
    41,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "hn:50779630": [
-   187,
    "2026-12-06T08:53:59.091338+00:00"
   ],
   "hn:50778103": [
    84,
    "2026-12-06T08:53:59.091338+00:00"
   ],
-  "tg:hacker_news_feed/134505": [
-   155,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "tg:hacker_news_feed/134506": [
-   150,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "tg:hacker_news_feed/134509": [
-   177,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "hn:50778581": [
-   142,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3y2skadno26": [
    236,
    "2026-12-06T08:53:59.091338+00:00"
   ],
+  "gh:ArnasDon/wacrm": [
+   167,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "gh:bitcoin/bitcoin": [
+   307,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "tg:hacker_news_feed/134498": [
+   188,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "tg:hacker_news_feed/134499": [
+   158,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "tg:hacker_news_feed/134501": [
+   180,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "tg:hacker_news_feed/134502": [
+   157,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "tg:hacker_news_feed/134503": [
+   160,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "tg:hacker_news_feed/134504": [
+   181,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "hn:50779630": [
+   203,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "tg:hacker_news_feed/134505": [
+   157,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "tg:hacker_news_feed/134506": [
+   150,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "tg:hacker_news_feed/134509": [
+   179,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "hn:50778581": [
+   157,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
   "hn:50779417": [
-   144,
-   "2026-12-06T08:53:59.091338+00:00"
+   170,
+   "2026-12-06T09:54:02.580969+00:00"
   ],
   "hn:50781297": [
-   146,
-   "2026-12-06T08:53:59.091338+00:00"
+   204,
+   "2026-12-06T09:54:02.580969+00:00"
   ],
   "hn:50780294": [
-   76,
-   "2026-12-06T08:53:59.091338+00:00"
+   92,
+   "2026-12-06T09:54:02.580969+00:00"
   ],
   "hn:50781026": [
-   75,
-   "2026-12-06T08:53:59.091338+00:00"
+   77,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "hn:50781892": [
+   99,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "tg:hacker_news_feed/134513": [
+   154,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "tg:hacker_news_feed/134515": [
+   150,
+   "2026-12-06T09:54:02.580969+00:00"
   ]
  },
  "skips": {
@@ -10306,7 +10319,7 @@
   "ZDNet": 6,
   "9to5Mac": 20,
   "EFF": 3,
-  "Hacker News": 219,
+  "Hacker News": 220,
   "TechSpot": 22,
   "The Hacker News": 38,
   "Latent Space": 7,
@@ -10352,7 +10365,7 @@
   "ZDNet": "2026-11-12T14:54:14.140225+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-06T06:05:28.228500+00:00",
+  "Hacker News": "2026-12-06T10:04:58.864245+00:00",
   "TechSpot": "2026-11-13T13:54:31.908780+00:00",
   "The Hacker News": "2026-11-13T12:54:54.280500+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
@@ -13458,8 +13471,22 @@
    "votes": {},
    "message_id": 1826,
    "chat_id": -1004399820759
+  },
+  "220": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "نقص فنی غیرقابل‌اصلاح در قابلیت Hyper-Threading پردازنده‌های اینتل",
+   "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+   "at": "2026-12-06T09:54:04.293957+00:00",
+   "votes": {},
+   "message_id": 1827,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 220,
+ "next_post_id": 221,
  "last_update_id": 276814760
 }
