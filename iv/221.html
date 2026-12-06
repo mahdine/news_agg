@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>افزودن پشتیبانی از الگوریتم MLDSA87-P384 به OpenSSH</title>
+<meta name="description" content="تغییرات در ۱ فایل Makefile.in">
+<meta property="og:type" content="article">
+<meta property="og:title" content="افزودن پشتیبانی از الگوریتم MLDSA87-P384 به OpenSSH">
+<meta property="og:description" content="تغییرات در ۱ فایل Makefile.in">
+<meta property="og:url" content="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/86c7547bd948f2cb48bb98652a42f0a022d83b914a3492fc361060a1d9d50c54/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="افزودن پشتیبانی از الگوریتم MLDSA87-P384 به OpenSSH">
+<meta name="twitter:description" content="تغییرات در ۱ فایل Makefile.in">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/86c7547bd948f2cb48bb98652a42f0a022d83b914a3492fc361060a1d9d50c54/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/86c7547bd948f2cb48bb98652a42f0a022d83b914a3492fc361060a1d9d50c54/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94" alt="" loading="lazy">
+<h1>افزودن پشتیبانی از الگوریتم MLDSA87-P384 به OpenSSH</h1>
+<p class="meta">Hacker News Feed  ·  2026-12-06</p>
+<p>تغییرات در ۱ فایل Makefile.in</p>
+<p>@@ -102,7 +102,7 @@ LIBSSH_OBJS=${LIBOPENSSH_OBJS} \</p>
+<p>۱۰۲</p>
+<p>۱۰۲</p>
+<p>smult_curve25519_ref.o \</p>
+<p>۱۰۳</p>
+<p>۱۰۳</p>
+<p>poly1305.o chacha.o cipher-chachapoly.o cipher-chachapoly-libcrypto.o \</p>
+<p>۱۰۴</p>
+<p>۱۰۴</p>
+<p>ssh-ed25519.o digest-openssl.o digest-libc.o \</p>
+<p>۱۰۵</p>
+<p>- libcrux-mlkem-mldsa.o ssh-mldsa-eddsa.o \</p>
+<p>۱۰۵</p>
+<p>+ libcrux-mlkem-mldsa.o ssh-mldsa-eddsa.o ssh-mldsa-ecdsa.o \</p>
+<p>۱۰۶</p>
+<p>۱۰۶</p>
+<p>hmac.o ed25519.o ed25519-openssl.o \</p>
+<p>۱۰۷</p>
+<p>۱۰۷</p>
+<p>kex.o kex-names.o kexdh.o kexgex.o kexecdh.o kexc25519.o \</p>
+<p>۱۰۸</p>
+<p>۱۰۸</p>
+<p>kexgexc.o kexgexs.o kexmlkem768ecdh.o \</p>
+<p>تغییرات در authfd.c</p>
+<p>@@ -1,4 +1,4 @@</p>
+<p>۱</p>
+<p>-/* $OpenBSD: authfd.c,v 1.144 2026/06/29 08:57:06 djm Exp $ */</p>
+<p>۱</p>
+<p>+/* $OpenBSD: authfd.c,v 1.145 2026/12/05 00:42:45 djm Exp $ */</p>
+<p>۲</p>
+<p>۲</p>
+<p>/*</p>
+<p>۳</p>
+<p>۳</p>
+<p>* Author: Tatu Ylonen &lt;ylo@cs.hut.fi&gt;</p>
+<p>۴</p>
+<p>۴</p>
+<p>* Copyright (c) 1995 Tatu Ylonen &lt;ylo@cs.hut.fi&gt;, Espoo, Finland</p>
+<p>@@ -610,6 +610,8 @@ ssh_add_identity_constrained(int sock, struct sshkey *key,</p>
+<p>۶۱۰</p>
+<p>۶۱۰</p>
+<p>case KEY_ED25519_CERT:</p>
+<p>۶۱۱</p>
+<p>۶۱۱</p>
+<p>case KEY_MLDSA44_ED25519:</p>
+<p>۶۱۲</p>
+<p>۶۱۲</p>
+<p>case KEY_MLDSA44_ED25519_CERT:</p>
+<p>۶۱۳</p>
+<p>+ case KEY_MLDSA87_P384:</p>
+<p>۶۱۴</p>
+<p>+ case KEY_MLDSA87_P384_CERT:</p>
+<p>۶۱۳</p>
+<p>۶۱۵</p>
+<p>case KEY_ED25519_SK:</p>
+<p>۶۱۴</p>
+<p>۶۱۶</p>
+<p>case KEY_ED25519_SK_CERT:</p>
+<p>۶۱۵</p>
+<p>۶۱۷</p>
+<p>type = constrained ?</p>
+<p>تغییرات در authfile.c</p>
+<p>@@ -1,4 +1,4 @@</p>
+<p>۱</p>
+<p>-/* $OpenBSD: authfile.c,v 1.152 2026/07/07 04:04:16 djm Exp $ */</p>
+<p>۱</p>
+<p>+/* $OpenBSD: authfile.c,v 1.153 2026/12/05 00:42:45 djm Exp $ */</p>
+<p>۲</p>
+<p>۲</p>
+<p>/*</p>
+<p>۳</p>
+<p>۳</p>
+<p>* Copyright (c) 2000, 2013 Markus Friedl. All rights reserved.</p>
+<p>۴</p>
+<p>۴</p>
+<p>*</p>
+<p>@@ -328,6 +328,7 @@ sshkey_load_private_cert(int type, const char *filename, const char *passphrase,</p>
+<p>۳۲۸</p>
+<p>۳۲۸</p>
+<p>#endif /* WITH_OPENSSL */</p>
+<p>۳۲۹</p>
+<p>۳۲۹</p>
+<p>case KEY_ED25519:</p>
+<p>۳۳۰</p>
+<p>۳۳۰</p>
+<p>case KEY_MLDSA44_ED25519:</p>
+<p>۳۳۱</p>
+<p>+ case KEY_MLDSA87_P384:</p>
+<p>۳۳۱</p>
+<p>۳۳۲</p>
+<p>case KEY_UNSPEC:</p>
+<p>۳۳۲</p>
+<p>۳۳۳</p>
+<p>break;</p>
+<p>۳۳۳</p>
+<p>۳۳۴</p>
+<p>default:</p>
+<p>تغییرات در libcrux-mlkem-mldsa.c</p>
+<p>@@ -1,4 +1,4 @@</p>
+<p>۱</p>
+<p>-/* $OpenBSD: libcrux-mlkem-mldsa.c,v 1.1 2026/06/14 03:59:34 djm Exp $ */</p>
+<p>۱</p>
+<p>+/* $OpenBSD: libcrux-mlkem-mldsa.c,v 1.2 2026/12/05 00:42:45 djm Exp $ */</p>
+<p>۲</p>
+<p>۲</p>
+<p>/*</p>
+<p>۳</p>
+<p>۳</p>
+<p>* Copyright (c) 2026 Damien Miller &lt;djm@mindrot.org&gt;</p>
+<p>۴</p>
+<p>۴</p>
+<p>*</p>
+<p>@@ -316,7 +316,6 @@ crypto_sign_mldsa65_verify(const uint8_t sig[MLDSA65_SIGBYTES],</p>
+<p>۳۱۶</p>
+<p>۳۱۶</p>
+<p>۳۱۷</p>
+<p>۳۱۷</p>
+<p>/* ML-DSA 87 */</p>
+<p>۳۱۸</p>
+<p>۳۱۸</p>
+<p>۳۱۹</p>
+<p>-#if 0</p>
+<p>۳۲۰</p>
+<p>۳۱۹</p>
+<p>int</p>
+<p>۳۲۱</p>
+<p>۳۲۰</p>
+<p>crypto_sign_mldsa87_keypair(uint8_t pk[MLDSA87_PUBLICKEYBYTES],</p>
+<p>۳۲۲</p>
+<p>۳۲۱</p>
+<p>uint8_t sk[MLDSA87_SECRETKEYBYTES])</p>
+<p>@@ -410,7 +409,6 @@ crypto_sign_mldsa87_verify(const uint8_t sig[MLDSA87_SIGBYTES],</p>
+<p>۴۱۰</p>
+<p>۴۰۹</p>
+<p>۴۱۱</p>
+<p>۴۱۰</p>
+<p>return (res.tag == LIBCRUX_RESULT_OK) ? 0 : -1;</p>
+<p>۴۱۲</p>
+<p>۴۱۱</p>
+<p>}</p>
+<p>۴۱۳</p>
+<p>-#endif</p>
+<p>۴۱۴</p>
+<p>۴۱۲</p>
+<p>۴۱۵</p>
+<p>۴۱۳</p>
+<p>void</p>
+<p>۴۱۶</p>
+<p>۴۱۴</p>
+<p>sha3_256(uint8_t digest[32], const uint8_t *data, size_t len)</p>
+<p>تغییرات در pathnames.h</p>
+<p>@@ -1,4 +1,4 @@</p>
+<p>۱</p>
+<p>-/* $OpenBSD: pathnames.h,v 1.38 2026/09/16 00:25:50 djm Exp $ */</p>
+<p>۱</p>
+<p>+/* $OpenBSD: pathnames.h,v 1.39 2026/12/05 00:42:45 djm Exp $ */</p>
+<p>۲</p>
+<p>۲</p>
+<p>۳</p>
+<p>۳</p>
+<p>/*</p>
+<p>۴</p>
+<p>۴</p>
+<p>* Author: Tatu Ylonen &lt;ylo@cs.hut.fi&gt;</p>
+<p>@@ -40,6 +40,7 @@</p>
+<p>۴۰</p>
+<p>۴۰</p>
+<p>#define _PATH_HOST_RSA_KEY_FILE SSHDIR &quot;/ssh_host_rsa_key&quot;</p>
+<p>۴۱</p>
+<p>۴۱</p>
+<p>#define _PATH_HOST_ED25519_KEY_FILE SSHDIR &quot;/ssh_host_ed25519_key&quot;</p>
+<p>۴۲</p>
+<p>۴۲</p>
+<p>#define _PATH_HOST_MLDSA44_ED25519_KEY_FILE SSHDIR &quot;/ssh_host_mldsa44_ed25519_key&quot;</p>
+<p>۴۳</p>
+<p>+#define _PATH_HOST_MLDSA87_P384_KEY_FILE SSHDIR &quot;/ssh_host_mldsa87_p384_key&quot;</p>
+<p>۴۳</p>
+<p>۴۴</p>
+<p>#define _PATH_DH_MODULI SSHDIR &quot;/moduli&quot;</p>
+<p>۴۴</p>
+<p>۴۵</p>
+<p>۴۵</p>
+<p>۴۶</p>
+<p>#ifndef _PATH_SSH_PROGRAM</p>
+<p>@@ -95,6 +96,7 @@</p>
+<p>۹۵</p>
+<p>۹۶</p>
+<p>#define _PATH_SSH_CLIENT_ID_ECDSA_SK _PATH_SSH_USER_DIR &quot;/id_ecdsa_sk&quot;</p>
+<p>۹۶</p>
+<p>۹۷</p>
+<p>#define _PATH_SSH_CLIENT_ID_ED25519_SK _PATH_SSH_USER_DIR &quot;/id_ed25519_sk&quot;</p>
+<p>۹۷</p>
+<p>۹۸</p>
+<p>#define _PATH_SSH_CLIENT_ID_MLDSA44_ED25519 _PATH_SSH_USER_DIR &quot;/id_mldsa44_ed25519&quot;</p>
+<p>۹۹</p>
+<p>+#define _PATH_SSH_CLIENT_ID_MLDSA87_P384 _PATH_SSH_USER_DIR &quot;/id_mldsa87_p384&quot;</p>
+<p>۹۸</p>
+<p>۱۰۰</p>
+<p>۹۹</p>
+<p>۱۰۱</p>
+<p>/*</p>
+<p>۱۰۰</p>
+<p>۱۰۲</p>
+<p>* Configuration file in user&#x27;s home directory. This file need not be</p>
+<p>تغییرات در readconf.c</p>
+<p>@@ -1,4 +1,4 @@</p>
+<p>۱</p>
+<p>-/* $OpenBSD: readconf.c,v 1.427 2026/12/01 10:14:02 djm Exp $ */</p>
+<p>۱</p>
+<p>+/* $OpenBSD: readconf.c,v 1.428 2026/12/05 00:42:45 djm Exp $ */</p>
+<p>۲</p>
+<p>۲</p>
+<p>/*</p>
+<p>۳</p>
+<p>۳</p>
+<p>* Author: Tatu Ylonen &lt;ylo@cs.hut.fi&gt;</p>
+<p>۴</p>
+<p>۴</p>
+<p>@@ -2994,6 +2994,8 @@ fill_default_options(Options * options)</p>
+<p>۲۹۹۴</p>
+<p>۲۹۹۴</p>
+<p>_PATH_SSH_CLIENT_ID_ED25519_SK, 0);</p>
+<p>۲۹۹۵</p>
+<p>۲۹۹۵</p>
+<p>add_identity_file(options, &quot;~/&quot;,</p>
+<p>۲۹۹۶</p>
+<p>۲۹۹۶</p>
+<p>_PATH_SSH_CLIENT_ID_MLDSA44_ED25519, 0);</p>
+<p>۲۹۹۷</p>
+<p>+ add_identity_file(options, &quot;~/&quot;,</p>
+<p>۲۹۹۸</p>
+<p>+ _PATH_SSH_CLIENT_ID_MLDSA87_P384, 0);</p>
+<p>۲۹۹۷</p>
+<p>۲۹۹۹</p>
+<p>}</p>
+<p>۲۹۹۸</p>
+<p>۳۰۰۰</p>
+<p>if (options-&gt;escape_char == -1)</p>
+<p>۲۹۹۹</p>
+<p>۳۰۰۱</p>
+<p>options-&gt;escape_char = &#x27;~&#x27;;</p>
+<p>تغییرات در servconf.c</p>
+<p>@@ -1,4 +1,4 @@</p>
+<p>۱</p>
+<p>-/* $OpenBSD: servconf.c,v 1.463 2026/11/29 10:26:05 djm Exp $ */</p>
+<p>۱</p>
+<p>+/* $OpenBSD: servconf.c,v 1.464 2026/12/05 00:42:45 djm Exp $ */</p>
+<p>۲</p>
+<p>۲</p>
+<p>/*</p>
+<p>۳</p>
+<p>۳</p>
+<p>۴</p>
+<p>۴</p>
+<p>* All rights reserved</p>
+<p>@@ -334,6 +334,8 @@ fill_default_server_options(ServerOptions *options)</p>
+<p>۳۳۴</p>
+<p>۳۳۴</p>
+<p>_PATH_HOST_ED25519_KEY_FILE, 0);</p>
+<p>۳۳۵</p>
+<p>۳۳۵</p>
+<p>servconf_add_hostkey(&quot;[default]&quot;, 0, options,</p>
+<p>۳۳۶</p>
+<p>۳۳۶</p>
+<p>_PATH_HOST_MLDSA44_ED25519_KEY_FILE, 0);</p>
+<p>۳۳۷</p>
+<p>+ servconf_add_hostkey(&quot;[default]&quot;, 0, options,</p>
+<p>۳۳۸</p>
+<p>+ _PATH_HOST_MLDSA87_P384_KEY_FILE, 0);</p>
+<p>۳۳۷</p>
+<p>۳۳۹</p>
+<p>}</p>
+<p>۳۳۸</p>
+<p>۳۴۰</p>
+<p>/* No certificates by default */</p>
+<p>۳۳۹</p>
+<p>۳۴۱</p>
+<p>if (options-&gt;num_ports == 0)</p>
+<p>تغییرات در ssh-add.c</p>
+<p>@@ -1,4 +1,4 @@</p>
+<p>۱</p>
+<p>-/* $OpenBSD: ssh-add.c,v 1.192 2026/10/29 22:53:23 djm Exp $ */</p>
+<p>۱</p>
+<p>+/* $OpenBSD: ssh-add.c,v 1.193 2026/12/05 00:42:45 djm Exp $ */</p>
+<p>۲</p>
+<p>۲</p>
+<p>/*</p>
+<p>۳</p>
+<p>۳</p>
+<p>* Author: Tatu Ylonen &lt;ylo@cs.hut.fi&gt;</p>
+<p>۴</p>
+<p>۴</p>
+<p>@@ -86,6 +86,9 @@ static char *default_files[] = {</p>
+<p>۸۶</p>
+<p>۸۶</p>
+<p>_PATH_SSH_CLIENT_ID_ED25519,</p>
+<p>۸۷</p>
+<p>۸۷</p>
+<p>_PATH_SSH_CLIENT_ID_ED25519_SK,</p>
+<p>۸۸</p>
+<p>۸۸</p>
+<p>_PATH_SSH_CLIENT_ID_MLDSA44_ED25519,</p>
+<p>۸۹</p>
+<p>+#ifdef WITH_OPENSSL</p>
+<p>۹۰</p>
+<p>+ _PATH_SSH_CLIENT_ID_MLDSA87_P384,</p>
+<p>۹۱</p>
+<p>+#endif /* WITH_OPENSSL */</p>
+<p>۸۹</p>
+<p>۹۲</p>
+<p>NULL</p>
+<p>۹۰</p>
+<p>۹۳</p>
+<p>};</p>
+<p>تغییرات در ssh-keygen.c</p>
+<p>@@ -1,4 +1,4 @@</p>
+<p>۱</p>
+<p>-/* $OpenBSD: ssh-keygen.c,v 1.513 2026/12/03 08:40:32 djm Exp $ */</p>
+<p>۱</p>
+<p>+/* $OpenBSD: ssh-keygen.c,v 1.514 2026/12/05 00:42:45 djm Exp $ */</p>
+<p>۲</p>
+<p>۲</p>
+<p>/*</p>
+<p>۳</p>
+<p>۳</p>
+<p>* Author: Tatu Ylonen &lt;ylo@cs.hut.fi&gt;</p>
+<p>۴</p>
+<p>۴</p>
+<p>* Copyright (c) 1994 Tatu Ylonen &lt;ylo@cs.hut.fi&gt;, Espoo, Finland</p>
+<p>@@ -273,6 +273,10 @@ ask_filename(struct passwd *pw, const char *prompt)</p>
+<p>۲۷۳</p>
+<p>۲۷۳</p>
+<p>case KEY_MLDSA44_ED25519_CERT:</p>
+<p>۲۷۴</p>
+<p>۲۷۴</p>
+<p>name = _PATH_SSH_CLIENT_ID_MLDSA44_ED25519;</p>
+<p>۲۷۵</p>
+<p>۲۷۵</p>
+<p>break;</p>
+<p>۲۷۶</p>
+<p>+ case KEY_MLDSA87_P384:</p>
+<p>۲۷۷</p>
+<p>+ case KEY_MLDSA87_P384_CERT:</p>
+<p>۲۷۸</p>
+<p>+ name = _PATH_SSH_CLIENT_ID_MLDSA87_P384;</p>
+<p>۲۷۹</p>
+<p>+ break;</p>
+<p>۲۷۶</p>
+<p>۲۸۰</p>
+<p>default:</p>
+<p>۲۷۷</p>
+<p>۲۸۱</p>
+<p>fatal(&quot;bad key type&quot;);</p>
+<p>۲۷۸</p>
+<p>۲۸۲</p>
+<p>}</p>
+<p>@@ -1051,6 +1055,10 @@ do_gen_all_hostkeys(struct passwd *pw)</p>
+<p>۱۰۵۱</p>
+<p>۱۰۵۵</p>
+<p>#ifdef USE_MLDSA</p>
+<p>۱۰۵۲</p>
+<p>۱۰۵۶</p>
+<p>{ &quot;mldsa44-ed25519&quot;, &quot;MLDSA44-ED25519&quot;,</p>
+<p>۱۰۵۳</p>
+<p>۱۰۵۷</p>
+<p>_PATH_HOST_MLDSA44_ED25519_KEY_FILE },</p>
+<p>۱۰۵۸</p>
+<p>+# ifdef WITH_OPENSSL</p>
+<p>۱۰۵۹</p>
+<p>+ { &quot;mldsa87-p384&quot;, &quot;MLDSA87-P384&quot;,</p>
+<p>۱۰۶۰</p>
+<p>+ _PATH_HOST_MLDSA87_P384_KEY_FILE },</p>
+<p>۱۰۶۱</p>
+<p>+# endif /* WITH_OPENSSL */</p>
+<p>۱۰۵۴</p>
+<p>۱۰۶۲</p>
+<p>#endif</p>
+<p>۱۰۵۵</p>
+<p>۱۰۶۳</p>
+<p>{ NULL, NULL, NULL }</p>
+<p>۱۰۵۶</p>
+<p>۱۰۶۴</p>
+<p>};</p>
+<p>@@ -3444,8 +3452,8 @@ usage(void)</p>
+<p>۳۴۴۴</p>
+<p>۳۴۵۲</p>
+<p>fprintf(stderr,</p>
+<p>۳۴۴۵</p>
+<p>۳۴۵۳</p>
+<p>&quot;usage: ssh-keygen [-q] [-a rounds] [-b bits] [-C comment] [-f output_keyfile]\n&quot;</p>
+<p>۳۴۴۶</p>
+<p>۳۴۵۴</p>
+<p>&quot; [-m format] [-N new_passphrase] [-O option]\n&quot;</p>
+<p>۳۴۴۷</p>
+<p>- &quot; [-t ecdsa|ecdsa-sk|ed25519|ed25519-sk|mldsa44-ed25519|rsa]\n&quot;</p>
+<p>۳۴۴۸</p>
+<p>- &quot; [-w provider] [-Z cipher]\n&quot;</p>
+<p>۳۴۵۵</p>
+<p>+ &quot; [-t ecdsa|ecdsa-sk|ed25519|ed25519-sk|mldsa44-ed25519|\n&quot;</p>
+<p>۳۴۵۶</p>
+<p>+ &quot; mldsa87-p384|rsa] [-w provider] [-Z cipher]\n&quot;</p>
+<p>۳۴۴۹</p>
+<p>۳۴۵۷</p>
+<p>&quot; ssh-keygen -p [-a rounds] [-f keyfile] [-m format] [-N new_passphrase]\n&quot;</p>
+<p>۳۴۵۰</p>
+<p>۳۴۵۸</p>
+<p>&quot; [-P old_passphrase] [-Z cipher]\n&quot;</p>
+<p>۳۴۵۱</p>
+<p>۳۴۵۹</p>
+<p>#ifdef WITH_OPENSSL</p>
+<p>تغییرات در ssh-keyscan.c</p>
+<p>@@ -1,4 +1,4 @@</p>
+<p>۱</p>
+<p>-/* $OpenBSD: ssh-keyscan.c,v 1.177 2026/11/30 10:40:35 dtucker Exp $ */</p>
+<p>۱</p>
+<p>+/* $OpenBSD: ssh-keyscan.c,v 1.178 2026/12/05 00:42:45 djm Exp $ */</p>
+<p>۲</p>
+<p>۲</p>
+<p>/*</p>
+<p>۳</p>
+<p>۳</p>
+<p>* Copyright 1995, 1996 by David Mazieres &lt;dm@lcs.mit.edu&gt;.</p>
+<p>۴</p>
+<p>۴</p>
+<p>*</p>
+<p>@@ -66,12 +66,13 @@ int ssh_port = SSH_DEFAULT_PORT;</p>
+<p>۶۶</p>
+<p>۶۶</p>
+<p>#define KT_ECDSA_SK (1&lt;&lt;4)</p>
+<p>۶۷</p>
+<p>۶۷</p>
+<p>#define KT_ED25519_SK (1&lt;&lt;5)</p>
+<p>۶۸</p>
+<p>۶۸</p>
+<p>#define KT_MLDSA44_ED25519 (1&lt;&lt;6)</p>
+<p>۶۹</p>
+<p>+#define KT_MLDSA87_P384 (1&lt;&lt;7)</p>
+<p>۶۹</p>
+<p>۷۰</p>
+<p>۷۰</p>
+<p>۷۱</p>
+<p>#define KT_MIN KT_RSA</p>
+<p>۷۱</p>
+<p>-#define KT_MAX KT_MLDSA44_ED25519</p>
+<p>۷۲</p>
+<p>+#define KT_MAX KT_MLDSA87_P384</p>
+<p>۷۲</p>
+<p>۷۳</p>
+<p>۷۳</p>
+<p>۷۴</p>
+<p>int get_cert = 0;</p>
+<p>۷۴</p>
+<p>-int get_keytypes = KT_RSA|KT_ECDSA|KT_ED25519|KT_ECDSA_SK|KT_ED25519_SK|KT_MLDSA44_ED25519;</p>
+<p>۷۵</p>
+<p>+int get_keytypes = KT_RSA|KT_ECDSA|KT_ED25519|KT_ECDSA_SK|KT_ED25519_SK|KT_MLDSA44_ED25519|KT_MLDSA87_P384;</p>
+<p>۷۵</p>
+<p>۷۶</p>
+<p>۷۶</p>
+<p>۷۷</p>
+<p>int hash_hosts = 0; /* Hash hostname on output */</p>
+<p>۷۷</p>
+<p>۷۸</p>
+<p>@@ -268,6 +269,11 @@ keygrab_ssh2(con *c)</p>
+<p>۲۶۸</p>
+<p>۲۶۹</p>
+<p>&quot;ssh-mldsa44-ed25519-cert&quot; :</p>
+<p>۲۶۹</p>
+<p>۲۷۰</p>
+<p>&quot;ssh-mldsa44-ed25519&quot;;</p>
+<p>۲۷۰</p>
+<p>۲۷۱</p>
+<p>break;</p>
+<p>۲۷۲</p>
+<p>+ case KT_MLDSA87_P384:</p>
+<p>۲۷۳</p>
+<p>+ myproposal[PROPOSAL_SERVER_HOST_KEY_ALGS] = get_cert ?</p>
+<p>۲۷۴</p>
+<p>+ &quot;ss</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
