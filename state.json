@@ -1,6 +1,5 @@
 {
  "seen": [
-  "5XKEiVJTRUzvcH8KXVhgvA",
   "hn:50258521",
   "f91a672ecc081df84ba81b052721d9b9",
   "https://www.theverge.com/?p=1017664",
@@ -2999,18 +2998,19 @@
   "hn:50780294",
   "tg:hacker_news_feed/134505",
   "tg:hacker_news_feed/134509",
-  "hn:50783316"
+  "hn:50783316",
+  "lobsters:m5f4ly"
  ],
  "posted": {
-  "viral": 1022,
+  "viral": 1023,
   "editorial": 1080
  },
  "recent_labels": [
-  "Hacker News Feed",
   "GitHub Trending",
   "Hacker News",
   "Hacker News Feed",
-  "Hacker News"
+  "Hacker News",
+  "Lobsters"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -3697,21 +3697,23 @@
     "LLM"
    ],
    "at": "2026-12-06T14:54:01.031183+00:00"
+  },
+  {
+   "title": "آموزش برنامه‌نویسی به زبان Rust برای میکروکنترلرهای ARM",
+   "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+   "source": "rodrigodd.github.io",
+   "label": "Lobsters",
+   "pool": "viral",
+   "score": 0.00908,
+   "topics": [
+    "PROGRAMMING",
+    "RUST",
+    "HARDWARE"
+   ],
+   "at": "2026-12-06T16:04:54.571637+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "ambition",
-    "artcraft",
-    "cloned",
-    "everything",
-    "photoshop",
-    "rebuild",
-    "wants"
-   ],
-   "at": "2026-11-13T04:55:00.976303+00:00"
-  },
   {
    "sig": [
     "admitting",
@@ -7945,17 +7947,18 @@
    ],
    "at": "2026-12-06T14:54:01.031183+00:00",
    "url": "potluria.com/blog/local-models-are-good-enough-now"
+  },
+  {
+   "sig": [
+    "embedded",
+    "rust",
+    "scratch"
+   ],
+   "at": "2026-12-06T16:04:54.571637+00:00",
+   "url": "rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch"
   }
  ],
  "snapshots": {
-  "hn:50585593": [
-   144,
-   "2026-11-21T05:53:57.133896+00:00"
-  ],
-  "hn:50581110": [
-   263,
-   "2026-11-21T06:53:57.583965+00:00"
-  ],
   "hn:50580536": [
    200,
    "2026-11-21T06:53:57.583965+00:00"
@@ -10332,21 +10335,29 @@
    184,
    "2026-12-06T13:53:45.677408+00:00"
   ],
-  "gh:bitcoin/bitcoin": [
-   276,
-   "2026-12-06T14:53:57.758675+00:00"
-  ],
-  "tg:hacker_news_feed/134517": [
-   156,
-   "2026-12-06T14:53:57.758675+00:00"
-  ],
-  "hn:50783703": [
-   151,
-   "2026-12-06T14:53:57.758675+00:00"
-  ],
   "hn:50783316": [
    136,
    "2026-12-06T14:53:57.758675+00:00"
+  ],
+  "gh:bitcoin/bitcoin": [
+   276,
+   "2026-12-06T15:53:56.813800+00:00"
+  ],
+  "tg:hacker_news_feed/134517": [
+   158,
+   "2026-12-06T15:53:56.813800+00:00"
+  ],
+  "hn:50783703": [
+   329,
+   "2026-12-06T15:53:56.813800+00:00"
+  ],
+  "lobsters:m5f4ly": [
+   26,
+   "2026-12-06T15:53:56.813800+00:00"
+  ],
+  "tg:hacker_news_feed/134521": [
+   161,
+   "2026-12-06T15:53:56.813800+00:00"
   ]
  },
  "skips": {
@@ -10387,7 +10398,7 @@
   "The Verge": 22,
   "Cloudflare": 1,
   "TechCrunch AI": 19,
-  "Lobsters": 34,
+  "Lobsters": 35,
   "Tom's Hardware": 39,
   "ZDNet": 6,
   "9to5Mac": 20,
@@ -10433,7 +10444,7 @@
   "The Verge": "2026-11-11T15:54:22.068826+00:00",
   "Cloudflare": "2026-10-30T18:08:35.724517+00:00",
   "TechCrunch AI": "2026-11-13T14:55:22.519235+00:00",
-  "Lobsters": "2026-12-04T05:04:57.928137+00:00",
+  "Lobsters": "2026-12-06T16:04:54.571759+00:00",
   "Tom's Hardware": "2026-11-13T11:53:52.167150+00:00",
   "ZDNet": "2026-11-12T14:54:14.140225+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
@@ -13628,8 +13639,23 @@
    "votes": {},
    "message_id": 1832,
    "chat_id": -1004399820759
+  },
+  "226": {
+   "label": "Lobsters",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING",
+    "RUST",
+    "HARDWARE"
+   ],
+   "title": "آموزش برنامه‌نویسی به زبان Rust برای میکروکنترلرهای ARM",
+   "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+   "at": "2026-12-06T15:53:58.844244+00:00",
+   "votes": {},
+   "message_id": 1833,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 226,
+ "next_post_id": 227,
  "last_update_id": 276814760
 }
