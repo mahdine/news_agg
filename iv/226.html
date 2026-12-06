@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embedded Rust از صفر</title>
+<meta name="description" content="اخیراً یک میکروکنترلر کوچک تهیه کردم و فکر کردم این فرصت خوبی است تا اصول میکروکنترلرهای مبتنی بر ARM را در سطحی عمیق‌تر یاد بگیرم و ببینم چگونه می‌تو…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Embedded Rust از صفر">
+<meta property="og:description" content="اخیراً یک میکروکنترلر کوچک تهیه کردم و فکر کردم این فرصت خوبی است تا اصول میکروکنترلرهای مبتنی بر ARM را در سطحی عمیق‌تر یاد بگیرم و ببینم چگونه می‌تو…">
+<meta property="og:url" content="https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://rodrigodd.github.io/assets/embedded-rust-from-scratch/pic32cm-pl-curiosity-nano.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Embedded Rust از صفر">
+<meta name="twitter:description" content="اخیراً یک میکروکنترلر کوچک تهیه کردم و فکر کردم این فرصت خوبی است تا اصول میکروکنترلرهای مبتنی بر ARM را در سطحی عمیق‌تر یاد بگیرم و ببینم چگونه می‌تو…">
+<meta name="twitter:image" content="https://rodrigodd.github.io/assets/embedded-rust-from-scratch/pic32cm-pl-curiosity-nano.webp">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://rodrigodd.github.io/assets/embedded-rust-from-scratch/pic32cm-pl-curiosity-nano.webp" alt="" loading="lazy">
+<h1>Embedded Rust از صفر</h1>
+<p class="meta">Lobsters  ·  2026-12-06</p>
+<p>اخیراً یک میکروکنترلر کوچک تهیه کردم و فکر کردم این فرصت خوبی است تا اصول میکروکنترلرهای مبتنی بر ARM را در سطحی عمیق‌تر یاد بگیرم و ببینم چگونه می‌توان برای آن‌ها کد Rust نوشت.</p>
+<p>در طول این مطلب، بررسی خواهم کرد که چگونه می‌توان یک برنامه Rust برای یک میکروکنترلر بدون تکیه بر هیچ راهکار شخص ثالثی ایجاد کرد. سعی می‌کنم پیش‌فرضِ داشتن دانش قبلی در مورد میکروکنترلرها یا Rust را برای خواننده در نظر نگیرم، بنابراین امیدوارم حتی اگر با آن‌ها آشنا نیستید، بتوانید مطالب را دنبال کنید (اگرچه این مطلب به شما Rust آموزش نخواهد داد).</p>
+<p>تمام کدهای موجود در این مطلب را می‌توان در این مخزن یافت و بسیاری از بلوک‌های کد شامل پیوند مستقیم به نسخه خاصی از فایل مربوطه هستند.</p>
+<p>شناخت هدف (Target)</p>
+<p>اولین چیزی که باید بدانیم این است که هدف ما چه نوع سخت‌افزاری است. در مورد من، یک کیت ارزیابی Microchip PIC32CM PL10 Curiosity Nano دارم که شامل میکروکنترلر PIC32CM6408PL10048، یک رابط USB «Nano Debugger» (برای تأمین برق و دسترسی به پورت‌های دیباگ و سریال میکروکنترلر)، یک LED، یک دکمه و یک دکمه لمسی خازنی است.</p>
+<p>میکروکنترلر نقطه اصلی توجه است. اولین چیزی که باید در مورد آن بدانیم، معماری مجموعه دستورالعمل (ISA) آن است. ISA تعیین می‌کند که CPU میکروکنترلر قادر به اجرای چه دستوراتی است و آن‌ها چگونه در کد ماشین رمزگذاری و سازماندهی می‌شوند.</p>
+<p>هنگامی که کد Rust یا C را به باینری کامپایل می‌کنیم، آن کد به یک ISA خاص کامپایل می‌شود. پیاده‌سازی‌های مختلف CPU ممکن است از ریزمعماری‌های متفاوتی استفاده کنند و حتی ممکن است دستورالعمل‌ها و افزونه‌های اضافی فراتر از ISA پایه داشته باشند، اما همان فایل باینری صرف‌نظر از این موارد، روی آن‌ها کار خواهد کرد.</p>
+<p>امروزه اکثر کامپیوترهای دسکتاپ و سرور از ISA مدل x86-64 یا به‌طور خاص‌تر، برخی از افزونه‌های پایه آن استفاده می‌کنند. میکروکنترلر ما مبتنی بر ARM است: این میکروکنترلر شامل پیاده‌سازی هسته CPU مدل ARM Cortex-M0+ است که از معماری مجموعه دستورالعمل ARMv6-M استفاده می‌کند (که یکی از چندین ISA تعریف‌شده توسط ARM است).</p>
+<p>علاوه بر ISA، این پیاده‌سازی هسته، برخی از تجهیزات جانبیِ نگاشت‌شده در حافظه (مانند کنترل‌کننده وقفه و تایمر) را نیز مشخص می‌کند و میکروکنترلر به‌طور کلی بسیاری از تجهیزات جانبی دیگر (کنترل‌کننده‌های GPIO، تایمرهای بیشتر، رابط‌های سریال و غیره) را تعیین می‌کند.</p>
+<p>کامپایل کد برای ARMv6-M</p>
+<p>به‌طور پیش‌فرض، کامپایلر Rust برای همان ISA پلتفرمی که در حال حاضر روی آن اجرا می‌شود، کد می‌سازد. برای اینکه به کامپایلر بگوییم برای ISA دیگری بسازد، باید یک target tuple (که از نظر تاریخی به آن target triples می‌گویند) به آن بدهیم. target tuple نه تنها ISA، بلکه کل پلتفرم (که شامل قراردادهای فراخوانی، رابط باینری، کتابخانه‌های سیستم و غیره است) را مشخص می‌کند. برای مثال، Windows و GNU/x86_64-pc-windows-msvc در مقابل x86_64-unknown-linux-gnu.</p>
+<p>در مورد ARMv6-M، ما از target tuple مدل thumbv6m-none-eabi استفاده خواهیم کرد که ISA مدل ARMv6-M را روی bare metal (سخت‌افزار خام) و بدون هیچ پلتفرم خاصی در بالا هدف قرار می‌دهد. ما می‌توانیم از گزینه --target برای اعلام target tuple مورد نظر برای کامپایل به rustc یا cargo استفاده کنیم.</p>
+<p>بیایید با راه‌اندازی یک پروژه cargo حداقلی شروع کنیم:</p>
+<p>$ cargo init --bin ./embedded-rust-from-scratch</p>
+<p>```rust</p>
+<p>#![no_std]</p>
+<p>#![no_main]</p>
+<p>use core::panic::PanicInfo;</p>
+<p>#[panic_handler]</p>
+<p>fn panic_handler(_: &amp;PanicInfo) -&gt; ! {</p>
+<p>loop {}</p>
+<p>}</p>
+<p>#[unsafe(no_mangle)]</p>
+<p>fn _start() {</p>
+<p>loop {}</p>
+<p>}</p>
+<p>```</p>
+<p>به‌طور پیش‌فرض، برنامه‌های Rust شامل کتابخانه استاندارد Rust (std) هستند که شامل انتزاع‌هایی برای انجام IO فایل، پرس‌وجوی زمان، ایجاد فرآیندها و غیره است. هدفی که ما استفاده می‌کنیم از هیچ‌کدام از این‌ها به‌تنهایی پشتیبانی نمی‌کند، بنابراین کتابخانه استاندارد در دسترس نیست و ما باید صراحتاً آن را با ویژگی #![no_std] در بالای فایل main.rs غیرفعال کنیم. در عوض، ما فقط از کتابخانه core استفاده می‌کنیم. تابع main نیز به کتابخانه استاندارد وابسته است، بنابراین باید آن را هم با #![no_main] غیرفعال کنیم.</p>
+<p>به‌جای main، تابعی به نام _start با ویژگی unsafe و no_mangle تعریف می‌کنیم تا فایل باینری تولیدشده دارای نماد _start باشد که لینکر (linker) از آن به‌عنوان نقطه ورود برنامه استفاده می‌کند[۱].</p>
+<p>[۱] نقطه ورود لینکر تنها در صورتی استفاده می‌شود که فایل باینری تولیدشده توسط یک سیستم‌عامل اجرا شود. در مورد ما واقعاً ضروری نیست، من فقط آن را برای جلوگیری از هشدار لینک (link warning) اضافه کردم.</p>
+<p>Rust همچنین به یک panic_handler نیاز دارد که هنگام اجرای ماکروی panic! (معادل Rust برای استثناهای زمان اجرا) فراخوانی می‌شود.</p>
+<p>سپس می‌توانیم برنامه Rust خود را برای ARMv6-M کامپایل کنیم. ابتدا باید target را با استفاده از rustup نصب کنیم و سپس --target را به cargo build بدهیم.</p>
+<p>$ rustup target add thumbv6m-none-eabi</p>
+<p>$ cargo build --target thumbv6m-none-eabi</p>
+<p>با این کار باید یک فایل ELF در پوشه target/ داشته باشیم! می‌توانیم از readelf و objdump استفاده کنیم تا بررسی کنیم که فایل به‌درستی برای هدف ما تولید شده است.</p>
+<p>ابتدا با readelf، با سوئیچ h برای هدر ELF و A برای تجزیه بخش‌های خاص معماری:</p>
+<p>$ readelf -hA target/thumbv6m-none-eabi/debug/embedded-rust-from-scratch</p>
+<p>ELF Header:</p>
+<p>Magic:   7f 45 4c 46 01 01 01 00 00 00 00 00 00 00 00 00</p>
+<p>Class:                             ELF32</p>
+<p>Data:                              2&#x27;s complement, little endian</p>
+<p>Version:                           1 (current)</p>
+<p>OS/ABI:                            UNIX - System V</p>
+<p>ABI Version:                       0</p>
+<p>Type:                              EXEC (Executable file)</p>
+<p>Machine:                           ARM</p>
+<p>Version:                           0x1</p>
+<p>Entry point address:               0x200e5</p>
+<p>Start of program headers:          52 (bytes into file)</p>
+<p>Start of section headers:          3512 (bytes into file)</p>
+<p>Flags:                             0x5000200, Version5 EABI, soft-float ABI</p>
+<p>Size of this header:               52 (bytes)</p>
+<p>Size of program headers:           32 (bytes)</p>
+<p>Number of program headers:         5</p>
+<p>Size of section headers:           40 (bytes)</p>
+<p>Number of section headers:         15</p>
+<p>Section header string table index: 13</p>
+<p>Attribute Section: aeabi</p>
+<p>File Attributes</p>
+<p>Tag_conformance: &quot;2.09&quot;</p>
+<p>Tag_CPU_arch: v6S-M</p>
+<p>Tag_CPU_arch_profile: Microcontroller</p>
+<p>Tag_ARM_ISA_use: No</p>
+<p>Tag_THUMB_ISA_use: Thumb-1</p>
+<p>Tag_ABI_PCS_R9_use: V6</p>
+<p>Tag_ABI_PCS_GOT_use: direct</p>
+<p>Tag_ABI_PCS_wchar_t: 4</p>
+<p>Tag_ABI_FP_denormal: Needed</p>
+<p>Tag_ABI_FP_exceptions: Needed</p>
+<p>Tag_ABI_FP_number_model: IEEE 754</p>
+<p>Tag_ABI_align_needed: 8-byte</p>
+<p>Tag_ABI_align_preserved: 8-byte, except leaf SP</p>
+<p>Tag_ABI_optimization_goals: Prefer Debug</p>
+<p>Tag_CPU_unaligned_access: None</p>
+<p>Tag_ABI_FP_16bit_format: IEEE 754</p>
+<p>در هدر ELF می‌بینیم که Machine: ARM است و در بخش ویژگی‌های ARM، عبارت Tag_CPU_arch: v6S-M را می‌بینیم که به ISA مدل ARMv6-M اشاره دارد.</p>
+<p>برای استفاده از objdump، به نسخه‌ای نیاز داریم که با پشتیبانی از این معماری کامپایل شده باشد. ساده‌ترین راه برای به‌دست آوردن آن، نصب کامپوننت llvm-tools از rustup (که شامل ابزارهایی با پشتیبانی از تمام اهداف مورد پشتیبانی Rust است) و استفاده از آن‌ها از طریق cargo-binutils است:</p>
+<p>$ rustup component add llvm-tools</p>
+<p>$ cargo install cargo-binutils</p>
+<p>سپس می‌توانیم برای مثال، کد ماشینی تولیدشده برای تابع _start خود را بررسی کنیم:</p>
+<p>$ cargo objdump --target thumbv6m-none-eabi -- --disassemble=_start</p>
+<p>Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.01s</p>
+<p>embedded-rust-from-scratch:	file format elf32-littlearm</p>
+<p>Disassembly of section .text:</p>
+<p>000200e4 &lt;_start&gt;:</p>
+<p>200e4: b580          	push 	{r7, lr}</p>
+<p>200e6: af00          	add 	r7, sp, #0x0</p>
+<p>200e8: e7ff          	b 	0x200ea &lt;_start+0x6&gt;     @ imm = #-0x2</p>
+<p>200ea: e7fe          	b 	0x200ea &lt;_start+0x6&gt;     @ imm = #-0x4</p>
+<p>می‌توانیم ببینیم که تابع ما دارای چهار دستورالعمل 16 بیتی ARM Thumb است. این دستورالعمل‌ها در حال ذخیره اشاره‌گر فریم (r7) و لینک رجیستر (lr) در پشته، به‌روزرسانی اشاره‌گر فریم به فریم جدید و سپس پریدن به داخل حلقه هستند که فقط به‌طور نامحدود به خودش برمی‌گردد[۲].</p>
+<p>[۲] اگر با بهینه‌سازی کامپایل کنیم (cargo build --release --target=...)، آن دو پرش به یکی تبدیل می‌شوند و به‌روزرسانی اشاره‌گر فریم باید حذف شود (اگرچه در Rust 1.100، نسخه‌ای که در این مطلب استفاده شده، rustc هرگز اشاره‌گر فریم را در اهداف Thumb حذف نمی‌کند).</p>
+<p>بسیار خب، ما یک فایل ELF با مقداری کد ساختیم. اما این برای فلش کردن کافی نیست.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
