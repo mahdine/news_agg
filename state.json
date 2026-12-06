@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1019300",
-  "04da000423ce3b44c9b6ea0ba5b6a464",
-  "416ff9df5e42bc15da1c6f9c9bd951bf",
   "7ebfd30329a6d68628565a8b859f5740",
   "hn:50257325",
   "https://www.engadget.com/2298132/apples-imac-with-m6-arrives-promising-a-huge-leap-in-ai-performance/",
@@ -2999,18 +2996,21 @@
   "hn:50781892",
   "tg:hacker_news_feed/134513",
   "tg:hacker_news_feed/134515",
-  "hn:50781297"
+  "hn:50781297",
+  "hn:50781026",
+  "tg:hacker_news_feed/134516",
+  "gh:ArnasDon/wacrm"
  ],
  "posted": {
-  "viral": 1018,
+  "viral": 1019,
   "editorial": 1080
  },
  "recent_labels": [
   "Hacker News Feed",
-  "Hacker News Feed",
   "GitHub Trending",
   "Hacker News",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -3644,17 +3644,22 @@
     "SECURITY"
    ],
    "at": "2026-12-06T11:04:52.322114+00:00"
+  },
+  {
+   "title": "عرضه‌ی قالب متن‌باز CRM برای مدیریت پیام‌های واتس‌اپ",
+   "url": "https://github.com/ArnasDon/wacrm",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.22885,
+   "topics": [
+    "PROGRAMMING",
+    "OPENSOURCE"
+   ],
+   "at": "2026-12-06T12:04:56.915002+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "degradation",
-    "microsoft",
-    "service"
-   ],
-   "at": "2026-11-13T03:53:59.005753+00:00"
-  },
   {
    "sig": [
     "crash",
@@ -7882,13 +7887,36 @@
    ],
    "at": "2026-12-06T11:04:52.322114+00:00",
    "url": "github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+  },
+  {
+   "sig": [
+    "arnasdon",
+    "automations",
+    "brand",
+    "broadcasts",
+    "contacts",
+    "crm",
+    "fork",
+    "host",
+    "inbox",
+    "no-code",
+    "pipelines",
+    "sales",
+    "self-hostable",
+    "shared",
+    "stars",
+    "template",
+    "today",
+    "total",
+    "typescript",
+    "wacrm",
+    "whatsapp"
+   ],
+   "at": "2026-12-06T12:04:56.915002+00:00",
+   "url": "github.com/arnasdon/wacrm"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/133992": [
-   160,
-   "2026-11-21T05:53:57.133896+00:00"
-  ],
   "tg:hacker_news_feed/133993": [
    180,
    "2026-11-21T05:53:57.133896+00:00"
@@ -10205,14 +10233,6 @@
    236,
    "2026-12-06T08:53:59.091338+00:00"
   ],
-  "gh:ArnasDon/wacrm": [
-   167,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
-  "gh:bitcoin/bitcoin": [
-   307,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
   "tg:hacker_news_feed/134498": [
    188,
    "2026-12-06T09:54:02.580969+00:00"
@@ -10221,61 +10241,21 @@
    158,
    "2026-12-06T09:54:02.580969+00:00"
   ],
-  "tg:hacker_news_feed/134501": [
-   181,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
-  "tg:hacker_news_feed/134502": [
-   158,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
-  "tg:hacker_news_feed/134503": [
-   161,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
-  "tg:hacker_news_feed/134504": [
-   183,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
-  "hn:50779630": [
-   209,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
-  "tg:hacker_news_feed/134505": [
-   159,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
-  "tg:hacker_news_feed/134506": [
-   151,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
-  "tg:hacker_news_feed/134509": [
-   180,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
   "hn:50778581": [
    157,
    "2026-12-06T09:54:02.580969+00:00"
   ],
-  "hn:50779417": [
-   195,
+  "hn:50781892": [
+   99,
+   "2026-12-06T09:54:02.580969+00:00"
+  ],
+  "tg:hacker_news_feed/134501": [
+   181,
    "2026-12-06T10:53:47.891565+00:00"
   ],
   "hn:50781297": [
    246,
    "2026-12-06T10:53:47.891565+00:00"
-  ],
-  "hn:50780294": [
-   102,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
-  "hn:50781026": [
-   84,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
-  "hn:50781892": [
-   99,
-   "2026-12-06T09:54:02.580969+00:00"
   ],
   "tg:hacker_news_feed/134513": [
    161,
@@ -10284,6 +10264,58 @@
   "tg:hacker_news_feed/134515": [
    160,
    "2026-12-06T10:53:47.891565+00:00"
+  ],
+  "gh:ArnasDon/wacrm": [
+   357,
+   "2026-12-06T11:53:57.014331+00:00"
+  ],
+  "gh:bitcoin/bitcoin": [
+   276,
+   "2026-12-06T11:53:57.014331+00:00"
+  ],
+  "tg:hacker_news_feed/134502": [
+   159,
+   "2026-12-06T11:53:57.014331+00:00"
+  ],
+  "tg:hacker_news_feed/134503": [
+   162,
+   "2026-12-06T11:53:57.014331+00:00"
+  ],
+  "tg:hacker_news_feed/134504": [
+   184,
+   "2026-12-06T11:53:57.014331+00:00"
+  ],
+  "hn:50779630": [
+   220,
+   "2026-12-06T11:53:57.014331+00:00"
+  ],
+  "tg:hacker_news_feed/134505": [
+   160,
+   "2026-12-06T11:53:57.014331+00:00"
+  ],
+  "tg:hacker_news_feed/134506": [
+   152,
+   "2026-12-06T11:53:57.014331+00:00"
+  ],
+  "tg:hacker_news_feed/134509": [
+   182,
+   "2026-12-06T11:53:57.014331+00:00"
+  ],
+  "hn:50779417": [
+   210,
+   "2026-12-06T11:53:57.014331+00:00"
+  ],
+  "hn:50780294": [
+   116,
+   "2026-12-06T11:53:57.014331+00:00"
+  ],
+  "hn:50781026": [
+   87,
+   "2026-12-06T11:53:57.014331+00:00"
+  ],
+  "tg:hacker_news_feed/134516": [
+   153,
+   "2026-12-06T11:53:57.014331+00:00"
   ]
  },
  "skips": {
@@ -10292,7 +10324,7 @@
   "Wired": 30,
   "TechRadar": 9,
   "Lobsters": 10,
-  "Hacker News": 76,
+  "Hacker News": 77,
   "The Next Web": 1,
   "404 Media": 30,
   "Emily M. Bender": 11,
@@ -10311,7 +10343,7 @@
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 32
+  "Hacker News Feed": 33
  },
  "posts_by_label": {
   "Engadget": 45,
@@ -10356,7 +10388,7 @@
   "Google AI": 1,
   "Rest of World": 1,
   "LangChain Blog": 1,
-  "GitHub Trending": 21,
+  "GitHub Trending": 22,
   "Hacker News Feed": 64
  },
  "last_post": {
@@ -10402,7 +10434,7 @@
   "Google AI": "2026-11-06T04:54:24.190387+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-11-12T05:53:48.515796+00:00",
-  "GitHub Trending": "2026-12-06T09:04:59.948972+00:00",
+  "GitHub Trending": "2026-12-06T12:04:56.915115+00:00",
   "Hacker News Feed": "2026-12-06T11:04:52.322183+00:00"
  },
  "posts": {
@@ -13508,8 +13540,22 @@
    "votes": {},
    "message_id": 1828,
    "chat_id": -1004399820759
+  },
+  "222": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING",
+    "OPENSOURCE"
+   ],
+   "title": "عرضه‌ی قالب متن‌باز CRM برای مدیریت پیام‌های واتس‌اپ",
+   "url": "https://github.com/ArnasDon/wacrm",
+   "at": "2026-12-06T11:54:02.856799+00:00",
+   "votes": {},
+   "message_id": 1829,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 222,
+ "next_post_id": 223,
  "last_update_id": 276814760
 }
