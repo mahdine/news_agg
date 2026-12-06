@@ -1,6 +1,5 @@
 {
  "seen": [
-  "7ebfd30329a6d68628565a8b859f5740",
   "hn:50257325",
   "https://www.engadget.com/2298132/apples-imac-with-m6-arrives-promising-a-huge-leap-in-ai-performance/",
   "https://www.theverge.com/?p=1018467",
@@ -2999,18 +2998,19 @@
   "hn:50781297",
   "hn:50781026",
   "tg:hacker_news_feed/134516",
-  "gh:ArnasDon/wacrm"
+  "gh:ArnasDon/wacrm",
+  "hn:50780294"
  ],
  "posted": {
-  "viral": 1019,
+  "viral": 1020,
   "editorial": 1080
  },
  "recent_labels": [
-  "Hacker News Feed",
   "GitHub Trending",
   "Hacker News",
   "Hacker News Feed",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Hacker News"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -3657,17 +3657,22 @@
     "OPENSOURCE"
    ],
    "at": "2026-12-06T12:04:56.915002+00:00"
+  },
+  {
+   "title": "انتقال دانش میان مدل‌های زبانی با استفاده از چرخش و مقیاس‌بندی",
+   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "source": "hazyresearch.stanford.edu",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.02903,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-06T13:04:46.382700+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "crash",
-    "expect",
-    "should"
-   ],
-   "at": "2026-11-13T03:54:11.938631+00:00"
-  },
   {
    "sig": [
     "1st",
@@ -7914,13 +7919,24 @@
    ],
    "at": "2026-12-06T12:04:56.915002+00:00",
    "url": "github.com/arnasdon/wacrm"
+  },
+  {
+   "sig": [
+    "global",
+    "key-a",
+    "let",
+    "llm",
+    "other",
+    "plato",
+    "representations",
+    "rotation",
+    "scale"
+   ],
+   "at": "2026-12-06T13:04:46.382700+00:00",
+   "url": "hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/133993": [
-   180,
-   "2026-11-21T05:53:57.133896+00:00"
-  ],
   "tg:hacker_news_feed/133994": [
    163,
    "2026-11-21T05:53:57.133896+00:00"
@@ -10269,10 +10285,6 @@
    357,
    "2026-12-06T11:53:57.014331+00:00"
   ],
-  "gh:bitcoin/bitcoin": [
-   276,
-   "2026-12-06T11:53:57.014331+00:00"
-  ],
   "tg:hacker_news_feed/134502": [
    159,
    "2026-12-06T11:53:57.014331+00:00"
@@ -10281,32 +10293,12 @@
    162,
    "2026-12-06T11:53:57.014331+00:00"
   ],
-  "tg:hacker_news_feed/134504": [
-   184,
-   "2026-12-06T11:53:57.014331+00:00"
-  ],
   "hn:50779630": [
    220,
    "2026-12-06T11:53:57.014331+00:00"
   ],
-  "tg:hacker_news_feed/134505": [
-   160,
-   "2026-12-06T11:53:57.014331+00:00"
-  ],
-  "tg:hacker_news_feed/134506": [
-   152,
-   "2026-12-06T11:53:57.014331+00:00"
-  ],
-  "tg:hacker_news_feed/134509": [
-   182,
-   "2026-12-06T11:53:57.014331+00:00"
-  ],
   "hn:50779417": [
    210,
-   "2026-12-06T11:53:57.014331+00:00"
-  ],
-  "hn:50780294": [
-   116,
    "2026-12-06T11:53:57.014331+00:00"
   ],
   "hn:50781026": [
@@ -10316,6 +10308,34 @@
   "tg:hacker_news_feed/134516": [
    153,
    "2026-12-06T11:53:57.014331+00:00"
+  ],
+  "gh:bitcoin/bitcoin": [
+   276,
+   "2026-12-06T12:53:46.151499+00:00"
+  ],
+  "tg:hacker_news_feed/134504": [
+   185,
+   "2026-12-06T12:53:46.151499+00:00"
+  ],
+  "tg:hacker_news_feed/134505": [
+   160,
+   "2026-12-06T12:53:46.151499+00:00"
+  ],
+  "tg:hacker_news_feed/134506": [
+   154,
+   "2026-12-06T12:53:46.151499+00:00"
+  ],
+  "tg:hacker_news_feed/134509": [
+   184,
+   "2026-12-06T12:53:46.151499+00:00"
+  ],
+  "hn:50780294": [
+   127,
+   "2026-12-06T12:53:46.151499+00:00"
+  ],
+  "tg:hacker_news_feed/134517": [
+   151,
+   "2026-12-06T12:53:46.151499+00:00"
   ]
  },
  "skips": {
@@ -10361,7 +10381,7 @@
   "ZDNet": 6,
   "9to5Mac": 20,
   "EFF": 3,
-  "Hacker News": 220,
+  "Hacker News": 221,
   "TechSpot": 22,
   "The Hacker News": 38,
   "Latent Space": 7,
@@ -10407,7 +10427,7 @@
   "ZDNet": "2026-11-12T14:54:14.140225+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-06T10:04:58.864245+00:00",
+  "Hacker News": "2026-12-06T13:04:46.382814+00:00",
   "TechSpot": "2026-11-13T13:54:31.908780+00:00",
   "The Hacker News": "2026-11-13T12:54:54.280500+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
@@ -13554,8 +13574,22 @@
    "votes": {},
    "message_id": 1829,
    "chat_id": -1004399820759
+  },
+  "223": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "انتقال دانش میان مدل‌های زبانی با استفاده از چرخش و مقیاس‌بندی",
+   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "at": "2026-12-06T12:53:47.943865+00:00",
+   "votes": {},
+   "message_id": 1830,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 223,
+ "next_post_id": 224,
  "last_update_id": 276814760
 }
