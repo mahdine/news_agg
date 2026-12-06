@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1018467",
   "5XKEiVJTRUzvcH8KXVhgvA",
   "hn:50258521",
   "f91a672ecc081df84ba81b052721d9b9",
@@ -2999,18 +2998,19 @@
   "gh:ArnasDon/wacrm",
   "hn:50780294",
   "tg:hacker_news_feed/134505",
-  "tg:hacker_news_feed/134509"
+  "tg:hacker_news_feed/134509",
+  "hn:50783316"
  ],
  "posted": {
-  "viral": 1021,
+  "viral": 1022,
   "editorial": 1080
  },
  "recent_labels": [
-  "Hacker News",
   "Hacker News Feed",
   "GitHub Trending",
   "Hacker News",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Hacker News"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -3684,24 +3684,22 @@
     "PRIVACY"
    ],
    "at": "2026-12-06T14:04:51.191457+00:00"
+  },
+  {
+   "title": "بلوغ مدل‌های هوش مصنوعی محلی برای اجرای آفلاین",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "source": "potluria.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.09446,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-06T14:54:01.031183+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "every",
-    "heartbeat",
-    "launched",
-    "launches",
-    "network",
-    "social",
-    "user",
-    "verified",
-    "where",
-    "whoop"
-   ],
-   "at": "2026-11-13T04:54:43.869944+00:00"
-  },
   {
    "sig": [
     "ambition",
@@ -7937,17 +7935,19 @@
    ],
    "at": "2026-12-06T14:04:51.191457+00:00",
    "url": "blog.ovalerio.net/archives/3359"
+  },
+  {
+   "sig": [
+    "enough",
+    "good",
+    "local",
+    "models"
+   ],
+   "at": "2026-12-06T14:54:01.031183+00:00",
+   "url": "potluria.com/blog/local-models-are-good-enough-now"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/133994": [
-   163,
-   "2026-11-21T05:53:57.133896+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n2r6dr4rmc24": [
-   220,
-   "2026-11-21T05:53:57.133896+00:00"
-  ],
   "hn:50585593": [
    144,
    "2026-11-21T05:53:57.133896+00:00"
@@ -10312,12 +10312,12 @@
    153,
    "2026-12-06T11:53:57.014331+00:00"
   ],
-  "gh:bitcoin/bitcoin": [
-   276,
-   "2026-12-06T13:53:45.677408+00:00"
-  ],
   "tg:hacker_news_feed/134504": [
    185,
+   "2026-12-06T12:53:46.151499+00:00"
+  ],
+  "hn:50780294": [
+   127,
    "2026-12-06T12:53:46.151499+00:00"
   ],
   "tg:hacker_news_feed/134505": [
@@ -10332,13 +10332,21 @@
    184,
    "2026-12-06T13:53:45.677408+00:00"
   ],
-  "hn:50780294": [
-   127,
-   "2026-12-06T12:53:46.151499+00:00"
+  "gh:bitcoin/bitcoin": [
+   276,
+   "2026-12-06T14:53:57.758675+00:00"
   ],
   "tg:hacker_news_feed/134517": [
-   153,
-   "2026-12-06T13:53:45.677408+00:00"
+   156,
+   "2026-12-06T14:53:57.758675+00:00"
+  ],
+  "hn:50783703": [
+   151,
+   "2026-12-06T14:53:57.758675+00:00"
+  ],
+  "hn:50783316": [
+   136,
+   "2026-12-06T14:53:57.758675+00:00"
   ]
  },
  "skips": {
@@ -10384,7 +10392,7 @@
   "ZDNet": 6,
   "9to5Mac": 20,
   "EFF": 3,
-  "Hacker News": 221,
+  "Hacker News": 222,
   "TechSpot": 22,
   "The Hacker News": 38,
   "Latent Space": 7,
@@ -10430,7 +10438,7 @@
   "ZDNet": "2026-11-12T14:54:14.140225+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-06T13:04:46.382814+00:00",
+  "Hacker News": "2026-12-06T14:54:01.031305+00:00",
   "TechSpot": "2026-11-13T13:54:31.908780+00:00",
   "The Hacker News": "2026-11-13T12:54:54.280500+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
@@ -13606,8 +13614,22 @@
    "votes": {},
    "message_id": 1831,
    "chat_id": -1004399820759
+  },
+  "225": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "بلوغ مدل‌های هوش مصنوعی محلی برای اجرای آفلاین",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "at": "2026-12-06T14:54:00.451122+00:00",
+   "votes": {},
+   "message_id": 1832,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 225,
+ "next_post_id": 226,
  "last_update_id": 276814760
 }
