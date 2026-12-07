@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معرفی ابزار icm-architect برای سازمان‌دهی ساختار پروژه‌های هوش مصنوعی</title>
+<meta name="description" content="یک مهارتِ عامل (Agent Skill) که هر فرآیند، ایده یا مسئله‌ای را به یک فضای کاری ICM (ساختار پوشه‌بندی به عنوان معماری عامل) تبدیل می‌کند، یا یک پوشه، م…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="معرفی ابزار icm-architect برای سازمان‌دهی ساختار پروژه‌های هوش مصنوعی">
+<meta property="og:description" content="یک مهارتِ عامل (Agent Skill) که هر فرآیند، ایده یا مسئله‌ای را به یک فضای کاری ICM (ساختار پوشه‌بندی به عنوان معماری عامل) تبدیل می‌کند، یا یک پوشه، م…">
+<meta property="og:url" content="https://github.com/RinDig/icm-architect">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/b76842a4de8c263fdfa02399d91424f8ba0efdf21f3d3f1ef34002ec868a3d6c/RinDig/icm-architect">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="معرفی ابزار icm-architect برای سازمان‌دهی ساختار پروژه‌های هوش مصنوعی">
+<meta name="twitter:description" content="یک مهارتِ عامل (Agent Skill) که هر فرآیند، ایده یا مسئله‌ای را به یک فضای کاری ICM (ساختار پوشه‌بندی به عنوان معماری عامل) تبدیل می‌کند، یا یک پوشه، م…">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/b76842a4de8c263fdfa02399d91424f8ba0efdf21f3d3f1ef34002ec868a3d6c/RinDig/icm-architect">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/b76842a4de8c263fdfa02399d91424f8ba0efdf21f3d3f1ef34002ec868a3d6c/RinDig/icm-architect" alt="" loading="lazy">
+<h1>معرفی ابزار icm-architect برای سازمان‌دهی ساختار پروژه‌های هوش مصنوعی</h1>
+<p class="meta">GitHub Trending  ·  2026-12-07</p>
+<p>یک مهارتِ عامل (Agent Skill) که هر فرآیند، ایده یا مسئله‌ای را به یک فضای کاری ICM (ساختار پوشه‌بندی به عنوان معماری عامل) تبدیل می‌کند، یا یک پوشه، مخزن (repo) یا vault موجود را بازسازی می‌نماید. این مهارت از فرمتِ بازِ Agent Skills پیروی می‌کند، بنابراین در هر عاملی که فایل SKILL.md را می‌خواند (مانند Codex، Gemini CLI، Hermes Agent، Claude Code، Cursor، GitHub Copilot و دیگران) و در هر مدلی که پوشه را به آن بسپارید، کار می‌کند.</p>
+<p>ICM (روش‌شناسیِ بافتِ تفسیرپذیر) کدِ ارکستراسیون را با ساختار جایگزین می‌کند: پوشه‌های شماره‌گذاری‌شده ترتیب را مشخص می‌کنند، سلسله‌مراتب، محدوده‌ی بافت (context scoping) را تعیین می‌کند و فایل‌های ساده‌ی markdown وضعیت را حمل می‌کنند. یک عامل، با خواندن فایل‌های درست در لحظه‌ی مناسب، کارِ یک چارچوبِ چندعاملی (multi-agent framework) را انجام می‌دهد و یک انسان می‌تواند هر پوشه‌ای را باز کند و ببیند که سیستم در چه وضعیتی قرار دارد.</p>
+<p>- مقاله: Interpretable Context Methodology: Folder Structure as Agent Architecture (Van Clief &amp; McDermott)</p>
+<p>- جامعه کاربری: Clief Notes</p>
+<p>دو حالت دارد:</p>
+<p>- ساخت (Build): ساختارِ موجود در نحوه‌ی توصیف کار شما (مراحل، بررسی‌ها، آنچه پایدار است در مقابل آنچه در هر اجرا تغییر می‌کند) را استخراج می‌کند، یک فرم انتخاب کرده و کوچک‌ترین فضای کاری که آن را حمل می‌کند، پی‌ریزی می‌نماید.</p>
+<p>- بازسازی (Restructure): یک پوشه‌ی موجود را حسابرسی می‌کند، هر فایل را طبقه‌بندی کرده (فهرست / قرارداد / کارخانه / محصول / بلااستفاده)، مشخص می‌کند چه چیزی به هر کدام اشاره دارد، یک نقشه‌ی مهاجرت برای تأیید پیشنهاد می‌دهد و سپس عملیات انتقال و اعتبارسنجی را انجام می‌دهد.</p>
+<p>هر ICM از سه عنصر اولیه ساخته شده است: یک توالی (مراحل شماره‌گذاری‌شده که خروجی هر کدام، ورودی مرحله‌ی بعدی است)، یک قفسه (پوشه‌ای از فایل‌های هم‌شکل) و یک کاتالوگ (فایل کوچکی که به پایین اشاره می‌کند). فرم‌ها دستورالعمل‌هایی بر پایه‌ی این عناصر هستند: خط لوله (Pipeline)، کتابخانه‌ی سوابق (Record library)، بسته‌ی دانش (Knowledge bundle - شامل بسته‌ای که از رونوشت‌ها و تحقیقات ساخته شده و هر نقل‌قول آن با منبعش مطابقت داده شده است)، نقشه‌ی بافت (Context map) و نقشه‌ی سیستم (System map). این فرم‌ها قابلیت تو در تو شدن دارند.</p>
+<p>هر مرحله به یک بررسی (توسط یک انسان، یک اسکریپت یا یک مدل کوچک) ختم می‌شود تا انحراف از مسیر، پیش از آنکه در مرحله‌ی بعد تشدید شود، شناسایی گردد. هر نتیجه با «تستِ پیاده‌روی» (walk test) اعتبارسنجی می‌شود: عاملی که هیچ حافظه‌ای ندارد، باید بتواند تنها با تکیه بر فایل‌ها، جهت‌گیری کند، عمل نماید و وضعیت را گزارش دهد.</p>
+<p>فضاهای کاری که این مهارت می‌سازد، پوشه‌ها و فایل‌های markdown ساده‌ای هستند که AGENTS.md فایل ورودی آن‌هاست؛ نامی که اکثر عامل‌ها به‌صورت پیش‌فرض می‌خوانند. ابزارهایی که به دنبال نام دیگری می‌گردند، یک اشاره‌گرِ تک‌خطی به آن دریافت می‌کنند. هیچ‌چیز در یک فضای کاری به یک فروشنده‌ی خاص وابسته نیست.</p>
+<p>نام پوشه را icm-architect نگه دارید: نام یک مهارت باید با نام پوشه‌ی آن مطابقت داشته باشد.</p>
+<p>یک کپی در مسیر ~/.agents/skills/ به Codex و Gemini CLI خدمات می‌دهد و Hermes نیز می‌تواند به آن ارجاع داده شود.</p>
+<p>سپس از عامل خود بخواهید که &quot;ICM this&quot;، &quot;structure this for agents&quot; یا &quot;build me a workspace for X&quot; را انجام دهد.</p>
+<p>- SKILL.md: روش کار. ابتدا آن را بارگذاری کنید؛ این فایل به بقیه‌ی بخش‌ها مسیردهی می‌کند.</p>
+<p>- references/: جزئیات؛ تنها زمانی خوانده می‌شود که یک مرحله به آن نیاز داشته باشد.</p>
+<p>- assets/templates/: شروع‌کننده‌های خالی که یک فضای کاری از آن‌ها کپی می‌کند.</p>
+<p>- scripts/: کتابخانه‌ی استانداردِ اختیاری Python 3 که یک فضای کاری آن را در پوشه‌ی _tools/ کپی می‌کند. این اسکریپت‌ها بررسی می‌کنند که لینک‌ها و مسیرهای ورودی به درستی حل شوند، یک فضای کاری (یا چندین مورد) را به صورت یک نمودار تعاملی ترسیم می‌کنند، فهرست‌ها را تولید کرده و نقل‌قول‌ها را با منابعشان مطابقت می‌دهند. عاملی که فاقد shell باشد می‌تواند از این‌ها صرف‌نظر کند.</p>
+<p>دارای مجوز MIT، همانند پروتکلی که به آن خدمت می‌کند.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/RinDig/icm-architect">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
