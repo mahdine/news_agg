@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اجرای بهینه‌ی مدل‌های زبانی روی مک با ابزار oMLX</title>
+<meta name="description" content="استنتاج LLM، بهینه‌شده برای Mac شما">
+<meta property="og:type" content="article">
+<meta property="og:title" content="اجرای بهینه‌ی مدل‌های زبانی روی مک با ابزار oMLX">
+<meta property="og:description" content="استنتاج LLM، بهینه‌شده برای Mac شما">
+<meta property="og:url" content="https://github.com/jundot/omlx">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/941de46f90795789d8a867a956ba790356d0c3639be3d4cd79775b8c2521b18f/jundot/omlx">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="اجرای بهینه‌ی مدل‌های زبانی روی مک با ابزار oMLX">
+<meta name="twitter:description" content="استنتاج LLM، بهینه‌شده برای Mac شما">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/941de46f90795789d8a867a956ba790356d0c3639be3d4cd79775b8c2521b18f/jundot/omlx">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/941de46f90795789d8a867a956ba790356d0c3639be3d4cd79775b8c2521b18f/jundot/omlx" alt="" loading="lazy">
+<h1>اجرای بهینه‌ی مدل‌های زبانی روی مک با ابزار oMLX</h1>
+<p class="meta">GitHub Trending  ·  2026-12-07</p>
+<p>استنتاج LLM، بهینه‌شده برای Mac شما</p>
+<p>دسته‌بندی پیوسته (Continuous batching) و کش KV لایه‌بندی‌شده، که مستقیماً از نوار منوی شما مدیریت می‌شود.</p>
+<p>هر سرور LLM که امتحان کردم، مرا مجبور به انتخاب بین راحتی و کنترل می‌کرد. من می‌خواستم مدل‌های روزمره را در حافظه ثابت (Pin) کنم، مدل‌های سنگین‌تر را در صورت نیاز به‌طور خودکار جایگزین کنم، محدودیت‌های کانتکست را تنظیم کنم و همه این‌ها را از طریق نوار منو مدیریت کنم.</p>
+<p>oMLX کش KV را در یک لایه سریعِ درون‌حافظه‌ای (Hot) و یک لایه SSD (Cold) حفظ می‌کند؛ حتی زمانی که کانتکست در میان گفتگو تغییر می‌کند، تمام کانتکست‌های قبلی کش شده و در درخواست‌های بعدی قابل استفاده باقی می‌مانند. این ویژگی باعث می‌شود LLMهای محلی برای کارهای واقعی برنامه‌نویسی با ابزارهایی مانند Claude Code کاربردی باشند. به همین دلیل است که من آن را ساختم.</p>
+<p>فایل .dmg را از بخش Releases دانلود کنید، به Applications بکشید و تمام. این برنامه شامل به‌روزرسانی خودکار درون‌برنامه‌ای است، بنابراین ارتقاهای آینده تنها با یک کلیک انجام می‌شوند. برنامه macOS همچنین یک CLI shim سبک به نام ~/.omlx/bin/omlx نصب می‌کند تا دستورات ترمینال و Apple Shortcuts بتوانند سرور مدیریت‌شده توسط برنامه را کنترل کنند.</p>
+<p>brew tap jundot/omlx https://github.com/jundot/omlx</p>
+<p>brew install jundot/omlx/omlx --with-custom-kernel   # با هسته‌های سفارشی بومی (نیاز به Xcode کامل دارد)</p>
+<p># Xcode کامل ندارید؟ brew install jundot/omlx/omlx بدون هسته‌ها نصب می‌شود</p>
+<p># ارتقا به آخرین نسخه</p>
+<p>brew update &amp;&amp; brew upgrade omlx</p>
+<p># اجرا به عنوان سرویس پس‌زمینه (راه‌اندازی مجدد خودکار در صورت کرش)</p>
+<p>omlx start</p>
+<p># اختیاری: پشتیبانی از MCP (Model Context Protocol)، سپس برای بارگذاری مجدد راه‌اندازی کنید</p>
+<p>/opt/homebrew/opt/omlx/libexec/bin/pip install mcp</p>
+<p>omlx restart</p>
+<p>git clone https://github.com/jundot/omlx.git</p>
+<p>cd omlx</p>
+<p>make install                # نصب قابل ویرایش با رابط کاربری وب و هسته‌های سفارشی بومی</p>
+<p># Xcode کامل ندارید؟ make install-no-kernels بدون هسته‌ها نصب می‌کند</p>
+<p>make mcp                    # اختیاری: پشتیبانی از MCP، برای بارگذاری مجدد omlx serve را ری‌استارت کنید</p>
+<p>نیازمند macOS 15.0+ (Sequoia)، Python 3.11–3.13 و Apple Silicon (M1/M2/M3/M4/M5).</p>
+<p>نکته در مورد هسته‌های سفارشی بومی: GLM-5.2، MiniMax M3 و Qwen3.5 به آن‌ها نیاز دارند. بدون آن‌ها، این خانواده‌ها به‌طور خودکار به مسیرهای عمومی بسیار کندتر بازمی‌گردند؛ برای GLM-5.2، پیش‌پر کردن (prefill) DSA ادغام‌شده با هسته‌ها تقریباً ۳۰ برابر سریع‌تر است (اندازه‌گیری شده ۸۴۵ در مقابل حدود ۲۹ توکن بر ثانیه روی M3 Ultra)، و حالت بازگشتی (fallback) نیز حافظه بیشتری مصرف می‌کند (#2137). دستور make install آن‌ها را می‌سازد و بارگذاری هر کدام را بررسی می‌کند. این کار نیازمند Xcode کامل با زنجیره ابزار Metal است (xcodebuild -downloadComponent MetalToolchain)؛ ابزارهای خط فرمان (Command Line Tools) به تنهایی آن را ارائه نمی‌دهند (xcrun: error: unable to find utility &quot;metal&quot;). بدون Xcode، از DMG رسمی استفاده کنید که هسته‌ها را از پیش کامپایل‌شده ارائه می‌دهد، یا از make install-no-kernels استفاده کنید. یک pip install -e . ساده نیز آن‌ها را نادیده می‌گیرد. دستور make kernels فقط هسته‌ها را از ابتدا بازسازی می‌کند. Homebrew آن‌ها را با --with-custom-kernel می‌سازد که آن هم به Xcode کامل نیاز دارد. برای تأیید هر نصب:</p>
+<p>python -c &quot;from omlx.custom_kernels import native_kernel_status; print(native_kernel_status())&quot;</p>
+<p>oMLX را از پوشه Applications اجرا کنید. صفحه خوش‌آمدگویی شما را در سه مرحله راهنمایی می‌کند: دایرکتوری مدل، شروع سرور و اولین دانلود مدل. همین. برای اتصال OpenClaw، OpenCode، Codex، Hermes Agent، Copilot یا DeepSeek Harness، به بخش Integrations مراجعه کنید.</p>
+<p># سرور پس‌زمینه مدیریت‌شده (برنامه macOS یا نصب Homebrew)</p>
+<p>omlx start</p>
+<p>omlx stop</p>
+<p>omlx restart</p>
+<p># سرور پیش‌زمینه متصل به این ترمینال</p>
+<p>omlx serve --model-dir ~/models</p>
+<p>سرور به‌طور خودکار LLMها، VLMها، مدل‌های embedding و rerankerها را از زیرپوشه‌ها شناسایی می‌کند. هر کلاینت سازگار با OpenAI می‌تواند به http://localhost:8000/v1 متصل شود. یک رابط کاربری چت داخلی نیز در http://localhost:8000/admin/chat در دسترس است.</p>
+<p>اگر از طریق Homebrew نصب کرده‌اید، می‌توانید oMLX را به عنوان یک سرویس پس‌زمینه مدیریت‌شده اجرا کنید:</p>
+<p>omlx start                    # شروع از طریق brew services</p>
+<p>omlx stop                     # توقف</p>
+<p>omlx restart                  # راه‌اندازی مجدد</p>
+<p>brew services start omlx    # شروع (راه‌اندازی مجدد خودکار در صورت کرش)</p>
+<p>brew services stop omlx     # توقف</p>
+<p>brew services restart omlx  # راه‌اندازی مجدد</p>
+<p>brew services info omlx     # بررسی وضعیت</p>
+<p>این سرویس omlx serve را با تنظیمات پیش‌فرض بدون پیکربندی (~/.omlx/models، پورت 8000) اجرا می‌کند. omlx start، omlx stop و omlx restart دستورات چرخه‌حیات قابل حمل هستند؛ Homebrew نصب‌ها را به brew services واگذار می‌کند. برای سفارشی‌سازی، یک بار omlx serve --model-dir /your/path را اجرا کنید تا تنظیمات در ~/.omlx/settings.json ذخیره شوند.</p>
+<p>لاگ‌ها در دو مکان نوشته می‌شوند:</p>
+<p>- لاگ سرویس: $(brew --prefix)/var/log/omlx.log (stdout/stderr)</p>
+<p>- لاگ سرور: ~/.omlx/logs/server.log (لاگ ساختاریافته برنامه)</p>
+<p>پشتیبانی از LLMهای متنی، مدل‌های بینایی-زبانی (VLM)، مدل‌های OCR، امبدینگ‌ها و ریرنکرها روی Apple Silicon.</p>
+<p>رابط کاربری وب در آدرس /admin برای نظارت لحظه‌ای، مدیریت مدل، چت، بنچمارک و تنظیمات هر مدل. پشتیبانی از زبان‌های انگلیسی، کره‌ای، ژاپنی، چینی، فرانسوی، روسی، اسپانیایی و پرتغالی برزیلی. تمام وابستگی‌های CDN برای عملکرد کاملاً آفلاین در داخل بسته گنجانده شده‌اند.</p>
+<p>ساخت‌های مبتنی بر سورس می‌توانند یک مدل زبانی دانلود شده را بین مک‌های با حافظه نابرابر با استفاده از رتبه‌های پایپ‌لاین MLX روی Ring یا Thunderbolt RDMA/JACCL تقسیم کنند. داشبورد Cluster مواردی نظیر شناسایی همتا فقط‌خواندنی، تأیید دقیق SSH/زمان اجرا، برنامه‌ریزی بایت-آگاه برای حافظه‌های نابرابر، متعادل‌سازی اندازه‌گیری‌شده محاسبات/لینک، تنظیم اجرای آگاه از ظرفیت (headroom)، فعال‌سازی و نقشه زنده عملکرد/شارد روی هر دو مک را مدیریت می‌کند. پروفایل‌های تعاملی، متعادل و توان‌عملیاتی، مواردی مانند دسته‌بندی ادغام‌شده، وابستگی کشِ پرامپت، محدودیت‌های KV چرخشی، تنظیم اتصال Ring و مسیر خروجی فقط-توکن تجربی با قابلیت محدود را ارائه می‌دهند. برای راه‌اندازی، مرزهای امنیتی، محدودیت‌های فعلی و چک‌لیست اعتبارسنجی سخت‌افزار فیزیکی، به بخش Distributed inference across Macs مراجعه کنید.</p>
+<p>یک مک جفت‌شده همچنین می‌تواند پیش‌پر کردن (prefill) را بدون تقسیم مدل سرعت ببخشد: Prefill Accelerator لایه‌های اول پرامپت‌های طولانی را روی مک دیگر اجرا می‌کند در حالی که مدل، کش و دیکدینگ آن روی مک اصلی باقی می‌ماند (DeepSeek V4.1، GLM-5.3، Qwen3.8 Flash-Next، Qwen3.8 27B، MiniMax M3 و Inkling 2). این کمکیار می‌تواند یک ماشین لینوکس با GPUهای NVIDIA باشد که omlx-cuda-helper را اجرا می‌کند.</p>
+<p>VLMها را با همان پشته دسته‌بندی پیوسته و کش KV لایه‌بندی‌شده مانند LLMهای متنی اجرا کنید. پشتیبانی از چت چند تصویری، ورودی‌های تصویر base64/URL/فایل و فراخوانی ابزار با کانتکست بینایی. چک‌پوینت‌های MiMo V2.6 با سایدکارهای همراه، ویدیوهای فریم‌نمونه‌برداری‌شده و صدای 24 kHz را نیز می‌پذیرند. چک‌پوینت‌های Qwen3.5، Qwen3.6 و Qwen3.8 (متراکم و MoE) ورودی ویدیوی بومی را به عنوان URIهای داده base64 video_url / input_video می‌پذیرند؛ ویدیو نیازمند OpenCV (opencv-python-headless) است. تبدیل oQ چک‌پوینت‌های رسمی MiMo V2.6، پشتیبانی از تصویر و صدا را حفظ می‌کند. مدل‌های OCR (DeepSeek-OCR، DOTS-OCR، GLM-OCR) با پرامپت‌های بهینه‌شده به‌طور خودکار شناسایی می‌شوند.</p>
+<p>مدیریت کش KV مبتنی بر بلوک با الهام از vLLM، همراه با اشتراک‌گذاری پیشوند و Copy-on-Write. کش در دو لایه عمل می‌کند:</p>
+<p>- لایه سریع (RAM): بلوک‌هایی که مکرراً دسترسی می‌شوند برای دسترسی سریع در حافظه باقی می‌مانند.</p>
+<p>- لایه سرد (SSD): وقتی کش سریع پر می‌شود، بلوک‌ها با فرمت safetensors به SSD منتقل می‌شوند. در درخواست بعدی با پیشوند مشابه، آن‌ها به جای محاسبه مجدد از ابتدا، از دیسک بازیابی می‌شوند - حتی پس از راه‌اندازی مجدد سرور.</p>
+<p>فشرده‌سازی اختیاری Affine4 و Affine8 KV، فرمت‌های کش ۴ بیتی و ۸ بیتی علامت‌دار را با توجه (attention) دیکد Metal TensorOps و یک حالت بازگشتی قابل حمل اضافه می‌کند. یکی را در مسیر Model settings → Memory Saving → KV cache compression انتخاب کنید.</p>
+<p>درخواست‌های همزمان را از طریق BatchGenerator در mlx-lm مدیریت می‌کند. حداکثر درخواست‌های همزمان از طریق CLI یا پنل مدیریت قابل تنظیم است.</p>
+<p>مدل‌های با کانتکست کوچک‌تر را با Claude Code اجرا می‌کند؛ بدین صورت که پنجره کانتکست واقعی مدل را گزارش می‌دهد تا به جای مقیاس‌بندی تعداد توکن‌ها، فشرده‌سازی خودکار انجام شود و SSE keep-alive از تایم‌اوت‌های خواندن در طول پیش‌پر کردن طولانی جلوگیری می‌کند.</p>
+<p>LLMها، VLMها، مدل‌های امبدینگ و ریرنکرها را در همان سرور بارگذاری کنید. مدل‌ها از طریق ترکیبی از کنترل‌های خودکار و دستی مدیریت می‌شوند:</p>
+<p>- اخراج LRU: مدل‌هایی که کمترین استفاده را داشته‌اند، هنگام کمبود حافظه به‌طور خودکار اخراج می‌شوند.</p>
+<p>- بارگذاری/تخلیه دستی: نشان‌های وضعیت تعاملی در پنل مدیریت به شما امکان می‌دهد مدل‌ها را در صورت نیاز بارگذاری یا تخلیه کنید.</p>
+<p>- ثابت‌سازی مدل (Pinning): مدل‌های پرکاربرد را ثابت کنید تا همیشه بارگذاری‌شده باقی بمانند.</p>
+<p>- TTL برای هر مدل: یک تایم‌اوت بیکاری برای هر مدل تنظیم کنید تا پس از یک دوره زمانی به‌طور خودکار تخلیه شود.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/jundot/omlx">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
