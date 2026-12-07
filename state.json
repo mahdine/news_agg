@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3182045",
   "https://www.theverge.com/?p=1019076",
   "https://9to5mac.com/?p=1076085",
   "https://www.neowin.net/deals/jbl-endurance-zone-open-ear-earbuds-hit-91-following-a-49-discount-on-amazon/",
@@ -2999,18 +2998,19 @@
   "tg:hacker_news_feed/134543",
   "gh:jundot/omlx",
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n423p4awpk2e",
-  "hn:50790538"
+  "hn:50790538",
+  "tg:hacker_news_feed/134544"
  ],
  "posted": {
-  "viral": 1034,
+  "viral": 1035,
   "editorial": 1080
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Hacker News",
   "GitHub Trending",
   "Emily M. Bender",
-  "Hacker News"
+  "Hacker News",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -3853,22 +3853,22 @@
     "LLM"
    ],
    "at": "2026-12-07T10:04:48.683831+00:00"
+  },
+  {
+   "title": "اصول حیاتی در طراحی سخت‌افزار برای جلوگیری از خرابی و نقص فنی",
+   "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+   "source": "PREDICTABLE DESIGNS",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.17903,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-07T11:04:49.273704+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "accountability",
-    "age",
-    "coding",
-    "doing",
-    "podcast",
-    "right",
-    "summary",
-    "thing"
-   ],
-   "at": "2026-11-13T09:54:17.521642+00:00"
-  },
   {
    "sig": [
     "altering",
@@ -8123,17 +8123,21 @@
    ],
    "at": "2026-12-07T10:04:48.683831+00:00",
    "url": "cnas.org/publications/reports/sovereign-agents"
+  },
+  {
+   "sig": [
+    "break",
+    "design",
+    "hardware",
+    "never",
+    "rules",
+    "should"
+   ],
+   "at": "2026-12-07T11:04:49.273704+00:00",
+   "url": "predictabledesigns.com/hardware-design-rules-never-break"
   }
  ],
  "snapshots": {
-  "hn:50595554": [
-   227,
-   "2026-11-22T08:47:16.635110+00:00"
-  ],
-  "hn:50593481": [
-   112,
-   "2026-11-22T08:47:16.635110+00:00"
-  ],
   "gh:mjmirza/app-store-compliance": [
    720,
    "2026-11-22T08:54:28.090580+00:00"
@@ -10462,14 +10466,6 @@
    51,
    "2026-12-07T08:54:01.033664+00:00"
   ],
-  "gh:bitcoin/bitcoin": [
-   276,
-   "2026-12-07T09:53:50.423602+00:00"
-  ],
-  "hn:50788870": [
-   177,
-   "2026-12-07T09:53:50.423602+00:00"
-  ],
   "hn:50788769": [
    635,
    "2026-12-07T09:53:50.423602+00:00"
@@ -10478,53 +10474,69 @@
    187,
    "2026-12-07T09:53:50.423602+00:00"
   ],
-  "tg:hacker_news_feed/134532": [
-   161,
-   "2026-12-07T09:53:50.423602+00:00"
-  ],
-  "tg:hacker_news_feed/134533": [
-   157,
-   "2026-12-07T09:53:50.423602+00:00"
-  ],
-  "tg:hacker_news_feed/134534": [
-   154,
-   "2026-12-07T09:53:50.423602+00:00"
-  ],
-  "tg:hacker_news_feed/134535": [
-   155,
-   "2026-12-07T09:53:50.423602+00:00"
-  ],
-  "tg:hacker_news_feed/134536": [
-   156,
-   "2026-12-07T09:53:50.423602+00:00"
-  ],
-  "tg:hacker_news_feed/134537": [
-   211,
-   "2026-12-07T09:53:50.423602+00:00"
-  ],
-  "hn:50788834": [
-   109,
-   "2026-12-07T09:53:50.423602+00:00"
-  ],
-  "tg:hacker_news_feed/134539": [
-   158,
-   "2026-12-07T09:53:50.423602+00:00"
-  ],
   "hn:50790538": [
    246,
    "2026-12-07T09:53:50.423602+00:00"
   ],
+  "gh:bitcoin/bitcoin": [
+   276,
+   "2026-12-07T10:53:49.121628+00:00"
+  ],
+  "hn:50788870": [
+   178,
+   "2026-12-07T10:53:49.121628+00:00"
+  ],
+  "tg:hacker_news_feed/134532": [
+   162,
+   "2026-12-07T10:53:49.121628+00:00"
+  ],
+  "tg:hacker_news_feed/134533": [
+   157,
+   "2026-12-07T10:53:49.121628+00:00"
+  ],
+  "tg:hacker_news_feed/134534": [
+   154,
+   "2026-12-07T10:53:49.121628+00:00"
+  ],
+  "tg:hacker_news_feed/134535": [
+   155,
+   "2026-12-07T10:53:49.121628+00:00"
+  ],
+  "tg:hacker_news_feed/134536": [
+   156,
+   "2026-12-07T10:53:49.121628+00:00"
+  ],
+  "tg:hacker_news_feed/134537": [
+   215,
+   "2026-12-07T10:53:49.121628+00:00"
+  ],
+  "hn:50788834": [
+   116,
+   "2026-12-07T10:53:49.121628+00:00"
+  ],
+  "tg:hacker_news_feed/134539": [
+   159,
+   "2026-12-07T10:53:49.121628+00:00"
+  ],
   "tg:hacker_news_feed/134542": [
-   190,
-   "2026-12-07T09:53:50.423602+00:00"
+   194,
+   "2026-12-07T10:53:49.121628+00:00"
   ],
   "tg:hacker_news_feed/134544": [
-   155,
-   "2026-12-07T09:53:50.423602+00:00"
+   156,
+   "2026-12-07T10:53:49.121628+00:00"
   ],
   "tg:hacker_news_feed/134545": [
-   156,
-   "2026-12-07T09:53:50.423602+00:00"
+   161,
+   "2026-12-07T10:53:49.121628+00:00"
+  ],
+  "tg:hacker_news_feed/134546": [
+   150,
+   "2026-12-07T10:53:49.121628+00:00"
+  ],
+  "tg:hacker_news_feed/134547": [
+   157,
+   "2026-12-07T10:53:49.121628+00:00"
   ]
  },
  "skips": {
@@ -10598,7 +10610,7 @@
   "Rest of World": 1,
   "LangChain Blog": 1,
   "GitHub Trending": 24,
-  "Hacker News Feed": 69
+  "Hacker News Feed": 70
  },
  "last_post": {
   "Engadget": "2026-11-14T13:54:06.399584+00:00",
@@ -10644,7 +10656,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-11-12T05:53:48.515796+00:00",
   "GitHub Trending": "2026-12-07T08:05:00.244468+00:00",
-  "Hacker News Feed": "2026-12-07T06:05:06.533508+00:00"
+  "Hacker News Feed": "2026-12-07T11:04:49.273838+00:00"
  },
  "posts": {
   "1": {
@@ -13974,8 +13986,22 @@
    "votes": {},
    "message_id": 1844,
    "chat_id": -1004399820759
+  },
+  "238": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "اصول حیاتی در طراحی سخت‌افزار برای جلوگیری از خرابی و نقص فنی",
+   "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+   "at": "2026-12-07T10:53:52.691454+00:00",
+   "votes": {},
+   "message_id": 1845,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 238,
+ "next_post_id": 239,
  "last_update_id": 276814760
 }
