@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://9to5mac.com/?p=1076085",
   "https://www.neowin.net/deals/jbl-endurance-zone-open-ear-earbuds-hit-91-following-a-49-discount-on-amazon/",
   "https://www.theverge.com/?p=1019604",
   "9vrvg7oWN8NC7kaZpoRBoM",
@@ -2999,18 +2998,19 @@
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n423p4awpk2e",
   "hn:50790538",
   "tg:hacker_news_feed/134544",
-  "tg:hacker_news_feed/134547"
+  "tg:hacker_news_feed/134547",
+  "hn:50793627"
  ],
  "posted": {
-  "viral": 1036,
+  "viral": 1037,
   "editorial": 1080
  },
  "recent_labels": [
-  "GitHub Trending",
   "Emily M. Bender",
   "Hacker News",
   "Hacker News Feed",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Hacker News"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -3879,18 +3879,22 @@
     "PHISHING"
    ],
    "at": "2026-12-07T12:05:10.235149+00:00"
+  },
+  {
+   "title": "راه‌اندازی ارتباط سه کیلومتری با فناوری LoRa و ESP32",
+   "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+   "source": "jakobmaier.at",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.2181,
+   "topics": [
+    "NETWORK",
+    "PYTHON"
+   ],
+   "at": "2026-12-07T13:05:08.022871+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "costs",
-    "hidden",
-    "laptops",
-    "repurposing"
-   ],
-   "at": "2026-11-13T09:54:48.357547+00:00"
-  },
   {
    "sig": [
     "arrests",
@@ -8151,29 +8155,21 @@
    ],
    "at": "2026-12-07T12:05:10.235149+00:00",
    "url": "theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
+  },
+  {
+   "sig": [
+    "alpine",
+    "hut",
+    "internet",
+    "lora",
+    "off-grid",
+    "problem"
+   ],
+   "at": "2026-12-07T13:05:08.022871+00:00",
+   "url": "jakobmaier.at/posts/off-grid-lora-in-the-alps"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134038": [
-   155,
-   "2026-11-22T09:02:03.749663+00:00"
-  ],
-  "tg:hacker_news_feed/134039": [
-   153,
-   "2026-11-22T09:42:07.883636+00:00"
-  ],
-  "hn:50597612": [
-   421,
-   "2026-11-22T10:53:55.405666+00:00"
-  ],
-  "hn:50596664": [
-   89,
-   "2026-11-22T10:53:55.405666+00:00"
-  ],
-  "tg:hacker_news_feed/134043": [
-   159,
-   "2026-11-22T11:53:56.684850+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2uzclecwf25": [
    66,
    "2026-11-22T11:53:56.684850+00:00"
@@ -10494,10 +10490,6 @@
    156,
    "2026-12-07T10:53:49.121628+00:00"
   ],
-  "gh:bitcoin/bitcoin": [
-   573,
-   "2026-12-07T11:54:00.916103+00:00"
-  ],
   "tg:hacker_news_feed/134533": [
    158,
    "2026-12-07T11:54:00.916103+00:00"
@@ -10506,53 +10498,77 @@
    155,
    "2026-12-07T11:54:00.916103+00:00"
   ],
-  "tg:hacker_news_feed/134535": [
-   156,
-   "2026-12-07T11:54:00.916103+00:00"
-  ],
-  "tg:hacker_news_feed/134536": [
-   158,
-   "2026-12-07T11:54:00.916103+00:00"
-  ],
-  "tg:hacker_news_feed/134537": [
-   217,
-   "2026-12-07T11:54:00.916103+00:00"
-  ],
-  "tg:hacker_news_feed/134539": [
-   160,
-   "2026-12-07T11:54:00.916103+00:00"
-  ],
-  "tg:hacker_news_feed/134542": [
-   199,
-   "2026-12-07T11:54:00.916103+00:00"
-  ],
-  "tg:hacker_news_feed/134545": [
-   165,
-   "2026-12-07T11:54:00.916103+00:00"
-  ],
-  "tg:hacker_news_feed/134546": [
-   150,
-   "2026-12-07T11:54:00.916103+00:00"
-  ],
   "tg:hacker_news_feed/134547": [
    160,
    "2026-12-07T11:54:00.916103+00:00"
   ],
+  "gh:bitcoin/bitcoin": [
+   573,
+   "2026-12-07T12:53:53.415276+00:00"
+  ],
+  "tg:hacker_news_feed/134535": [
+   156,
+   "2026-12-07T12:53:53.415276+00:00"
+  ],
+  "tg:hacker_news_feed/134536": [
+   158,
+   "2026-12-07T12:53:53.415276+00:00"
+  ],
+  "tg:hacker_news_feed/134537": [
+   217,
+   "2026-12-07T12:53:53.415276+00:00"
+  ],
+  "tg:hacker_news_feed/134539": [
+   160,
+   "2026-12-07T12:53:53.415276+00:00"
+  ],
+  "tg:hacker_news_feed/134542": [
+   201,
+   "2026-12-07T12:53:53.415276+00:00"
+  ],
+  "tg:hacker_news_feed/134545": [
+   166,
+   "2026-12-07T12:53:53.415276+00:00"
+  ],
+  "tg:hacker_news_feed/134546": [
+   150,
+   "2026-12-07T12:53:53.415276+00:00"
+  ],
   "gh:lukasz-madon/awesome-remote-job": [
    1076,
-   "2026-12-07T11:54:00.916103+00:00"
+   "2026-12-07T12:53:53.415276+00:00"
   ],
   "gh:flectar/mail": [
    268,
-   "2026-12-07T11:54:00.916103+00:00"
+   "2026-12-07T12:53:53.415276+00:00"
   ],
   "gh:avelino/awesome-go": [
    210,
-   "2026-12-07T11:54:00.916103+00:00"
+   "2026-12-07T12:53:53.415276+00:00"
   ],
   "gh:tt-a1i/archify": [
    713,
-   "2026-12-07T11:54:00.916103+00:00"
+   "2026-12-07T12:53:53.415276+00:00"
+  ],
+  "hn:50793627": [
+   145,
+   "2026-12-07T12:53:53.415276+00:00"
+  ],
+  "hn:50792816": [
+   145,
+   "2026-12-07T12:53:53.415276+00:00"
+  ],
+  "hn:50792109": [
+   113,
+   "2026-12-07T12:53:53.415276+00:00"
+  ],
+  "lobsters:vjmkx5": [
+   33,
+   "2026-12-07T12:53:53.415276+00:00"
+  ],
+  "tg:hacker_news_feed/134549": [
+   151,
+   "2026-12-07T12:53:53.415276+00:00"
   ]
  },
  "skips": {
@@ -10598,7 +10614,7 @@
   "ZDNet": 6,
   "9to5Mac": 20,
   "EFF": 3,
-  "Hacker News": 225,
+  "Hacker News": 226,
   "TechSpot": 22,
   "The Hacker News": 38,
   "Latent Space": 7,
@@ -10644,7 +10660,7 @@
   "ZDNet": "2026-11-12T14:54:14.140225+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-07T10:04:48.683992+00:00",
+  "Hacker News": "2026-12-07T13:05:08.022993+00:00",
   "TechSpot": "2026-11-13T13:54:31.908780+00:00",
   "The Hacker News": "2026-11-13T12:54:54.280500+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
@@ -14030,8 +14046,22 @@
    "votes": {},
    "message_id": 1846,
    "chat_id": -1004399820759
+  },
+  "240": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "NETWORK",
+    "PYTHON"
+   ],
+   "title": "راه‌اندازی ارتباط سه کیلومتری با فناوری LoRa و ESP32",
+   "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+   "at": "2026-12-07T12:54:03.879861+00:00",
+   "votes": {},
+   "message_id": 1847,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 240,
+ "next_post_id": 241,
  "last_update_id": 276814760
 }
