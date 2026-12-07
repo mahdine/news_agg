@@ -1,6 +1,5 @@
 {
  "seen": [
-  "112481 at https://www.eff.org",
   "https://techcrunch.com/?p=3182045",
   "https://www.theverge.com/?p=1019076",
   "https://9to5mac.com/?p=1076085",
@@ -2999,18 +2998,19 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n42nu2qpfd2a",
   "tg:hacker_news_feed/134543",
   "gh:jundot/omlx",
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n423p4awpk2e"
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n423p4awpk2e",
+  "hn:50790538"
  ],
  "posted": {
-  "viral": 1033,
+  "viral": 1034,
   "editorial": 1080
  },
  "recent_labels": [
-  "GitHub Trending",
   "Hacker News Feed",
   "Hacker News",
   "GitHub Trending",
-  "Emily M. Bender"
+  "Emily M. Bender",
+  "Hacker News"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -3840,27 +3840,22 @@
     "LLM"
    ],
    "at": "2026-12-07T08:54:03.041246+00:00"
+  },
+  {
+   "title": "خطر خروج عوامل هوش مصنوعی از کنترل و حملات سایبری مستقل",
+   "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+   "source": "cnas.org",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.05878,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-07T10:04:48.683831+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "daybreak",
-    "defense",
-    "factory",
-    "fix",
-    "launches",
-    "openai",
-    "red",
-    "security",
-    "team",
-    "tools",
-    "unveils",
-    "using",
-    "vulnerabilities"
-   ],
-   "at": "2026-11-13T09:54:11.258790+00:00"
-  },
   {
    "sig": [
     "accountability",
@@ -8116,13 +8111,21 @@
    ],
    "at": "2026-12-07T08:54:03.041246+00:00",
    "url": "bsky.app/profile/emilymbender.bsky.social/post/3n423p4awpk2e"
+  },
+  {
+   "sig": [
+    "agents",
+    "control",
+    "irreversible",
+    "loss",
+    "pathway",
+    "sovereign"
+   ],
+   "at": "2026-12-07T10:04:48.683831+00:00",
+   "url": "cnas.org/publications/reports/sovereign-agents"
   }
  ],
  "snapshots": {
-  "lobsters:et5q0q": [
-   25,
-   "2026-11-22T08:13:39.416212+00:00"
-  ],
   "hn:50595554": [
    227,
    "2026-11-22T08:47:16.635110+00:00"
@@ -10427,18 +10430,6 @@
    151,
    "2026-12-07T07:53:54.585540+00:00"
   ],
-  "gh:bitcoin/bitcoin": [
-   276,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "hn:50788870": [
-   172,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "hn:50788769": [
-   582,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
   "hn:50788058": [
    147,
    "2026-12-07T08:54:01.033664+00:00"
@@ -10459,65 +10450,81 @@
    166,
    "2026-12-07T08:54:01.033664+00:00"
   ],
-  "tg:hacker_news_feed/134531": [
-   187,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "tg:hacker_news_feed/134532": [
-   160,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "tg:hacker_news_feed/134533": [
-   157,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "tg:hacker_news_feed/134534": [
-   154,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "tg:hacker_news_feed/134535": [
-   155,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3zs4uzj722i": [
    154,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "tg:hacker_news_feed/134536": [
-   155,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "tg:hacker_news_feed/134537": [
-   208,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "hn:50788834": [
-   97,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "tg:hacker_news_feed/134539": [
-   158,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "hn:50790538": [
-   224,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "tg:hacker_news_feed/134542": [
-   182,
    "2026-12-07T08:54:01.033664+00:00"
   ],
   "hn:50788056": [
    66,
    "2026-12-07T08:54:01.033664+00:00"
   ],
-  "tg:hacker_news_feed/134544": [
-   153,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n423p4awpk2e": [
    51,
    "2026-12-07T08:54:01.033664+00:00"
+  ],
+  "gh:bitcoin/bitcoin": [
+   276,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "hn:50788870": [
+   177,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "hn:50788769": [
+   635,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "tg:hacker_news_feed/134531": [
+   187,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "tg:hacker_news_feed/134532": [
+   161,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "tg:hacker_news_feed/134533": [
+   157,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "tg:hacker_news_feed/134534": [
+   154,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "tg:hacker_news_feed/134535": [
+   155,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "tg:hacker_news_feed/134536": [
+   156,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "tg:hacker_news_feed/134537": [
+   211,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "hn:50788834": [
+   109,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "tg:hacker_news_feed/134539": [
+   158,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "hn:50790538": [
+   246,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "tg:hacker_news_feed/134542": [
+   190,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "tg:hacker_news_feed/134544": [
+   155,
+   "2026-12-07T09:53:50.423602+00:00"
+  ],
+  "tg:hacker_news_feed/134545": [
+   156,
+   "2026-12-07T09:53:50.423602+00:00"
   ]
  },
  "skips": {
@@ -10563,7 +10570,7 @@
   "ZDNet": 6,
   "9to5Mac": 20,
   "EFF": 3,
-  "Hacker News": 224,
+  "Hacker News": 225,
   "TechSpot": 22,
   "The Hacker News": 38,
   "Latent Space": 7,
@@ -10609,7 +10616,7 @@
   "ZDNet": "2026-11-12T14:54:14.140225+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-07T07:04:49.267460+00:00",
+  "Hacker News": "2026-12-07T10:04:48.683992+00:00",
   "TechSpot": "2026-11-13T13:54:31.908780+00:00",
   "The Hacker News": "2026-11-13T12:54:54.280500+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
@@ -13953,8 +13960,22 @@
    "votes": {},
    "message_id": 1843,
    "chat_id": -1004399820759
+  },
+  "237": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "خطر خروج عوامل هوش مصنوعی از کنترل و حملات سایبری مستقل",
+   "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+   "at": "2026-12-07T09:53:52.447749+00:00",
+   "votes": {},
+   "message_id": 1844,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 237,
+ "next_post_id": 238,
  "last_update_id": 276814760
 }
