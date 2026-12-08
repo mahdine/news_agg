@@ -1,7 +1,5 @@
 {
  "seen": [
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3myuvcd54ds2n",
-  "hn:50263854",
   "hn:50264228",
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3myuxh47zdk2z",
   "hn:50261589",
@@ -2999,18 +2997,20 @@
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n442u7u65c2t",
   "hn:50802424",
   "hn:50803168",
-  "hn:50802686"
+  "hn:50802686",
+  "tg:hacker_news_feed/134558",
+  "hn:50803268"
  ],
  "posted": {
-  "viral": 1050,
+  "viral": 1051,
   "editorial": 1080
  },
  "recent_labels": [
   "Hacker News",
-  "Hacker News",
   "Xe Iaso",
   "Hacker News",
-  "Hacker News"
+  "Hacker News",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4067,34 +4067,21 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-08T09:04:53.703684+00:00"
+  },
+  {
+   "title": "تعطیلی عمدی سیستم‌های Allstate به دلیل ملاحظات امنیتی",
+   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "source": "techcrunch.com",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.3776,
+   "topics": [
+    "SECURITY"
+   ],
+   "at": "2026-12-08T10:04:53.317839+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "businesses",
-    "day",
-    "disrupting",
-    "email",
-    "enters",
-    "experiencing",
-    "global",
-    "hours",
-    "microsoft",
-    "multiple",
-    "other",
-    "outage",
-    "outlook",
-    "passes",
-    "restore",
-    "second",
-    "services",
-    "struggles",
-    "teams",
-    "worldwide"
-   ],
-   "at": "2026-11-13T13:54:01.719091+00:00"
-  },
   {
    "sig": [
     "backgrounds",
@@ -8348,25 +8335,23 @@
    ],
    "at": "2026-12-08T09:04:53.703684+00:00",
    "url": "github.com/frickhazard/typescript-riemann-hypothesis"
+  },
+  {
+   "sig": [
+    "allstate",
+    "ceo",
+    "done",
+    "intentionally",
+    "necessary",
+    "outage",
+    "tech",
+    "widespread"
+   ],
+   "at": "2026-12-08T10:04:53.317839+00:00",
+   "url": "techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally"
   }
  ],
  "snapshots": {
-  "hn:50604540": [
-   86,
-   "2026-11-23T09:53:54.450973+00:00"
-  ],
-  "tg:hacker_news_feed/134068": [
-   161,
-   "2026-11-23T09:53:54.450973+00:00"
-  ],
-  "tg:hacker_news_feed/134069": [
-   150,
-   "2026-11-23T09:53:54.450973+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2wrigc73l2t": [
-   237,
-   "2026-11-23T10:53:57.254545+00:00"
-  ],
   "hn:50605445": [
    85,
    "2026-11-23T10:53:57.254545+00:00"
@@ -10731,25 +10716,41 @@
    215,
    "2026-12-08T07:54:00.924800+00:00"
   ],
-  "hn:50803268": [
-   486,
-   "2026-12-08T08:53:54.892232+00:00"
-  ],
-  "hn:50803387": [
-   132,
-   "2026-12-08T08:53:54.892232+00:00"
-  ],
   "hn:50802686": [
    138,
    "2026-12-08T08:53:54.892232+00:00"
   ],
+  "hn:50803268": [
+   515,
+   "2026-12-08T09:53:51.139340+00:00"
+  ],
+  "hn:50803387": [
+   143,
+   "2026-12-08T09:53:51.139340+00:00"
+  ],
   "hn:50803342": [
-   87,
-   "2026-12-08T08:53:54.892232+00:00"
+   98,
+   "2026-12-08T09:53:51.139340+00:00"
   ],
   "tg:hacker_news_feed/134558": [
-   232,
-   "2026-12-08T08:53:54.892232+00:00"
+   233,
+   "2026-12-08T09:53:51.139340+00:00"
+  ],
+  "tg:hacker_news_feed/134565": [
+   555,
+   "2026-12-08T09:53:51.139340+00:00"
+  ],
+  "tg:hacker_news_feed/134568": [
+   374,
+   "2026-12-08T09:53:51.139340+00:00"
+  ],
+  "tg:hacker_news_feed/134569": [
+   348,
+   "2026-12-08T09:53:51.139340+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n44pih4qfs2h": [
+   30,
+   "2026-12-08T09:53:51.139340+00:00"
   ]
  },
  "skips": {
@@ -10824,7 +10825,7 @@
   "Rest of World": 1,
   "LangChain Blog": 1,
   "GitHub Trending": 25,
-  "Hacker News Feed": 72
+  "Hacker News Feed": 73
  },
  "last_post": {
   "Engadget": "2026-11-14T13:54:06.399584+00:00",
@@ -10870,7 +10871,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-11-12T05:53:48.515796+00:00",
   "GitHub Trending": "2026-12-07T14:09:32.974078+00:00",
-  "Hacker News Feed": "2026-12-07T16:54:47.243661+00:00"
+  "Hacker News Feed": "2026-12-08T10:04:53.317958+00:00"
  },
  "posts": {
   "1": {
@@ -14430,8 +14431,21 @@
    "votes": {},
    "message_id": 1860,
    "chat_id": -1004399820759
+  },
+  "254": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY"
+   ],
+   "title": "تعطیلی عمدی سیستم‌های Allstate به دلیل ملاحظات امنیتی",
+   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "at": "2026-12-08T09:53:52.946882+00:00",
+   "votes": {},
+   "message_id": 1861,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 254,
+ "next_post_id": 255,
  "last_update_id": 276814760
 }
