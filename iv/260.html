@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اجرای مدل‌های قدرتمند متن‌باز روی سخت‌افزاری که از پیش در اختیار دارید</title>
+<meta name="description" content="Magnitude یک موتور استنتاج متن‌باز است که مدل‌ها را در سرتاسر GPU، RAM و SSD شما پخش می‌کند تا روی Macها و PCهای معمولی اجرا شوند. این ابزار روی Apple…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="اجرای مدل‌های قدرتمند متن‌باز روی سخت‌افزاری که از پیش در اختیار دارید">
+<meta property="og:description" content="Magnitude یک موتور استنتاج متن‌باز است که مدل‌ها را در سرتاسر GPU، RAM و SSD شما پخش می‌کند تا روی Macها و PCهای معمولی اجرا شوند. این ابزار روی Apple…">
+<meta property="og:url" content="https://github.com/magnitudedev/magnitude">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/b524cbe80d05e153cdabd221cd87457ef25e60ac55e57adc301673fef583dacb/magnitudedev/magnitude">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="اجرای مدل‌های قدرتمند متن‌باز روی سخت‌افزاری که از پیش در اختیار دارید">
+<meta name="twitter:description" content="Magnitude یک موتور استنتاج متن‌باز است که مدل‌ها را در سرتاسر GPU، RAM و SSD شما پخش می‌کند تا روی Macها و PCهای معمولی اجرا شوند. این ابزار روی Apple…">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/b524cbe80d05e153cdabd221cd87457ef25e60ac55e57adc301673fef583dacb/magnitudedev/magnitude">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/b524cbe80d05e153cdabd221cd87457ef25e60ac55e57adc301673fef583dacb/magnitudedev/magnitude" alt="" loading="lazy">
+<h1>اجرای مدل‌های قدرتمند متن‌باز روی سخت‌افزاری که از پیش در اختیار دارید</h1>
+<p class="meta">GitHub Trending  ·  2026-12-08</p>
+<p>Magnitude یک موتور استنتاج متن‌باز است که مدل‌ها را در سرتاسر GPU، RAM و SSD شما پخش می‌کند تا روی Macها و PCهای معمولی اجرا شوند. این ابزار روی Apple Silicon، NVIDIA، AMD، Intel یا صرفاً روی یک CPU کار می‌کند. تنها با یک کلیک، آن را به ایجنتی که هم‌اکنون استفاده می‌کنید (Pi، OpenCode، Hermes، Codex و موارد دیگر) متصل کنید.</p>
+<p>استفاده از تمام توان دستگاه شما: مدل‌ها را از RAM و SSD استریم می‌کند، نه فقط از روی GPU شما.</p>
+<p>بهینه‌سازی‌شده برای تراشه شما: هسته‌ها (Kernels) را به ازای هر مدل روی سخت‌افزار دقیق شما کامپایل و بهینه‌سازی می‌کند.</p>
+<p>آماده به کار: به‌طور خودکار برای دستگاه شما پیکربندی می‌شود، بدون نیاز به فلگ‌ها یا تنظیمات دستی.</p>
+<p>ساخته‌شده برای ایجنت‌های هم‌روند (Concurrent): با انعطاف‌پذیری حافظه KV و کش‌های پیشوند مشترک.</p>
+<p>سازگار با ایجنت شما: با یک کلیک Pi، OpenCode، Hermes، Codex و موارد دیگر را متصل می‌کند.</p>
+<p>رایگان، خصوصی و متن‌باز: بدون هزینه توکن، هیچ‌چیز دستگاه شما را ترک نمی‌کند، تحت مجوز Apache 2.0.</p>
+<p>بیشتر مدل‌های بزرگ متن‌باز امروزه از نوع MoEهای فوق‌العاده پراکنده (Ultra sparse) هستند: آن‌ها به صدها بخش کوچک به نام Expert تقسیم می‌شوند و تنها حدود ۵ درصد برای هر توکن فعال می‌شوند. Magnitude مدل را در لایه‌های مختلف پخش می‌کند (VRAM پردازنده گرافیکی، لایه‌های مشترک و پرکاربردترین Expertها را نگه می‌دارد، RAM سیستم لایه بعدی از Expertهای پرکاربرد را نگه می‌دارد، و NVMe SSD شما بقیه را نگه می‌دارد). در ازای هر توکن، Magnitude پیش‌بینی می‌کند و Expertهای پیش رو را پیش از نیاز GPU، از SSD به RAM و سپس به VRAM پیش‌بارگذاری (Prefetch) می‌کند.</p>
+<p>سایر موتورها هسته‌هایی با اندازه واحد ارائه می‌دهند، زیرا تنظیم دستی هر مدل برای هر تراشه زمان زیادی می‌برد. Magnitude به‌طور خودکار هسته‌ها را روی تراشه واقعی شما هنگام دانلود مدل تنظیم می‌کند، هر مدل را با بهترین پیش‌بینی‌کننده رمزگشایی گمانه‌زنی‌شده (Speculative decoding drafter) جفت می‌کند، و Expertهای استریم‌شده را از روی RAM و SSD از پیش پیش‌بینی کرده و پیش‌بارگذاری می‌کند. بنچمارک‌های کامل را مشاهده کنید.</p>
+<p>هر تراشه Apple Silicon، NVIDIA، AMD یا Intel GPU، یا صرفاً یک CPU، روی macOS، Linux یا Windows (برنامه دسکتاپ، CLI بدون سر، یا Docker). فضای VRAM باید حداقل برای جای دادن Expertهای فعال یک مدل کافی باشد؛ فراتر از آن، هرچه تعداد Expert بیشتری را بتوانید در VRAM و RAM کش کنید، مدل سریع‌تر اجرا می‌شود، و یک NVMe SSD سریع‌تر (مانند PCIe 5.0) هرگونه داده‌ای را که روی دیسک سرریز شود، سرعت می‌بخشد. Magnitude مشخصات دستگاه شما را بررسی می‌کند و قبل از دانلود هر چیزی، بهترین مدل‌ها را پیشنهاد می‌دهد.</p>
+<p>هر مدل GGUF از Hugging Face در یک خانواده پشتیبانی‌شده، از جمله نسخه‌های fine-tune شده و کوانتایزهای دیگران. ما هسته‌های بهینه‌سازی‌شده‌ای برای هر یک از محبوب‌ترین خانواده‌های وزن‌باز، از جمله مدل‌های پراکنده MoE که از روی RAM و SSD استریم می‌شوند، می‌نویسیم. خانواده‌ها و مدل‌هایی را که پیشنهاد می‌کنیم در magnitude.dev/models مشاهده کنید.</p>
+<p>تنها با یک کلیک، Pi، OpenCode، Hermes، OpenClaw، Codex، Claude Code، Oh My Pi و Cline متصل می‌شوند. هر ابزار دیگری نیز از طریق API سازگار با OpenAI کار می‌کند.</p>
+<p>خیر. استریم کردن وزن‌های مدل از روی SSD کاملاً به صورت خواندنی (Read-only) است، بنابراین هیچ‌گونه فرسایشی برای حافظه فلش ایجاد نمی‌کند. همچنین Magnitude به جای استفاده از فایل Swap دیسک سیستم‌عامل، از خواندن مستقیم بدون کش (Direct uncached reads) استفاده می‌کند و وقتی جلسات بیکار می‌شوند، حافظه KV را به طور پویا کوچک می‌کند تا کامپیوتر شما پاسخگو باقی بماند.</p>
+<p>بله. Magnitude صددرصد رایگان و متن‌باز تحت مجوز Apache 2.0 است. پرامپت‌ها، فایل‌ها و مدل‌ها روی دستگاه شما باقی می‌مانند و پس از دانلود یک مدل، هیچ‌گونه هزینه توکن، کلید API یا اتصال به اینترنتی مورد نیاز نیست.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/magnitudedev/magnitude">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
