@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.androidpolice.com/chrome-group-inactive-tabs-hoarding/",
   "112484 at https://www.eff.org",
   "lobsters:q7arzy",
   "hn:50262942",
@@ -2999,18 +2998,19 @@
   "hn:50800830",
   "lobsters:2rjlel",
   "hn:50802529",
-  "hn:50802204"
+  "hn:50802204",
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n442u7u65c2t"
  ],
  "posted": {
-  "viral": 1047,
+  "viral": 1048,
   "editorial": 1080
  },
  "recent_labels": [
   "Hacker News",
-  "Hacker News",
   "Lobsters",
   "Hacker News",
-  "Hacker News"
+  "Hacker News",
+  "Xe Iaso"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4029,30 +4029,22 @@
     "LLM"
    ],
    "at": "2026-12-08T06:07:52.188217+00:00"
+  },
+  {
+   "title": "مشکلات مدیریت منابع در محیط دسکتاپ KDE",
+   "url": "https://bsky.app/profile/xeiaso.net/post/3n442u7u65c2t",
+   "source": "Xe Iaso",
+   "label": "Xe Iaso",
+   "pool": "viral",
+   "score": 0.01625,
+   "topics": [
+    "PROGRAMMING",
+    "LINUX"
+   ],
+   "at": "2026-12-08T06:54:14.149078+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "2fa",
-    "asian",
-    "calls",
-    "codes",
-    "hackers",
-    "hijacks",
-    "inside",
-    "intercept",
-    "mobile",
-    "networks",
-    "silentair",
-    "sms",
-    "spy",
-    "taiwanese",
-    "telecom",
-    "users"
-   ],
-   "at": "2026-11-13T12:54:54.280389+00:00"
-  },
   {
    "sig": [
     "10.1m",
@@ -8314,6 +8306,19 @@
    ],
    "at": "2026-12-08T06:07:52.188217+00:00",
    "url": "twitter.com/__alpoge__/status/2130080183470411888"
+  },
+  {
+   "sig": [
+    "chrome",
+    "hard",
+    "kde",
+    "limit",
+    "ram",
+    "set",
+    "shit"
+   ],
+   "at": "2026-12-08T06:54:14.149078+00:00",
+   "url": "bsky.app/profile/xeiaso.net/post/3n442u7u65c2t"
   }
  ],
  "snapshots": {
@@ -10678,12 +10683,12 @@
    "2026-12-08T05:54:02.507697+00:00"
   ],
   "hn:50799396": [
-   247,
-   "2026-12-08T05:54:02.507697+00:00"
+   250,
+   "2026-12-08T06:54:02.041098+00:00"
   ],
   "hn:50799160": [
-   372,
-   "2026-12-08T05:54:02.507697+00:00"
+   413,
+   "2026-12-08T06:54:02.041098+00:00"
   ],
   "hn:50798894": [
    226,
@@ -10695,27 +10700,27 @@
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n442u7u65c2t": [
    6,
-   "2026-12-08T05:54:02.507697+00:00"
+   "2026-12-08T06:54:02.041098+00:00"
   ],
   "hn:50802424": [
-   120,
-   "2026-12-08T05:54:02.507697+00:00"
+   124,
+   "2026-12-08T06:54:02.041098+00:00"
   ],
   "hn:50803268": [
-   319,
-   "2026-12-08T05:54:02.507697+00:00"
+   381,
+   "2026-12-08T06:54:02.041098+00:00"
   ],
   "hn:50803387": [
-   80,
-   "2026-12-08T05:54:02.507697+00:00"
+   102,
+   "2026-12-08T06:54:02.041098+00:00"
   ],
   "hn:50803168": [
-   118,
-   "2026-12-08T05:54:02.507697+00:00"
+   174,
+   "2026-12-08T06:54:02.041098+00:00"
   ],
   "hn:50802686": [
-   104,
-   "2026-12-08T05:54:02.507697+00:00"
+   111,
+   "2026-12-08T06:54:02.041098+00:00"
   ]
  },
  "skips": {
@@ -10753,7 +10758,7 @@
   "TechRadar": 37,
   "Slashdot": 32,
   "404 Media": 68,
-  "Xe Iaso": 5,
+  "Xe Iaso": 6,
   "The Verge": 22,
   "Cloudflare": 1,
   "TechCrunch AI": 19,
@@ -10799,7 +10804,7 @@
   "TechRadar": "2026-11-13T09:54:48.357650+00:00",
   "Slashdot": "2026-11-22T17:04:58.050897+00:00",
   "404 Media": "2026-12-07T18:07:44.020445+00:00",
-  "Xe Iaso": "2026-11-18T17:53:57.797084+00:00",
+  "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-11-11T15:54:22.068826+00:00",
   "Cloudflare": "2026-10-30T18:08:35.724517+00:00",
   "TechCrunch AI": "2026-11-13T14:55:22.519235+00:00",
@@ -14355,8 +14360,22 @@
    "votes": {},
    "message_id": 1857,
    "chat_id": -1004399820759
+  },
+  "251": {
+   "label": "Xe Iaso",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING",
+    "LINUX"
+   ],
+   "title": "مشکلات مدیریت منابع در محیط دسکتاپ KDE",
+   "url": "https://bsky.app/profile/xeiaso.net/post/3n442u7u65c2t",
+   "at": "2026-12-08T06:54:13.623037+00:00",
+   "votes": {},
+   "message_id": 1858,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 251,
+ "next_post_id": 252,
  "last_update_id": 276814760
 }
