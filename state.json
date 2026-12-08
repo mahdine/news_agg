@@ -1,8 +1,5 @@
 {
  "seen": [
-  "hn:50265609",
-  "lobsters:tp0zlk",
-  "hn:50260714",
   "hn:50261583",
   "hn:50262668",
   "hn:50262950",
@@ -2999,18 +2996,21 @@
   "hn:50807349",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n45y4pwfz22b",
   "hn:50807583",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n462r4n7y72e"
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n462r4n7y72e",
+  "hn:50807506",
+  "gh:magnitudedev/magnitude",
+  "gh:jesdga95/basalt"
  ],
  "posted": {
-  "viral": 1056,
+  "viral": 1057,
   "editorial": 1080
  },
  "recent_labels": [
   "Hacker News Feed",
   "Hacker News Feed",
-  "Hacker News Feed",
   "404 Media",
-  "404 Media"
+  "404 Media",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4144,21 +4144,23 @@
     "STARTUP"
    ],
    "at": "2026-12-08T15:08:37.531522+00:00"
+  },
+  {
+   "title": "اجرای مدل‌های هوش مصنوعی روی سخت‌افزارهای معمولی با موتور Magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.3502,
+   "topics": [
+    "AI",
+    "OPENSOURCE",
+    "RUST"
+   ],
+   "at": "2026-12-08T16:05:51.937678+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "app",
-    "combines",
-    "dictation",
-    "elevenlabs",
-    "meeting",
-    "note-taking",
-    "teams"
-   ],
-   "at": "2026-11-13T14:55:22.519086+00:00"
-  },
   {
    "sig": [
     "programming",
@@ -8412,29 +8414,47 @@
    ],
    "at": "2026-12-08T15:08:37.531522+00:00",
    "url": "404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money"
+  },
+  {
+   "sig": [
+    "across",
+    "amd",
+    "apple",
+    "basalt",
+    "blackwell",
+    "cpu",
+    "engine",
+    "everyday",
+    "gpu",
+    "inference",
+    "intel",
+    "jesdga95",
+    "local",
+    "macs",
+    "magnitude",
+    "magnitudedev",
+    "models",
+    "nvidia",
+    "open",
+    "optimized",
+    "pcs",
+    "ram",
+    "run",
+    "rust",
+    "silicon",
+    "source",
+    "spreads",
+    "ssd",
+    "stars",
+    "today",
+    "total",
+    "works"
+   ],
+   "at": "2026-12-08T16:05:51.937678+00:00",
+   "url": "github.com/magnitudedev/magnitude"
   }
  ],
  "snapshots": {
-  "hn:50611588": [
-   1712,
-   "2026-11-24T01:53:58.925192+00:00"
-  ],
-  "tg:hacker_news_feed/134075": [
-   530,
-   "2026-11-24T01:53:58.925192+00:00"
-  ],
-  "tg:hacker_news_feed/134076": [
-   162,
-   "2026-11-24T01:53:58.925192+00:00"
-  ],
-  "hn:50611576": [
-   8399,
-   "2026-11-24T01:53:58.925192+00:00"
-  ],
-  "hn:50612686": [
-   833,
-   "2026-11-24T01:53:58.925192+00:00"
-  ],
   "hn:50611861": [
    111,
    "2026-11-24T01:53:58.925192+00:00"
@@ -10723,97 +10743,117 @@
    120,
    "2026-12-08T13:53:56.440598+00:00"
   ],
-  "tg:hacker_news_feed/134565": [
-   555,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "tg:hacker_news_feed/134568": [
-   380,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "tg:hacker_news_feed/134569": [
-   357,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "tg:hacker_news_feed/134570": [
-   357,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "tg:hacker_news_feed/134573": [
-   206,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "tg:hacker_news_feed/134575": [
-   469,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "gh:rohitg00/ai-engineering-from-scratch": [
-   219,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "hn:50805459": [
-   142,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "tg:hacker_news_feed/134576": [
-   171,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "tg:hacker_news_feed/134577": [
-   156,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "tg:hacker_news_feed/134578": [
-   179,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "tg:hacker_news_feed/134580": [
-   167,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "tg:hacker_news_feed/134581": [
-   179,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "gh:jackwener/OpenCLI": [
-   576,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
   "lobsters:7v6byd": [
    45,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "tg:hacker_news_feed/134582": [
-   201,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "tg:hacker_news_feed/134586": [
-   155,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "hn:50806994": [
-   325,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "tg:hacker_news_feed/134587": [
-   180,
    "2026-12-08T14:53:56.192766+00:00"
   ],
   "hn:50807583": [
    142,
    "2026-12-08T14:53:56.192766+00:00"
   ],
-  "gh:magnitudedev/magnitude": [
-   1416,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "gh:jesdga95/basalt": [
-   616,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n462r4n7y72e": [
    63,
    "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "tg:hacker_news_feed/134565": [
+   555,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134568": [
+   380,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134569": [
+   359,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134570": [
+   358,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134573": [
+   206,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134575": [
+   469,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "gh:rohitg00/ai-engineering-from-scratch": [
+   219,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "hn:50805459": [
+   160,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134576": [
+   171,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134577": [
+   156,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134578": [
+   179,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134580": [
+   167,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134581": [
+   179,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "gh:jackwener/OpenCLI": [
+   576,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134582": [
+   201,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134586": [
+   156,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "hn:50806994": [
+   338,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134587": [
+   183,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "gh:magnitudedev/magnitude": [
+   1416,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "gh:jesdga95/basalt": [
+   616,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "hn:50807506": [
+   105,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134588": [
+   155,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134589": [
+   152,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "tg:hacker_news_feed/134590": [
+   158,
+   "2026-12-08T15:54:10.631485+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n465bvto5x2u": [
+   82,
+   "2026-12-08T15:54:10.631485+00:00"
   ]
  },
  "skips": {
@@ -10822,7 +10862,7 @@
   "Wired": 30,
   "TechRadar": 9,
   "Lobsters": 10,
-  "Hacker News": 85,
+  "Hacker News": 86,
   "The Next Web": 1,
   "404 Media": 32,
   "Emily M. Bender": 11,
@@ -10887,7 +10927,7 @@
   "Google AI": 1,
   "Rest of World": 1,
   "LangChain Blog": 1,
-  "GitHub Trending": 25,
+  "GitHub Trending": 26,
   "Hacker News Feed": 76
  },
  "last_post": {
@@ -10933,7 +10973,7 @@
   "Google AI": "2026-11-06T04:54:24.190387+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-11-12T05:53:48.515796+00:00",
-  "GitHub Trending": "2026-12-07T14:09:32.974078+00:00",
+  "GitHub Trending": "2026-12-08T16:05:51.937796+00:00",
   "Hacker News Feed": "2026-12-08T13:06:41.286832+00:00"
  },
  "posts": {
@@ -14577,8 +14617,23 @@
    "votes": {},
    "message_id": 1866,
    "chat_id": -1004399820759
+  },
+  "260": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "OPENSOURCE",
+    "RUST"
+   ],
+   "title": "اجرای مدل‌های هوش مصنوعی روی سخت‌افزارهای معمولی با موتور Magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "at": "2026-12-08T15:54:44.852154+00:00",
+   "votes": {},
+   "message_id": 1867,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 260,
+ "next_post_id": 261,
  "last_update_id": 276814760
 }
