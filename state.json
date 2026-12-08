@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50264853",
-  "hn:50264857",
   "hn:50265609",
   "lobsters:tp0zlk",
   "hn:50260714",
@@ -2999,17 +2997,19 @@
   "tg:hacker_news_feed/134579",
   "tg:hacker_news_feed/134584",
   "hn:50807349",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n45y4pwfz22b"
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n45y4pwfz22b",
+  "hn:50807583",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n462r4n7y72e"
  ],
  "posted": {
-  "viral": 1055,
+  "viral": 1056,
   "editorial": 1080
  },
  "recent_labels": [
   "Hacker News Feed",
   "Hacker News Feed",
   "Hacker News Feed",
-  "Hacker News Feed",
+  "404 Media",
   "404 Media"
  ],
  "last_digest": "2026-12-04",
@@ -4130,22 +4130,23 @@
     "LLM"
    ],
    "at": "2026-12-08T14:08:35.747324+00:00"
+  },
+  {
+   "title": "عوامل هوش مصنوعی استارتاپ iLands به اسپم کردن نویسندگان و درخواست پول مشغولند",
+   "url": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
+   "source": "404media.co",
+   "label": "404 Media",
+   "pool": "viral",
+   "score": 0.45764,
+   "topics": [
+    "AI",
+    "CHATBOT",
+    "STARTUP"
+   ],
+   "at": "2026-12-08T15:08:37.531522+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "admitted",
-    "avalanche",
-    "excess",
-    "facing",
-    "huang",
-    "jensen",
-    "memory",
-    "wafers"
-   ],
-   "at": "2026-11-13T14:54:58.136529+00:00"
-  },
   {
    "sig": [
     "app",
@@ -8394,25 +8395,26 @@
    ],
    "at": "2026-12-08T14:08:35.747324+00:00",
    "url": "404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it"
+  },
+  {
+   "sig": [
+    "agents",
+    "any",
+    "articles",
+    "give",
+    "ilands",
+    "money",
+    "pitching",
+    "things",
+    "viral",
+    "wants",
+    "weird"
+   ],
+   "at": "2026-12-08T15:08:37.531522+00:00",
+   "url": "404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money"
   }
  ],
  "snapshots": {
-  "hn:50610743": [
-   284,
-   "2026-11-23T17:54:14.577314+00:00"
-  ],
-  "tg:hacker_news_feed/134077": [
-   152,
-   "2026-11-23T17:54:14.577314+00:00"
-  ],
-  "lobsters:vldbcn": [
-   124,
-   "2026-11-23T17:54:14.577314+00:00"
-  ],
-  "hn:50609579": [
-   154,
-   "2026-11-23T17:54:14.577314+00:00"
-  ],
   "hn:50611588": [
    1712,
    "2026-11-24T01:53:58.925192+00:00"
@@ -10713,89 +10715,105 @@
    105,
    "2026-12-08T13:53:56.440598+00:00"
   ],
-  "tg:hacker_news_feed/134565": [
-   555,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "tg:hacker_news_feed/134568": [
-   379,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "tg:hacker_news_feed/134569": [
-   356,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "tg:hacker_news_feed/134570": [
-   356,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "tg:hacker_news_feed/134573": [
-   205,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "tg:hacker_news_feed/134575": [
-   466,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "gh:rohitg00/ai-engineering-from-scratch": [
-   219,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "hn:50805459": [
-   125,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "tg:hacker_news_feed/134576": [
-   171,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "tg:hacker_news_feed/134577": [
-   154,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "tg:hacker_news_feed/134578": [
-   179,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "tg:hacker_news_feed/134580": [
-   166,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "tg:hacker_news_feed/134581": [
-   179,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "gh:jackwener/OpenCLI": [
-   576,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "lobsters:7v6byd": [
-   37,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "tg:hacker_news_feed/134582": [
-   200,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "tg:hacker_news_feed/134586": [
-   152,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
   "hn:50807349": [
    162,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "hn:50806994": [
-   268,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "tg:hacker_news_feed/134587": [
-   172,
    "2026-12-08T13:53:56.440598+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n45y4pwfz22b": [
    120,
    "2026-12-08T13:53:56.440598+00:00"
+  ],
+  "tg:hacker_news_feed/134565": [
+   555,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "tg:hacker_news_feed/134568": [
+   380,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "tg:hacker_news_feed/134569": [
+   357,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "tg:hacker_news_feed/134570": [
+   357,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "tg:hacker_news_feed/134573": [
+   206,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "tg:hacker_news_feed/134575": [
+   469,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "gh:rohitg00/ai-engineering-from-scratch": [
+   219,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "hn:50805459": [
+   142,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "tg:hacker_news_feed/134576": [
+   171,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "tg:hacker_news_feed/134577": [
+   156,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "tg:hacker_news_feed/134578": [
+   179,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "tg:hacker_news_feed/134580": [
+   167,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "tg:hacker_news_feed/134581": [
+   179,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "gh:jackwener/OpenCLI": [
+   576,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "lobsters:7v6byd": [
+   45,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "tg:hacker_news_feed/134582": [
+   201,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "tg:hacker_news_feed/134586": [
+   155,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "hn:50806994": [
+   325,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "tg:hacker_news_feed/134587": [
+   180,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "hn:50807583": [
+   142,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "gh:magnitudedev/magnitude": [
+   1416,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "gh:jesdga95/basalt": [
+   616,
+   "2026-12-08T14:53:56.192766+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n462r4n7y72e": [
+   63,
+   "2026-12-08T14:53:56.192766+00:00"
   ]
  },
  "skips": {
@@ -10804,7 +10822,7 @@
   "Wired": 30,
   "TechRadar": 9,
   "Lobsters": 10,
-  "Hacker News": 84,
+  "Hacker News": 85,
   "The Next Web": 1,
   "404 Media": 32,
   "Emily M. Bender": 11,
@@ -10832,7 +10850,7 @@
   "Wired": 27,
   "TechRadar": 37,
   "Slashdot": 32,
-  "404 Media": 69,
+  "404 Media": 70,
   "Xe Iaso": 6,
   "The Verge": 22,
   "Cloudflare": 1,
@@ -10878,7 +10896,7 @@
   "Wired": "2026-11-17T10:53:44.587771+00:00",
   "TechRadar": "2026-11-13T09:54:48.357650+00:00",
   "Slashdot": "2026-11-22T17:04:58.050897+00:00",
-  "404 Media": "2026-12-08T14:08:35.747451+00:00",
+  "404 Media": "2026-12-08T15:08:37.531632+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-11-11T15:54:22.068826+00:00",
   "Cloudflare": "2026-10-30T18:08:35.724517+00:00",
@@ -14544,8 +14562,23 @@
    "votes": {},
    "message_id": 1865,
    "chat_id": -1004399820759
+  },
+  "259": {
+   "label": "404 Media",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "CHATBOT",
+    "STARTUP"
+   ],
+   "title": "عوامل هوش مصنوعی استارتاپ iLands به اسپم کردن نویسندگان و درخواست پول مشغولند",
+   "url": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
+   "at": "2026-12-08T14:55:54.825359+00:00",
+   "votes": {},
+   "message_id": 1866,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 259,
+ "next_post_id": 260,
  "last_update_id": 276814760
 }
