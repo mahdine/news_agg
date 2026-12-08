@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50262942",
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3myuvcd54ds2n",
   "hn:50263854",
   "hn:50264228",
@@ -2999,17 +2998,18 @@
   "hn:50802204",
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n442u7u65c2t",
   "hn:50802424",
-  "hn:50803168"
+  "hn:50803168",
+  "hn:50802686"
  ],
  "posted": {
-  "viral": 1049,
+  "viral": 1050,
   "editorial": 1080
  },
  "recent_labels": [
-  "Lobsters",
   "Hacker News",
   "Hacker News",
   "Xe Iaso",
+  "Hacker News",
   "Hacker News"
  ],
  "last_digest": "2026-12-04",
@@ -4055,19 +4055,21 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-08T08:05:12.500877+00:00"
+  },
+  {
+   "title": "اثبات فرضیه ریمان با استفاده از سیستم تایپ TypeScript",
+   "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+   "source": "github.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.01144,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-08T09:04:53.703684+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "considered",
-    "contra",
-    "glue",
-    "harmful",
-    "work"
-   ],
-   "at": "2026-11-13T13:53:49.595185+00:00"
-  },
   {
    "sig": [
     "businesses",
@@ -8332,13 +8334,23 @@
    ],
    "at": "2026-12-08T08:05:12.500877+00:00",
    "url": "mrbruh.com/zoom"
+  },
+  {
+   "sig": [
+    "building",
+    "prover",
+    "proving",
+    "pure",
+    "riemann",
+    "theorem",
+    "types",
+    "typescript"
+   ],
+   "at": "2026-12-08T09:04:53.703684+00:00",
+   "url": "github.com/frickhazard/typescript-riemann-hypothesis"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134056": [
-   161,
-   "2026-11-23T09:53:54.450973+00:00"
-  ],
   "hn:50604540": [
    86,
    "2026-11-23T09:53:54.450973+00:00"
@@ -10715,25 +10727,29 @@
    135,
    "2026-12-08T07:54:00.924800+00:00"
   ],
-  "hn:50803268": [
-   438,
-   "2026-12-08T07:54:00.924800+00:00"
-  ],
-  "hn:50803387": [
-   116,
-   "2026-12-08T07:54:00.924800+00:00"
-  ],
   "hn:50803168": [
    215,
    "2026-12-08T07:54:00.924800+00:00"
   ],
+  "hn:50803268": [
+   486,
+   "2026-12-08T08:53:54.892232+00:00"
+  ],
+  "hn:50803387": [
+   132,
+   "2026-12-08T08:53:54.892232+00:00"
+  ],
   "hn:50802686": [
-   120,
-   "2026-12-08T07:54:00.924800+00:00"
+   138,
+   "2026-12-08T08:53:54.892232+00:00"
   ],
   "hn:50803342": [
-   80,
-   "2026-12-08T07:54:00.924800+00:00"
+   87,
+   "2026-12-08T08:53:54.892232+00:00"
+  ],
+  "tg:hacker_news_feed/134558": [
+   232,
+   "2026-12-08T08:53:54.892232+00:00"
   ]
  },
  "skips": {
@@ -10780,7 +10796,7 @@
   "ZDNet": 6,
   "9to5Mac": 20,
   "EFF": 3,
-  "Hacker News": 232,
+  "Hacker News": 233,
   "TechSpot": 22,
   "The Hacker News": 38,
   "Latent Space": 7,
@@ -10826,7 +10842,7 @@
   "ZDNet": "2026-11-12T14:54:14.140225+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-08T08:05:12.500991+00:00",
+  "Hacker News": "2026-12-08T09:04:53.703795+00:00",
   "TechSpot": "2026-11-13T13:54:31.908780+00:00",
   "The Hacker News": "2026-11-13T12:54:54.280500+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
@@ -14401,8 +14417,21 @@
    "votes": {},
    "message_id": 1859,
    "chat_id": -1004399820759
+  },
+  "253": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "اثبات فرضیه ریمان با استفاده از سیستم تایپ TypeScript",
+   "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+   "at": "2026-12-08T08:53:57.128103+00:00",
+   "votes": {},
+   "message_id": 1860,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 253,
+ "next_post_id": 254,
  "last_update_id": 276814760
 }
