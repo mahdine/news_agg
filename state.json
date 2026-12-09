@@ -1,7 +1,5 @@
 {
  "seen": [
-  "6900e13d340cdaa92bb7d0c9",
-  "6723f3d1fe9036abfe13c4d6",
   "674752c56e8c795eaf0c88ef",
   "67d879bf81a4d165ab8f1213",
   "66e8704eec595f4f2617f9f8",
@@ -2999,18 +2997,20 @@
   "hn:50818260",
   "hn:50818663",
   "gh:PurpleDoubleD/locally-uncensored",
-  "tg:hacker_news_feed/134622"
+  "tg:hacker_news_feed/134622",
+  "lobsters:l9iu1f",
+  "gh:XiaomingX/ai-money-maker-handbook"
  ],
  "posted": {
-  "viral": 1071,
+  "viral": 1072,
   "editorial": 1080
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Hacker News",
   "Hacker News",
   "GitHub Trending",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4339,20 +4339,21 @@
     "GOOGLE"
    ],
    "at": "2026-12-09T11:54:10.992846+00:00"
+  },
+  {
+   "title": "مجموعه‌ای جامع از راهکارهای کسب درآمد با ابزارهای هوش مصنوعی",
+   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.67764,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-09T13:05:12.908846+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "clicks",
-    "ipad",
-    "open",
-    "powerpoint",
-    "student",
-    "takes"
-   ],
-   "at": "2026-11-14T02:53:48.333884+00:00"
-  },
   {
    "sig": [
     "11.4m",
@@ -8667,13 +8668,38 @@
    ],
    "at": "2026-12-09T11:54:10.992846+00:00",
    "url": "x.com/paulmillr/status/2129049156719427881"
+  },
+  {
+   "sig": [
+    "ai-money-maker-handbook",
+    "cash",
+    "check",
+    "cool",
+    "css",
+    "english",
+    "extra",
+    "gigs",
+    "guide",
+    "hustles",
+    "insights",
+    "learn",
+    "leverage",
+    "making",
+    "money",
+    "rake",
+    "side",
+    "stars",
+    "today",
+    "total",
+    "ultimate",
+    "version",
+    "xiaomingx"
+   ],
+   "at": "2026-12-09T13:05:12.908846+00:00",
+   "url": "github.com/xiaomingx/ai-money-maker-handbook"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n32rlu4v4r2b": [
-   378,
-   "2026-11-24T14:53:49.082604+00:00"
-  ],
   "tg:hacker_news_feed/134105": [
    162,
    "2026-11-24T14:53:49.082604+00:00"
@@ -11010,65 +11036,69 @@
    463,
    "2026-12-09T10:53:56.264659+00:00"
   ],
-  "tg:hacker_news_feed/134609": [
-   150,
-   "2026-12-09T11:54:04.111449+00:00"
-  ],
   "hn:50816582": [
    162,
-   "2026-12-09T11:54:04.111449+00:00"
-  ],
-  "tg:hacker_news_feed/134614": [
-   165,
-   "2026-12-09T11:54:04.111449+00:00"
-  ],
-  "tg:hacker_news_feed/134618": [
-   168,
-   "2026-12-09T11:54:04.111449+00:00"
-  ],
-  "tg:hacker_news_feed/134620": [
-   154,
-   "2026-12-09T11:54:04.111449+00:00"
-  ],
-  "hn:50819142": [
-   106,
-   "2026-12-09T11:54:04.111449+00:00"
-  ],
-  "tg:hacker_news_feed/134621": [
-   167,
-   "2026-12-09T11:54:04.111449+00:00"
-  ],
-  "hn:50818230": [
-   93,
-   "2026-12-09T11:54:04.111449+00:00"
-  ],
-  "gh:langbot-app/LangBot": [
-   282,
-   "2026-12-09T11:54:04.111449+00:00"
-  ],
-  "gh:ethanplusai/sellbird": [
-   241,
-   "2026-12-09T11:54:04.111449+00:00"
-  ],
-  "gh:XiaomingX/ai-money-maker-handbook": [
-   217,
-   "2026-12-09T11:54:04.111449+00:00"
-  ],
-  "hn:50819079": [
-   58,
    "2026-12-09T11:54:04.111449+00:00"
   ],
   "tg:hacker_news_feed/134622": [
    150,
    "2026-12-09T11:54:04.111449+00:00"
   ],
+  "tg:hacker_news_feed/134609": [
+   150,
+   "2026-12-09T12:54:00.979873+00:00"
+  ],
+  "tg:hacker_news_feed/134614": [
+   166,
+   "2026-12-09T12:54:00.979873+00:00"
+  ],
+  "tg:hacker_news_feed/134618": [
+   170,
+   "2026-12-09T12:54:00.979873+00:00"
+  ],
+  "tg:hacker_news_feed/134620": [
+   155,
+   "2026-12-09T12:54:00.979873+00:00"
+  ],
+  "hn:50819142": [
+   128,
+   "2026-12-09T12:54:00.979873+00:00"
+  ],
+  "tg:hacker_news_feed/134621": [
+   170,
+   "2026-12-09T12:54:00.979873+00:00"
+  ],
+  "hn:50818230": [
+   115,
+   "2026-12-09T12:54:00.979873+00:00"
+  ],
+  "gh:langbot-app/LangBot": [
+   282,
+   "2026-12-09T12:54:00.979873+00:00"
+  ],
+  "gh:ethanplusai/sellbird": [
+   241,
+   "2026-12-09T12:54:00.979873+00:00"
+  ],
+  "gh:XiaomingX/ai-money-maker-handbook": [
+   217,
+   "2026-12-09T12:54:00.979873+00:00"
+  ],
+  "hn:50819079": [
+   59,
+   "2026-12-09T12:54:00.979873+00:00"
+  ],
   "gh:ruvnet/ruflo": [
    470,
-   "2026-12-09T11:54:04.111449+00:00"
+   "2026-12-09T12:54:00.979873+00:00"
   ],
   "gh:rancher/rancher": [
    168,
-   "2026-12-09T11:54:04.111449+00:00"
+   "2026-12-09T12:54:00.979873+00:00"
+  ],
+  "lobsters:l9iu1f": [
+   27,
+   "2026-12-09T12:54:00.979873+00:00"
   ]
  },
  "skips": {
@@ -11076,7 +11106,7 @@
   "Article 19": 1,
   "Wired": 30,
   "TechRadar": 9,
-  "Lobsters": 10,
+  "Lobsters": 11,
   "Hacker News": 86,
   "The Next Web": 1,
   "404 Media": 32,
@@ -11142,7 +11172,7 @@
   "Google AI": 1,
   "Rest of World": 1,
   "LangChain Blog": 1,
-  "GitHub Trending": 28,
+  "GitHub Trending": 29,
   "Hacker News Feed": 82
  },
  "last_post": {
@@ -11188,7 +11218,7 @@
   "Google AI": "2026-11-06T04:54:24.190387+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-11-12T05:53:48.515796+00:00",
-  "GitHub Trending": "2026-12-09T11:04:53.905978+00:00",
+  "GitHub Trending": "2026-12-09T13:05:12.908961+00:00",
   "Hacker News Feed": "2026-12-09T11:54:10.992970+00:00"
  },
  "posts": {
@@ -15042,8 +15072,21 @@
    "votes": {},
    "message_id": 1881,
    "chat_id": -1004399820759
+  },
+  "275": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI"
+   ],
+   "title": "مجموعه‌ای جامع از راهکارهای کسب درآمد با ابزارهای هوش مصنوعی",
+   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+   "at": "2026-12-09T12:54:11.161450+00:00",
+   "votes": {},
+   "message_id": 1882,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 275,
+ "next_post_id": 276,
  "last_update_id": 276814760
 }
