@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اجرای کانتینرهای OCI روی FreeBSD بدون نیاز به ماشین مجازی</title>
+<meta name="description" content="Daemonless">
+<meta property="og:type" content="article">
+<meta property="og:title" content="اجرای کانتینرهای OCI روی FreeBSD بدون نیاز به ماشین مجازی">
+<meta property="og:description" content="Daemonless">
+<meta property="og:url" content="https://daemonless.io/">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://daemonless.io/assets/images/social/index.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="اجرای کانتینرهای OCI روی FreeBSD بدون نیاز به ماشین مجازی">
+<meta name="twitter:description" content="Daemonless">
+<meta name="twitter:image" content="https://daemonless.io/assets/images/social/index.png">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://daemonless.io/assets/images/social/index.png" alt="" loading="lazy">
+<h1>اجرای کانتینرهای OCI روی FreeBSD بدون نیاز به ماشین مجازی</h1>
+<p class="meta">Hacker News  ·  2026-12-09</p>
+<p>Daemonless</p>
+<p>پلتفرم کانتینر بومی برای FreeBSD. اجرای بیش از ۱۶۵ سرویس و ابزار مدرن با استفاده از ابزارهای استاندارد OCI.</p>
+<p>ایمیج‌های در سطح تولید (Production-grade)، بیلد‌های خودکار و ایزولاسیون بومی Jails.</p>
+<p>Daemonless چیست؟</p>
+<p>Daemonless مجموعه‌ای از ایمیج‌های بومی OCI، استک‌ها و ابزارهای شبکه برای FreeBSD است که مستقیماً روی هسته FreeBSD اجرا می‌شوند. این پلتفرم، ایزولاسیون Jails را با جریان‌های کاری استاندارد کانتینر در fjord، Podman، AppJail، Sylve، FreeCORE و هر ران‌تایم سازگار با OCI ترکیب می‌کند؛ آن هم بدون سربار ماشین مجازی لینوکسی.</p>
+<p>اپلیکیشن‌های ویژه</p>
+<p>جایگاه‌سازی و مقایسه</p>
+<p>چگونگی مقایسه Daemonless با مجازی‌سازی سنتی و مدیریت دستی Jails.</p>
+<p>دسترسی root میزبان برای مدیریت Jails الزامی است (مشابه دیمون Docker در لینوکس) — این موضوع مستقل از چیزی است که در داخل کانتینر اجرا می‌شود. برای درک کامل، تحلیل مدل امنیتی را مشاهده کنید.</p>
+<p>معماری: نحوه عملکرد</p>
+<p>اجرای دستورات استاندارد و تغییرنیافته کانتینر. Podman آن‌ها را به‌صورت بومی به FreeBSD Jails ترجمه می‌کند.</p>
+<p>بنیاد قابل‌اطمینان</p>
+<p>ساخته‌شده بر پایه FreeBSD و Jails بومی. اپلیکیشن همان پردازش کانتینر است، بنابراین fjord، Podman، AppJail یا Kubernetes آن را مانند هر کانتینر دیگری ری‌استارت، متوقف و لاگ‌گیری می‌کنند. ابزارهای چندپردازشی تحت rcd(8) اجرا می‌شوند.</p>
+<p>حداقل سربار</p>
+<p>ایمیج‌های فوق‌سبک با کش‌های پکیج پاک‌سازی‌شده و حداقل سربار.</p>
+<p>امنیت پیش‌فرض</p>
+<p>اجرا با هر کاربری با پشتیبانی از PUID/PGID. ایزولاسیون واقعی با Jails، ایمیج‌های امضاشده و SBOM برای هر پکیج.</p>
+<p>شبکه</p>
+<p>فوروارد کردن پورت Bridge با pf، آدرس‌های مستقیم LAN/VLAN از طریق cni-epair و HTTPS آماده‌به‌کار از طریق reverse-proxy.</p>
+<p>به‌روزرسانی‌های خودکار</p>
+<p>پایپ‌لاین‌های خودکار CI/CD که ایمیج‌ها را در برابر نسخه‌های بالادستی و مجموعه‌های پکیج FreeBSD بیلد و تست یکپارچگی می‌کنند.</p>
+<p>شفاف و متن‌باز</p>
+<p>۱۰۰٪ متن‌باز. هر ایمیج از یک Containerfile و compose.yaml قابل‌حسابرسی ساخته شده است.</p>
+<p>شروع کنید: مثال سریع</p>
+<p>آماده‌به‌کار (توصیه‌شده): نصب fjord (دستور pkg install sysutils/fjord) — این ابزار میزبان شما (pf، CNI، ذخیره‌سازی) را بررسی و پیکربندی کرده و اپلیکیشن‌ها و استک‌ها را مدیریت می‌کند. یا از podman / appjail مستقیماً به عنوان مسیر CLI دستی استفاده کنید.</p>
+<p>گزینه ۱: شروع با fjord (توصیه‌شده — مدیریت تنظیمات میزبان، اپلیکیشن‌ها و استک‌ها)</p>
+<p>pkg install sysutils/fjord</p>
+<p>fjord install tautulli</p>
+<p>گزینه ۲: CLI دستی با Podman (پس از تنظیم یک‌باره pf/fdescfs)</p>
+<p>pkg install podman-suite</p>
+<p>podman run -d --name tautulli \</p>
+<p>-p 8181:8181 \</p>
+<p>-e PUID=1000 -e PGID=1000 \</p>
+<p>-v /containers/tautulli:/config \</p>
+<p>ghcr.io/daemonless/tautulli:latest</p>
+<p>اجرای دستی Podman یا AppJail نیازمند تنظیم یک‌باره pf و fdescfs روی میزبان است — پیش از اولین کانتینر، راهنمای شروع سریع را ببینید. PUID/PGID باعث می‌شود سرویس با UID میزبان شما اجرا شود تا دیتاست‌های مانت‌شده، مالکیت تمیزی داشته باشند.</p>
+<p>اکوسیستم و پلتفرم‌ها</p>
+<p>ایمیج‌های Daemonless را از طریق مدیر آماده‌به‌کار توصیه‌شده، از طریق CLI دستی یا روی پلتفرم FreeBSD اجرا کنید:</p>
+<p>fjord (از اینجا شروع کنید)</p>
+<p>رابط کاربری وب و CLI آماده‌به‌کار توصیه‌شده (pkg install sysutils/fjord): بررسی/تنظیم pf میزبان، CNI و ذخیره‌سازی، و مدیریت اپلیکیشن‌ها و استک‌ها. fjord.daemonless.io</p>
+<p>Podman و AppJail (CLI دستی)</p>
+<p>استقرار مستقیم با podman-compose یا appjail-director روی هر میزبان FreeBSD 15. شروع سریع</p>
+<p>Sylve</p>
+<p>پلتفرم مدرن مجازی‌سازی و مدیریت سیستم FreeBSD برای ماشین‌های مجازی Bhyve، Jails، ZFS و کانتینرهای OCI در Daemonless. sylve.io</p>
+<p>FreeCORE</p>
+<p>ابزار ذخیره‌سازی FreeBSD و OpenZFS جامعه‌محور با پشتیبانی بومی از کانتینرهای Daemonless. freecore.org</p>
+<p>راهنماها و آموزش‌ها</p>
+<p>شروع سریع</p>
+<p>تنظیم میزبان، فایروال pf و اولین کانتینر شما — با fjord، Podman یا AppJail. استقرار</p>
+<p>ذخیره‌سازی ZFS</p>
+<p>نگاشت ولوم‌های OCI به دیتاست‌های بومی ZFS برای اسنپ‌شات‌ها، سهمیه‌ها و همانندسازی. راهنمای ذخیره‌سازی</p>
+<p>شبکه و VLANها</p>
+<p>فوروارد کردن پورت، بریج‌ها، آدرس‌های LAN/VLAN با cni-epair و reverse-proxy. راهنمای شبکه</p>
+<p>عملیات و به‌روزرسانی‌ها</p>
+<p>به‌روز نگه داشتن سرویس‌ها با fjord update، podman pull و ایمیج‌های تاییدشده توسط CI. راهنمای عملیات</p>
+<p>چرا Daemonless؟</p>
+<p>فلسفه</p>
+<p>ترکیب مرز امنیتی اثبات‌شده FreeBSD Jails با توزیع استاندارد OCI و استک‌های اعلانی Compose. ماموریت ما</p>
+<p>معماری</p>
+<p>بررسی عمیق base-exec، base-rcd، ocijail و نحوه ساخت و تست درخت وراثت ایمیج‌ها. نحوه عملکرد</p>
+<p>جامعه</p>
+<p>ارتباط با اپراتورها و مشارکت‌کنندگان FreeBSD، درخواست پورت‌های جدید یا انتشار ایمیج با dbuild. مشارکت کنید</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://daemonless.io/">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
