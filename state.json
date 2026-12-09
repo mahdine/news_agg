@@ -1,6 +1,5 @@
 {
  "seen": [
-  "674752c56e8c795eaf0c88ef",
   "67d879bf81a4d165ab8f1213",
   "66e8704eec595f4f2617f9f8",
   "67180b58052c3d17e85f7da4",
@@ -2999,18 +2998,19 @@
   "gh:PurpleDoubleD/locally-uncensored",
   "tg:hacker_news_feed/134622",
   "lobsters:l9iu1f",
-  "gh:XiaomingX/ai-money-maker-handbook"
+  "gh:XiaomingX/ai-money-maker-handbook",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4agzryg372u"
  ],
  "posted": {
-  "viral": 1072,
+  "viral": 1073,
   "editorial": 1080
  },
  "recent_labels": [
   "Hacker News",
-  "Hacker News",
   "GitHub Trending",
   "Hacker News Feed",
-  "GitHub Trending"
+  "GitHub Trending",
+  "404 Media"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4351,19 +4351,21 @@
     "AI"
    ],
    "at": "2026-12-09T13:05:12.908846+00:00"
+  },
+  {
+   "title": "تلاش اسپیس‌اکس برای تغییر قوانین آفریقای جنوبی جهت ورود استارلینک",
+   "url": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
+   "source": "404media.co",
+   "label": "404 Media",
+   "pool": "viral",
+   "score": 0.74546,
+   "topics": [
+    "TECH"
+   ],
+   "at": "2026-12-09T14:05:09.236762+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "11.4m",
-    "hardware",
-    "nvidia",
-    "shipment",
-    "vanishes"
-   ],
-   "at": "2026-11-14T04:53:50.420439+00:00"
-  },
   {
    "sig": [
     "dynamic",
@@ -8697,25 +8699,32 @@
    ],
    "at": "2026-12-09T13:05:12.908846+00:00",
    "url": "github.com/xiaomingx/ai-money-maker-handbook"
+  },
+  {
+   "sig": [
+    "africa",
+    "attacked",
+    "black",
+    "change",
+    "connected",
+    "country",
+    "economic",
+    "elon",
+    "empowerment",
+    "firm",
+    "laws",
+    "lobbying",
+    "musk",
+    "politically",
+    "pushing",
+    "south",
+    "starlink"
+   ],
+   "at": "2026-12-09T14:05:09.236762+00:00",
+   "url": "404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134105": [
-   162,
-   "2026-11-24T14:53:49.082604+00:00"
-  ],
-  "tg:hacker_news_feed/134106": [
-   160,
-   "2026-11-24T14:53:49.082604+00:00"
-  ],
-  "hn:50625888": [
-   126,
-   "2026-11-24T15:53:51.815513+00:00"
-  ],
-  "hn:50627340": [
-   1056,
-   "2026-11-24T16:53:58.189050+00:00"
-  ],
   "tg:hacker_news_feed/134104": [
    191,
    "2026-11-24T16:53:58.189050+00:00"
@@ -11048,57 +11057,73 @@
    150,
    "2026-12-09T12:54:00.979873+00:00"
   ],
-  "tg:hacker_news_feed/134614": [
-   166,
-   "2026-12-09T12:54:00.979873+00:00"
-  ],
-  "tg:hacker_news_feed/134618": [
-   170,
-   "2026-12-09T12:54:00.979873+00:00"
-  ],
-  "tg:hacker_news_feed/134620": [
-   155,
-   "2026-12-09T12:54:00.979873+00:00"
-  ],
-  "hn:50819142": [
-   128,
-   "2026-12-09T12:54:00.979873+00:00"
-  ],
-  "tg:hacker_news_feed/134621": [
-   170,
-   "2026-12-09T12:54:00.979873+00:00"
-  ],
-  "hn:50818230": [
-   115,
-   "2026-12-09T12:54:00.979873+00:00"
-  ],
-  "gh:langbot-app/LangBot": [
-   282,
-   "2026-12-09T12:54:00.979873+00:00"
-  ],
-  "gh:ethanplusai/sellbird": [
-   241,
-   "2026-12-09T12:54:00.979873+00:00"
-  ],
   "gh:XiaomingX/ai-money-maker-handbook": [
    217,
-   "2026-12-09T12:54:00.979873+00:00"
-  ],
-  "hn:50819079": [
-   59,
-   "2026-12-09T12:54:00.979873+00:00"
-  ],
-  "gh:ruvnet/ruflo": [
-   470,
-   "2026-12-09T12:54:00.979873+00:00"
-  ],
-  "gh:rancher/rancher": [
-   168,
    "2026-12-09T12:54:00.979873+00:00"
   ],
   "lobsters:l9iu1f": [
    27,
    "2026-12-09T12:54:00.979873+00:00"
+  ],
+  "tg:hacker_news_feed/134614": [
+   167,
+   "2026-12-09T13:53:55.774585+00:00"
+  ],
+  "tg:hacker_news_feed/134618": [
+   170,
+   "2026-12-09T13:53:55.774585+00:00"
+  ],
+  "tg:hacker_news_feed/134620": [
+   156,
+   "2026-12-09T13:53:55.774585+00:00"
+  ],
+  "hn:50819142": [
+   142,
+   "2026-12-09T13:53:55.774585+00:00"
+  ],
+  "tg:hacker_news_feed/134621": [
+   171,
+   "2026-12-09T13:53:55.774585+00:00"
+  ],
+  "hn:50818230": [
+   134,
+   "2026-12-09T13:53:55.774585+00:00"
+  ],
+  "gh:langbot-app/LangBot": [
+   282,
+   "2026-12-09T13:53:55.774585+00:00"
+  ],
+  "gh:ethanplusai/sellbird": [
+   241,
+   "2026-12-09T13:53:55.774585+00:00"
+  ],
+  "hn:50819079": [
+   60,
+   "2026-12-09T13:53:55.774585+00:00"
+  ],
+  "gh:ruvnet/ruflo": [
+   470,
+   "2026-12-09T13:53:55.774585+00:00"
+  ],
+  "gh:rancher/rancher": [
+   168,
+   "2026-12-09T13:53:55.774585+00:00"
+  ],
+  "hn:50818115": [
+   161,
+   "2026-12-09T13:53:55.774585+00:00"
+  ],
+  "tg:hacker_news_feed/134624": [
+   155,
+   "2026-12-09T13:53:55.774585+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4agzryg372u": [
+   142,
+   "2026-12-09T13:53:55.774585+00:00"
+  ],
+  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n47wc3lbuk2g": [
+   15,
+   "2026-12-09T13:53:55.774585+00:00"
   ]
  },
  "skips": {
@@ -11135,7 +11160,7 @@
   "Wired": 27,
   "TechRadar": 37,
   "Slashdot": 32,
-  "404 Media": 71,
+  "404 Media": 72,
   "Xe Iaso": 6,
   "The Verge": 22,
   "Cloudflare": 1,
@@ -11181,7 +11206,7 @@
   "Wired": "2026-11-17T10:53:44.587771+00:00",
   "TechRadar": "2026-11-13T09:54:48.357650+00:00",
   "Slashdot": "2026-11-22T17:04:58.050897+00:00",
-  "404 Media": "2026-12-09T05:05:20.718095+00:00",
+  "404 Media": "2026-12-09T14:05:09.236935+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-11-11T15:54:22.068826+00:00",
   "Cloudflare": "2026-10-30T18:08:35.724517+00:00",
@@ -15085,8 +15110,21 @@
    "votes": {},
    "message_id": 1882,
    "chat_id": -1004399820759
+  },
+  "276": {
+   "label": "404 Media",
+   "pool": "viral",
+   "topics": [
+    "TECH"
+   ],
+   "title": "تلاش اسپیس‌اکس برای تغییر قوانین آفریقای جنوبی جهت ورود استارلینک",
+   "url": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
+   "at": "2026-12-09T13:54:11.818672+00:00",
+   "votes": {},
+   "message_id": 1883,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 276,
+ "next_post_id": 277,
  "last_update_id": 276814760
 }
