@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.phoronix.com/news/Wine-Mesa-Map-Buffer-Client-Ptr",
-  "44820f8166ace89852e3e86097969b65",
   "https://news.slashdot.org/story/26/10/27/2325218/greenhouse-gas-levels-set-records-in-2025-un-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.neowin.net/news/microsofts-mai-image-27-preview-beats-openais-gpt-image-25-flare-in-image-editing/",
   "https://www.androidpolice.com/android-18-phonebook-much-needed-privacy-upgrade/",
@@ -2999,17 +2997,19 @@
   "tg:hacker_news_feed/134610",
   "hn:50816784",
   "tg:hacker_news_feed/134613",
-  "hn:50818064"
+  "hn:50818064",
+  "tg:hacker_news_feed/134615",
+  "tg:hacker_news_feed/134616"
  ],
  "posted": {
-  "viral": 1065,
+  "viral": 1066,
   "editorial": 1080
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Hacker News",
   "404 Media",
   "GitHub Trending",
+  "Hacker News Feed",
   "Hacker News Feed"
  ],
  "last_digest": "2026-12-04",
@@ -4262,21 +4262,21 @@
     "RUST"
    ],
    "at": "2026-12-09T07:05:17.635332+00:00"
+  },
+  {
+   "title": "چالش فنی مدیریت یک میلیارد اتصال همزمان روی لپ‌تاپ",
+   "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+   "source": "kyle.cascade.family",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.47448,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-09T08:05:50.402088+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "board",
-    "digital",
-    "every",
-    "identity",
-    "rollout",
-    "state",
-    "wallet"
-   ],
-   "at": "2026-11-13T16:55:20.370117+00:00"
-  },
   {
    "sig": [
     "blow",
@@ -8592,25 +8592,21 @@
    ],
    "at": "2026-12-09T07:05:17.635332+00:00",
    "url": "github.com/google/anneal"
+  },
+  {
+   "sig": [
+    "c1b",
+    "concurrent",
+    "connections",
+    "laptop",
+    "problem",
+    "solving"
+   ],
+   "at": "2026-12-09T08:05:50.402088+00:00",
+   "url": "kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134092": [
-   172,
-   "2026-11-24T11:53:50.575123+00:00"
-  ],
-  "tg:hacker_news_feed/134093": [
-   163,
-   "2026-11-24T11:53:50.575123+00:00"
-  ],
-  "hn:50622854": [
-   138,
-   "2026-11-24T11:53:50.575123+00:00"
-  ],
-  "hn:50621466": [
-   140,
-   "2026-11-24T11:53:50.575123+00:00"
-  ],
   "lobsters:ezml41": [
    29,
    "2026-11-24T11:53:50.575123+00:00"
@@ -10907,60 +10903,12 @@
    150,
    "2026-12-09T05:54:08.147894+00:00"
   ],
-  "gh:rohitg00/ai-engineering-from-scratch": [
-   219,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
   "hn:50816784": [
    493,
    "2026-12-09T06:54:09.685898+00:00"
   ],
-  "hn:50814250": [
-   236,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
   "tg:hacker_news_feed/134597": [
    167,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
-  "tg:hacker_news_feed/134598": [
-   166,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
-  "tg:hacker_news_feed/134599": [
-   172,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
-  "tg:hacker_news_feed/134600": [
-   160,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
-  "tg:hacker_news_feed/134601": [
-   151,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
-  "tg:hacker_news_feed/134602": [
-   150,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
-  "tg:hacker_news_feed/134603": [
-   159,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
-  "tg:hacker_news_feed/134605": [
-   153,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
-  "tg:hacker_news_feed/134609": [
-   150,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
-  "hn:50814242": [
-   267,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
-  "hn:50814270": [
-   71,
    "2026-12-09T06:54:09.685898+00:00"
   ],
   "tg:hacker_news_feed/134610": [
@@ -10971,29 +10919,93 @@
    312,
    "2026-12-09T06:54:09.685898+00:00"
   ],
-  "hn:50816582": [
-   124,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
   "hn:50813038": [
    212,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
-  "lobsters:xtgdzi": [
-   26,
    "2026-12-09T06:54:09.685898+00:00"
   ],
   "tg:hacker_news_feed/134613": [
    156,
    "2026-12-09T06:54:09.685898+00:00"
   ],
-  "tg:hacker_news_feed/134614": [
-   156,
-   "2026-12-09T06:54:09.685898+00:00"
-  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n47d5vc3rc2k": [
    52,
    "2026-12-09T06:54:09.685898+00:00"
+  ],
+  "gh:rohitg00/ai-engineering-from-scratch": [
+   219,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "hn:50814250": [
+   253,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "tg:hacker_news_feed/134598": [
+   166,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "tg:hacker_news_feed/134599": [
+   172,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "tg:hacker_news_feed/134600": [
+   161,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "tg:hacker_news_feed/134601": [
+   151,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "tg:hacker_news_feed/134602": [
+   151,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "tg:hacker_news_feed/134603": [
+   161,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "tg:hacker_news_feed/134605": [
+   153,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "tg:hacker_news_feed/134609": [
+   150,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "hn:50814242": [
+   273,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "hn:50814270": [
+   71,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "hn:50816582": [
+   137,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "lobsters:xtgdzi": [
+   32,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "tg:hacker_news_feed/134614": [
+   158,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "tg:hacker_news_feed/134615": [
+   150,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "tg:hacker_news_feed/134616": [
+   154,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "tg:hacker_news_feed/134617": [
+   153,
+   "2026-12-09T07:53:56.868953+00:00"
+  ],
+  "tg:hacker_news_feed/134618": [
+   155,
+   "2026-12-09T07:53:56.868953+00:00"
   ]
  },
  "skips": {
@@ -11021,7 +11033,7 @@
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 42,
+  "Hacker News Feed": 43,
   "GitHub Trending": 3
  },
  "posts_by_label": {
@@ -11068,7 +11080,7 @@
   "Rest of World": 1,
   "LangChain Blog": 1,
   "GitHub Trending": 27,
-  "Hacker News Feed": 79
+  "Hacker News Feed": 80
  },
  "last_post": {
   "Engadget": "2026-11-14T13:54:06.399584+00:00",
@@ -11114,7 +11126,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-11-12T05:53:48.515796+00:00",
   "GitHub Trending": "2026-12-09T06:05:07.666355+00:00",
-  "Hacker News Feed": "2026-12-09T07:05:17.635444+00:00"
+  "Hacker News Feed": "2026-12-09T08:05:50.402225+00:00"
  },
  "posts": {
   "1": {
@@ -14884,8 +14896,21 @@
    "votes": {},
    "message_id": 1875,
    "chat_id": -1004399820759
+  },
+  "269": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "چالش فنی مدیریت یک میلیارد اتصال همزمان روی لپ‌تاپ",
+   "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+   "at": "2026-12-09T07:54:01.430713+00:00",
+   "votes": {},
+   "message_id": 1876,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 269,
+ "next_post_id": 270,
  "last_update_id": 276814760
 }
