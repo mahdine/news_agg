@@ -1,6 +1,5 @@
 {
  "seen": [
-  "67d879bf81a4d165ab8f1213",
   "66e8704eec595f4f2617f9f8",
   "67180b58052c3d17e85f7da4",
   "6682a4c73029f65bb234b2d6",
@@ -2999,18 +2998,19 @@
   "tg:hacker_news_feed/134622",
   "lobsters:l9iu1f",
   "gh:XiaomingX/ai-money-maker-handbook",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4agzryg372u"
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4agzryg372u",
+  "tg:hacker_news_feed/134624"
  ],
  "posted": {
-  "viral": 1073,
+  "viral": 1074,
   "editorial": 1080
  },
  "recent_labels": [
-  "Hacker News",
   "GitHub Trending",
   "Hacker News Feed",
   "GitHub Trending",
-  "404 Media"
+  "404 Media",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4363,20 +4363,21 @@
     "TECH"
    ],
    "at": "2026-12-09T14:05:09.236762+00:00"
+  },
+  {
+   "title": "آموزش مفاهیم ریاضی برای برنامه‌نویسی گرافیک و شیدرها",
+   "url": "https://fragcoord.xyz/t/tf1bv2g5",
+   "source": "FragCoord.xyz",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.10916,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-09T14:54:41.197326+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "dynamic",
-    "quantizations",
-    "qwen3.8-27b",
-    "unsloth",
-    "update",
-    "v3.1"
-   ],
-   "at": "2026-11-14T05:53:47.665259+00:00"
-  },
   {
    "sig": [
     "ad-based",
@@ -8722,17 +8723,18 @@
    ],
    "at": "2026-12-09T14:05:09.236762+00:00",
    "url": "404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws"
+  },
+  {
+   "sig": [
+    "levels",
+    "math",
+    "shader"
+   ],
+   "at": "2026-12-09T14:54:41.197326+00:00",
+   "url": "fragcoord.xyz/t/tf1bv2g5"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134104": [
-   191,
-   "2026-11-24T16:53:58.189050+00:00"
-  ],
-  "tg:hacker_news_feed/134099": [
-   216,
-   "2026-11-24T17:53:52.558697+00:00"
-  ],
   "hn:50625384": [
    407,
    "2026-11-24T17:53:52.558697+00:00"
@@ -11065,65 +11067,73 @@
    27,
    "2026-12-09T12:54:00.979873+00:00"
   ],
-  "tg:hacker_news_feed/134614": [
-   167,
-   "2026-12-09T13:53:55.774585+00:00"
-  ],
-  "tg:hacker_news_feed/134618": [
-   170,
-   "2026-12-09T13:53:55.774585+00:00"
-  ],
-  "tg:hacker_news_feed/134620": [
-   156,
-   "2026-12-09T13:53:55.774585+00:00"
-  ],
-  "hn:50819142": [
-   142,
-   "2026-12-09T13:53:55.774585+00:00"
-  ],
-  "tg:hacker_news_feed/134621": [
-   171,
-   "2026-12-09T13:53:55.774585+00:00"
-  ],
-  "hn:50818230": [
-   134,
-   "2026-12-09T13:53:55.774585+00:00"
-  ],
-  "gh:langbot-app/LangBot": [
-   282,
-   "2026-12-09T13:53:55.774585+00:00"
-  ],
-  "gh:ethanplusai/sellbird": [
-   241,
-   "2026-12-09T13:53:55.774585+00:00"
-  ],
-  "hn:50819079": [
-   60,
-   "2026-12-09T13:53:55.774585+00:00"
-  ],
-  "gh:ruvnet/ruflo": [
-   470,
-   "2026-12-09T13:53:55.774585+00:00"
-  ],
-  "gh:rancher/rancher": [
-   168,
-   "2026-12-09T13:53:55.774585+00:00"
-  ],
-  "hn:50818115": [
-   161,
-   "2026-12-09T13:53:55.774585+00:00"
-  ],
-  "tg:hacker_news_feed/134624": [
-   155,
-   "2026-12-09T13:53:55.774585+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4agzryg372u": [
    142,
    "2026-12-09T13:53:55.774585+00:00"
   ],
+  "tg:hacker_news_feed/134614": [
+   168,
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "tg:hacker_news_feed/134618": [
+   170,
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "tg:hacker_news_feed/134620": [
+   156,
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "hn:50819142": [
+   168,
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "tg:hacker_news_feed/134621": [
+   172,
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "hn:50818230": [
+   162,
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "gh:langbot-app/LangBot": [
+   282,
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "gh:ethanplusai/sellbird": [
+   241,
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "hn:50819079": [
+   61,
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "gh:ruvnet/ruflo": [
+   470,
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "gh:rancher/rancher": [
+   168,
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "hn:50818115": [
+   166,
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "tg:hacker_news_feed/134624": [
+   160,
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
   "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n47wc3lbuk2g": [
    15,
-   "2026-12-09T13:53:55.774585+00:00"
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "hn:50820041": [
+   134,
+   "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "lobsters:nz3htz": [
+   27,
+   "2026-12-09T14:53:55.986884+00:00"
   ]
  },
  "skips": {
@@ -11198,7 +11208,7 @@
   "Rest of World": 1,
   "LangChain Blog": 1,
   "GitHub Trending": 29,
-  "Hacker News Feed": 82
+  "Hacker News Feed": 83
  },
  "last_post": {
   "Engadget": "2026-11-14T13:54:06.399584+00:00",
@@ -11244,7 +11254,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-11-12T05:53:48.515796+00:00",
   "GitHub Trending": "2026-12-09T13:05:12.908961+00:00",
-  "Hacker News Feed": "2026-12-09T11:54:10.992970+00:00"
+  "Hacker News Feed": "2026-12-09T14:54:41.197470+00:00"
  },
  "posts": {
   "1": {
@@ -15123,8 +15133,21 @@
    "votes": {},
    "message_id": 1883,
    "chat_id": -1004399820759
+  },
+  "277": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "آموزش مفاهیم ریاضی برای برنامه‌نویسی گرافیک و شیدرها",
+   "url": "https://fragcoord.xyz/t/tf1bv2g5",
+   "at": "2026-12-09T14:54:40.785284+00:00",
+   "votes": {},
+   "message_id": 1884,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 277,
+ "next_post_id": 278,
  "last_update_id": 276814760
 }
