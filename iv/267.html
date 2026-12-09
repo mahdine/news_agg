@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تبدیل هر وب‌سایت به یک CLI و اجرای Browser Use در مرورگر Chrome با حساب کاربری فعال</title>
+<meta name="description" content="هر وب‌سایت و نشست مرورگری را به رابط‌های قطعی (Deterministic) برای انسان‌ها و ایجنت‌های هوش مصنوعی تبدیل کنید. یا Browser Use را روی هر صفحه‌ای اجرا ک…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="تبدیل هر وب‌سایت به یک CLI و اجرای Browser Use در مرورگر Chrome با حساب کاربری فعال">
+<meta property="og:description" content="هر وب‌سایت و نشست مرورگری را به رابط‌های قطعی (Deterministic) برای انسان‌ها و ایجنت‌های هوش مصنوعی تبدیل کنید. یا Browser Use را روی هر صفحه‌ای اجرا ک…">
+<meta property="og:url" content="https://github.com/jackwener/OpenCLI">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/8bf7b262d0550f3c744ad792e85b164a01ee9746bc4d3a355efa4a920bc687ee/jackwener/OpenCLI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تبدیل هر وب‌سایت به یک CLI و اجرای Browser Use در مرورگر Chrome با حساب کاربری فعال">
+<meta name="twitter:description" content="هر وب‌سایت و نشست مرورگری را به رابط‌های قطعی (Deterministic) برای انسان‌ها و ایجنت‌های هوش مصنوعی تبدیل کنید. یا Browser Use را روی هر صفحه‌ای اجرا ک…">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/8bf7b262d0550f3c744ad792e85b164a01ee9746bc4d3a355efa4a920bc687ee/jackwener/OpenCLI">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/8bf7b262d0550f3c744ad792e85b164a01ee9746bc4d3a355efa4a920bc687ee/jackwener/OpenCLI" alt="" loading="lazy">
+<h1>تبدیل هر وب‌سایت به یک CLI و اجرای Browser Use در مرورگر Chrome با حساب کاربری فعال</h1>
+<p class="meta">GitHub Trending  ·  2026-12-09</p>
+<p>هر وب‌سایت و نشست مرورگری را به رابط‌های قطعی (Deterministic) برای انسان‌ها و ایجنت‌های هوش مصنوعی تبدیل کنید. یا Browser Use را روی هر صفحه‌ای اجرا کنید؛ پیمایش کنید، فرم‌ها را پر کنید، کلیک کنید، داده استخراج کنید و فرآیندها را خودکار سازید.</p>
+<p>OpenCLI یک CLI اتوماسیون مرورگر با هدف کلی برای ایجنت‌های هوش مصنوعی و جایگزینی برای agent-browser است (با مجوز Apache-2.0 و بیش از ۱۷۰ آداپتور داخلی برای سایت‌ها). از طریق Chrome با حساب کاربری فعال خود، وب‌سایت‌ها را پیمایش کنید، بررسی کنید، کلیک کنید، فرم‌ها را پر کنید، داده استخراج کنید و اسکرین‌شات بگیرید؛ بدون نیاز به استخراج کوکی و بدون سربار توکن LLM داخلی. نصب: `npm install -g @jackwener/opencli`</p>
+<p>OpenCLI یک سطح واحد برای سه نوع اتوماسیون مختلف در اختیار شما قرار می‌دهد:</p>
+<p>- استفاده از آداپتورهای داخلی برای سایت‌هایی مانند Bilibili، Zhihu، Xiaohongshu، Reddit، HackerNews، Twitter/X و بسیاری دیگر.</p>
+<p>- اجازه دهید ایجنت‌های هوش مصنوعی هر وب‌سایتی را کنترل کنند؛ مهارت opencli-browser را در ایجنت هوش مصنوعی خود (مانند Claude Code، Cursor و غیره) نصب کنید تا بتواند از طریق دستورات اولیه opencli browser، در مرورگر فعال شما پیمایش کند، کلیک کند، تایپ/پر کند، داده استخراج کند و صفحات را بررسی نماید.</p>
+<p>- نوشتن آداپتورهای جدید به صورت سرتاسری با استفاده از opencli browser و مهارت opencli-adapter-author که شما را از مرحله شناسایی اولیه تا رمزگشایی فیلدها، کدنویسی و تست آداپتور opencli راهنمایی می‌کند.</p>
+<p>دستورات به صورت پیش‌فرض از فرمت JSON استفاده می‌کنند: `{ &quot;ok&quot;: true, &quot;data&quot;: ... }`؛ در صورت شکست، خروجی به صورت `{ &quot;ok&quot;: false, &quot;error&quot;: { &quot;code&quot;: &quot;...&quot;, &quot;message&quot;: &quot;...&quot;, &quot;hint&quot;: &quot;...&quot; } }` در stdout با کد خروج غیر صفر نمایش داده می‌شود. لاگ‌ها از stderr استفاده می‌کنند. فرمت‌های صریح انسانی، راهنما، نسخه و تکمیل خودکار، فرمت‌های خاص خود را حفظ می‌کنند؛ حالت‌های دنبال‌کننده مرورگر (browser follow modes) از JSON Lines استفاده می‌کنند.</p>
+<p>`opencli list --site github`</p>
+<p>`opencli browser open https://example.com --session research`</p>
+<p>`opencli browser network --static --session research`</p>
+<p>`opencli browser chrome describe`</p>
+<p>`opencli adapter check github/search`</p>
+<p>دستور list قابلیت‌های فشرده و صفحه‌بندی شده (دستورات، مجموع، nextOffset) را برمی‌گرداند؛ آرگومان‌ها را با `&lt;command&gt; --help -f json` بخوانید. محدوده صفحه با `--session` تعیین می‌شود، فراخوانی‌های بومی Chrome نیازی به session ندارند. ایجاد آداپتور در دسته‌های adapter init|check|test گروه‌بندی شده است.</p>
+<p>دستورات `state --diagnostics` و `network --static` جایگزین `analyze` و `discover` شده‌اند.</p>
+<p>این تغییرات در نحو CLI و خروجی JSON اعمال شده است. آداپتورهای JS همچنان از `cli({...})`، `func(args)` و `func(page, args)` استفاده می‌کنند؛ `defaultFormat` در آداپتور دیگر مقدار پیش‌فرض CLI را تغییر نمی‌دهد.</p>
+<p>برای استفاده در دسکتاپ، با OpenCLIApp شروع کنید. این برنامه زمان‌اجرای OpenCLI را بسته‌بندی می‌کند، دستور مدیریت‌شده opencli را نصب نگه می‌دارد و یک رابط کاربری در System Tray برای تنظیمات، عیب‌یابی، به‌روزرسانی‌ها، فعال نگه داشتن ورود به مرورگر و تبدیل وب به Markdown در اختیار شما قرار می‌دهد.</p>
+<p>گزینه الف — OpenCLIApp (پیشنهادی برای macOS / Windows):</p>
+<p>آخرین نسخه برنامه را از https://opencli.info/download دانلود و نصب کنید، سپس برنامه را یک بار باز کرده و از صفحه System برای نصب یا تعمیر دستور opencli استفاده کنید.</p>
+<p>گزینه ب — نصب سراسری npm (فقط برای CLI / CI / سرورها): OpenCLI هنگام نصب از طریق npm به Node.js نسخه &gt;= 20.18.1 نیاز دارد.</p>
+<p>`node --version`</p>
+<p>`npm install -g @jackwener/opencli`</p>
+<p>OpenCLI از طریق یک افزونه سبک Browser Bridge به همراه یک دیمون (Daemon) کوچک محلی به Chrome/Chromium متصل می‌شود. دیمون در صورت نیاز به صورت خودکار شروع به کار می‌کند.</p>
+<p>گزینه الف — Chrome Web Store (پیشنهادی): OpenCLI را از Chrome Web Store نصب کنید.</p>
+<p>گزینه ب — نصب دستی:</p>
+<p>- آخرین فایل opencli-extension-v{version}.zip را از صفحه GitHub Releases دانلود کنید.</p>
+<p>- آن را از حالت فشرده خارج کنید، chrome://extensions را باز کرده و Developer mode را فعال کنید.</p>
+<p>- روی Load unpacked کلیک کرده و پوشه استخراج‌شده را انتخاب کنید.</p>
+<p>`opencli doctor`</p>
+<p>هر پروفایل Chrome نمونه افزونه OpenCLI مخصوص به خود را اجرا می‌کند. اگر از چندین پروفایل Chrome استفاده می‌کنید، پروفایل‌های متصل را لیست کرده و نام‌های مستعار محلی اختصاص دهید:</p>
+<p>`opencli profile list`</p>
+<p>`opencli profile rename &lt;contextId&gt; work`</p>
+<p>`opencli profile use work`</p>
+<p>`opencli --profile work browser main state`</p>
+<p>با تنها یک پروفایل متصل، OpenCLI به صورت خودکار از آن استفاده می‌کند. با چندین پروفایل متصل و بدون پروفایل پیش‌فرض، OpenCLI به جای حدس زدن، از شما می‌خواهد که انتخاب کنید.</p>
+<p>`opencli list`</p>
+<p>`opencli hackernews top --limit 5`</p>
+<p>`opencli bilibili hot --limit 5`</p>
+<p>زمانی که به جای یک نشست مرورگر زنده، به یک دستور قابل اعتماد نیاز دارید، مستقیماً از OpenCLI استفاده کنید:</p>
+<p>- `opencli list` تمام دستورات ثبت‌شده را نشان می‌دهد.</p>
+<p>- `opencli &lt;site&gt; &lt;command&gt;` یک آداپتور داخلی یا تولیدشده را اجرا می‌کند.</p>
+<p>- `opencli doctor` به عیب‌یابی اتصال مرورگر کمک می‌کند.</p>
+<p>اگر می‌خواهید دستورات خود را اضافه کنید، با راهنمای Extending OpenCLI شروع کنید. فایل README این موضوع را کوتاه نگه می‌دارد؛ راهنما ساختار دایرکتوری، مدل کنترل منبع و دستورات نصب را پوشش می‌دهد.</p>
+<p>برای حذف تب‌های موقت ایجاد شده پس از پایان یک گردش کار:</p>
+<p>`export OPENCLI_CLOSE_OWNED_TAB=1`</p>
+<p>`opencli web read --url https://example.com --stdout true`</p>
+<p># نشست‌های مرورگر چندمرحله‌ای بین فراخوانی‌ها باز می‌مانند؛ در پایان به صورت صریح آن‌ها را ببندید:</p>
+<p>`opencli browser close --session research`</p>
+<p>این کار باعث می‌شود فقط تب متعلق به نشست فعلی بسته شود. اگر تب دیگری باقی نمانده باشد، Chrome پنجره خود را به صورت خودکار می‌بندد؛ صفحات موجود کاربر و سایر نشست‌ها حفظ می‌شوند. تب‌های متصل (Bound tabs) جدا شده و باز می‌مانند. سیاست پیش‌فرض کانتینر قابل استفاده مجدد، انقضای غیرفعال، `--keep-tab true` و نشست‌های دائمی سایت بدون تغییر باقی می‌مانند. برای خواندن‌های یک‌باره از آداپتورهایی که در غیر این صورت یک نشست دائمی سایت را حفظ می‌کنند، از `--site-session ephemeral` استفاده کنید.</p>
+<p>پاک‌سازی از یک اقدام اختصاصی استفاده می‌کند، بنابراین افزونه‌های قدیمی‌تر آن را بدون آزاد کردن نشست رد می‌کنند و نیاز به تأیید افزونه دارد. اگر پاک‌سازی شکست بخورد یا افزونه بیش از حد قدیمی باشد، یک هشدار جدا از اقدام سایت گزارش می‌شود. پاک‌سازی مرورگر را به صورت صریح دوباره امتحان کنید یا تب آداپتور یک‌باره باقی‌مانده را به صورت دستی ببندید؛ نوشتن مجدد در سایت تکمیل‌شده را تکرار نکنید. بستن صریح مرورگر نیز با خطا خارج می‌شود؛ یک آداپتور یک‌باره همچنان می‌تواند نتیجه تکمیل‌شده خود را برگرداند.</p>
+<p>دستورات مرورگر OpenCLI برای استفاده توسط ایجنت‌های هوش مصنوعی طراحی شده‌اند، نه برای اجرای دستی. مهارت‌ها را در ایجنت هوش مصنوعی خود (مانند Claude Code، Cursor و غیره) نصب کنید تا ایجنت با استفاده از نشست Chrome فعال شما، از طرف شما وب‌سایت‌ها را کنترل کند.</p>
+<p>`npx skills add jackwener/opencli`</p>
+<p>یا فقط آنچه نیاز دارید را نصب کنید:</p>
+<p>`npx skills add jackwener/opencli --skill opencli-adapter-author`</p>
+<p>`npx skills add jackwener/opencli --skill opencli-autofix`</p>
+<p>`npx skills add jackwener/opencli --skill opencli-browser`</p>
+<p>`npx skills add jackwener/opencli --skill opencli-usage`</p>
+<p>OpenCLI دیگر مهارت‌های sitemap را ارائه نمی‌دهد. نسخه‌های قدیمی‌تر opencli-sitemap-author و opencli-browser-sitemap ممکن است پس از ارتقا در دایرکتوری مهارت‌های جداگانه ایجنت باقی بمانند. اگر باقی ماندند، در صورت امکان از جریان حذف ایجنت استفاده کنید؛ در غیر این صورت فقط آن دو دایرکتوری را حذف کنید (برای مثال ~/.agents/skills/opencli-sitemap-author). مکان آن بسته به ایجنت متفاوت است؛ بقیه دایرکتوری مهارت‌ها را حفظ کنید.</p>
+<p>هنگامی که opencli-browser نصب شد، ایجنت هوش مصنوعی شما می‌تواند:</p>
+<p>- با استفاده از مرورگر فعال شما به هر URL پیمایش کند</p>
+<p>- محتوای صفحه را از طریق اسنپ‌شات‌های ساختاریافته DOM (نه اسکرین‌شات) بخواند</p>
+<p>- تعامل داشته باشد — روی دکمه‌ها کلیک کند، فرم‌ها را پر کند، گزینه‌ها را انتخاب کند، کلیدها را فشار دهد</p>
+<p>- داده‌ها را از صفحه استخراج کند یا پاسخ‌های API شبکه را رهگیری کند</p>
+<p>- منتظر عناصر، متن یا تغییرات صفحه بماند</p>
+<p>ایجنت تمام دستورات opencli browser را به صورت داخلی مدیریت می‌کند — شما فقط آنچه می‌خواهید انجام شود را به زبان طبیعی توصیف می‌کنید.</p>
+<p>مراجع مهارت‌ها:</p>
+<p>- skills/opencli-browser/SKILL.md — کنترل Chrome به صورت موردی (پیمایش، پر کردن فرم‌ها، کلیک، استخراج)</p>
+<p>- skills/opencli-adapter-author/SKILL.md — نوشتن یک آداپتور جدید به صورت سرتاسری</p>
+<p>- skills/opencli-autofix/SKILL.md — تعمیر آداپتورهای خراب</p>
+<p>- skills/opencli-usage/SKILL.md — مرجع دستورات و سایت‌ها</p>
+<p>دستورات مرورگر موجود شامل open، state، click، type، fill، select، keys، wait، get، find، extract، frames، screenshot، scroll، back، eval، network، tab list، tab new، tab select، tab close، chrome describe، chrome call و close هستند.</p>
+<p>دستورات opencli browser برای عملیات صفحه به گزینه `--session &lt;name&gt;` نیاز دارند. `opencli browser --session work open &lt;url&gt;` و `opencli browser --session work tab new [url]` هر دو یک شناسه هدف (target ID) برمی‌گردانند. از `opencli browser --session work tab list` برای بررسی شناسه‌های هدف استفاده کنید، سپس `--tab &lt;targetId&gt;` را ارسال کنید تا یک دستور به تب خاصی هدایت شود. `tab new` یک تب جدید ایجاد می‌کند بدون اینکه هدف پیش‌فرض مرورگر را تغییر دهد؛ فقط `tab select &lt;targetId&gt;` آن تب را به هدف پیش‌فرض برای دستورات بعدی بدون هدف در همان نشست ارتقا می‌دهد.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/jackwener/OpenCLI">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
