@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.neowin.net/news/microsofts-mai-image-27-preview-beats-openais-gpt-image-25-flare-in-image-editing/",
   "https://www.androidpolice.com/android-18-phonebook-much-needed-privacy-upgrade/",
   "4d67c95a4687ca6b6ef6c45d104440b0",
   "https://www.theregister.com/a/5305887",
@@ -2999,18 +2998,19 @@
   "hn:50818064",
   "tg:hacker_news_feed/134615",
   "tg:hacker_news_feed/134616",
-  "tg:hacker_news_feed/134617"
+  "tg:hacker_news_feed/134617",
+  "hn:50818260"
  ],
  "posted": {
-  "viral": 1067,
+  "viral": 1068,
   "editorial": 1080
  },
  "recent_labels": [
-  "404 Media",
   "GitHub Trending",
   "Hacker News Feed",
   "Hacker News Feed",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Hacker News"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4287,21 +4287,22 @@
     "CLOUD"
    ],
    "at": "2026-12-09T09:05:02.048453+00:00"
+  },
+  {
+   "title": "اجرای کانتینرهای OCI روی FreeBSD بدون نیاز به ماشین مجازی",
+   "url": "https://daemonless.io/",
+   "source": "daemonless.io",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.10562,
+   "topics": [
+    "TECH",
+    "OPENSOURCE"
+   ],
+   "at": "2026-12-09T09:45:15.158954+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "0.3",
-    "lonewolf",
-    "rust",
-    "server",
-    "standalone",
-    "written",
-    "xmpp"
-   ],
-   "at": "2026-11-13T17:54:01.454823+00:00"
-  },
   {
    "sig": [
     "agents",
@@ -8615,13 +8616,20 @@
    ],
    "at": "2026-12-09T09:05:02.048453+00:00",
    "url": "developers.cloudflare.com/changelog/post/2026-12-08-general-availability"
+  },
+  {
+   "sig": [
+    "containers",
+    "daemonless.io",
+    "freebsd",
+    "native",
+    "oci"
+   ],
+   "at": "2026-12-09T09:45:15.158954+00:00",
+   "url": "daemonless.io"
   }
  ],
  "snapshots": {
-  "hn:50624487": [
-   394,
-   "2026-11-24T12:54:08.367678+00:00"
-  ],
   "tg:hacker_news_feed/134101": [
    179,
    "2026-11-24T12:54:08.367678+00:00"
@@ -10958,10 +10966,6 @@
    154,
    "2026-12-09T07:53:56.868953+00:00"
   ],
-  "gh:rohitg00/ai-engineering-from-scratch": [
-   219,
-   "2026-12-09T08:53:57.686267+00:00"
-  ],
   "tg:hacker_news_feed/134599": [
    172,
    "2026-12-09T08:53:57.686267+00:00"
@@ -10970,53 +10974,61 @@
    161,
    "2026-12-09T08:53:57.686267+00:00"
   ],
-  "tg:hacker_news_feed/134601": [
-   151,
-   "2026-12-09T08:53:57.686267+00:00"
-  ],
-  "tg:hacker_news_feed/134602": [
-   151,
-   "2026-12-09T08:53:57.686267+00:00"
-  ],
-  "tg:hacker_news_feed/134603": [
-   163,
-   "2026-12-09T08:53:57.686267+00:00"
-  ],
-  "tg:hacker_news_feed/134605": [
-   153,
-   "2026-12-09T08:53:57.686267+00:00"
-  ],
-  "tg:hacker_news_feed/134609": [
-   150,
-   "2026-12-09T08:53:57.686267+00:00"
-  ],
-  "hn:50816582": [
-   146,
-   "2026-12-09T08:53:57.686267+00:00"
-  ],
-  "lobsters:xtgdzi": [
-   39,
-   "2026-12-09T08:53:57.686267+00:00"
-  ],
-  "tg:hacker_news_feed/134614": [
-   160,
-   "2026-12-09T08:53:57.686267+00:00"
-  ],
   "tg:hacker_news_feed/134617": [
    153,
    "2026-12-09T08:53:57.686267+00:00"
   ],
+  "gh:rohitg00/ai-engineering-from-scratch": [
+   219,
+   "2026-12-09T09:34:20.074212+00:00"
+  ],
+  "tg:hacker_news_feed/134601": [
+   151,
+   "2026-12-09T09:34:20.074212+00:00"
+  ],
+  "tg:hacker_news_feed/134602": [
+   151,
+   "2026-12-09T09:34:20.074212+00:00"
+  ],
+  "tg:hacker_news_feed/134603": [
+   163,
+   "2026-12-09T09:34:20.074212+00:00"
+  ],
+  "tg:hacker_news_feed/134605": [
+   153,
+   "2026-12-09T09:34:20.074212+00:00"
+  ],
+  "tg:hacker_news_feed/134609": [
+   150,
+   "2026-12-09T09:34:20.074212+00:00"
+  ],
+  "hn:50816582": [
+   148,
+   "2026-12-09T09:34:20.074212+00:00"
+  ],
+  "lobsters:xtgdzi": [
+   44,
+   "2026-12-09T09:34:20.074212+00:00"
+  ],
+  "tg:hacker_news_feed/134614": [
+   160,
+   "2026-12-09T09:34:20.074212+00:00"
+  ],
   "tg:hacker_news_feed/134618": [
    162,
-   "2026-12-09T08:53:57.686267+00:00"
+   "2026-12-09T09:34:20.074212+00:00"
   ],
   "hn:50818663": [
-   135,
-   "2026-12-09T08:53:57.686267+00:00"
+   178,
+   "2026-12-09T09:34:20.074212+00:00"
   ],
   "tg:hacker_news_feed/134620": [
-   150,
-   "2026-12-09T08:53:57.686267+00:00"
+   151,
+   "2026-12-09T09:34:20.074212+00:00"
+  ],
+  "hn:50818260": [
+   60,
+   "2026-12-09T09:34:20.074212+00:00"
   ]
  },
  "skips": {
@@ -11063,7 +11075,7 @@
   "ZDNet": 6,
   "9to5Mac": 20,
   "EFF": 3,
-  "Hacker News": 236,
+  "Hacker News": 237,
   "TechSpot": 22,
   "The Hacker News": 38,
   "Latent Space": 7,
@@ -11109,7 +11121,7 @@
   "ZDNet": "2026-11-12T14:54:14.140225+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-09T04:05:07.405087+00:00",
+  "Hacker News": "2026-12-09T09:45:15.159082+00:00",
   "TechSpot": "2026-11-13T13:54:31.908780+00:00",
   "The Hacker News": "2026-11-13T12:54:54.280500+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
@@ -14934,8 +14946,22 @@
    "votes": {},
    "message_id": 1877,
    "chat_id": -1004399820759
+  },
+  "271": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "OPENSOURCE"
+   ],
+   "title": "اجرای کانتینرهای OCI روی FreeBSD بدون نیاز به ماشین مجازی",
+   "url": "https://daemonless.io/",
+   "at": "2026-12-09T09:34:21.876417+00:00",
+   "votes": {},
+   "message_id": 1878,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 271,
+ "next_post_id": 272,
  "last_update_id": 276814760
 }
