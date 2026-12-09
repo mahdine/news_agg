@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.androidpolice.com/android-18-phonebook-much-needed-privacy-upgrade/",
   "4d67c95a4687ca6b6ef6c45d104440b0",
   "https://www.theregister.com/a/5305887",
   "6900e13d340cdaa92bb7d0c9",
@@ -2999,17 +2998,18 @@
   "tg:hacker_news_feed/134615",
   "tg:hacker_news_feed/134616",
   "tg:hacker_news_feed/134617",
-  "hn:50818260"
+  "hn:50818260",
+  "hn:50818663"
  ],
  "posted": {
-  "viral": 1068,
+  "viral": 1069,
   "editorial": 1080
  },
  "recent_labels": [
-  "GitHub Trending",
   "Hacker News Feed",
   "Hacker News Feed",
   "Hacker News Feed",
+  "Hacker News",
   "Hacker News"
  ],
  "last_digest": "2026-12-04",
@@ -4300,41 +4300,21 @@
     "OPENSOURCE"
    ],
    "at": "2026-12-09T09:45:15.158954+00:00"
+  },
+  {
+   "title": "بازگشت Kodak به تولید میکروفیلم برای حفاظت از داده‌های دیجیتال",
+   "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+   "source": "kodak.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.10314,
+   "topics": [
+    "TECH"
+   ],
+   "at": "2026-12-09T10:05:46.313151+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agents",
-    "allowing",
-    "approval",
-    "behalf",
-    "card",
-    "chatgpt",
-    "check",
-    "codex",
-    "complete",
-    "dot",
-    "dots",
-    "enabling",
-    "existing",
-    "introducing",
-    "launches",
-    "lets",
-    "openai",
-    "protections",
-    "purchases",
-    "secure",
-    "seeing",
-    "shop",
-    "user",
-    "wallet",
-    "way",
-    "without",
-    "work"
-   ],
-   "at": "2026-11-13T17:54:10.685076+00:00"
-  },
   {
    "sig": [
     "7.6m",
@@ -8627,17 +8607,21 @@
    ],
    "at": "2026-12-09T09:45:15.158954+00:00",
    "url": "daemonless.io"
+  },
+  {
+   "sig": [
+    "kodak",
+    "long-term",
+    "microfilm",
+    "preservation",
+    "records",
+    "revives"
+   ],
+   "at": "2026-12-09T10:05:46.313151+00:00",
+   "url": "kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134101": [
-   179,
-   "2026-11-24T12:54:08.367678+00:00"
-  ],
-  "tg:hacker_news_feed/134102": [
-   157,
-   "2026-11-24T12:54:08.367678+00:00"
-  ],
   "hn:50625004": [
    230,
    "2026-11-24T12:54:08.367678+00:00"
@@ -10978,10 +10962,6 @@
    153,
    "2026-12-09T08:53:57.686267+00:00"
   ],
-  "gh:rohitg00/ai-engineering-from-scratch": [
-   219,
-   "2026-12-09T09:34:20.074212+00:00"
-  ],
   "tg:hacker_news_feed/134601": [
    151,
    "2026-12-09T09:34:20.074212+00:00"
@@ -10990,45 +10970,57 @@
    151,
    "2026-12-09T09:34:20.074212+00:00"
   ],
-  "tg:hacker_news_feed/134603": [
-   163,
-   "2026-12-09T09:34:20.074212+00:00"
-  ],
-  "tg:hacker_news_feed/134605": [
-   153,
-   "2026-12-09T09:34:20.074212+00:00"
-  ],
-  "tg:hacker_news_feed/134609": [
-   150,
-   "2026-12-09T09:34:20.074212+00:00"
-  ],
-  "hn:50816582": [
-   148,
-   "2026-12-09T09:34:20.074212+00:00"
-  ],
-  "lobsters:xtgdzi": [
-   44,
-   "2026-12-09T09:34:20.074212+00:00"
-  ],
-  "tg:hacker_news_feed/134614": [
-   160,
-   "2026-12-09T09:34:20.074212+00:00"
-  ],
-  "tg:hacker_news_feed/134618": [
-   162,
-   "2026-12-09T09:34:20.074212+00:00"
-  ],
-  "hn:50818663": [
-   178,
-   "2026-12-09T09:34:20.074212+00:00"
-  ],
-  "tg:hacker_news_feed/134620": [
-   151,
-   "2026-12-09T09:34:20.074212+00:00"
-  ],
   "hn:50818260": [
    60,
    "2026-12-09T09:34:20.074212+00:00"
+  ],
+  "gh:rohitg00/ai-engineering-from-scratch": [
+   219,
+   "2026-12-09T09:54:13.939430+00:00"
+  ],
+  "tg:hacker_news_feed/134603": [
+   163,
+   "2026-12-09T09:54:13.939430+00:00"
+  ],
+  "tg:hacker_news_feed/134605": [
+   153,
+   "2026-12-09T09:54:13.939430+00:00"
+  ],
+  "tg:hacker_news_feed/134609": [
+   150,
+   "2026-12-09T09:54:13.939430+00:00"
+  ],
+  "hn:50816582": [
+   154,
+   "2026-12-09T09:54:13.939430+00:00"
+  ],
+  "lobsters:xtgdzi": [
+   47,
+   "2026-12-09T09:54:13.939430+00:00"
+  ],
+  "tg:hacker_news_feed/134614": [
+   162,
+   "2026-12-09T09:54:13.939430+00:00"
+  ],
+  "tg:hacker_news_feed/134618": [
+   162,
+   "2026-12-09T09:54:13.939430+00:00"
+  ],
+  "hn:50818663": [
+   197,
+   "2026-12-09T09:54:13.939430+00:00"
+  ],
+  "tg:hacker_news_feed/134620": [
+   151,
+   "2026-12-09T09:54:13.939430+00:00"
+  ],
+  "hn:50819142": [
+   75,
+   "2026-12-09T09:54:13.939430+00:00"
+  ],
+  "tg:hacker_news_feed/134621": [
+   151,
+   "2026-12-09T09:54:13.939430+00:00"
   ]
  },
  "skips": {
@@ -11075,7 +11067,7 @@
   "ZDNet": 6,
   "9to5Mac": 20,
   "EFF": 3,
-  "Hacker News": 237,
+  "Hacker News": 238,
   "TechSpot": 22,
   "The Hacker News": 38,
   "Latent Space": 7,
@@ -11121,7 +11113,7 @@
   "ZDNet": "2026-11-12T14:54:14.140225+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-09T09:45:15.159082+00:00",
+  "Hacker News": "2026-12-09T10:05:46.313265+00:00",
   "TechSpot": "2026-11-13T13:54:31.908780+00:00",
   "The Hacker News": "2026-11-13T12:54:54.280500+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
@@ -14960,8 +14952,21 @@
    "votes": {},
    "message_id": 1878,
    "chat_id": -1004399820759
+  },
+  "272": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "TECH"
+   ],
+   "title": "بازگشت Kodak به تولید میکروفیلم برای حفاظت از داده‌های دیجیتال",
+   "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+   "at": "2026-12-09T09:54:31.349524+00:00",
+   "votes": {},
+   "message_id": 1879,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 272,
+ "next_post_id": 273,
  "last_update_id": 276814760
 }
