@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloudflare CLI (cf) نسخه 1.0 اکنون به‌طور عمومی در دسترس است</title>
+<meta name="description" content="Cloudflare CLI (cf) نسخه 1.0 اکنون به‌طور عمومی در دسترس است. cf رابط خط فرمان (CLI) پیش‌فرض و توصیه‌شده برای تمامی پروژه‌های Cloudflare، چه جدید و چه…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cloudflare CLI (cf) نسخه 1.0 اکنون به‌طور عمومی در دسترس است">
+<meta property="og:description" content="Cloudflare CLI (cf) نسخه 1.0 اکنون به‌طور عمومی در دسترس است. cf رابط خط فرمان (CLI) پیش‌فرض و توصیه‌شده برای تمامی پروژه‌های Cloudflare، چه جدید و چه…">
+<meta property="og:url" content="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/og.png?v=fea8d57e3790711b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cloudflare CLI (cf) نسخه 1.0 اکنون به‌طور عمومی در دسترس است">
+<meta name="twitter:description" content="Cloudflare CLI (cf) نسخه 1.0 اکنون به‌طور عمومی در دسترس است. cf رابط خط فرمان (CLI) پیش‌فرض و توصیه‌شده برای تمامی پروژه‌های Cloudflare، چه جدید و چه…">
+<meta name="twitter:image" content="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/og.png?v=fea8d57e3790711b">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/og.png?v=fea8d57e3790711b" alt="" loading="lazy">
+<h1>Cloudflare CLI (cf) نسخه 1.0 اکنون به‌طور عمومی در دسترس است</h1>
+<p class="meta">Hacker News Feed  ·  2026-12-09</p>
+<p>Cloudflare CLI (cf) نسخه 1.0 اکنون به‌طور عمومی در دسترس است. cf رابط خط فرمان (CLI) پیش‌فرض و توصیه‌شده برای تمامی پروژه‌های Cloudflare، چه جدید و چه موجود، است.</p>
+<p>برای نصب یا به‌روزرسانی به cf 1.0:</p>
+<p>npm install --global cf@latest</p>
+<p>yarn global add cf@latest</p>
+<p>pnpm add --global cf@latest</p>
+<p>اگر قبلاً یک نسخه کاندیدای (release candidate) اخیر را نصب کرده‌اید، می‌توانید با دستور cf self-update آن را در محل به‌روزرسانی کنید.</p>
+<p>رابط خط فرمان cf به شما و عامل (agent) شما اجازه می‌دهد از کل پلتفرم Cloudflare استفاده کنید. این ابزار بیش از ۲۹۰۰ دستور را ارائه می‌دهد که هر کدام مستقیماً از طرح‌واره (schema) API شرکت Cloudflare و از طریق یک CLI منسجم تولید شده‌اند.</p>
+<p>هر دستور API، خروجی JSON ساختاریافته را به خروجی استاندارد (standard output) می‌فرستد و اعلان‌ها، پیشرفت و متادیتای صفحه‌بندی را به خطای استاندارد (standard error) ارسال می‌کند؛ بنابراین دستورات در حالت تعاملی، در خط لوله‌های شل (shell pipelines) و با عامل‌های کدنویسی به یک شکل عمل می‌کنند. همچنین هر دستور API از --dry-run پشتیبانی می‌کند تا بتوانید پیش از ارسال درخواست‌ها، آن‌ها را پیش‌نمایش کنید.</p>
+<p>نه شما و نه عامل شما نیازی به حفظ کردن هزاران دستور یا مراجعه به مرورگر برای جستجوی فلگ‌ها ندارید:</p>
+<p>انتقال از wrangler.jsonc یا wrangler.toml به cloudflare.config.ts بزرگترین تغییر در مخزن شما و در عین حال بزرگترین دستاورد است:</p>
+<p>- بررسی نوع (Type-checked) برای ویرایشگرها و عامل‌ها: تکمیل خودکار و اعتبارسنجی TypeScript، فیلدهای نامعتبر، غلط‌های تایپی و گزینه‌های ناهماهنگ را در ویرایشگر شما و از طریق سرور زبانِ عامل کدنویسی‌تان، پیش از استقرار (deploy) شناسایی می‌کند.</p>
+<p>- استنتاج انواع بایندینگ (Inferred binding types): وارد کردن (Import) نقطه ورود Worker با استفاده از { type: &quot;cf-worker&quot; }، پیکربندی شما را مستقیماً به انواع Worker متصل می‌کند.</p>
+<p>- منطق واقعی TypeScript: به جای نگهداری فایل‌های پیکربندی جداگانه یا اسکریپت‌های قالب‌بندی سفارشی، از importها، توابع کمکی، متغیرهای محیطی و مقادیر async استفاده کنید.</p>
+<p>- حالت‌ها (Modes) به جای بلوک‌های محیطی تکراری: برای مدیریت تمیزِ محیط‌های staging، production و جایگزینی‌های Preview، از branch on mode و isPreview در داخل یک تابع واحد استفاده کنید.</p>
+<p>ابزار cf ایجاد پروژه، توسعه محلی، ساخت (build) و استقرار را بدون نیاز به بازنویسی خط لوله ساختِ پروژه‌های موجود در همان روز اول، به هم متصل می‌کند:</p>
+<p>- Vite و Rolldown به صورت پیش‌فرض: cf با افزونه Cloudflare Vite نسخه 2.0 (که آن هم به‌طور عمومی در دسترس است) ادغام می‌شود. این افزونه توسط Vite 8 و باندلر Rolldown مبتنی بر Rust (که در بنچمارک‌های Rolldown بین ۱۰ تا ۳۰ برابر سریع‌تر از Rollup است) قدرت می‌گیرد. پروژه‌ها بدون وابستگی به Wrangler از قابلیت جایگزینی ماژول داغ (HMR)، تولید خودکار نوع و سازگاری با اکوسیستم Vite بهره‌مند می‌شوند. اگر Worker موجود شما از Vite استفاده نمی‌کند، cf از باندلر Wrangler (esbuild) برای ساخت آن استفاده می‌کند تا با همان ابزارهایی که قبلاً استفاده می‌کردید، ساخته شود.</p>
+<p>- داربست‌بندی پروژه با cf init: اجرای دستور cf init my-worker یک Worker را با استفاده از Vite+ (ترکیبی از Vite، فرمت‌بندی، linting، بررسی نوع و تست‌هایی که در زمان اجرای Workers اجرا می‌شوند) ایجاد می‌کند. اجرای cf init . در یک برنامه موجود، فریم‌ورک‌های پشتیبانی‌شده را شناسایی کرده و آن‌ها را به‌طور خودکار برای Cloudflare پیکربندی می‌کند.</p>
+<p>- CI سریع‌تر — یک بار بسازید، سپس بدون ساخت مجدد مستقر کنید: دستور cf build یک آرتیفکت خروجی استاندارد شده را در .cloudflare/output/v1/ می‌نویسد که دستورات cf deploy ، cf previews deploy ، cf workers versions create و cf workers triggers deploy با استفاده از --prebuilt از آن استفاده می‌کنند. این امر به خط لوله‌های CI اجازه می‌دهد یک بار بسازند و دقیقاً همان آرتیفکت را مستقر کنند.</p>
+<p>مهاجرت از Wrangler تنها با یک دستور انجام می‌شود. ابتدا تغییرات را پیش‌نمایش کنید و سپس مهاجرت را در دایرکتوری پروژه خود اجرا کنید:</p>
+<p>دستور cf migrate فایل پیکربندی Wrangler شما را به cloudflare.config.ts تبدیل می‌کند، نام Worker، بایندینگ‌ها، شناسه‌های منابع، مسیرها و تریگرها را حفظ می‌کند، در صورت شناسایی فریم‌ورک، راه‌اندازی پروژه را انجام می‌دهد و هر مرحله باقی‌مانده برای تکمیل دستی را لیست می‌کند. برای راهنمای کامل، به بخش Migrate a Wrangler project مراجعه کنید.</p>
+<p>این دستور (prompt) را برای مهاجرت یک پروژه و مدیریت موارد بعدی مانند اسکریپت‌های package.json و کامنت‌های TODO کپی کنید:</p>
+<p>در کنار cf 1.0، شرکت Cloudflare مستندات جدید API خود را نیز راه‌اندازی کرده است. مرجع به‌روزرسانی‌شده API سریع‌تر بارگذاری می‌شود و دستور cf CLI مربوطه را در کنار هر نقطه پایانی (endpoint) API مستند می‌کند.</p>
+<p>اگر از نسخه 1.0.0-rc.1 یا نسخه‌های کاندیدای قدیمی‌تر ارتقا می‌دهید، این تغییرات اساسی (breaking changes) را بررسی کنید:</p>
+<p>- محافظت در برابر عدم تطابق حساب هنگام استقرار: دستورات cf deploy ، cf previews deploy ، cf workers versions create و cf workers triggers deploy اکنون اگر CLOUDFLARE_ACCOUNT_ID با accountId ثبت‌شده در خروجی ساخت (Build Output) متفاوت باشد، پیش از ارسال درخواست‌های API متوقف می‌شوند. CLOUDFLARE_ACCOUNT_ID را حذف یا هماهنگ کنید، یا accountId را در cloudflare.config.ts به‌روزرسانی کرده و دوباره بسازید.</p>
+<p>- گزینه‌های cf migrate: مسیر پیکربندی غیرپیش‌فرض Wrangler را با استفاده از --wrangler-config &lt;PATH&gt; به جای آرگومان موقعیتی (positional argument) ارسال کنید. فلگ‌های --bundler و --no-install حذف شده‌اند.</p>
+<p>- حذف cf init workers: برای مقداردهی اولیه یک پروژه Worker، مستقیماً از cf init استفاده کنید.</p>
+<p>- دستور cf self-update: دستور cf update به cf self-update تغییر نام یافته است (cf update به عنوان یک نام مستعار سازگاریِ مخفی همچنان در دسترس است).</p>
+<p>- حذف observability tail: دستورات cf o11y telemetry live-tail و cf o11y telemetry heartbeat حذف شده‌اند. برای پخش زنده لاگ‌ها و رویدادهای مشاهده‌پذیری از cf observability tail استفاده کنید.</p>
+<p>- تغییر نام دستورات API: چندین دستور تولیدشده API با قراردادهای منسجم فعل و عملیات گروهی (bulk-operation) بدون نام‌های مستعار سازگاری هماهنگ شدند، از جمله:</p>
+<p>- cf dns records batch → cf dns records bulk-apply</p>
+<p>- cf hyperdrive update → cf hyperdrive edit</p>
+<p>- cf organizations members batch create → cf organizations members bulk-create --organization-id &lt;ID&gt;</p>
+<p>- cf vectorize insert , upsert , query , get-by-ids , delete-by-ids و list-vectors → cf vectorize vectors insert , upsert , query , bulk-get , bulk-delete و list</p>
+<p>- cf vectorize metadata-index → cf vectorize metadata-indexes</p>
+<p>- cf workers deployments create نام‌های --code-update-strategy-mode و --code-update-strategy-max-delay را به --durable-objects-code-update-mode و --durable-objects-code-update-max-delay تغییر می‌دهد.</p>
+<p>اگر از نسخه‌های بتای قدیمی‌تر ارتقا می‌دهید، cf 1.0 به آخرین نسخه‌های LTS یا آخرین نسخه فعال Node.js، افزونه @cloudflare/vite-plugin نسخه 2.0 یا بالاتر برای پروژه‌های مبتنی بر Vite، و Wrangler نسخه 4.163.0 یا بالاتر برای پروژه‌هایی که با Wrangler ساخته می‌شوند، نیاز دارد. برای لیست کامل تغییر نام‌ها و تغییرات، به یادداشت‌های انتشار Cloudflare CLI مراجعه کنید.</p>
+<p>- دستور cf deploy پیش از جایگزینی تقسیم ترافیک فعال Worker با یک استقرار ۱۰۰ درصدی، درخواست تایید می‌کند. برای رد کردن این اعلان در اتوماسیون، از --force استفاده کنید.</p>
+<p>- دستور cf previews deploy --secrets-file اسرار را با یک استقرار Preview در همان فرمت .env یا JSON مشابه cf deploy --secrets-file آپلود می‌کند.</p>
+<p>- دستورات cf deploy ، cf previews deploy ، cf workers versions create و cf workers triggers deploy در صورت عدم استفاده از --mode، به‌طور خودکار فایل‌های .env.&lt;MODE&gt; و .env.&lt;MODE&gt;.local را برای حالتی که در خروجی ساخت ثبت شده است، بارگذاری می‌کنند.</p>
+<p>- دستور cf migrate هنگام شناسایی فریم‌ورک، راه‌اندازی پروژه را به‌طور خودکار انجام می‌دهد، وابستگی‌های مورد نیاز را نصب کرده و فایل‌های پیکربندی فریم‌ورک را ایجاد یا به‌روزرسانی می‌کند.</p>
+<p>- دستورات cf init . ، cf dev ، cf build و cf deploy در صورتی که فایل پیکربندی Wrangler مهاجرت‌نشده وجود داشته باشد و مهاجرت اجرا نشود، بدون تغییر فایل‌ها متوقف می‌شوند.</p>
+<p>- استقرارهای ایستا موقعیتی (cf deploy ./dist) در صورت عدم وجود فایل .assetsignore، قوانین پیش‌فرض .assetsignore را اعمال می‌کنند که از آپلود فایل‌های پروژه مانند /package.json و /tsconfig.json جلوگیری می‌کند.</p>
+<p>- تصاویر کانتینر محلی که توسط خروجی ساخت ارجاع داده شده‌اند، پس از آپلود حفظ می‌شوند تا استقرارهای مکرر --prebuilt برای کانتینرهای استاندارد و مدیریت‌شده توسط Durable Object با موفقیت انجام شوند.</p>
+<p>- راه‌اندازی پروژه، فایل‌های package.json و tsconfig.json مفقود را ایجاد می‌کند در حالی که اسکریپت‌ها و تنظیمات کامپایلر موجود را حفظ می‌کند.</p>
+<p>- دستور cf self-update یک نصب جهانی یا پروژه‌ای cf را با استفاده از مدیر بسته آن، از جمله نصب‌های جهانی Vite+، به‌روزرسانی می‌کند و با --dry-run دستور را پیش‌نمایش می‌کند.</p>
+<p>- دستور cf complete &lt;SHELL&gt; --install یک اسکریپت تکمیل شل ایستا را در دایرکتوری پیکربندی cf می‌نویسد تا bash، zsh، fish و PowerShell بدون نیاز به اجرای cf در هر بار راه‌اندازی شل، تکمیل‌ها را بارگذاری کنند.</p>
+<p>- دستور cf durable-objects export دیتابیس یک Durable Object مبتنی بر SQLite را به عنوان یک فایل SQLite واحد بدون بیدار کردن شیء دانلود می‌کند، که شامل اشیاء در حوزه قضایی (jurisdiction) us نیز می‌شود.</p>
+<p>- دستورات cf workers مبتنی بر API (مانند secrets ، versions ، deployments ، get و delete) در صورت عدم استفاده از --worker، به‌طور پیش‌فرض از worker.name موجود در cloudflare.config.ts استفاده می‌کنند.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
