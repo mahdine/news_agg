@@ -1,8 +1,5 @@
 {
  "seen": [
-  "66e8704eec595f4f2617f9f8",
-  "67180b58052c3d17e85f7da4",
-  "6682a4c73029f65bb234b2d6",
   "66f197b41b1d2e8dde4bb52f",
   "68a74f4bac61cbbb255166f7",
   "67100c9a82459143cee93f27",
@@ -2999,17 +2996,20 @@
   "lobsters:l9iu1f",
   "gh:XiaomingX/ai-money-maker-handbook",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4agzryg372u",
-  "tg:hacker_news_feed/134624"
+  "tg:hacker_news_feed/134624",
+  "hn:50823054",
+  "tg:hacker_news_feed/134625",
+  "hn:50818230"
  ],
  "posted": {
-  "viral": 1074,
+  "viral": 1075,
   "editorial": 1080
  },
  "recent_labels": [
-  "GitHub Trending",
   "Hacker News Feed",
   "GitHub Trending",
   "404 Media",
+  "Hacker News Feed",
   "Hacker News Feed"
  ],
  "last_digest": "2026-12-04",
@@ -4375,21 +4375,22 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-09T14:54:41.197326+00:00"
+  },
+  {
+   "title": "طراحی و ساخت تراشه ASIC برای سوئیچ شبکه",
+   "url": "https://essenceia.github.io/projects/expresso/",
+   "source": "essenceia.github.io",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.67728,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-09T16:07:00.672938+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "ad-based",
-    "agencies",
-    "found",
-    "security",
-    "surveillance",
-    "system",
-    "worldwide"
-   ],
-   "at": "2026-11-14T06:53:47.852226+00:00"
-  },
   {
    "sig": [
     "bhyve",
@@ -8732,25 +8733,20 @@
    ],
    "at": "2026-12-09T14:54:41.197326+00:00",
    "url": "fragcoord.xyz/t/tf1bv2g5"
+  },
+  {
+   "sig": [
+    "asic",
+    "building",
+    "chip",
+    "networking",
+    "switch"
+   ],
+   "at": "2026-12-09T16:07:00.672938+00:00",
+   "url": "essenceia.github.io/projects/expresso"
   }
  ],
  "snapshots": {
-  "hn:50625384": [
-   407,
-   "2026-11-24T17:53:52.558697+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n32uajxyrs2e": [
-   223,
-   "2026-11-24T17:53:52.558697+00:00"
-  ],
-  "lobsters:rfcgkx": [
-   56,
-   "2026-11-25T01:54:04.752317+00:00"
-  ],
-  "hn:50634658": [
-   243,
-   "2026-11-25T01:54:04.752317+00:00"
-  ],
   "tg:hacker_news_feed/134124": [
    161,
    "2026-11-25T01:54:04.752317+00:00"
@@ -11071,50 +11067,6 @@
    142,
    "2026-12-09T13:53:55.774585+00:00"
   ],
-  "tg:hacker_news_feed/134614": [
-   168,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
-  "tg:hacker_news_feed/134618": [
-   170,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
-  "tg:hacker_news_feed/134620": [
-   156,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
-  "hn:50819142": [
-   168,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
-  "tg:hacker_news_feed/134621": [
-   172,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
-  "hn:50818230": [
-   162,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
-  "gh:langbot-app/LangBot": [
-   282,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
-  "gh:ethanplusai/sellbird": [
-   241,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
-  "hn:50819079": [
-   61,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
-  "gh:ruvnet/ruflo": [
-   470,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
-  "gh:rancher/rancher": [
-   168,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
   "hn:50818115": [
    166,
    "2026-12-09T14:53:55.986884+00:00"
@@ -11123,17 +11075,77 @@
    160,
    "2026-12-09T14:53:55.986884+00:00"
   ],
-  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n47wc3lbuk2g": [
-   15,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
-  "hn:50820041": [
-   134,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
   "lobsters:nz3htz": [
    27,
    "2026-12-09T14:53:55.986884+00:00"
+  ],
+  "tg:hacker_news_feed/134614": [
+   168,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "tg:hacker_news_feed/134618": [
+   171,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "tg:hacker_news_feed/134620": [
+   156,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "hn:50819142": [
+   181,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "tg:hacker_news_feed/134621": [
+   174,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "hn:50818230": [
+   198,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "gh:langbot-app/LangBot": [
+   387,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "gh:ethanplusai/sellbird": [
+   241,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "hn:50819079": [
+   63,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "gh:ruvnet/ruflo": [
+   470,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "gh:rancher/rancher": [
+   168,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n47wc3lbuk2g": [
+   16,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "hn:50820041": [
+   152,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "hn:50823054": [
+   258,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "hn:50821821": [
+   160,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "tg:hacker_news_feed/134625": [
+   158,
+   "2026-12-09T15:54:05.704850+00:00"
+  ],
+  "gh:unslothai/unsloth": [
+   344,
+   "2026-12-09T15:54:05.704850+00:00"
   ]
  },
  "skips": {
@@ -11142,7 +11154,7 @@
   "Wired": 30,
   "TechRadar": 9,
   "Lobsters": 11,
-  "Hacker News": 86,
+  "Hacker News": 87,
   "The Next Web": 1,
   "404 Media": 32,
   "Emily M. Bender": 12,
@@ -11208,7 +11220,7 @@
   "Rest of World": 1,
   "LangChain Blog": 1,
   "GitHub Trending": 29,
-  "Hacker News Feed": 83
+  "Hacker News Feed": 84
  },
  "last_post": {
   "Engadget": "2026-11-14T13:54:06.399584+00:00",
@@ -11254,7 +11266,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-11-12T05:53:48.515796+00:00",
   "GitHub Trending": "2026-12-09T13:05:12.908961+00:00",
-  "Hacker News Feed": "2026-12-09T14:54:41.197470+00:00"
+  "Hacker News Feed": "2026-12-09T16:07:00.673061+00:00"
  },
  "posts": {
   "1": {
@@ -15146,8 +15158,22 @@
    "votes": {},
    "message_id": 1884,
    "chat_id": -1004399820759
+  },
+  "278": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "طراحی و ساخت تراشه ASIC برای سوئیچ شبکه",
+   "url": "https://essenceia.github.io/projects/expresso/",
+   "at": "2026-12-09T15:54:31.137036+00:00",
+   "votes": {},
+   "message_id": 1885,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 278,
+ "next_post_id": 279,
  "last_update_id": 276814760
 }
