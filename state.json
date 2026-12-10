@@ -1,7 +1,5 @@
 {
  "seen": [
-  "T5ayaBTuq2w9WrKEZfHNme",
-  "https://9to5mac.com/?p=1076184",
   "https://www.engadget.com/2299227/meta-tamagotchi-like-ai-digital-pet-app-waddle-world/",
   "https://www.theverge.com/?p=1020410",
   "https://www.techspot.com/news/114360-microsoft-tricks-keep-users-edge-detailed-new-report.html",
@@ -2999,18 +2997,20 @@
   "hn:50836021",
   "tg:hacker_news_feed/134659",
   "https://yro.slashdot.org/story/26/12/10/063216/anthropic-ceo-personally-approved-book-torrenting-umpg-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "nCHsc9nHgtZwkViPyLeAW6"
+  "nCHsc9nHgtZwkViPyLeAW6",
+  "tg:hacker_news_feed/134661",
+  "hn:50837118"
  ],
  "posted": {
-  "viral": 1083,
+  "viral": 1084,
   "editorial": 1086
  },
  "recent_labels": [
-  "Google AI",
   "GitHub Trending",
   "Hacker News Feed",
   "Cloudflare",
-  "Slashdot"
+  "Slashdot",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4571,21 +4571,23 @@
     "CHATBOT"
    ],
    "at": "2026-12-10T13:54:18.968779+00:00"
+  },
+  {
+   "title": "خطای مالی گیت‌هاب در پرداخت کمک‌های مالی به توسعه‌دهندگان",
+   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "source": "hyperknot",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.40156,
+   "topics": [
+    "TECH",
+    "MICROSOFT",
+    "OPENSOURCE"
+   ],
+   "at": "2026-12-10T15:06:04.210898+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "apple",
-    "basic",
-    "building",
-    "computer",
-    "did",
-    "woz",
-    "write"
-   ],
-   "at": "2026-11-15T05:53:48.390429+00:00"
-  },
   {
    "sig": [
     "air",
@@ -9019,33 +9021,20 @@
    ],
    "at": "2026-12-10T13:54:18.968779+00:00",
    "url": "yro.slashdot.org/story/26/12/10/063216/anthropic-ceo-personally-approved-book-torrenting-umpg-says"
+  },
+  {
+   "sig": [
+    "donation",
+    "fee",
+    "github",
+    "sponsors",
+    "took"
+   ],
+   "at": "2026-12-10T15:06:04.210898+00:00",
+   "url": "hyperknot.com/blog/github-sponsors-fee-bug"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134417": [
-   158,
-   "2026-12-03T16:53:58.478103+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3rpxl56dk2s": [
-   10,
-   "2026-12-03T16:53:58.478103+00:00"
-  ],
-  "tg:hacker_news_feed/134401": [
-   179,
-   "2026-12-03T17:53:56.934427+00:00"
-  ],
-  "tg:hacker_news_feed/134402": [
-   152,
-   "2026-12-03T17:53:56.934427+00:00"
-  ],
-  "tg:hacker_news_feed/134403": [
-   177,
-   "2026-12-03T17:53:56.934427+00:00"
-  ],
-  "tg:hacker_news_feed/134404": [
-   160,
-   "2026-12-03T17:53:56.934427+00:00"
-  ],
   "tg:hacker_news_feed/134405": [
    165,
    "2026-12-03T17:53:56.934427+00:00"
@@ -11342,85 +11331,109 @@
    151,
    "2026-12-10T12:54:03.871598+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   438,
-   "2026-12-10T13:54:04.999141+00:00"
-  ],
-  "tg:hacker_news_feed/134648": [
-   164,
-   "2026-12-10T13:54:04.999141+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4buqacdps2y": [
    378,
    "2026-12-10T13:54:04.999141+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   438,
+   "2026-12-10T14:54:16.554422+00:00"
+  ],
+  "tg:hacker_news_feed/134648": [
+   165,
+   "2026-12-10T14:54:16.554422+00:00"
+  ],
   "tg:hacker_news_feed/134649": [
    155,
-   "2026-12-10T13:54:04.999141+00:00"
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "tg:hacker_news_feed/134652": [
    171,
-   "2026-12-10T13:54:04.999141+00:00"
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "tg:hacker_news_feed/134656": [
-   155,
-   "2026-12-10T13:54:04.999141+00:00"
+   156,
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "hn:50834526": [
-   121,
-   "2026-12-10T13:54:04.999141+00:00"
+   130,
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "lobsters:ojdbod": [
-   36,
-   "2026-12-10T13:54:04.999141+00:00"
+   39,
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "tg:hacker_news_feed/134658": [
-   157,
-   "2026-12-10T13:54:04.999141+00:00"
+   158,
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "gh:zed-industries/gpui": [
    918,
-   "2026-12-10T13:54:04.999141+00:00"
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "gh:MiniMax-AI/minimax-code": [
    200,
-   "2026-12-10T13:54:04.999141+00:00"
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "hn:50836606": [
-   620,
-   "2026-12-10T13:54:04.999141+00:00"
+   775,
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "hn:50837118": [
-   977,
-   "2026-12-10T13:54:04.999141+00:00"
+   1705,
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "hn:50835942": [
-   252,
-   "2026-12-10T13:54:04.999141+00:00"
+   321,
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "hn:50835309": [
-   150,
-   "2026-12-10T13:54:04.999141+00:00"
+   175,
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "hn:50834014": [
-   77,
-   "2026-12-10T13:54:04.999141+00:00"
+   83,
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "tg:hacker_news_feed/134660": [
-   184,
-   "2026-12-10T13:54:04.999141+00:00"
+   190,
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "hn:50834275": [
-   52,
-   "2026-12-10T13:54:04.999141+00:00"
+   54,
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "tg:hacker_news_feed/134661": [
-   286,
-   "2026-12-10T13:54:04.999141+00:00"
+   296,
+   "2026-12-10T14:54:16.554422+00:00"
   ],
   "tg:hacker_news_feed/134662": [
+   156,
+   "2026-12-10T14:54:16.554422+00:00"
+  ],
+  "hn:50835970": [
+   78,
+   "2026-12-10T14:54:16.554422+00:00"
+  ],
+  "hn:50833907": [
+   83,
+   "2026-12-10T14:54:16.554422+00:00"
+  ],
+  "tg:hacker_news_feed/134663": [
    152,
-   "2026-12-10T13:54:04.999141+00:00"
+   "2026-12-10T14:54:16.554422+00:00"
+  ],
+  "tg:hacker_news_feed/134665": [
+   158,
+   "2026-12-10T14:54:16.554422+00:00"
+  ],
+  "tg:hacker_news_feed/134666": [
+   155,
+   "2026-12-10T14:54:16.554422+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4d4kxduwc26": [
+   63,
+   "2026-12-10T14:54:16.554422+00:00"
   ]
  },
  "skips": {
@@ -11495,7 +11508,7 @@
   "Rest of World": 1,
   "LangChain Blog": 1,
   "GitHub Trending": 31,
-  "Hacker News Feed": 88
+  "Hacker News Feed": 89
  },
  "last_post": {
   "Engadget": "2026-11-14T13:54:06.399584+00:00",
@@ -11541,7 +11554,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-11-12T05:53:48.515796+00:00",
   "GitHub Trending": "2026-12-10T11:07:12.128726+00:00",
-  "Hacker News Feed": "2026-12-10T12:05:00.382788+00:00"
+  "Hacker News Feed": "2026-12-10T15:06:04.211024+00:00"
  },
  "posts": {
   "1": {
@@ -15644,8 +15657,23 @@
    "votes": {},
    "message_id": 1899,
    "chat_id": -1004399820759
+  },
+  "293": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "MICROSOFT",
+    "OPENSOURCE"
+   ],
+   "title": "خطای مالی گیت‌هاب در پرداخت کمک‌های مالی به توسعه‌دهندگان",
+   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "at": "2026-12-10T14:54:31.685212+00:00",
+   "votes": {},
+   "message_id": 1900,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 293,
+ "next_post_id": 294,
  "last_update_id": 276814760
 }
