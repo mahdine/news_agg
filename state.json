@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.androidpolice.com/gemini-notebook-record-meetings-catch/",
-  "https://www.neowin.net/news/microsoft-is-removing-sharepoint-server-support-from-mobile-apps-next-month/",
-  "hn:50267569",
   "hn:50270764",
   "https://simonwillison.net/2026/Oct/28/terk-terkowitz/",
   "6ad123ca8f0396c58f0a3709",
@@ -2999,18 +2996,21 @@
   "1481076",
   "hn:50829443",
   "https://techcrunch.com/?p=3197251",
-  "4353eb0a7ac081682e95973921fbf782"
+  "4353eb0a7ac081682e95973921fbf782",
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "hn:50830140",
+  "https://www.neowin.net/news/google-ai-ultra-adds-third-party-coding-agent-support-but-theres-a-privacy-catch/"
  ],
  "posted": {
   "viral": 1081,
-  "editorial": 1083
+  "editorial": 1084
  },
  "recent_labels": [
-  "GitHub Trending",
   "Wired",
   "Hacker News Feed",
   "Hacker News Feed",
-  "ZDNet"
+  "ZDNet",
+  "Google AI"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4504,25 +4504,23 @@
     "CHATBOT"
    ],
    "at": "2026-12-10T09:06:13.874854+00:00"
+  },
+  {
+   "title": "استفاده از مدل‌های Gemini ۴ در ابزارهای برنامه‌نویسی شخص ثالث",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "Google AI",
+   "label": "Google AI",
+   "pool": "editorial",
+   "score": 0.32342,
+   "topics": [
+    "AI",
+    "GOOGLE",
+    "CHATBOT"
+   ],
+   "at": "2026-12-10T10:05:19.032148+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "app",
-    "apps.apple.com",
-    "appstore",
-    "code",
-    "github",
-    "id683075",
-    "licensed",
-    "live",
-    "mit",
-    "source",
-    "yourec"
-   ],
-   "at": "2026-11-14T17:53:47.726658+00:00"
-  },
   {
    "sig": [
     "anyone",
@@ -8921,25 +8919,28 @@
    ],
    "at": "2026-12-10T09:06:13.874854+00:00",
    "url": "zdnet.com/business/claude-artifacts-hub-share-coworkers"
+  },
+  {
+   "sig": [
+    "adds",
+    "agent",
+    "agents",
+    "catch",
+    "coding",
+    "eligible",
+    "google",
+    "plan",
+    "privacy",
+    "support",
+    "there",
+    "third-party",
+    "ultra"
+   ],
+   "at": "2026-12-10T10:05:19.032148+00:00",
+   "url": "blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134398": [
-   154,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "tg:hacker_news_feed/134399": [
-   153,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "hn:50743564": [
-   144,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
-  "lobsters:pqbxd3": [
-   25,
-   "2026-12-03T13:54:10.619532+00:00"
-  ],
   "hn:50740295": [
    74,
    "2026-12-03T14:54:01.141212+00:00"
@@ -11176,22 +11177,6 @@
    154,
    "2026-12-10T07:54:07.293402+00:00"
   ],
-  "gh:langbot-app/LangBot": [
-   265,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "gh:ruvnet/ruflo": [
-   465,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "gh:unslothai/unsloth": [
-   344,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "hn:50830140": [
-   270,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
   "hn:50829167": [
    780,
    "2026-12-10T08:53:58.334521+00:00"
@@ -11232,80 +11217,12 @@
    194,
    "2026-12-10T08:53:58.334521+00:00"
   ],
-  "tg:hacker_news_feed/134642": [
-   183,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "tg:hacker_news_feed/134643": [
-   156,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "tg:hacker_news_feed/134644": [
-   165,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "tg:hacker_news_feed/134645": [
-   168,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "tg:hacker_news_feed/134646": [
-   163,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4bay4opkc2b": [
    253,
    "2026-12-10T08:53:58.334521+00:00"
   ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4bfciatoc2w": [
-   57,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
   "hn:50829443": [
    306,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4bolfv4jk24": [
-   58,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "hn:50831882": [
-   226,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "hn:50831834": [
-   297,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "hn:50831621": [
-   222,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "tg:hacker_news_feed/134648": [
-   161,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4buqacdps2y": [
-   339,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "tg:hacker_news_feed/134649": [
-   155,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "gh:BitterSecurity/Decepticon": [
-   601,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "tg:hacker_news_feed/134652": [
-   164,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "hn:50831638": [
-   74,
-   "2026-12-10T08:53:58.334521+00:00"
-  ],
-  "hn:50831582": [
-   124,
    "2026-12-10T08:53:58.334521+00:00"
   ],
   "hn:50829150": [
@@ -11316,13 +11233,113 @@
    25,
    "2026-12-10T08:53:58.334521+00:00"
   ],
-  "tg:hacker_news_feed/134655": [
+  "gh:langbot-app/LangBot": [
+   265,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "gh:ruvnet/ruflo": [
+   465,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "gh:unslothai/unsloth": [
+   344,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "hn:50830140": [
+   274,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "tg:hacker_news_feed/134642": [
+   184,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "tg:hacker_news_feed/134643": [
+   156,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "tg:hacker_news_feed/134644": [
+   166,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "tg:hacker_news_feed/134645": [
+   168,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "tg:hacker_news_feed/134646": [
+   164,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4bfciatoc2w": [
+   57,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4bolfv4jk24": [
+   61,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "hn:50831882": [
+   243,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "hn:50831834": [
+   316,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "hn:50831621": [
+   230,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "tg:hacker_news_feed/134648": [
+   161,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4buqacdps2y": [
+   342,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "tg:hacker_news_feed/134649": [
    155,
-   "2026-12-10T08:53:58.334521+00:00"
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "gh:BitterSecurity/Decepticon": [
+   601,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "tg:hacker_news_feed/134652": [
+   166,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "hn:50831638": [
+   76,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "hn:50831582": [
+   133,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "tg:hacker_news_feed/134655": [
+   159,
+   "2026-12-10T09:54:09.652171+00:00"
   ],
   "tg:hacker_news_feed/134656": [
-   150,
-   "2026-12-10T08:53:58.334521+00:00"
+   152,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "hn:50834526": [
+   73,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "lobsters:ojdbod": [
+   25,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "tg:hacker_news_feed/134657": [
+   154,
+   "2026-12-10T09:54:09.652171+00:00"
+  ],
+  "tg:hacker_news_feed/134658": [
+   153,
+   "2026-12-10T09:54:09.652171+00:00"
   ]
  },
  "skips": {
@@ -11393,7 +11410,7 @@
   "OpenAI": 3,
   "Hugging Face": 2,
   "Access Now": 1,
-  "Google AI": 1,
+  "Google AI": 2,
   "Rest of World": 1,
   "LangChain Blog": 1,
   "GitHub Trending": 30,
@@ -11439,7 +11456,7 @@
   "OpenAI": "2026-11-11T06:54:19.720294+00:00",
   "Hugging Face": "2026-11-11T05:54:17.268131+00:00",
   "Access Now": "2026-11-05T10:54:49.232575+00:00",
-  "Google AI": "2026-11-06T04:54:24.190387+00:00",
+  "Google AI": "2026-12-10T10:05:19.032273+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-11-12T05:53:48.515796+00:00",
   "GitHub Trending": "2026-12-10T05:05:01.895670+00:00",
@@ -15474,8 +15491,23 @@
    "votes": {},
    "message_id": 1894,
    "chat_id": -1004399820759
+  },
+  "288": {
+   "label": "Google AI",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "GOOGLE",
+    "CHATBOT"
+   ],
+   "title": "استفاده از مدل‌های Gemini ۴ در ابزارهای برنامه‌نویسی شخص ثالث",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "at": "2026-12-10T09:54:18.457913+00:00",
+   "votes": {},
+   "message_id": 1895,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 288,
+ "next_post_id": 289,
  "last_update_id": 276814760
 }
