@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.theregister.com/a/5305765",
-  "wKEWsKXV9RZYJ4gWqsvQaX",
-  "6ada507e5e6f399f2e9db2f5",
   "hn:50271032",
   "https://www.securityweek.com/?p=50361",
   "https://www.infoq.com/presentations/self-hosted-observability-stack-tradeoffs/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -2999,18 +2996,21 @@
   "https://www.neowin.net/news/google-ai-ultra-adds-third-party-coding-agent-support-but-theres-a-privacy-catch/",
   "tg:hacker_news_feed/134657",
   "hn:50831834",
-  "gh:langbot-app/LangBot"
+  "gh:langbot-app/LangBot",
+  "tg:hacker_news_feed/134655",
+  "hn:50831882",
+  "https://www.securityweek.com/?p=51365"
  ],
  "posted": {
-  "viral": 1082,
+  "viral": 1083,
   "editorial": 1084
  },
  "recent_labels": [
   "Hacker News Feed",
-  "Hacker News Feed",
   "ZDNet",
   "Google AI",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4532,23 +4532,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-10T11:07:12.128614+00:00"
+  },
+  {
+   "title": "تایید سوءاستفاده از آسیب‌پذیری بحرانی در FortiManager با امتیاز ۹.۶",
+   "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+   "source": "fortiguard.com",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.35546,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "at": "2026-12-10T12:05:00.382661+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "cbc",
-    "down",
-    "fake",
-    "investigation",
-    "job",
-    "linkedin",
-    "monster",
-    "postings",
-    "take"
-   ],
-   "at": "2026-11-15T02:54:09.339304+00:00"
-  },
   {
    "sig": [
     "alpr",
@@ -8973,17 +8972,26 @@
    ],
    "at": "2026-12-10T11:07:12.128614+00:00",
    "url": "github.com/langbot-app/langbot"
+  },
+  {
+   "sig": [
+    "9.6",
+    "auth",
+    "bypass",
+    "confirms",
+    "cvss",
+    "exploited",
+    "fortimanager",
+    "fortinet",
+    "vulnerability",
+    "warns",
+    "wild"
+   ],
+   "at": "2026-12-10T12:05:00.382661+00:00",
+   "url": "fortiguard.com/psirt/fg-ir-26-290"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3rhfafmkk27": [
-   132,
-   "2026-12-03T14:54:01.141212+00:00"
-  ],
-  "hn:50740755": [
-   230,
-   "2026-12-03T15:54:10.958025+00:00"
-  ],
   "hn:50740554": [
    1233,
    "2026-12-03T15:54:10.958025+00:00"
@@ -11036,10 +11044,6 @@
    175,
    "2026-12-09T17:54:10.083112+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   175,
-   "2026-12-09T17:54:10.083112+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4arxcismd2l": [
    82,
    "2026-12-09T17:54:10.083112+00:00"
@@ -11284,97 +11288,109 @@
    186,
    "2026-12-10T10:54:07.214366+00:00"
   ],
-  "tg:hacker_news_feed/134643": [
-   156,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "tg:hacker_news_feed/134644": [
-   166,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "tg:hacker_news_feed/134645": [
-   168,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "tg:hacker_news_feed/134646": [
-   168,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4bolfv4jk24": [
-   63,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "hn:50831882": [
-   260,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
   "hn:50831834": [
    332,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "hn:50831621": [
-   235,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "tg:hacker_news_feed/134648": [
-   162,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4buqacdps2y": [
-   348,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "tg:hacker_news_feed/134649": [
-   155,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "tg:hacker_news_feed/134652": [
-   167,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "hn:50831638": [
-   79,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "hn:50831582": [
-   154,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "tg:hacker_news_feed/134655": [
-   159,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "tg:hacker_news_feed/134656": [
-   153,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "hn:50834526": [
-   99,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "lobsters:ojdbod": [
-   28,
    "2026-12-10T10:54:07.214366+00:00"
   ],
   "tg:hacker_news_feed/134657": [
    158,
    "2026-12-10T10:54:07.214366+00:00"
   ],
-  "tg:hacker_news_feed/134658": [
+  "gh:mksglu/context-mode": [
+   438,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "tg:hacker_news_feed/134643": [
+   156,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "tg:hacker_news_feed/134644": [
+   166,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "tg:hacker_news_feed/134645": [
+   168,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "tg:hacker_news_feed/134646": [
+   169,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4bolfv4jk24": [
+   68,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "hn:50831882": [
+   271,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "hn:50831621": [
+   244,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "tg:hacker_news_feed/134648": [
+   163,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4buqacdps2y": [
+   354,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "tg:hacker_news_feed/134649": [
+   155,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "tg:hacker_news_feed/134652": [
+   170,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "hn:50831638": [
+   80,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "hn:50831582": [
+   166,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "tg:hacker_news_feed/134655": [
+   159,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "tg:hacker_news_feed/134656": [
    154,
-   "2026-12-10T10:54:07.214366+00:00"
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "hn:50834526": [
+   100,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "lobsters:ojdbod": [
+   30,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "tg:hacker_news_feed/134658": [
+   156,
+   "2026-12-10T11:53:48.608445+00:00"
   ],
   "hn:50836021": [
-   135,
-   "2026-12-10T10:54:07.214366+00:00"
+   629,
+   "2026-12-10T11:53:48.608445+00:00"
   ],
   "gh:zed-industries/gpui": [
    918,
-   "2026-12-10T10:54:07.214366+00:00"
+   "2026-12-10T11:53:48.608445+00:00"
   ],
   "gh:MiniMax-AI/minimax-code": [
    200,
-   "2026-12-10T10:54:07.214366+00:00"
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "hn:50836606": [
+   96,
+   "2026-12-10T11:53:48.608445+00:00"
+  ],
+  "tg:hacker_news_feed/134659": [
+   178,
+   "2026-12-10T11:53:48.608445+00:00"
   ]
  },
  "skips": {
@@ -11449,7 +11465,7 @@
   "Rest of World": 1,
   "LangChain Blog": 1,
   "GitHub Trending": 31,
-  "Hacker News Feed": 87
+  "Hacker News Feed": 88
  },
  "last_post": {
   "Engadget": "2026-11-14T13:54:06.399584+00:00",
@@ -11495,7 +11511,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-11-12T05:53:48.515796+00:00",
   "GitHub Trending": "2026-12-10T11:07:12.128726+00:00",
-  "Hacker News Feed": "2026-12-10T07:56:33.318006+00:00"
+  "Hacker News Feed": "2026-12-10T12:05:00.382788+00:00"
  },
  "posts": {
   "1": {
@@ -15556,8 +15572,22 @@
    "votes": {},
    "message_id": 1896,
    "chat_id": -1004399820759
+  },
+  "290": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "title": "تایید سوءاستفاده از آسیب‌پذیری بحرانی در FortiManager با امتیاز ۹.۶",
+   "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+   "at": "2026-12-10T11:54:00.186019+00:00",
+   "votes": {},
+   "message_id": 1897,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 290,
+ "next_post_id": 291,
  "last_update_id": 276814760
 }
