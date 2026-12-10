@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.neowin.net/reports/new-report-slams-microsoft-for-leveraging-dark-patterns-to-force-people-to-use-edge/",
-  "https://www.theverge.com/?p=1020012",
   "Aq8HkER7LFrPcAp92xok2M",
   "https://www.theregister.com/a/5305936",
   "TheNextWeb=73c58a14d93ab9c29b514e91a846df85",
@@ -2999,18 +2997,20 @@
   "hn:50837118",
   "hn:50839045",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4dbl6lew62g",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4dcgmefnc2s"
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4dcgmefnc2s",
+  "M32PQ9tmyzYrJD2iJEXYh",
+  "https://www.techspot.com/news/114903-pc-builder-stacked-14-thermal-pads-ssd-dropped.html"
  ],
  "posted": {
   "viral": 1086,
-  "editorial": 1086
+  "editorial": 1087
  },
  "recent_labels": [
-  "Cloudflare",
   "Slashdot",
   "Hacker News Feed",
   "Hacker News",
-  "404 Media"
+  "404 Media",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4612,22 +4612,22 @@
     "LLM"
    ],
    "at": "2026-12-10T16:54:28.243058+00:00"
+  },
+  {
+   "title": "کاهش دمای SSD با روی هم گذاشتن پد حرارتی",
+   "url": "https://www.tomshardware.com/pc-components/thermal-paste/inventive-pc-owner-stacks-14-thermal-pads-to-successfully-solve-ssd-overheating-drops-temps-by-36-degrees-21mm-of-pads-provide-contact-to-cases-metal-chassis-dissipating-heat",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.38571,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-10T18:06:30.157527+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "case",
-    "court",
-    "denies",
-    "dismiss",
-    "dram",
-    "fixing",
-    "motion",
-    "price"
-   ],
-   "at": "2026-11-15T08:53:51.420477+00:00"
-  },
   {
    "sig": [
     "gawain",
@@ -9072,37 +9072,30 @@
    ],
    "at": "2026-12-10T16:54:28.243058+00:00",
    "url": "bsky.app/profile/404media.co/post/3n4dcgmefnc2s"
+  },
+  {
+   "sig": [
+    "builder",
+    "degrees",
+    "dropped",
+    "drops",
+    "inventive",
+    "overheating",
+    "owner",
+    "pads",
+    "solve",
+    "ssd",
+    "stacked",
+    "stacks",
+    "successfully",
+    "temps",
+    "thermal"
+   ],
+   "at": "2026-12-10T18:06:30.157527+00:00",
+   "url": "tomshardware.com/pc-components/thermal-paste/inventive-pc-owner-stacks-14-thermal-pads-to-successfully-solve-ssd-overheating-drops-temps-by-36-degrees-21mm-of-pads-provide-contact-to-cases-metal-chassis-dissipating-heat"
   }
  ],
  "snapshots": {
-  "hn:50746009": [
-   224,
-   "2026-12-04T01:54:13.259315+00:00"
-  ],
-  "lobsters:fyhs2z": [
-   63,
-   "2026-12-04T01:54:13.259315+00:00"
-  ],
-  "hn:50752383": [
-   654,
-   "2026-12-04T01:54:13.259315+00:00"
-  ],
-  "hn:50745806": [
-   168,
-   "2026-12-04T01:54:13.259315+00:00"
-  ],
-  "tg:hacker_news_feed/134429": [
-   161,
-   "2026-12-04T01:54:13.259315+00:00"
-  ],
-  "tg:hacker_news_feed/134414": [
-   178,
-   "2026-12-04T02:54:11.850637+00:00"
-  ],
-  "tg:hacker_news_feed/134415": [
-   163,
-   "2026-12-04T02:54:11.850637+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3rktkikz22n": [
    117,
    "2026-12-04T02:54:11.850637+00:00"
@@ -11347,120 +11340,16 @@
    217,
    "2026-12-10T15:54:09.821083+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   438,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
   "tg:hacker_news_feed/134649": [
    156,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "tg:hacker_news_feed/134652": [
-   172,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "tg:hacker_news_feed/134656": [
-   158,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "hn:50834526": [
-   140,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "tg:hacker_news_feed/134658": [
-   160,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   918,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "gh:MiniMax-AI/minimax-code": [
-   200,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "hn:50836606": [
-   1102,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "hn:50835942": [
-   505,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "hn:50835309": [
-   251,
    "2026-12-10T16:54:06.786738+00:00"
   ],
   "hn:50834014": [
    88,
    "2026-12-10T16:54:06.786738+00:00"
   ],
-  "tg:hacker_news_feed/134660": [
-   197,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "hn:50834275": [
-   64,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "tg:hacker_news_feed/134662": [
-   158,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "hn:50835970": [
-   108,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
   "hn:50833907": [
    89,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "tg:hacker_news_feed/134663": [
-   158,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "tg:hacker_news_feed/134665": [
-   167,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "tg:hacker_news_feed/134666": [
-   160,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4d4kxduwc26": [
-   251,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "hn:50838361": [
-   161,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "hn:50837317": [
-   144,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "tg:hacker_news_feed/134667": [
-   160,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "tg:hacker_news_feed/134668": [
-   157,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4d67nfgs42a": [
-   205,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "hn:50838714": [
-   95,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "lobsters:dybvkn": [
-   27,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "gh:koala73/worldmonitor": [
-   357,
    "2026-12-10T16:54:06.786738+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4dcgmefnc2s": [
@@ -11471,9 +11360,141 @@
    104,
    "2026-12-10T16:54:06.786738+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   438,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "tg:hacker_news_feed/134652": [
+   173,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "tg:hacker_news_feed/134656": [
+   159,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "hn:50834526": [
+   152,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "tg:hacker_news_feed/134658": [
+   160,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   918,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "gh:MiniMax-AI/minimax-code": [
+   200,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "hn:50836606": [
+   1238,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "hn:50835942": [
+   595,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "hn:50835309": [
+   275,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "tg:hacker_news_feed/134660": [
+   198,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "hn:50834275": [
+   66,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "tg:hacker_news_feed/134662": [
+   158,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "hn:50835970": [
+   118,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "tg:hacker_news_feed/134663": [
+   159,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "tg:hacker_news_feed/134665": [
+   169,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "tg:hacker_news_feed/134666": [
+   160,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4d4kxduwc26": [
+   290,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "hn:50838361": [
+   207,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "hn:50837317": [
+   178,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "tg:hacker_news_feed/134667": [
+   163,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "tg:hacker_news_feed/134668": [
+   157,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4d67nfgs42a": [
+   254,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "hn:50838714": [
+   124,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "lobsters:dybvkn": [
+   30,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "gh:koala73/worldmonitor": [
+   357,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4dbc6etw22w": [
-   15,
-   "2026-12-10T16:54:06.786738+00:00"
+   22,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "hn:50840859": [
+   193,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "tg:hacker_news_feed/134669": [
+   150,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "tg:hacker_news_feed/134670": [
+   151,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "tg:hacker_news_feed/134671": [
+   154,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "tg:hacker_news_feed/134672": [
+   154,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4dcgfhyjf2r": [
+   87,
+   "2026-12-10T17:54:22.789526+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4dewjsgzk2k": [
+   7,
+   "2026-12-10T17:54:22.789526+00:00"
   ]
  },
  "skips": {
@@ -11516,7 +11537,7 @@
   "Cloudflare": 2,
   "TechCrunch AI": 19,
   "Lobsters": 37,
-  "Tom's Hardware": 39,
+  "Tom's Hardware": 40,
   "ZDNet": 7,
   "9to5Mac": 20,
   "EFF": 3,
@@ -11562,7 +11583,7 @@
   "Cloudflare": "2026-12-10T13:05:38.378042+00:00",
   "TechCrunch AI": "2026-11-13T14:55:22.519235+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-11-13T11:53:52.167150+00:00",
+  "Tom's Hardware": "2026-12-10T18:06:30.157662+00:00",
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
@@ -15741,8 +15762,22 @@
    "votes": {},
    "message_id": 1902,
    "chat_id": -1004399820759
+  },
+  "296": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "کاهش دمای SSD با روی هم گذاشتن پد حرارتی",
+   "url": "https://www.tomshardware.com/pc-components/thermal-paste/inventive-pc-owner-stacks-14-thermal-pads-to-successfully-solve-ssd-overheating-drops-temps-by-36-degrees-21mm-of-pads-provide-contact-to-cases-metal-chassis-dissipating-heat",
+   "at": "2026-12-10T17:54:37.594330+00:00",
+   "votes": {},
+   "message_id": 1903,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 296,
+ "next_post_id": 297,
  "last_update_id": 276814760
 }
