@@ -1,9 +1,5 @@
 {
  "seen": [
-  "hn:50271032",
-  "https://www.securityweek.com/?p=50361",
-  "https://www.infoq.com/presentations/self-hosted-observability-stack-tradeoffs/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "https://science.slashdot.org/story/26/10/28/035218/astronomers-may-have-just-discovered-our-solar-systems-sixth-dwarf-planet?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "b5d8b5ae572eedceaa5002459bbef5d4",
   "JvbP3dvtTeB3RJfRSjT3yT",
   "T5ayaBTuq2w9WrKEZfHNme",
@@ -2999,18 +2995,22 @@
   "gh:langbot-app/LangBot",
   "tg:hacker_news_feed/134655",
   "hn:50831882",
-  "https://www.securityweek.com/?p=51365"
+  "https://www.securityweek.com/?p=51365",
+  "hn:50835779",
+  "01M9E8ZHG901ABAC66BX8J1QTE",
+  "hn:50836021",
+  "tg:hacker_news_feed/134659"
  ],
  "posted": {
   "viral": 1083,
-  "editorial": 1084
+  "editorial": 1085
  },
  "recent_labels": [
-  "Hacker News Feed",
   "ZDNet",
   "Google AI",
   "GitHub Trending",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Cloudflare"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4545,21 +4545,21 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-10T12:05:00.382661+00:00"
+  },
+  {
+   "title": "قطع دسترسی کلودفلر به سرویس DNS در بلژیک",
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "source": "Cloudflare",
+   "label": "Cloudflare",
+   "pool": "editorial",
+   "score": 0.73779,
+   "topics": [
+    "NETWORK"
+   ],
+   "at": "2026-12-10T13:05:38.377918+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "alpr",
-    "appeals",
-    "asking",
-    "court",
-    "require",
-    "searches",
-    "warrant"
-   ],
-   "at": "2026-11-15T03:53:58.861775+00:00"
-  },
   {
    "sig": [
     "200k",
@@ -8989,33 +8989,20 @@
    ],
    "at": "2026-12-10T12:05:00.382661+00:00",
    "url": "fortiguard.com/psirt/fg-ir-26-290"
+  },
+  {
+   "sig": [
+    "1.1.1.1",
+    "belgium",
+    "cloudflare",
+    "forced",
+    "withdrawal"
+   ],
+   "at": "2026-12-10T13:05:38.377918+00:00",
+   "url": "blog.cloudflare.com/1111-withdrawal-from-belgium"
   }
  ],
  "snapshots": {
-  "hn:50740554": [
-   1233,
-   "2026-12-03T15:54:10.958025+00:00"
-  ],
-  "hn:50740535": [
-   346,
-   "2026-12-03T15:54:10.958025+00:00"
-  ],
-  "gh:XiaoYouChR/Ghost-Downloader-3": [
-   834,
-   "2026-12-03T15:54:10.958025+00:00"
-  ],
-  "hn:50746592": [
-   131,
-   "2026-12-03T15:54:10.958025+00:00"
-  ],
-  "hn:50746447": [
-   198,
-   "2026-12-03T15:54:10.958025+00:00"
-  ],
-  "hn:50742379": [
-   300,
-   "2026-12-03T16:53:58.478103+00:00"
-  ],
   "tg:hacker_news_feed/134400": [
    166,
    "2026-12-03T16:53:58.478103+00:00"
@@ -11296,10 +11283,6 @@
    158,
    "2026-12-10T10:54:07.214366+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   438,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
   "tg:hacker_news_feed/134643": [
    156,
    "2026-12-10T11:53:48.608445+00:00"
@@ -11308,40 +11291,12 @@
    166,
    "2026-12-10T11:53:48.608445+00:00"
   ],
-  "tg:hacker_news_feed/134645": [
-   168,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
-  "tg:hacker_news_feed/134646": [
-   169,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4bolfv4jk24": [
-   68,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
   "hn:50831882": [
    271,
    "2026-12-10T11:53:48.608445+00:00"
   ],
   "hn:50831621": [
    244,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
-  "tg:hacker_news_feed/134648": [
-   163,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4buqacdps2y": [
-   354,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
-  "tg:hacker_news_feed/134649": [
-   155,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
-  "tg:hacker_news_feed/134652": [
-   170,
    "2026-12-10T11:53:48.608445+00:00"
   ],
   "hn:50831638": [
@@ -11356,41 +11311,97 @@
    159,
    "2026-12-10T11:53:48.608445+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   438,
+   "2026-12-10T12:54:03.871598+00:00"
+  ],
+  "tg:hacker_news_feed/134645": [
+   169,
+   "2026-12-10T12:54:03.871598+00:00"
+  ],
+  "tg:hacker_news_feed/134646": [
+   169,
+   "2026-12-10T12:54:03.871598+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4bolfv4jk24": [
+   69,
+   "2026-12-10T12:54:03.871598+00:00"
+  ],
+  "tg:hacker_news_feed/134648": [
+   163,
+   "2026-12-10T12:54:03.871598+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4buqacdps2y": [
+   362,
+   "2026-12-10T12:54:03.871598+00:00"
+  ],
+  "tg:hacker_news_feed/134649": [
+   155,
+   "2026-12-10T12:54:03.871598+00:00"
+  ],
+  "tg:hacker_news_feed/134652": [
+   170,
+   "2026-12-10T12:54:03.871598+00:00"
+  ],
   "tg:hacker_news_feed/134656": [
    154,
-   "2026-12-10T11:53:48.608445+00:00"
+   "2026-12-10T12:54:03.871598+00:00"
   ],
   "hn:50834526": [
-   100,
-   "2026-12-10T11:53:48.608445+00:00"
+   107,
+   "2026-12-10T12:54:03.871598+00:00"
   ],
   "lobsters:ojdbod": [
    30,
-   "2026-12-10T11:53:48.608445+00:00"
+   "2026-12-10T12:54:03.871598+00:00"
   ],
   "tg:hacker_news_feed/134658": [
    156,
-   "2026-12-10T11:53:48.608445+00:00"
+   "2026-12-10T12:54:03.871598+00:00"
   ],
   "hn:50836021": [
-   629,
-   "2026-12-10T11:53:48.608445+00:00"
+   896,
+   "2026-12-10T12:54:03.871598+00:00"
   ],
   "gh:zed-industries/gpui": [
    918,
-   "2026-12-10T11:53:48.608445+00:00"
+   "2026-12-10T12:54:03.871598+00:00"
   ],
   "gh:MiniMax-AI/minimax-code": [
    200,
-   "2026-12-10T11:53:48.608445+00:00"
+   "2026-12-10T12:54:03.871598+00:00"
   ],
   "hn:50836606": [
-   96,
-   "2026-12-10T11:53:48.608445+00:00"
+   417,
+   "2026-12-10T12:54:03.871598+00:00"
   ],
   "tg:hacker_news_feed/134659": [
-   178,
-   "2026-12-10T11:53:48.608445+00:00"
+   184,
+   "2026-12-10T12:54:03.871598+00:00"
+  ],
+  "hn:50837118": [
+   216,
+   "2026-12-10T12:54:03.871598+00:00"
+  ],
+  "hn:50835942": [
+   191,
+   "2026-12-10T12:54:03.871598+00:00"
+  ],
+  "hn:50835779": [
+   151,
+   "2026-12-10T12:54:03.871598+00:00"
+  ],
+  "hn:50835309": [
+   118,
+   "2026-12-10T12:54:03.871598+00:00"
+  ],
+  "hn:50834014": [
+   70,
+   "2026-12-10T12:54:03.871598+00:00"
+  ],
+  "tg:hacker_news_feed/134660": [
+   176,
+   "2026-12-10T12:54:03.871598+00:00"
   ]
  },
  "skips": {
@@ -11399,7 +11410,7 @@
   "Wired": 30,
   "TechRadar": 9,
   "Lobsters": 11,
-  "Hacker News": 87,
+  "Hacker News": 88,
   "The Next Web": 1,
   "404 Media": 32,
   "Emily M. Bender": 12,
@@ -11430,7 +11441,7 @@
   "404 Media": 73,
   "Xe Iaso": 6,
   "The Verge": 22,
-  "Cloudflare": 1,
+  "Cloudflare": 2,
   "TechCrunch AI": 19,
   "Lobsters": 37,
   "Tom's Hardware": 39,
@@ -11476,7 +11487,7 @@
   "404 Media": "2026-12-09T18:04:19.448099+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-11-11T15:54:22.068826+00:00",
-  "Cloudflare": "2026-10-30T18:08:35.724517+00:00",
+  "Cloudflare": "2026-12-10T13:05:38.378042+00:00",
   "TechCrunch AI": "2026-11-13T14:55:22.519235+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
   "Tom's Hardware": "2026-11-13T11:53:52.167150+00:00",
@@ -15586,8 +15597,21 @@
    "votes": {},
    "message_id": 1897,
    "chat_id": -1004399820759
+  },
+  "291": {
+   "label": "Cloudflare",
+   "pool": "editorial",
+   "topics": [
+    "NETWORK"
+   ],
+   "title": "قطع دسترسی کلودفلر به سرویس DNS در بلژیک",
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "at": "2026-12-10T12:54:28.366077+00:00",
+   "votes": {},
+   "message_id": 1898,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 291,
+ "next_post_id": 292,
  "last_update_id": 276814760
 }
