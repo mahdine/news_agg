@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مدل هوش مصنوعی Meta برای تحلیل داده‌های فعالیت مغز انسان</title>
+<meta name="description" content="یک مدل برای تمام دستگاه‌ها: داده‌های ثبت‌شده از مغز انسان شامل EEG، MEG، iEEG، fMRI و fNIRS (ساعات پیش‌آموزش به تفکیک هر دستگاه) به توکن‌هایی تبدیل می…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="مدل هوش مصنوعی Meta برای تحلیل داده‌های فعالیت مغز انسان">
+<meta property="og:description" content="یک مدل برای تمام دستگاه‌ها: داده‌های ثبت‌شده از مغز انسان شامل EEG، MEG، iEEG، fMRI و fNIRS (ساعات پیش‌آموزش به تفکیک هر دستگاه) به توکن‌هایی تبدیل می…">
+<meta property="og:url" content="https://github.com/facebookresearch/universal-brain">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/212e0a3c4e99ef419b880facddbdb260249e859cb315cfaf9fc8c457478169ff/facebookresearch/universal-brain">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="مدل هوش مصنوعی Meta برای تحلیل داده‌های فعالیت مغز انسان">
+<meta name="twitter:description" content="یک مدل برای تمام دستگاه‌ها: داده‌های ثبت‌شده از مغز انسان شامل EEG، MEG، iEEG، fMRI و fNIRS (ساعات پیش‌آموزش به تفکیک هر دستگاه) به توکن‌هایی تبدیل می…">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/212e0a3c4e99ef419b880facddbdb260249e859cb315cfaf9fc8c457478169ff/facebookresearch/universal-brain">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/212e0a3c4e99ef419b880facddbdb260249e859cb315cfaf9fc8c457478169ff/facebookresearch/universal-brain" alt="" loading="lazy">
+<h1>مدل هوش مصنوعی Meta برای تحلیل داده‌های فعالیت مغز انسان</h1>
+<p class="meta">Hacker News Feed  ·  2026-12-10</p>
+<p>یک مدل برای تمام دستگاه‌ها: داده‌های ثبت‌شده از مغز انسان شامل EEG، MEG، iEEG، fMRI و fNIRS (ساعات پیش‌آموزش به تفکیک هر دستگاه) به توکن‌هایی تبدیل می‌شوند که توسط یک مدل واحد خوانده شده و سپس با ۷۴ وظیفه (Task) در NeuralBench، که بر اساس دامنه گروه‌بندی شده‌اند، تطبیق داده می‌شوند. بنچمارک: میانگین امتیاز هر مدل در وظایف مربوط به هر دستگاه نسبت به بهترین مدل آن وظیفه، Universal Brain Model (مشکی) در مقایسه با سایر مدل‌ها (رنگی) و رتبه آن.</p>
+<p>- یک مدل، پنج دستگاه: EEG، MEG، intracranial EEG، fMRI و fNIRS، که هر کدام از طریق لایه ورودی اختصاصی خود خوانده می‌شوند.</p>
+<p>- پیش‌آموزش‌دیده بر روی ۱۱۳ هزار ساعت داده‌های ثبت‌شده، از طریق بازسازی سیگنال‌های مغزی ماسک‌شده و پیش‌بینی محرک‌ها (متن، گفتار، تصاویر، ویدیو).</p>
+<p>- رتبه اول در تمامی دستگاه‌های NeuralBench (۷۴ وظیفه، ۶۰ مدل)، با عملکردی که متناسب با اندازه مدل و توان محاسباتی مقیاس‌پذیر است.</p>
+<p>توجه: چک‌پوینت‌های منتشر شده (v0.1) بر روی زیرمجموعه‌ای از مطالعات پیش‌آموزش آموزش دیده‌اند. چک‌پوینت‌های به‌روزرسانی‌شده و مدل بزرگ (Large) به‌زودی عرضه خواهند شد.</p>
+<p>نوت‌بوک‌هایی که در عرض چند دقیقه روی CPU با استفاده از Universal Brain Model Tiny اجرا می‌شوند:</p>
+<p>pip install universal-brain</p>
+<p>پایتون ۳.۱۲ یا بالاتر؛ این دستور بسته‌های neuroai 0.5.0 را نصب می‌کند و وزن‌ها در اولین استفاده از Hugging Face Hub دانلود می‌شوند، بدون نیاز به ورود به سیستم.</p>
+<p>برای تغییر کد: در یک کلون، دستور pip install -e &quot;.[dev]&quot; و سپس pytest universal_brain را اجرا کنید.</p>
+<p>import mne</p>
+<p>import torch</p>
+<p>from universal_brain import load_encoder, load_processor</p>
+<p>path = mne.datasets.sample.data_path() / &quot;MEG&quot; / &quot;sample&quot; / &quot;sample_audvis_raw.fif&quot;</p>
+<p>processor = load_processor(&quot;base&quot;, device=&quot;eeg&quot;)</p>
+<p>encoder = load_encoder(&quot;base&quot;, device=&quot;eeg&quot;)</p>
+<p>inputs = processor(path, starts=[0, 8, 16], duration=8)  # سه پنجره ۸ ثانیه‌ای</p>
+<p>with torch.no_grad():</p>
+<p>tokens = encoder(**inputs)  # (۳ پنجره، ۶۰ کانال در ۱۶ پچ، ۷۶۸)</p>
+<p>embedding = tokens.mean(dim=1)  # یک بردار برای هر پنجره، مثلاً برای یک پروب خطی</p>
+<p>دستگاه می‌تواند &quot;eeg&quot;، &quot;meg&quot;، &quot;ieeg&quot;، &quot;fnirs&quot; یا &quot;fmri&quot; باشد و مدل یکی از اندازه‌های منتشر شده یعنی &quot;xtiny&quot;، &quot;tiny&quot;، &quot;small&quot; یا &quot;base&quot; (پارامتر revision= یک نسخه خاص از Hub را مشخص می‌کند)، یا مسیر یک چک‌پوینت محلی: یک نسخه دانلود شده یا یکی از اجراهای پیش‌آموزش شما.</p>
+<p>ورودی‌های مورد انتظار: برای ارسال تنسورها بدون load_processor</p>
+<p>x (پنجره‌ها، کانال‌ها، نمونه‌ها) و به جز برای fMRI، پارامتر channel_positions؛ برای iEEG و fNIRS، نواحی و انواع (در صورت مشخص بودن) در channel_regions و channel_types قرار می‌گیرند.</p>
+<p>pip install neuralbench</p>
+<p>neuralbench eeg lite -m universal_brain_eeg -w frozen_no-agg_attentive lpft_no-agg_attentive</p>
+<p>--checkpoint hf://facebook/universal-brain-small اندازه دیگری را انتخاب می‌کند.</p>
+<p>فایل‌های پیکربندی در universal_brain/configs/ لیست مجموعه‌داده‌های چک‌پوینت‌های منتشر شده را شامل می‌شوند و universal_brain/launch.py آن‌ها را روی Slurm اجرا می‌کند:</p>
+<p>python -m universal_brain.launch --devices eeg meg --size base --print  # نمایش پیکربندی</p>
+<p>python -m universal_brain.launch --grid scaling  # اندازه‌های منتشر شده</p>
+<p>مجموعه‌داده‌ای که کلاس مطالعه آن نصب نشده باشد، نادیده گرفته می‌شود (مجموعه‌داده‌های عمومی همراه با NeuralFetch ارائه می‌شوند) و داده‌های تست NeuralBench از پیش‌آموزش کنار گذاشته شده‌اند.</p>
+<p>تنظیمات: پوشه‌ها، Slurm و W&amp;B</p>
+<p>پوشه‌ها و محل قرارگیری Slurm از متغیرهای محیطی می‌آیند</p>
+<p>(universal_brain/config_utils.py):</p>
+<p>اگر از Universal Brain Model، کد یا وزن‌های آن استفاده می‌کنید، لطفاً به صورت زیر ارجاع دهید:</p>
+<p>@misc{banville2026universal,</p>
+<p>title  = {{Universal Brain Model}: A unified architecture to scale with human brain activity},</p>
+<p>author = {Banville, Hubert and d&#x27;Ascoli, St{\&#x27;e}phane and Dahan, Simon and</p>
+<p>Gadonneix, Julien and Aristimunha, Bruno and Benchetrit, Yohann and</p>
+<p>Guetschel, Pierre and Rapin, J{\&#x27;e}r{\&#x27;e}my and Careil, Marl{\`e}ne and</p>
+<p>L{\&#x27;e}vy, Jarod and Panchavati, Saarang and Ratouchniak, Antoine and</p>
+<p>Evanson, Linnea and Zhang, Mingfang (Lucy) and Cascardi, Elisa and Begany, Katelyn and</p>
+<p>Brooks, Teon and Raugel, Josephine and Houhamdi, Sophia and Bel, Corentin and</p>
+<p>Santos Revilla, Andrea and Rommel, C{\&#x27;e}dric and Kowshik, Bhargav and</p>
+<p>Cobos {\&#x27;A}lvarez, Juan and Trinh Manh, Cuong and Nguyen, Quoc Duc and</p>
+<p>Bonnaire, Julie and Bourdillon, Pierre and Pallier, Christophe and</p>
+<p>Moreau, Thomas and Delorme, Arnaud and King, Jean-R{\&#x27;e}mi},</p>
+<p>year   = {2026},</p>
+<p>url    = {https://aidemos.atmeta.com/universal-brain/}</p>
+<p>}</p>
+<p>کد: MIT. وزن‌ها: CC BY-NC 4.0 (استفاده غیرتجاری).</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/facebookresearch/universal-brain">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
