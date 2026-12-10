@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دستگاه‌های فیزیکی On-Premises</title>
+<meta name="description" content="اگر به بهره‌برداری (Exploitation) از یک دستگاه فیزیکی مشکوک هستید، Cisco توصیه می‌کند برای پشتیبانی بیشتر با مرکز کمک‌های فنی Cisco (TAC) تماس بگیرید.…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="دستگاه‌های فیزیکی On-Premises">
+<meta property="og:description" content="اگر به بهره‌برداری (Exploitation) از یک دستگاه فیزیکی مشکوک هستید، Cisco توصیه می‌کند برای پشتیبانی بیشتر با مرکز کمک‌های فنی Cisco (TAC) تماس بگیرید.…">
+<meta property="og:url" content="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW">
+<meta property="og:site_name" content="PersianTech">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="دستگاه‌های فیزیکی On-Premises">
+<meta name="twitter:description" content="اگر به بهره‌برداری (Exploitation) از یک دستگاه فیزیکی مشکوک هستید، Cisco توصیه می‌کند برای پشتیبانی بیشتر با مرکز کمک‌های فنی Cisco (TAC) تماس بگیرید.…">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<h1>دستگاه‌های فیزیکی On-Premises</h1>
+<p class="meta">Hacker News  ·  2026-12-10</p>
+<p>اگر به بهره‌برداری (Exploitation) از یک دستگاه فیزیکی مشکوک هستید، Cisco توصیه می‌کند برای پشتیبانی بیشتر با مرکز کمک‌های فنی Cisco (TAC) تماس بگیرید. برای تسریع در بررسی Cisco پیرامون احتمال نفوذ، اطمینان حاصل کنید که دسترسی از راه دور (Remote Access) روی دستگاه‌های آسیب‌دیده فعال است. برای راهنمایی بیشتر، به بخش FAQ for Remote Access on Cisco ESA/WSA/SMA مراجعه کنید.</p>
+<p>دستگاه‌های مجازی On-Premises</p>
+<p>اگر به بهره‌برداری از یک دستگاه مجازی مشکوک هستید، Cisco قویاً توصیه می‌کند در صورت امکان، اقدامات زیر را برای بازگرداندن دستگاه به یک پیکربندی امن انجام دهید:</p>
+<p>- اطلاعات فارنزیک (Forensics) را مطابق با آنچه در سیاست‌های مشتری برای رسیدگی به حوادث شرح داده شده است، حفظ کنید. مهم: پیش از ادامه هر یک از مراحل زیر، اطلاعات فارنزیک را ثبت کنید. ارتقا، راه‌اندازی مجدد (Reboot) یا بارگذاری مجدد یک نمونه (Instance) آسیب‌دیده ممکن است داده‌های فارنزیک و لاگ‌ها را از بین ببرد.</p>
+<p>- یک ماشین مجازی جدید مستقر کنید.</p>
+<p>- نسخه موتور Anti-Spam را مطابق با آنچه در بخش Fixed Software این توصیه‌نامه شرح داده شده است، به‌روزرسانی کنید.</p>
+<p>- پیکربندی محصول را مجدداً ایجاد کنید.</p>
+<p>- اعتبارنامه‌ها و هرگونه مواد رمزنگاری که روی دستگاه نصب شده است را تمدید کنید.</p>
+<p>- به نظارت بر سیستم برای شناسایی رفتارهای غیرعادی ادامه دهید.</p>
+<p>توجه: دستگاه‌های Cisco Secure Email Gateway می‌توانند بخشی از یک کلاستر باشند. جفت‌کلیدهای SSH برای اهداف احراز هویت بین اعضای کلاستر استفاده می‌شوند. پس از بهره‌برداری موفقیت‌آمیز از این آسیب‌پذیری، ممکن است کلیدهای خصوصی SSH که برای این ارتباط استفاده می‌شدند، در دستگاه آسیب‌دیده در دسترس قرار گیرند. دسترسی به این کلیدها ممکن است به مهاجم اجازه دهد سایر اعضای کلاستر را نیز به خطر بیندازد. به همین دلیل، Cisco قویاً توصیه می‌کند هر عضو از کلاستر (که حداقل شامل یک دستگاه آسیب‌دیده است) را به یک پیکربندی امن بازگردانید.</p>
+<p>اگر بازگرداندن دستگاه امکان‌پذیر نیست، Cisco توصیه می‌کند برای پشتیبانی بیشتر با Cisco TAC تماس بگیرید.</p>
+<p>Cisco Secure Email Cloud</p>
+<p>Cisco یک بررسی دقیق اطلاعات تهدید (Threat Intelligence) را بر روی دستگاه‌های متعلق به Cisco Secure Email Cloud انجام داده است. Cisco مستقیماً با مشتریانی که مالک دستگاه‌های Cisco Secure Email Cloud هستند و در آن‌ها نشانه‌هایی از احتمال نفوذ شناسایی شده، تماس گرفته است. Cisco در حال انجام عملیات اصلاح و بازیابی است. Cisco قبلاً اقدامات کاهشی (Mitigations) را که در محدوده مدیریت Cisco قرار دارند، اعمال کرده است.</p>
+<p>علاوه بر این، Cisco قویاً توصیه می‌کند مشتریانی که با آن‌ها تماس گرفته شده است، در صورت امکان با تمدید اعتبارنامه‌ها و هرگونه مواد رمزنگاری نصب‌شده روی دستگاه، آن را به یک پیکربندی امن بازگردانند.</p>
+<p>همچنین، Cisco قویاً توصیه می‌کند دسترسی به دستگاه را محدود کرده و مکانیزم‌های کنترل دسترسی قوی را پیاده‌سازی کنید.</p>
+<p>توصیه‌های کلی برای مقاوم‌سازی (Hardening)</p>
+<p>- دستگاه را به آخرین نسخه از Cisco AsyncOS Software ارتقا دهید.</p>
+<p>- از دسترسی به دستگاه از طریق اینترنت جلوگیری کنید. اگر دسترسی اینترنتی به دستگاه ضروری است، دسترسی به دستگاه را فقط به میزبان‌های شناخته‌شده و قابل اعتماد در پورت‌ها و پروتکل‌هایی که در راهنمای کاربر ذکر شده‌اند، محدود کنید.</p>
+<p>- برای Cisco Secure Email Gateway، عملکردهای ایمیل و مدیریت را روی رابط‌های شبکه مجزا تفکیک کنید. این کار احتمال دسترسی کاربران غیرمجاز به شبکه مدیریت داخلی را کاهش می‌دهد. برای اطلاعات بیشتر، به راهنمای کاربر دستگاه مراجعه کنید.</p>
+<p>- دستگاه‌های Cisco Secure Email Gateway و Cisco Secure Email and Web Manager را پشت یک دستگاه فیلترینگ مانند فایروال محافظت کنید و ترافیک مدیریتی ورودی و خروجی به دستگاه‌ها را فیلتر کنید و تنها به میزبان‌های شناخته‌شده و قابل اعتماد اجازه ارسال ترافیک به دستگاه‌ها را بدهید. استفاده از یک فایروال دو لایه می‌تواند انعطاف‌پذیری در برنامه‌ریزی شبکه ایجاد کند تا کاربران نهایی مستقیماً به DMZ بیرونی متصل نشوند. به بخش‌های Deployment در راهنمای کاربر Cisco Secure Email Gateway و Cisco Secure Email and Web Manager مراجعه کنید.</p>
+<p>- به‌طور منظم ترافیک لاگ‌ها را برای شناسایی هرگونه ترافیک غیرمنتظره به یا از دستگاه‌ها نظارت کنید. در صورت امکان، لاگ‌ها باید به یک سرور خارجی ارسال شوند و برای مدت زمان کافی نگهداری شوند تا بتوان بررسی‌های پس از حادثه را با داده‌های کافی انجام داد.</p>
+<p>- پروتکل HTTP را برای پورتال اصلی مدیریت غیرفعال کنید.</p>
+<p>- هرگونه سرویس شبکه که مورد نیاز نیست، از جمله HTTP و FTP را غیرفعال کنید. برای اطلاعات بیشتر در مورد عملکرد سرویس‌های خاص، به راهنمای کاربر Cisco Secure Email Gateway و Cisco Secure Email and Web Manager مراجعه کنید.</p>
+<p>- از یک روش قوی احراز هویت کاربر نهایی برای دستگاه‌ها، مانند SAML یا Lightweight Directory Access Protocol (LDAP) استفاده کنید. برای روش‌های امن‌تر احراز هویت، به Authentication Options for End Users Accessing Spam Management Features مراجعه کنید.</p>
+<p>- رمز عبور پیش‌فرض مدیریت را به یک نسخه امن‌تر تغییر دهید. با ایجاد حساب‌های کاربری بر اساس نیازهای دسترسی ضروری، دسترسی به حساب مدیریت را محدود کنید. علاوه بر این، برای همه مدیران، حساب‌های اپراتور ایجاد کنید.</p>
+<p>- با استفاده از SSL/TLS، یک گواهی SSL از یک مرجع صدور گواهی (CA) دریافت کنید یا یک گواهی خودامضا (Self-signed) ایجاد کنید.</p>
+<p>- اعتبارسنجی قوی گیرنده (Strong Recipient Validation) را پیاده‌سازی کنید؛ به How to use LDAP Accept Query to validate the recipients of inbound messages using Microsoft Active Directory (LDAP)? مراجعه کنید.</p>
+<p>منابع مفید</p>
+<p>منابع زیر می‌توانند به بازگرداندن دستگاه آسیب‌دیده به وضعیت امن کمک کنند. برخی از اسناد مربوط به یک محصول خاص هستند، اما رویه‌ها عمدتاً قابل جایگزینی هستند. اگر مشتریان سؤالات خاصی در مورد یک رویه دارند، با Cisco TAC تماس بگیرند.</p>
+<p>برای دانلود دستگاه‌های مجازی جایگزین، به صفحه مربوطه Cisco Software Download مراجعه کنید:</p>
+<p>راهنمای کاربر AsyncOS 16.5 برای Cisco Secure Email and Web Manager اطلاعات بیشتری ارائه می‌دهد. به بخش‌های زیر مراجعه کنید:</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
