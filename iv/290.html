@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دورزدن احراز هویت در رابط مدیریتی</title>
+<meta name="description" content="خلاصه">
+<meta property="og:type" content="article">
+<meta property="og:title" content="دورزدن احراز هویت در رابط مدیریتی">
+<meta property="og:description" content="خلاصه">
+<meta property="og:url" content="https://www.fortiguard.com/psirt/FG-IR-26-290">
+<meta property="og:site_name" content="PersianTech">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="دورزدن احراز هویت در رابط مدیریتی">
+<meta name="twitter:description" content="خلاصه">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<h1>دورزدن احراز هویت در رابط مدیریتی</h1>
+<p class="meta">Hacker News Feed  ·  2026-12-10</p>
+<p>خلاصه</p>
+<p>یک آسیب‌پذیری احراز هویت نادرست [CWE-287] در FortiManager و FortiAnalyzer ممکن است به یک مهاجم احراز هویت‌نشده اجازه دهد تا از طریق درخواست‌های HTTP یا HTTPS دستکاری‌شده، کد یا دستورات غیرمجاز اجرا کند.</p>
+<p>این آسیب‌پذیری در حال سوءاستفاده‌ی فعال (In-the-wild) روی FortiManager با نشانه‌های سازش (IoCs) زیر مشاهده شده است:</p>
+<p>IP:</p>
+<p>166.88.100.226</p>
+<p>13.193.195.208</p>
+<p>96.126.191.254</p>
+<p>107.149.105.246</p>
+<p>فایل اضافه شده:</p>
+<p>/tmp/a_auth_keys.bak</p>
+<p>شما می‌توانید آن را با این دستور بررسی کنید: &quot;diagnose system filesystem list tmp&quot;</p>
+<p>راه‌حل موقت (Workaround):</p>
+<p>- برای FortiManager، می‌توانید خط‌مشی‌های local-in را اضافه کنید تا آدرس‌های IP مدیرانی که اجازه اتصال دارند، در فهرست سفید (Whitelist) قرار گیرند.</p>
+<p>مثال:</p>
+<p>config system local-in-policy</p>
+<p>edit 1</p>
+<p>set action accept</p>
+<p>set dport 443</p>
+<p>set src</p>
+<p>next</p>
+<p>edit 2</p>
+<p>set dport 443</p>
+<p>next</p>
+<p>end</p>
+<p>- به عنوان گزینه‌ای دیگر، تنظیم میزبان‌های مورد اعتماد (Trusted hosts) را برای همه مدیران تنظیم کنید تا دسترسی به این مجموعه از IPها محدود شود. دستگاه FortiManager به تلاش‌های دسترسی مدیریتی پاسخ نمی‌دهد و از هیچ میزبان دیگری قابل پینگ کردن نیست. اگر حتی یک مدیر را بدون محدودیت رها کنید، دستگاه تلاش‌های دسترسی مدیریتی را روی هر رابطی که دسترسی مدیریتی روی آن فعال است می‌پذیرد و به‌طور بالقوه دستگاه را در معرض تلاش‌ها برای دستیابی به دسترسی غیرمجاز قرار می‌دهد.</p>
+<p>- به عنوان گزینه‌ای دیگر، رابط HTTP یا HTTPS را غیرفعال کنید.</p>
+<p>قدردانی</p>
+<p>به‌طور داخلی توسط Theo Leleu از تیم امنیت محصول Fortinet کشف و گزارش شده است.</p>
+<p>پچ مجازی (Virtual Patch)</p>
+<p>خیر</p>
+<p>جدول زمانی (Timeline)</p>
+<p>2026-12-09: انتشار اولیه</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://www.fortiguard.com/psirt/FG-IR-26-290">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
