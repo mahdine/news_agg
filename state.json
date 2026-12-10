@@ -1,7 +1,5 @@
 {
  "seen": [
-  "b5d8b5ae572eedceaa5002459bbef5d4",
-  "JvbP3dvtTeB3RJfRSjT3yT",
   "T5ayaBTuq2w9WrKEZfHNme",
   "https://9to5mac.com/?p=1076184",
   "https://www.engadget.com/2299227/meta-tamagotchi-like-ai-digital-pet-app-waddle-world/",
@@ -2999,18 +2997,20 @@
   "hn:50835779",
   "01M9E8ZHG901ABAC66BX8J1QTE",
   "hn:50836021",
-  "tg:hacker_news_feed/134659"
+  "tg:hacker_news_feed/134659",
+  "https://yro.slashdot.org/story/26/12/10/063216/anthropic-ceo-personally-approved-book-torrenting-umpg-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "nCHsc9nHgtZwkViPyLeAW6"
  ],
  "posted": {
   "viral": 1083,
-  "editorial": 1085
+  "editorial": 1086
  },
  "recent_labels": [
-  "ZDNet",
   "Google AI",
   "GitHub Trending",
   "Hacker News Feed",
-  "Cloudflare"
+  "Cloudflare",
+  "Slashdot"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4557,22 +4557,23 @@
     "NETWORK"
    ],
    "at": "2026-12-10T13:05:38.377918+00:00"
+  },
+  {
+   "title": "شکایت ناشران موسیقی از دخالت مدیرعامل Anthropic در دانلود غیرقانونی کتاب‌ها",
+   "url": "https://yro.slashdot.org/story/26/12/10/063216/anthropic-ceo-personally-approved-book-torrenting-umpg-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "label": "Slashdot",
+   "pool": "editorial",
+   "score": 0.33082,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-10T13:54:18.968779+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "200k",
-    "apps",
-    "details",
-    "expose",
-    "lovable",
-    "messages",
-    "passport",
-    "private"
-   ],
-   "at": "2026-11-15T04:53:50.195465+00:00"
-  },
   {
    "sig": [
     "apple",
@@ -9000,21 +9001,27 @@
    ],
    "at": "2026-12-10T13:05:38.377918+00:00",
    "url": "blog.cloudflare.com/1111-withdrawal-from-belgium"
+  },
+  {
+   "sig": [
+    "access",
+    "anthropic",
+    "approved",
+    "book",
+    "books",
+    "ceo",
+    "copyrighted",
+    "illegal",
+    "lawsuit",
+    "personally",
+    "torrenting",
+    "umpg"
+   ],
+   "at": "2026-12-10T13:54:18.968779+00:00",
+   "url": "yro.slashdot.org/story/26/12/10/063216/anthropic-ceo-personally-approved-book-torrenting-umpg-says"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134400": [
-   166,
-   "2026-12-03T16:53:58.478103+00:00"
-  ],
-  "hn:50744748": [
-   2067,
-   "2026-12-03T16:53:58.478103+00:00"
-  ],
-  "tg:hacker_news_feed/134416": [
-   154,
-   "2026-12-03T16:53:58.478103+00:00"
-  ],
   "tg:hacker_news_feed/134417": [
    158,
    "2026-12-03T16:53:58.478103+00:00"
@@ -11311,10 +11318,6 @@
    159,
    "2026-12-10T11:53:48.608445+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   438,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
   "tg:hacker_news_feed/134645": [
    169,
    "2026-12-10T12:54:03.871598+00:00"
@@ -11327,81 +11330,97 @@
    69,
    "2026-12-10T12:54:03.871598+00:00"
   ],
-  "tg:hacker_news_feed/134648": [
-   163,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4buqacdps2y": [
-   362,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "tg:hacker_news_feed/134649": [
-   155,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "tg:hacker_news_feed/134652": [
-   170,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "tg:hacker_news_feed/134656": [
-   154,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "hn:50834526": [
-   107,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "lobsters:ojdbod": [
-   30,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "tg:hacker_news_feed/134658": [
-   156,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
   "hn:50836021": [
    896,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   918,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "gh:MiniMax-AI/minimax-code": [
-   200,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "hn:50836606": [
-   417,
    "2026-12-10T12:54:03.871598+00:00"
   ],
   "tg:hacker_news_feed/134659": [
    184,
    "2026-12-10T12:54:03.871598+00:00"
   ],
-  "hn:50837118": [
-   216,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "hn:50835942": [
-   191,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
   "hn:50835779": [
    151,
    "2026-12-10T12:54:03.871598+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   438,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "tg:hacker_news_feed/134648": [
+   164,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4buqacdps2y": [
+   378,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "tg:hacker_news_feed/134649": [
+   155,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "tg:hacker_news_feed/134652": [
+   171,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "tg:hacker_news_feed/134656": [
+   155,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "hn:50834526": [
+   121,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "lobsters:ojdbod": [
+   36,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "tg:hacker_news_feed/134658": [
+   157,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   918,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "gh:MiniMax-AI/minimax-code": [
+   200,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "hn:50836606": [
+   620,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "hn:50837118": [
+   977,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "hn:50835942": [
+   252,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
   "hn:50835309": [
-   118,
-   "2026-12-10T12:54:03.871598+00:00"
+   150,
+   "2026-12-10T13:54:04.999141+00:00"
   ],
   "hn:50834014": [
-   70,
-   "2026-12-10T12:54:03.871598+00:00"
+   77,
+   "2026-12-10T13:54:04.999141+00:00"
   ],
   "tg:hacker_news_feed/134660": [
-   176,
-   "2026-12-10T12:54:03.871598+00:00"
+   184,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "hn:50834275": [
+   52,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "tg:hacker_news_feed/134661": [
+   286,
+   "2026-12-10T13:54:04.999141+00:00"
+  ],
+  "tg:hacker_news_feed/134662": [
+   152,
+   "2026-12-10T13:54:04.999141+00:00"
   ]
  },
  "skips": {
@@ -11437,7 +11456,7 @@
   "Neowin": 26,
   "Wired": 28,
   "TechRadar": 37,
-  "Slashdot": 32,
+  "Slashdot": 33,
   "404 Media": 73,
   "Xe Iaso": 6,
   "The Verge": 22,
@@ -11483,7 +11502,7 @@
   "Neowin": "2026-11-13T13:54:10.098725+00:00",
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-11-13T09:54:48.357650+00:00",
-  "Slashdot": "2026-11-22T17:04:58.050897+00:00",
+  "Slashdot": "2026-12-10T13:54:18.968893+00:00",
   "404 Media": "2026-12-09T18:04:19.448099+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-11-11T15:54:22.068826+00:00",
@@ -15610,8 +15629,23 @@
    "votes": {},
    "message_id": 1898,
    "chat_id": -1004399820759
+  },
+  "292": {
+   "label": "Slashdot",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "شکایت ناشران موسیقی از دخالت مدیرعامل Anthropic در دانلود غیرقانونی کتاب‌ها",
+   "url": "https://yro.slashdot.org/story/26/12/10/063216/anthropic-ceo-personally-approved-book-torrenting-umpg-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "at": "2026-12-10T13:54:18.572032+00:00",
+   "votes": {},
+   "message_id": 1899,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 292,
+ "next_post_id": 293,
  "last_update_id": 276814760
 }
