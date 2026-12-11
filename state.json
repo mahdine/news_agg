@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.engadget.com/2299326/kindle-colorsoft-signature-edition-2026-review/",
-  "https://www.engadget.com/2299180/kindle-paperwhite-signature-edition-2026-review/",
-  "https://www.securityweek.com/?p=50369",
   "https://9to5mac.com/?p=1076227",
   "hn:50273396",
   "https://simonwillison.net/2026/Oct/28/vibe-game-development/",
@@ -2999,18 +2996,21 @@
   "hn:50847550",
   "U7YZ7kkSbJjKtt59Qpb99c",
   "f392624614be630def34669fa5ecd692",
-  "https://www.techspot.com/news/114915-nvidia-reflex-2-finally-here-improving-latency-all.html"
+  "https://www.techspot.com/news/114915-nvidia-reflex-2-finally-here-improving-latency-all.html",
+  "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+  "hn:50846892",
+  "tg:hacker_news_feed/134699"
  ],
  "posted": {
   "viral": 1091,
-  "editorial": 1092
+  "editorial": 1093
  },
  "recent_labels": [
-  "GitHub Trending",
   "Neowin",
   "Hacker News Feed",
   "Hacker News Feed",
-  "Tom's Hardware"
+  "Tom's Hardware",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4754,21 +4754,21 @@
     "HARDWARE"
    ],
    "at": "2026-12-11T11:05:14.782887+00:00"
+  },
+  {
+   "title": "پیش‌بینی تحولات تست نفوذ با استفاده از هوش مصنوعی تا سال ۲۰۲۷",
+   "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 1.33514,
+   "topics": [
+    "SECURITY"
+   ],
+   "at": "2026-12-11T12:05:23.386100+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "ceo",
-    "full",
-    "media",
-    "psychosis",
-    "sources",
-    "told",
-    "while"
-   ],
-   "at": "2026-11-16T01:53:49.553550+00:00"
-  },
   {
    "sig": [
     "12-year",
@@ -9277,41 +9277,22 @@
    ],
    "at": "2026-12-11T11:05:14.782887+00:00",
    "url": "tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement"
+  },
+  {
+   "sig": [
+    "artex",
+    "autonomous",
+    "penetration",
+    "predictions",
+    "system",
+    "testing",
+    "top"
+   ],
+   "at": "2026-12-11T12:05:23.386100+00:00",
+   "url": "thehackernews.com/2026/12/the-top-5-predictions-for-ai"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134438": [
-   177,
-   "2026-12-04T16:54:10.912675+00:00"
-  ],
-  "hn:50761885": [
-   77,
-   "2026-12-04T16:54:10.912675+00:00"
-  ],
-  "hn:50757204": [
-   495,
-   "2026-12-04T17:53:54.634736+00:00"
-  ],
-  "tg:hacker_news_feed/134443": [
-   167,
-   "2026-12-04T17:53:54.634736+00:00"
-  ],
-  "hn:50757548": [
-   763,
-   "2026-12-04T17:53:54.634736+00:00"
-  ],
-  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n3tgae3fe32v": [
-   21,
-   "2026-12-04T17:53:54.634736+00:00"
-  ],
-  "hn:50758542": [
-   465,
-   "2026-12-04T17:53:54.634736+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tmt3wwzv2j": [
-   121,
-   "2026-12-04T17:53:54.634736+00:00"
-  ],
   "tg:hacker_news_feed/134446": [
    170,
    "2026-12-04T17:53:54.634736+00:00"
@@ -11600,18 +11581,6 @@
    157,
    "2026-12-11T09:53:55.646099+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   438,
-   "2026-12-11T10:53:57.193676+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   948,
-   "2026-12-11T10:53:57.193676+00:00"
-  ],
-  "gh:MiniMax-AI/minimax-code": [
-   201,
-   "2026-12-11T10:53:57.193676+00:00"
-  ],
   "tg:hacker_news_feed/134685": [
    171,
    "2026-12-11T10:53:57.193676+00:00"
@@ -11620,65 +11589,109 @@
    206,
    "2026-12-11T10:53:57.193676+00:00"
   ],
-  "tg:hacker_news_feed/134687": [
-   154,
-   "2026-12-11T10:53:57.193676+00:00"
-  ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4e2xk72rk2l": [
    62,
    "2026-12-11T10:53:57.193676+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   469,
+   "2026-12-11T11:54:08.273755+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   1078,
+   "2026-12-11T11:54:08.273755+00:00"
+  ],
+  "gh:MiniMax-AI/minimax-code": [
+   413,
+   "2026-12-11T11:54:08.273755+00:00"
+  ],
+  "tg:hacker_news_feed/134687": [
+   154,
+   "2026-12-11T11:54:08.273755+00:00"
+  ],
   "hn:50847856": [
-   1255,
-   "2026-12-11T10:53:57.193676+00:00"
+   1339,
+   "2026-12-11T11:54:08.273755+00:00"
   ],
   "hn:50847154": [
-   213,
-   "2026-12-11T10:53:57.193676+00:00"
+   215,
+   "2026-12-11T11:54:08.273755+00:00"
   ],
   "hn:50846892": [
-   246,
-   "2026-12-11T10:53:57.193676+00:00"
+   257,
+   "2026-12-11T11:54:08.273755+00:00"
   ],
   "tg:hacker_news_feed/134691": [
    172,
-   "2026-12-11T10:53:57.193676+00:00"
+   "2026-12-11T11:54:08.273755+00:00"
   ],
   "tg:hacker_news_feed/134692": [
-   194,
-   "2026-12-11T10:53:57.193676+00:00"
+   195,
+   "2026-12-11T11:54:08.273755+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4e7mpc37k2d": [
    5,
-   "2026-12-11T10:53:57.193676+00:00"
+   "2026-12-11T11:54:08.273755+00:00"
   ],
   "lobsters:dzwut4": [
-   29,
-   "2026-12-11T10:53:57.193676+00:00"
+   33,
+   "2026-12-11T11:54:08.273755+00:00"
   ],
   "hn:50849320": [
-   269,
-   "2026-12-11T10:53:57.193676+00:00"
+   325,
+   "2026-12-11T11:54:08.273755+00:00"
   ],
   "hn:50848651": [
-   129,
-   "2026-12-11T10:53:57.193676+00:00"
+   145,
+   "2026-12-11T11:54:08.273755+00:00"
   ],
   "gh:cloudflare/security-audit-skill": [
    453,
-   "2026-12-11T10:53:57.193676+00:00"
+   "2026-12-11T11:54:08.273755+00:00"
   ],
   "gh:KKKKhazix/khazix-skills": [
    175,
-   "2026-12-11T10:53:57.193676+00:00"
+   "2026-12-11T11:54:08.273755+00:00"
   ],
   "gh:DietrichGebert/ponytail": [
    645,
-   "2026-12-11T10:53:57.193676+00:00"
+   "2026-12-11T11:54:08.273755+00:00"
   ],
   "gh:xtool-org/xtool": [
    531,
-   "2026-12-11T10:53:57.193676+00:00"
+   "2026-12-11T11:54:08.273755+00:00"
+  ],
+  "hn:50850750": [
+   147,
+   "2026-12-11T11:54:08.273755+00:00"
+  ],
+  "hn:50850084": [
+   82,
+   "2026-12-11T11:54:08.273755+00:00"
+  ],
+  "hn:50846518": [
+   89,
+   "2026-12-11T11:54:08.273755+00:00"
+  ],
+  "lobsters:ujrfur": [
+   27,
+   "2026-12-11T11:54:08.273755+00:00"
+  ],
+  "tg:hacker_news_feed/134698": [
+   163,
+   "2026-12-11T11:54:08.273755+00:00"
+  ],
+  "tg:hacker_news_feed/134699": [
+   152,
+   "2026-12-11T11:54:08.273755+00:00"
+  ],
+  "tg:hacker_news_feed/134700": [
+   150,
+   "2026-12-11T11:54:08.273755+00:00"
+  ],
+  "gh:forcedotcom/sf-skills": [
+   213,
+   "2026-12-11T11:54:08.273755+00:00"
   ]
  },
  "skips": {
@@ -11727,7 +11740,7 @@
   "EFF": 3,
   "Hacker News": 241,
   "TechSpot": 23,
-  "The Hacker News": 39,
+  "The Hacker News": 40,
   "Latent Space": 7,
   "InfoQ": 18,
   "The Register": 30,
@@ -11773,7 +11786,7 @@
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-11T05:05:00.456423+00:00",
   "TechSpot": "2026-12-11T03:05:17.013517+00:00",
-  "The Hacker News": "2026-12-11T06:05:16.083155+00:00",
+  "The Hacker News": "2026-12-11T12:05:23.386211+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
   "InfoQ": "2026-11-13T09:54:17.521781+00:00",
   "The Register": "2026-12-11T02:05:14.074889+00:00",
@@ -16099,8 +16112,21 @@
    "votes": {},
    "message_id": 1913,
    "chat_id": -1004399820759
+  },
+  "307": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY"
+   ],
+   "title": "پیش‌بینی تحولات تست نفوذ با استفاده از هوش مصنوعی تا سال ۲۰۲۷",
+   "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+   "at": "2026-12-11T11:54:29.952725+00:00",
+   "votes": {},
+   "message_id": 1914,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 307,
+ "next_post_id": 308,
  "last_update_id": 276814760
 }
