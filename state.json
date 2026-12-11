@@ -1,8 +1,5 @@
 {
  "seen": [
-  "hn:50272596",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mywrfrevks2w",
-  "6ad67c22648315811e2f702c",
   "https://www.engadget.com/2299326/kindle-colorsoft-signature-edition-2026-review/",
   "https://www.engadget.com/2299180/kindle-paperwhite-signature-edition-2026-review/",
   "https://www.securityweek.com/?p=50369",
@@ -2999,18 +2996,21 @@
   "tg:hacker_news_feed/134696",
   "hn:50846306",
   "tg:hacker_news_feed/134697",
-  "hn:50847550"
+  "hn:50847550",
+  "U7YZ7kkSbJjKtt59Qpb99c",
+  "f392624614be630def34669fa5ecd692",
+  "https://www.techspot.com/news/114915-nvidia-reflex-2-finally-here-improving-latency-all.html"
  ],
  "posted": {
   "viral": 1091,
-  "editorial": 1091
+  "editorial": 1092
  },
  "recent_labels": [
-  "The Hacker News",
   "GitHub Trending",
   "Neowin",
   "Hacker News Feed",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -4741,19 +4741,22 @@
     "LLM"
    ],
    "at": "2026-12-11T10:06:38.400052+00:00"
+  },
+  {
+   "title": "فناوری کاهش تاخیر Nvidia Reflex 2 با قابلیت Frame Warp منتشر شد",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.41284,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-11T11:05:14.782887+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "major",
-    "management",
-    "memory",
-    "projects",
-    "survey"
-   ],
-   "at": "2026-11-15T18:48:29.077677+00:00"
-  },
   {
    "sig": [
     "ceo",
@@ -9246,25 +9249,37 @@
    ],
    "at": "2026-12-11T10:06:38.400052+00:00",
    "url": "x.com/echinaceous/status/2130878499208724658"
+  },
+  {
+   "sig": [
+    "debuts",
+    "dlss",
+    "finally",
+    "finals",
+    "frame",
+    "game",
+    "geforce",
+    "generation",
+    "gpus",
+    "here",
+    "improving",
+    "latency",
+    "latency-reduction",
+    "low",
+    "nvidia",
+    "ready",
+    "reflex",
+    "rtx",
+    "spark",
+    "tech",
+    "video",
+    "warp"
+   ],
+   "at": "2026-12-11T11:05:14.782887+00:00",
+   "url": "tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement"
   }
  ],
  "snapshots": {
-  "hn:50761388": [
-   204,
-   "2026-12-04T15:53:59.405666+00:00"
-  ],
-  "hn:50760520": [
-   480,
-   "2026-12-04T15:53:59.405666+00:00"
-  ],
-  "tg:hacker_news_feed/134451": [
-   165,
-   "2026-12-04T15:53:59.405666+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3tyvsdocv26": [
-   227,
-   "2026-12-04T15:53:59.405666+00:00"
-  ],
   "tg:hacker_news_feed/134438": [
    177,
    "2026-12-04T16:54:10.912675+00:00"
@@ -11561,18 +11576,6 @@
    152,
    "2026-12-11T08:54:15.145659+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   438,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   948,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "gh:MiniMax-AI/minimax-code": [
-   201,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
   "hn:50845570": [
    181,
    "2026-12-11T09:53:55.646099+00:00"
@@ -11589,65 +11592,93 @@
    210,
    "2026-12-11T09:53:55.646099+00:00"
   ],
-  "tg:hacker_news_feed/134685": [
-   170,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "tg:hacker_news_feed/134686": [
-   204,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "tg:hacker_news_feed/134687": [
-   154,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4e2xk72rk2l": [
-   62,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "hn:50847856": [
-   1165,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "hn:50847154": [
-   212,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "hn:50846892": [
-   231,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "tg:hacker_news_feed/134691": [
-   170,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "tg:hacker_news_feed/134692": [
-   194,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4e7mpc37k2d": [
-   5,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
   "hn:50847550": [
    437,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "lobsters:dzwut4": [
-   29,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "hn:50849320": [
-   227,
    "2026-12-11T09:53:55.646099+00:00"
   ],
   "tg:hacker_news_feed/134697": [
    157,
    "2026-12-11T09:53:55.646099+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   438,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   948,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "gh:MiniMax-AI/minimax-code": [
+   201,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "tg:hacker_news_feed/134685": [
+   171,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "tg:hacker_news_feed/134686": [
+   206,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "tg:hacker_news_feed/134687": [
+   154,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4e2xk72rk2l": [
+   62,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "hn:50847856": [
+   1255,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "hn:50847154": [
+   213,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "hn:50846892": [
+   246,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "tg:hacker_news_feed/134691": [
+   172,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "tg:hacker_news_feed/134692": [
+   194,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4e7mpc37k2d": [
+   5,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "lobsters:dzwut4": [
+   29,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "hn:50849320": [
+   269,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
   "hn:50848651": [
-   107,
-   "2026-12-11T09:53:55.646099+00:00"
+   129,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "gh:cloudflare/security-audit-skill": [
+   453,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "gh:KKKKhazix/khazix-skills": [
+   175,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "gh:DietrichGebert/ponytail": [
+   645,
+   "2026-12-11T10:53:57.193676+00:00"
+  ],
+  "gh:xtool-org/xtool": [
+   531,
+   "2026-12-11T10:53:57.193676+00:00"
   ]
  },
  "skips": {
@@ -11690,7 +11721,7 @@
   "Cloudflare": 2,
   "TechCrunch AI": 19,
   "Lobsters": 37,
-  "Tom's Hardware": 40,
+  "Tom's Hardware": 41,
   "ZDNet": 7,
   "9to5Mac": 20,
   "EFF": 3,
@@ -11736,7 +11767,7 @@
   "Cloudflare": "2026-12-10T13:05:38.378042+00:00",
   "TechCrunch AI": "2026-11-13T14:55:22.519235+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-10T18:06:30.157662+00:00",
+  "Tom's Hardware": "2026-12-11T11:05:14.782966+00:00",
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
@@ -16054,8 +16085,22 @@
    "votes": {},
    "message_id": 1912,
    "chat_id": -1004399820759
+  },
+  "306": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "فناوری کاهش تاخیر Nvidia Reflex 2 با قابلیت Frame Warp منتشر شد",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement",
+   "at": "2026-12-11T10:54:07.015845+00:00",
+   "votes": {},
+   "message_id": 1913,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 306,
+ "next_post_id": 307,
  "last_update_id": 276814760
 }
