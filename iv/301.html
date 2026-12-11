@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>انتشار وصله اضطراری مایکروسافت برای آسیب‌پذیری بحرانی در IIS</title>
+<meta name="description" content="مایکروسافت یک به‌روزرسانی امنیتی خارج از نوبت برای یک آسیب‌پذیری حیاتی منتشر کرد که سرویس‌های اطلاعات اینترنتی (IIS) را تحت تأثیر قرار داده و در دنیای…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="انتشار وصله اضطراری مایکروسافت برای آسیب‌پذیری بحرانی در IIS">
+<meta property="og:description" content="مایکروسافت یک به‌روزرسانی امنیتی خارج از نوبت برای یک آسیب‌پذیری حیاتی منتشر کرد که سرویس‌های اطلاعات اینترنتی (IIS) را تحت تأثیر قرار داده و در دنیای…">
+<meta property="og:url" content="https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1700-nu-rw-lo-l85-e365/ms-iis.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="انتشار وصله اضطراری مایکروسافت برای آسیب‌پذیری بحرانی در IIS">
+<meta name="twitter:description" content="مایکروسافت یک به‌روزرسانی امنیتی خارج از نوبت برای یک آسیب‌پذیری حیاتی منتشر کرد که سرویس‌های اطلاعات اینترنتی (IIS) را تحت تأثیر قرار داده و در دنیای…">
+<meta name="twitter:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1700-nu-rw-lo-l85-e365/ms-iis.jpg">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1700-nu-rw-lo-l85-e365/ms-iis.jpg" alt="" loading="lazy">
+<h1>انتشار وصله اضطراری مایکروسافت برای آسیب‌پذیری بحرانی در IIS</h1>
+<p class="meta">The Hacker News  ·  2026-12-11</p>
+<p>مایکروسافت یک به‌روزرسانی امنیتی خارج از نوبت برای یک آسیب‌پذیری حیاتی منتشر کرد که سرویس‌های اطلاعات اینترنتی (IIS) را تحت تأثیر قرار داده و در دنیای واقعی مورد بهره‌برداری قرار گرفته است.</p>
+<p>این آسیب‌پذیری با شناسه CVE-2026-105519 (امتیاز CVSS: 8.1)، یک مورد اجرای کد از راه دور است که ناشی از تحلیل نادرست معادل‌سازی مسیر (path equivalence) می‌باشد.</p>
+<p>مایکروسافت در یک اطلاعیه اعلام کرد: «بهره‌برداری موفقیت‌آمیز مستلزم آن است که برنامه تحت تأثیر، از احراز هویت ASP.NET Forms و محدودیت‌های دسترسی مبتنی بر پیکربندی در یک نقطه پایانی محافظت‌شده استفاده کند. این تنظیمات که توسط مدیر سیستم کنترل می‌شوند، در همه پیاده‌سازی‌ها وجود ندارند.»</p>
+<p>سازنده ویندوز اعلام کرد که یک مهاجم احراز هویت‌نشده می‌تواند بدون نیاز به تعامل کاربر، با ارسال یک درخواست شبکه به‌طور ویژه طراحی‌شده به یک برنامه IIS آسیب‌پذیر، از این نقص بهره‌برداری کند. این امر بسته به پیکربندی برنامه، می‌تواند منجر به پیامدهای زیر شود:</p>
+<p>- دور زدن محدودیت‌های دسترسی برنامه</p>
+<p>- افشای اطلاعات حساس</p>
+<p>- فراهم کردن دسترسی به قابلیت‌های محافظت‌شده</p>
+<p>- ایجاد اختلال در سرویس (Denial-of-Service) یا</p>
+<p>- امکان اجرای کد از راه دور</p>
+<p>مایکروسافت از دو تن از کارکنان خود، Kyle Huang و Yizhou Feng، به همراه Yangzheng Li برای کشف و گزارش این نقص قدردانی کرد. این به‌روزرسانی برای نسخه‌های پشتیبانی‌شده ویندوز و Windows Server در دسترس است.</p>
+<p>مایکروسافت اعلام کرد: «ما از بهره‌برداری‌های فعال آگاه هستیم و قویاً به مشتریان توصیه می‌کنیم که به‌روزرسانی را در اسرع وقت نصب کرده و هرگونه راه‌اندازی مجدد (Restart) مورد نیاز را انجام دهند.» این شرکت جزئیات بیشتری درباره ماهیت حملاتی که از این نقص بهره‌برداری می‌کنند، فاش نکرد.</p>
+<p>این شرکت همچنین از مشتریان می‌خواهد که اولویت را به سیستم‌های IIS متصل به اینترنت و سرورهایی که میزبان برنامه‌های حیاتی کسب‌وکار هستند بدهند، آخرین به‌روزرسانی‌ها را نصب کنند، راه‌اندازی مجدد مورد نیاز برای اعمال وصله‌ها را انجام دهند و از نصب موفقیت‌آمیز به‌روزرسانی‌های امنیتی اطمینان حاصل کنند.</p>
+<p>مایکروسافت افزود: «اگر به فعالیت عامل تهدید در سروری که از classic ASP.NET روی .NET Framework استفاده می‌کند مشکوک هستید یا آن را شناسایی کردید، بررسی کنید که آیا کلیدهای ماشین (machine keys) ASP.NET یا سایر اطلاعات حساس ممکن است افشا شده باشند یا خیر. هرگونه کلید ماشینِ در معرض خطر را با استفاده از راهنمایی‌های پشتیبانی‌شده مایکروسافت تغییر دهید.»</p>
+<p>طبق داده‌های Censys، حدود ۲ میلیون میزبان در حال اجرای IIS و حدود ۱۷.۸ میلیون وب‌سایت مبتنی بر IIS وجود دارد. از این تعداد، تخمین زده می‌شود که حدود ۷۲,۰۰۰ میزبان IIS (کمی کمتر از ۴ درصد) و حدود ۵۲۰,۰۰۰ وب‌سایت IIS دارای صفحه‌ی ورودی باشند که با احراز هویت Forms سازگار است.</p>
+<p>Censys خاطرنشان کرد: «این سیگنال با احراز هویت Forms سازگار است اما آن را تأیید نمی‌کند، و صفحه‌ی ورودی که در جایی غیر از پاسخ اول ارائه می‌شود نمایش داده نمی‌شود؛ بنابراین این رقم نه تعداد برنامه‌هایی که از احراز هویت Forms استفاده می‌کنند را نشان می‌دهد و نه تعداد سرورهای آسیب‌پذیر را.»</p>
+<p>این تحولات باعث شد تا آژانس امنیت سایبری و زیرساخت آمریکا (CISA) این نقص را به کاتالوگ آسیب‌پذیری‌های بهره‌برداری‌شده شناخته‌شده (KEV) خود اضافه کند و از آژانس‌های شاخه اجرایی غیرنظامی فدرال (FCEB) بخواهد که اصلاحات لازم را تا ۱۳ دسامبر ۲۰۲۶ اعمال کنند.</p>
+<p>این افشاگری در حالی صورت می‌گیرد که یک آسیب‌پذیری حیاتی دیگر در ASP.NET با نام رمز NemesIIS (شناسه CVE-2026-142748، امتیاز CVSS: 9.8) تحت بهره‌برداری گسترده قرار گرفته است؛ به‌طوری که Huntress تا ساعت ۹:۱۶ شب به وقت UTC در ۱۰ دسامبر ۲۰۲۶، تعداد ۳,۲۴۷ سرور (در حدود ۲,۹۴۵ سازمان تحت نظر ۱,۶۵۶ شریک) را مشاهده کرده که تحت تأثیر این فعالیت قرار گرفته‌اند.</p>
+<p>داده‌های تله‌متری از Previdian، تعداد ۲۰,۱۹۳ تلاش برای بهره‌برداری از این نقص را از ۱۰۳۷ آدرس IP مهاجم منحصربه‌فرد واقع در ۵۳ کشور ثبت کرده است.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
