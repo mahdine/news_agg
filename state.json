@@ -1,7 +1,5 @@
 {
  "seen": [
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mywwaogdac23",
-  "hn:50273623",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mywxnueyol2k",
   "https://www.theverge.com/?p=1020596",
   "1b79cf09bb5333ffd2d796b35e652d65",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/134699",
   "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
   "https://www.techspot.com/news/114921-apple-lenders-lock-iphone-if-you-miss-payment.html",
-  "hn:50851912"
+  "hn:50851912",
+  "01M9BK9W2RGC17Z6C4JKS91HRZ",
+  "tg:hacker_news_feed/134707"
  ],
  "posted": {
   "viral": 1092,
-  "editorial": 1094
+  "editorial": 1095
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Tom's Hardware",
   "The Hacker News",
   "Engadget",
-  "Hacker News"
+  "Hacker News",
+  "Cloudflare"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4557,19 +4557,22 @@
     "MICROSOFT"
    ],
    "at": "2026-12-11T14:04:54.839408+00:00"
+  },
+  {
+   "title": "معرفی ابزار Cloud Workload Security برای پیشگیری از پیکربندی‌های اشتباه ابری",
+   "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+   "source": "Cloudflare",
+   "label": "Cloudflare",
+   "pool": "editorial",
+   "score": 1.20703,
+   "topics": [
+    "SECURITY",
+    "CLOUD"
+   ],
+   "at": "2026-12-11T15:05:05.262151+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "being",
-    "bitly",
-    "hijacked",
-    "links",
-    "old"
-   ],
-   "at": "2026-11-16T04:53:46.552438+00:00"
-  },
   {
    "sig": [
     "being",
@@ -9081,33 +9084,24 @@
    ],
    "at": "2026-12-11T14:04:54.839408+00:00",
    "url": "matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again"
+  },
+  {
+   "sig": [
+    "changes",
+    "check",
+    "cloud",
+    "introducing",
+    "openwrt",
+    "policy",
+    "security",
+    "support",
+    "workload"
+   ],
+   "at": "2026-12-11T15:05:05.262151+00:00",
+   "url": "blog.cloudflare.com/introducing-cloud-workload-security"
   }
  ],
  "snapshots": {
-  "hn:50762368": [
-   200,
-   "2026-12-04T17:53:54.634736+00:00"
-  ],
-  "lobsters:kr9sku": [
-   31,
-   "2026-12-04T17:53:54.634736+00:00"
-  ],
-  "tg:hacker_news_feed/134448": [
-   162,
-   "2026-12-05T01:54:09.786722+00:00"
-  ],
-  "tg:hacker_news_feed/134449": [
-   158,
-   "2026-12-05T01:54:09.786722+00:00"
-  ],
-  "tg:hacker_news_feed/134450": [
-   189,
-   "2026-12-05T01:54:09.786722+00:00"
-  ],
-  "hn:50768834": [
-   150,
-   "2026-12-05T01:54:09.786722+00:00"
-  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3uvsahbzc25": [
    159,
    "2026-12-05T01:54:09.786722+00:00"
@@ -11384,105 +11378,129 @@
    36,
    "2026-12-11T12:53:52.256685+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   469,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   1078,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "gh:MiniMax-AI/minimax-code": [
-   413,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
   "hn:50847856": [
    1530,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "tg:hacker_news_feed/134691": [
-   172,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "tg:hacker_news_feed/134692": [
-   199,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "hn:50849320": [
-   403,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "hn:50848651": [
-   165,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "gh:cloudflare/security-audit-skill": [
-   453,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "gh:KKKKhazix/khazix-skills": [
-   175,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "gh:DietrichGebert/ponytail": [
-   645,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "gh:xtool-org/xtool": [
-   531,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "hn:50850750": [
-   285,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "hn:50850084": [
-   285,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "lobsters:ujrfur": [
-   33,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "tg:hacker_news_feed/134698": [
-   172,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "tg:hacker_news_feed/134700": [
-   150,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "gh:forcedotcom/sf-skills": [
-   213,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "tg:hacker_news_feed/134701": [
-   162,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "hn:50852005": [
-   638,
    "2026-12-11T13:53:56.648237+00:00"
   ],
   "hn:50851912": [
    212,
    "2026-12-11T13:53:56.648237+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   469,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   1078,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "gh:MiniMax-AI/minimax-code": [
+   413,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "tg:hacker_news_feed/134691": [
+   173,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "tg:hacker_news_feed/134692": [
+   200,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "hn:50849320": [
+   447,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "hn:50848651": [
+   170,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "gh:cloudflare/security-audit-skill": [
+   453,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "gh:KKKKhazix/khazix-skills": [
+   175,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "gh:DietrichGebert/ponytail": [
+   645,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "gh:xtool-org/xtool": [
+   531,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "hn:50850750": [
+   340,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "hn:50850084": [
+   362,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "lobsters:ujrfur": [
+   38,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "tg:hacker_news_feed/134698": [
+   173,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "tg:hacker_news_feed/134700": [
+   151,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "gh:forcedotcom/sf-skills": [
+   213,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "tg:hacker_news_feed/134701": [
+   165,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "hn:50852005": [
+   1444,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
   "hn:50850547": [
-   214,
-   "2026-12-11T13:53:56.648237+00:00"
+   257,
+   "2026-12-11T14:54:07.984906+00:00"
   ],
   "hn:50850418": [
-   150,
-   "2026-12-11T13:53:56.648237+00:00"
+   265,
+   "2026-12-11T14:54:07.984906+00:00"
   ],
   "tg:hacker_news_feed/134702": [
    158,
-   "2026-12-11T13:53:56.648237+00:00"
+   "2026-12-11T14:54:07.984906+00:00"
   ],
   "tg:hacker_news_feed/134703": [
-   229,
-   "2026-12-11T13:53:56.648237+00:00"
+   259,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "hn:50850184": [
+   116,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "lobsters:w2b0wx": [
+   32,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "lobsters:ckfnrp": [
+   26,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "tg:hacker_news_feed/134705": [
+   159,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "tg:hacker_news_feed/134706": [
+   159,
+   "2026-12-11T14:54:07.984906+00:00"
+  ],
+  "tg:hacker_news_feed/134707": [
+   151,
+   "2026-12-11T14:54:07.984906+00:00"
   ]
  },
  "skips": {
@@ -11522,7 +11540,7 @@
   "404 Media": 74,
   "Xe Iaso": 6,
   "The Verge": 22,
-  "Cloudflare": 2,
+  "Cloudflare": 3,
   "TechCrunch AI": 19,
   "Lobsters": 37,
   "Tom's Hardware": 41,
@@ -11568,7 +11586,7 @@
   "404 Media": "2026-12-10T16:54:28.243171+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-11-11T15:54:22.068826+00:00",
-  "Cloudflare": "2026-12-10T13:05:38.378042+00:00",
+  "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-11-13T14:55:22.519235+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
   "Tom's Hardware": "2026-12-11T11:05:14.782966+00:00",
@@ -15945,8 +15963,22 @@
    "votes": {},
    "message_id": 1916,
    "chat_id": -1004399820759
+  },
+  "310": {
+   "label": "Cloudflare",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "CLOUD"
+   ],
+   "title": "معرفی ابزار Cloud Workload Security برای پیشگیری از پیکربندی‌های اشتباه ابری",
+   "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+   "at": "2026-12-11T14:54:09.504714+00:00",
+   "votes": {},
+   "message_id": 1918,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 310,
+ "next_post_id": 311,
  "last_update_id": 276814760
 }
