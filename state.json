@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://simonwillison.net/2026/Oct/28/vibe-game-development/",
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mywwaogdac23",
   "hn:50273623",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mywxnueyol2k",
@@ -2999,257 +2998,22 @@
   "hn:50846892",
   "tg:hacker_news_feed/134699",
   "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
-  "https://www.techspot.com/news/114921-apple-lenders-lock-iphone-if-you-miss-payment.html"
+  "https://www.techspot.com/news/114921-apple-lenders-lock-iphone-if-you-miss-payment.html",
+  "hn:50851912"
  ],
  "posted": {
-  "viral": 1091,
+  "viral": 1092,
   "editorial": 1094
  },
  "recent_labels": [
   "Hacker News Feed",
-  "Hacker News Feed",
   "Tom's Hardware",
   "The Hacker News",
-  "Engadget"
+  "Engadget",
+  "Hacker News"
  ],
- "last_digest": "2026-12-04",
+ "last_digest": "2026-12-11",
  "history": [
-  {
-   "title": "اخذ گواهی‌نامه FIPS 140-3 برای ماژول رمزنگاری زبان Go",
-   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3r3sugt4u2j",
-   "source": "Filippo Valsorda",
-   "label": "Filippo Valsorda",
-   "pool": "viral",
-   "score": 0.4507,
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "at": "2026-12-03T12:04:46.174903+00:00"
-  },
-  {
-   "title": "ابزار متن‌باز برای تمرین گیتار با قابلیت جداسازی صدا و مدل‌سازی عصبی",
-   "url": "https://guitarist.tools/",
-   "source": "guitarist.tools",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.52934,
-   "topics": [
-    "PROGRAMMING",
-    "OPENSOURCE"
-   ],
-   "at": "2026-12-03T13:05:30.782790+00:00"
-  },
-  {
-   "title": "انتشار نسخه ۲۶.۱۱ توزیع لینوکسی NixOS با نام Zokor",
-   "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-   "source": "nixos.org",
-   "label": "Lobsters",
-   "pool": "viral",
-   "score": 0.13693,
-   "topics": [
-    "TECH",
-    "LINUX",
-    "OPENSOURCE"
-   ],
-   "at": "2026-12-03T14:09:10.789734+00:00"
-  },
-  {
-   "title": "بدافزار دولتی UltraMob در اپ استور اپل کشف شد",
-   "url": "https://bsky.app/profile/404media.co/post/3n3rhfafmkk27",
-   "source": "404 Media",
-   "label": "404 Media",
-   "pool": "viral",
-   "score": 0.6826,
-   "topics": [
-    "SECURITY",
-    "APPLE",
-    "MALWARE"
-   ],
-   "at": "2026-12-03T14:55:50.558145+00:00"
-  },
-  {
-   "title": "معرفی ابزار دانلود جامع Ghost Downloader برای سیستم‌عامل‌های مختلف",
-   "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 1.34793,
-   "topics": [
-    "TECH",
-    "PYTHON",
-    "OPENSOURCE"
-   ],
-   "at": "2026-12-03T16:06:20.164535+00:00"
-  },
-  {
-   "title": "انتقال افکار انسانی به مدل‌های هوش مصنوعی با کمک آداپتورها",
-   "url": "https://ruxytrace.com/research/thought-transfer/",
-   "source": "ruxytrace.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.17226,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-03T18:05:15.263990+00:00"
-  },
-  {
-   "title": "پلیس ردموند بدون اطلاع‌رسانی عمومی از سیستم نظارت هوش مصنوعی استفاده می‌کند",
-   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-   "source": "Eastsidewatch",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.22992,
-   "topics": [
-    "AI",
-    "PRIVACY",
-    "SURVEILLANCE"
-   ],
-   "at": "2026-12-04T02:05:13.873242+00:00"
-  },
-  {
-   "title": "تغییرات بحث‌برانگیز در سیستم دسترسی‌های macOS 27.3",
-   "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-   "source": "Wojciech Kulik",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.22102,
-   "topics": [
-    "TECH",
-    "APPLE"
-   ],
-   "at": "2026-12-04T03:06:46.103287+00:00"
-  },
-  {
-   "title": "معرفی مدل هوش مصنوعی Crashtral برای شبیه‌سازی دقیق تصادفات خودرو",
-   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-   "source": "Mistral",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.52641,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-04T04:05:10.037089+00:00"
-  },
-  {
-   "title": "چالش‌های رندر متون پیچیده و زبان‌های غیرلاتین در شبیه‌سازهای ترمینال",
-   "url": "https://ankursethi.com/blog/terminal-emulators-complex-scripts/",
-   "source": "ankursethi.com",
-   "label": "Lobsters",
-   "pool": "viral",
-   "score": 0.04809,
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "at": "2026-12-04T05:04:57.928016+00:00"
-  },
-  {
-   "title": "قابلیت‌های جدید مدیریت داده در Datasette",
-   "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-   "source": "simonwillison.net",
-   "label": "Simon Willison",
-   "pool": "viral",
-   "score": 0.14461,
-   "topics": [
-    "PROGRAMMING",
-    "DATABASE"
-   ],
-   "at": "2026-12-04T06:05:24.647806+00:00"
-  },
-  {
-   "title": "چالش‌های مالی و کاهش اعتماد سرمایه‌گذاران به OpenAI",
-   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-   "source": "futurism.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.49252,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-04T07:05:11.240534+00:00"
-  },
-  {
-   "title": "تغییر استانداردهای امنیتی گوگل کروم برای مقابله با تهدیدات کوانتومی",
-   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-   "source": "blog.google",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.27989,
-   "topics": [
-    "SECURITY",
-    "BROWSER"
-   ],
-   "at": "2026-12-04T08:04:56.171075+00:00"
-  },
-  {
-   "title": "راهکار پیشنهادی برای مقابله با تهدید کامپیوترهای کوانتومی در شبکه اتریوم",
-   "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-   "source": "Ethereum Research",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.16755,
-   "topics": [
-    "SECURITY",
-    "CRYPTO"
-   ],
-   "at": "2026-12-04T09:04:57.022844+00:00"
-  },
-  {
-   "title": "بدهی فکری: پیامدهای استفاده از هوش مصنوعی در فرآیند تولید دانش",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "source": "noemamag.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.1549,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-04T10:04:57.989584+00:00"
-  },
-  {
-   "title": "قابلیت جدید Claude برای مدیریت و تحلیل هوشمند حساب‌های مالی شخصی",
-   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "source": "Claude",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.16702,
-   "topics": [
-    "AI",
-    "CHATBOT"
-   ],
-   "at": "2026-12-04T11:04:45.136124+00:00"
-  },
-  {
-   "title": "هشدار فوری NSA برای گذار به رمزنگاری پساکوانتومی و کنار گذاشتن منحنی‌های بیضوی",
-   "url": "https://words.filippo.io/nsa-advisory/",
-   "source": "words.filippo.io",
-   "label": "Filippo Valsorda",
-   "pool": "viral",
-   "score": 0.49715,
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "at": "2026-12-04T12:04:58.225163+00:00"
-  },
-  {
-   "title": "کشف کلیدهای خصوصی بسیار ضعیف در گواهی‌های امنیتی eMudhra",
-   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-   "source": "blog.hboeck.de",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.65093,
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "at": "2026-12-04T13:04:57.040470+00:00"
-  },
   {
    "title": "مجموعه ابزارهای کاربردی برای بهبود عملکرد دستیارهای هوش مصنوعی در برنامه‌نویسی",
    "url": "https://github.com/mattpocock/skills",
@@ -4780,24 +4544,22 @@
     "MOBILE"
    ],
    "at": "2026-12-11T13:04:43.544738+00:00"
+  },
+  {
+   "title": "چرخه‌ی معیوب وابستگی به محصولات مایکروسافت و چالش‌های عصر هوش مصنوعی",
+   "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+   "source": "matduggan.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.51736,
+   "topics": [
+    "TECH",
+    "MICROSOFT"
+   ],
+   "at": "2026-12-11T14:04:54.839408+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "amid",
-    "attack",
-    "ddos",
-    "dos-defense",
-    "fix",
-    "issues",
-    "project",
-    "rapid-response",
-    "sustained",
-    "tor"
-   ],
-   "at": "2026-11-16T03:53:49.140701+00:00"
-  },
   {
    "sig": [
     "being",
@@ -9308,33 +9070,20 @@
    ],
    "at": "2026-12-11T13:04:43.544738+00:00",
    "url": "engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments"
+  },
+  {
+   "sig": [
+    "again",
+    "burned",
+    "microsoft",
+    "relied",
+    "whoops"
+   ],
+   "at": "2026-12-11T14:04:54.839408+00:00",
+   "url": "matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134447": [
-   169,
-   "2026-12-04T17:53:54.634736+00:00"
-  ],
-  "hn:50760716": [
-   347,
-   "2026-12-04T17:53:54.634736+00:00"
-  ],
-  "hn:50760079": [
-   213,
-   "2026-12-04T17:53:54.634736+00:00"
-  ],
-  "hn:50759957": [
-   652,
-   "2026-12-04T17:53:54.634736+00:00"
-  ],
-  "lobsters:igmf3e": [
-   47,
-   "2026-12-04T17:53:54.634736+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3u2djlzw22p": [
-   74,
-   "2026-12-04T17:53:54.634736+00:00"
-  ],
   "hn:50762368": [
    200,
    "2026-12-04T17:53:54.634736+00:00"
@@ -11623,32 +11372,8 @@
    152,
    "2026-12-11T11:54:08.273755+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   469,
-   "2026-12-11T12:53:52.256685+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   1078,
-   "2026-12-11T12:53:52.256685+00:00"
-  ],
-  "gh:MiniMax-AI/minimax-code": [
-   413,
-   "2026-12-11T12:53:52.256685+00:00"
-  ],
-  "hn:50847856": [
-   1435,
-   "2026-12-11T12:53:52.256685+00:00"
-  ],
   "hn:50847154": [
    217,
-   "2026-12-11T12:53:52.256685+00:00"
-  ],
-  "tg:hacker_news_feed/134691": [
-   172,
-   "2026-12-11T12:53:52.256685+00:00"
-  ],
-  "tg:hacker_news_feed/134692": [
-   197,
    "2026-12-11T12:53:52.256685+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4e7mpc37k2d": [
@@ -11659,57 +11384,105 @@
    36,
    "2026-12-11T12:53:52.256685+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   469,
+   "2026-12-11T13:53:56.648237+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   1078,
+   "2026-12-11T13:53:56.648237+00:00"
+  ],
+  "gh:MiniMax-AI/minimax-code": [
+   413,
+   "2026-12-11T13:53:56.648237+00:00"
+  ],
+  "hn:50847856": [
+   1530,
+   "2026-12-11T13:53:56.648237+00:00"
+  ],
+  "tg:hacker_news_feed/134691": [
+   172,
+   "2026-12-11T13:53:56.648237+00:00"
+  ],
+  "tg:hacker_news_feed/134692": [
+   199,
+   "2026-12-11T13:53:56.648237+00:00"
+  ],
   "hn:50849320": [
-   366,
-   "2026-12-11T12:53:52.256685+00:00"
+   403,
+   "2026-12-11T13:53:56.648237+00:00"
   ],
   "hn:50848651": [
-   159,
-   "2026-12-11T12:53:52.256685+00:00"
+   165,
+   "2026-12-11T13:53:56.648237+00:00"
   ],
   "gh:cloudflare/security-audit-skill": [
    453,
-   "2026-12-11T12:53:52.256685+00:00"
+   "2026-12-11T13:53:56.648237+00:00"
   ],
   "gh:KKKKhazix/khazix-skills": [
    175,
-   "2026-12-11T12:53:52.256685+00:00"
+   "2026-12-11T13:53:56.648237+00:00"
   ],
   "gh:DietrichGebert/ponytail": [
    645,
-   "2026-12-11T12:53:52.256685+00:00"
+   "2026-12-11T13:53:56.648237+00:00"
   ],
   "gh:xtool-org/xtool": [
    531,
-   "2026-12-11T12:53:52.256685+00:00"
+   "2026-12-11T13:53:56.648237+00:00"
   ],
   "hn:50850750": [
-   216,
-   "2026-12-11T12:53:52.256685+00:00"
+   285,
+   "2026-12-11T13:53:56.648237+00:00"
   ],
   "hn:50850084": [
-   185,
-   "2026-12-11T12:53:52.256685+00:00"
+   285,
+   "2026-12-11T13:53:56.648237+00:00"
   ],
   "lobsters:ujrfur": [
-   29,
-   "2026-12-11T12:53:52.256685+00:00"
+   33,
+   "2026-12-11T13:53:56.648237+00:00"
   ],
   "tg:hacker_news_feed/134698": [
-   170,
-   "2026-12-11T12:53:52.256685+00:00"
+   172,
+   "2026-12-11T13:53:56.648237+00:00"
   ],
   "tg:hacker_news_feed/134700": [
    150,
-   "2026-12-11T12:53:52.256685+00:00"
+   "2026-12-11T13:53:56.648237+00:00"
   ],
   "gh:forcedotcom/sf-skills": [
    213,
-   "2026-12-11T12:53:52.256685+00:00"
+   "2026-12-11T13:53:56.648237+00:00"
   ],
   "tg:hacker_news_feed/134701": [
-   155,
-   "2026-12-11T12:53:52.256685+00:00"
+   162,
+   "2026-12-11T13:53:56.648237+00:00"
+  ],
+  "hn:50852005": [
+   638,
+   "2026-12-11T13:53:56.648237+00:00"
+  ],
+  "hn:50851912": [
+   212,
+   "2026-12-11T13:53:56.648237+00:00"
+  ],
+  "hn:50850547": [
+   214,
+   "2026-12-11T13:53:56.648237+00:00"
+  ],
+  "hn:50850418": [
+   150,
+   "2026-12-11T13:53:56.648237+00:00"
+  ],
+  "tg:hacker_news_feed/134702": [
+   158,
+   "2026-12-11T13:53:56.648237+00:00"
+  ],
+  "tg:hacker_news_feed/134703": [
+   229,
+   "2026-12-11T13:53:56.648237+00:00"
   ]
  },
  "skips": {
@@ -11756,7 +11529,7 @@
   "ZDNet": 7,
   "9to5Mac": 20,
   "EFF": 3,
-  "Hacker News": 241,
+  "Hacker News": 242,
   "TechSpot": 23,
   "The Hacker News": 40,
   "Latent Space": 7,
@@ -11802,7 +11575,7 @@
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-11T05:05:00.456423+00:00",
+  "Hacker News": "2026-12-11T14:04:54.839518+00:00",
   "TechSpot": "2026-12-11T03:05:17.013517+00:00",
   "The Hacker News": "2026-12-11T12:05:23.386211+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
@@ -16158,8 +15931,22 @@
    "votes": {},
    "message_id": 1915,
    "chat_id": -1004399820759
+  },
+  "309": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "MICROSOFT"
+   ],
+   "title": "چرخه‌ی معیوب وابستگی به محصولات مایکروسافت و چالش‌های عصر هوش مصنوعی",
+   "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+   "at": "2026-12-11T13:53:59.396445+00:00",
+   "votes": {},
+   "message_id": 1916,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 309,
+ "next_post_id": 310,
  "last_update_id": 276814760
 }
