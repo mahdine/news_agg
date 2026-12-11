@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تجسم کد کمک بسیاری می‌کند</title>
+<meta name="description" content="من به‌شدت از حجم انبوه متن‌هایی که LLMها هر زمان که از آن‌ها می‌خواهم کدی را توضیح دهند به سمتم سرازیر می‌کنند، خسته شده‌ام. برای لحظه‌ای فکر کردم که …">
+<meta property="og:type" content="article">
+<meta property="og:title" content="تجسم کد کمک بسیاری می‌کند">
+<meta property="og:description" content="من به‌شدت از حجم انبوه متن‌هایی که LLMها هر زمان که از آن‌ها می‌خواهم کدی را توضیح دهند به سمتم سرازیر می‌کنند، خسته شده‌ام. برای لحظه‌ای فکر کردم که …">
+<meta property="og:url" content="https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تجسم کد کمک بسیاری می‌کند">
+<meta name="twitter:description" content="من به‌شدت از حجم انبوه متن‌هایی که LLMها هر زمان که از آن‌ها می‌خواهم کدی را توضیح دهند به سمتم سرازیر می‌کنند، خسته شده‌ام. برای لحظه‌ای فکر کردم که …">
+<meta name="twitter:image" content="https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg" alt="" loading="lazy">
+<h1>تجسم کد کمک بسیاری می‌کند</h1>
+<p class="meta">Hacker News Feed  ·  2026-12-11</p>
+<p>من به‌شدت از حجم انبوه متن‌هایی که LLMها هر زمان که از آن‌ها می‌خواهم کدی را توضیح دهند به سمتم سرازیر می‌کنند، خسته شده‌ام. برای لحظه‌ای فکر کردم که Artifactها بسیار بهتر هستند، اما پس از مدتی دوباره همان خستگی به سراغم آمد.</p>
+<p>Artifactهای Claude تنها زمانی به‌خوبی کار می‌کنند که LLM را به سمت چیزی مختصر و آشنا، مانند ERDها یا UMLها هدایت کنم. حتی در آن صورت هم، آن‌ها تمایل دارند آن‌قدر اطلاعات در خود جای دهند که من مجبور می‌شوم بین صرفِ باقی‌مانده‌ی انرژی ذهنی‌ام برای تحلیل یا صرف‌نظر کردن از درک کد، یکی را انتخاب کنم.</p>
+<p>در نهایت، متوجه شدم آنچه می‌خواهم دیدن Containerها و Relationshipها است.</p>
+<p>لطفاً atlas را بررسی کنید</p>
+<p>بیایید ببینیم چگونه کار می‌کند...</p>
+<p>تصمیم گرفتم PI (یک LLM harness متن‌باز) را در سیستم محلی خود کلون کنم. اخیراً زیاد از آن استفاده می‌کنم و حالا که atlas را دارم، شاید بتوانم نگاهی به درون آن بیندازم و کمی درکش کنم.</p>
+<p>ابتدا پلاگین را در Claude نصب کنید.</p>
+<p>/plugin marketplace add papapitufo/atlas</p>
+<p>/plugin install atlas@atlas</p>
+<p>حالا به داخل مخزن (repo) بروید و یک نشست (session) جدید در Claude شروع کنید، سپس:</p>
+<p>/atlas</p>
+<p>Pi مخزن بزرگی نیست، بنابراین atlas تجسم آن را نسبتاً سریع ساخت.</p>
+<p>هر بار که آن را روی یک مخزن اجرا کرده‌ام، Atlas همان طرح‌بندی پایه را ساخته است: Containerهایی برای اشخاصی (personas) که به سیستم دسترسی دارند، یک یا چند Container برای مخزن یا اپلیکیشن اصلی، و یک Container برای هرگونه سرویس یا فروشنده خارجی.</p>
+<p>Relationshipها (یال‌ها) واسطه‌هایی هستند که این Containerها از طریق آن‌ها با هم ارتباط برقرار کرده یا تعامل می‌کنند.</p>
+<p>در پایین، ۱۰۰ کامیت آخر را می‌بینید که می‌توانید روی آن‌ها کلیک کنید یا هایلایتشان کنید.</p>
+<p>این شروع خوبی برای من است.</p>
+<p>اگر روی اپلیکیشن اصلی (Pi) دوبار کلیک کنم، حالا چیزی را می‌بینم که Claude معتقد است اجزای اصلی معماری هستند.</p>
+<p>در مخازن دیگر، معمولاً دو Container می‌بینم: Frontend و Backend. مخزن Pi متفاوت است. رابط اصلی آن CLI است و چند Wrapper به افراد اجازه می‌دهند که این harness را به عنوان اپلیکیشن‌های Mac و Windows اجرا کنند.</p>
+<p>کلیک راست روی یک Container، گزینه‌های متعددی را نمایش می‌دهد:</p>
+<p>به نظر می‌رسد می‌توانم هر نوع گفتگویی پیرامون این Containerها و یال‌ها/رابطه‌ها داشته باشم، اما با محدودیت‌هایی.</p>
+<p>می‌خواستم حلقه اصلی عامل (agent loop) را پیدا کنم، بنابراین از Container مربوط به pi-ai در مورد آن پرسیدم. LLM گفت که تجسم (visualization) برای پاسخ دادن بیش از حد سطحی است، بنابراین به CLI برگشتم و مستقیماً از آن پرسیدم. این محدودیت فعلاً قابل‌قبول است. دستاورد بزرگ‌تر این است که من اکنون می‌دانم چه اجزایی این مخزن را تشکیل می‌دهند و چگونه با هم مرتبط هستند؛ چیزی که به دست آوردن آن از طریق یک متن انبوه یا یک Artifactِ بیش‌ازحد توضیح‌دهنده، دشوار بود.</p>
+<p>بررسی کامیت‌ها</p>
+<p>یک چیزی که برایم مفید است، دیدن این است که تغییرات در کجای معماری کلی سیستم قرار می‌گیرند. به این ترتیب، دلتاها (تغییرات) نسبت به زمانی که در یک GitHub PR هستند، کمتر گسسته به نظر می‌رسند. اگر نیاز داشته باشم یک قابلیت را ببینم، Atlas می‌تواند کامیت‌های درگیر در یک نشست را به من نشان دهد. یک نشستِ چند-کامیت را می‌توان به صورت Containerها و Relationshipها با زمینه (context) بسیار بیشتری مشاهده کرد. می‌دانم که بازبینی PRها و گشت‌وگذار در کدهای عظیم برای دیدن تأثیر تغییرات، نادرتر خواهد شد. اما در این عصرِ نوپای توسعه با کمک LLM، ما هنوز با کدهای نوشته‌شده توسط LLM مواجه می‌شویم که فاقد ظرافت، سلیقه و اصول معماری صحیح هستند. توانایی تجسم تغییرات عظیمِ LLM در یک کدبیس، به من در درک آن‌ها کمک می‌کند.</p>
+<p>شاید ابزاری مانند این بتواند پیمایش در سیل تغییرات را آسان‌تر کند.</p>
+<p>این ویدیو را تماشا کنید</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
