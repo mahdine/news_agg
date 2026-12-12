@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.theregister.com/a/5306090",
   "AevphxvmYVYDXtqDM3nbYW",
   "https://thehackernews.com/2026/10/google-to-allow-one-tap-android-app.html",
   "https://tech.slashdot.org/story/26/10/28/0313217/google-begins-certifying-registered-app-stores-for-android?utm_source=rss1.0mainlinkanon&utm_medium=feed",
@@ -2999,18 +2998,19 @@
   "ieFL5wcrAdPfVZhg2ALMr9",
   "hn:50863491",
   "3316253",
-  "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview"
  ],
  "posted": {
   "viral": 1099,
-  "editorial": 1100
+  "editorial": 1101
  },
  "recent_labels": [
-  "Hacker News Feed",
   "GitHub Trending",
   "TechRadar",
   "Hacker News",
-  "InfoQ"
+  "InfoQ",
+  "Phoronix"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4727,34 +4727,22 @@
     "CLOUD"
    ],
    "at": "2026-12-12T10:05:13.279613+00:00"
+  },
+  {
+   "title": "تلاش Canonical برای افزودن رمزنگاری پساکوانتومی به Ubuntu 24.04 LTS",
+   "url": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
+   "source": "Phoronix",
+   "label": "Phoronix",
+   "pool": "editorial",
+   "score": 0.23079,
+   "topics": [
+    "SECURITY",
+    "LINUX"
+   ],
+   "at": "2026-12-12T11:04:55.863913+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "anthropic",
-    "bro",
-    "could",
-    "coxon",
-    "decade",
-    "defended",
-    "end",
-    "former",
-    "jacob",
-    "keeping",
-    "kill",
-    "like",
-    "money",
-    "openai",
-    "quit",
-    "researcher",
-    "saying",
-    "stock",
-    "week"
-   ],
-   "at": "2026-11-17T01:53:43.200843+00:00",
-   "url": "bsky.app/profile/404media.co/post/3n2h6bj3cv22d"
-  },
   {
    "sig": [
     "carnegie",
@@ -9318,6 +9306,20 @@
    ],
    "at": "2026-12-12T10:05:13.279613+00:00",
    "url": "infoq.com/news/2026/12/cloudsmith-ai-skill-registry"
+  },
+  {
+   "sig": [
+    "24.04",
+    "bring",
+    "canonical",
+    "cryptography",
+    "lts",
+    "post-quantum",
+    "ubuntu",
+    "working"
+   ],
+   "at": "2026-12-12T11:04:55.863913+00:00",
+   "url": "phoronix.com/news/ubuntu-24.04-lts-pqc-preview"
   }
  ],
  "snapshots": {
@@ -11603,27 +11605,27 @@
   ],
   "gh:mksglu/context-mode": [
    468,
-   "2026-12-12T09:54:13.031209+00:00"
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "gh:zed-industries/gpui": [
    1080,
-   "2026-12-12T09:54:13.031209+00:00"
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "gh:MiniMax-AI/minimax-code": [
    413,
-   "2026-12-12T09:54:13.031209+00:00"
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "gh:KKKKhazix/khazix-skills": [
    178,
-   "2026-12-12T09:54:13.031209+00:00"
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "gh:xtool-org/xtool": [
    530,
-   "2026-12-12T09:54:13.031209+00:00"
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "gh:forcedotcom/sf-skills": [
    213,
-   "2026-12-12T09:54:13.031209+00:00"
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "hn:50860362": [
    353,
@@ -11658,68 +11660,68 @@
    "2026-12-12T09:54:13.031209+00:00"
   ],
   "tg:hacker_news_feed/134726": [
-   153,
-   "2026-12-12T09:54:13.031209+00:00"
+   155,
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "tg:hacker_news_feed/134727": [
-   164,
-   "2026-12-12T09:54:13.031209+00:00"
+   165,
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4guxsdkkk23": [
    13,
-   "2026-12-12T09:54:13.031209+00:00"
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "tg:hacker_news_feed/134728": [
    150,
-   "2026-12-12T09:54:13.031209+00:00"
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "hn:50860741": [
-   179,
-   "2026-12-12T09:54:13.031209+00:00"
+   192,
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "tg:hacker_news_feed/134732": [
    152,
-   "2026-12-12T09:54:13.031209+00:00"
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "tg:hacker_news_feed/134733": [
    177,
-   "2026-12-12T09:54:13.031209+00:00"
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "hn:50860283": [
    122,
    "2026-12-12T09:54:13.031209+00:00"
   ],
   "lobsters:jcvm3y": [
-   43,
-   "2026-12-12T09:54:13.031209+00:00"
+   47,
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "hn:50861666": [
-   105,
-   "2026-12-12T09:54:13.031209+00:00"
+   107,
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "lobsters:bmza6p": [
-   54,
-   "2026-12-12T09:54:13.031209+00:00"
+   60,
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "tg:hacker_news_feed/134734": [
-   153,
-   "2026-12-12T09:54:13.031209+00:00"
+   156,
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "hn:50863491": [
    127,
    "2026-12-12T08:54:04.171881+00:00"
   ],
   "hn:50863065": [
-   137,
-   "2026-12-12T09:54:13.031209+00:00"
+   202,
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "tg:hacker_news_feed/134735": [
    150,
-   "2026-12-12T09:54:13.031209+00:00"
+   "2026-12-12T10:53:56.619729+00:00"
   ],
   "tg:hacker_news_feed/134736": [
    151,
-   "2026-12-12T09:54:13.031209+00:00"
+   "2026-12-12T10:53:56.619729+00:00"
   ]
  },
  "skips": {
@@ -11772,7 +11774,7 @@
   "Latent Space": 7,
   "InfoQ": 19,
   "The Register": 30,
-  "Phoronix": 27,
+  "Phoronix": 28,
   "The Next Web": 29,
   "Android Police": 20,
   "Ars Technica": 2,
@@ -11818,7 +11820,7 @@
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-11T02:05:14.074889+00:00",
-  "Phoronix": "2026-11-13T15:55:06.778710+00:00",
+  "Phoronix": "2026-12-12T11:04:55.864031+00:00",
   "The Next Web": "2026-12-10T04:05:15.076308+00:00",
   "Android Police": "2026-11-11T05:54:23.447205+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
@@ -16365,8 +16367,22 @@
    "votes": {},
    "message_id": 1930,
    "chat_id": -1004399820759
+  },
+  "323": {
+   "label": "Phoronix",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "LINUX"
+   ],
+   "title": "تلاش Canonical برای افزودن رمزنگاری پساکوانتومی به Ubuntu 24.04 LTS",
+   "url": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
+   "at": "2026-12-12T10:54:01.803531+00:00",
+   "votes": {},
+   "message_id": 1931,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 323,
+ "next_post_id": 324,
  "last_update_id": 276814760
 }
