@@ -1,8 +1,5 @@
 {
  "seen": [
-  "hn:50275887",
-  "lobsters:exwlmn",
-  "hn:50276883",
   "hn:50276998",
   "hn:50279308",
   "hn:50280178",
@@ -2999,18 +2996,21 @@
   "https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/",
   "tg:hacker_news_feed/134742",
   "gh:twobirdsfly/Hentai-Park",
-  "gh:CopilotKit/OpenBot"
+  "gh:CopilotKit/OpenBot",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4hygzjqtd2r",
+  "tg:hacker_news_feed/134743",
+  "hn:50864336"
  ],
  "posted": {
-  "viral": 1101,
+  "viral": 1102,
   "editorial": 1103
  },
  "recent_labels": [
-  "Phoronix",
   "Hacker News Feed",
   "Slashdot",
   "Engadget",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4794,24 +4794,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-12T15:04:59.533080+00:00"
+  },
+  {
+   "title": "ثبت‌نام اجباری مشتریان در سرویس‌های اشتراکی اپل بدون رضایت آگاهانه",
+   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+   "source": "Consumer Rights Wiki",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.42157,
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "at": "2026-12-12T16:04:47.012018+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "aaa",
-    "engines",
-    "game",
-    "match",
-    "native",
-    "push",
-    "quality",
-    "quest",
-    "three.js"
-   ],
-   "at": "2026-11-17T06:53:45.007945+00:00",
-   "url": "ben3d.ca/blog/building-the-aaa-lighting-pipeline-in-threejs"
-  },
   {
    "sig": [
     "ontology",
@@ -9394,25 +9392,24 @@
    ],
    "at": "2026-12-12T15:04:59.533080+00:00",
    "url": "github.com/copilotkit/openbot"
+  },
+  {
+   "sig": [
+    "apple",
+    "auto-renewing",
+    "consent",
+    "customers",
+    "employees",
+    "sign",
+    "store",
+    "trial",
+    "without"
+   ],
+   "at": "2026-12-12T16:04:47.012018+00:00",
+   "url": "consumerrights.wiki/w/apple_store_subscription_trial_sign-ups"
   }
  ],
  "snapshots": {
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wcio46kw2u": [
-   377,
-   "2026-12-05T17:53:48.992704+00:00"
-  ],
-  "tg:hacker_news_feed/134483": [
-   176,
-   "2026-12-05T17:53:48.992704+00:00"
-  ],
-  "hn:50772977": [
-   589,
-   "2026-12-05T17:53:48.992704+00:00"
-  ],
-  "lobsters:9brqxl": [
-   37,
-   "2026-12-05T17:53:48.992704+00:00"
-  ],
   "tg:hacker_news_feed/134488": [
    162,
    "2026-12-05T17:53:48.992704+00:00"
@@ -11725,77 +11722,93 @@
    13,
    "2026-12-12T13:54:02.420645+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   1273,
-   "2026-12-12T14:54:00.942370+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   648,
-   "2026-12-12T14:54:00.942370+00:00"
-  ],
   "tg:hacker_news_feed/134728": [
    150,
-   "2026-12-12T14:54:00.942370+00:00"
-  ],
-  "tg:hacker_news_feed/134732": [
-   156,
-   "2026-12-12T14:54:00.942370+00:00"
-  ],
-  "tg:hacker_news_feed/134733": [
-   180,
    "2026-12-12T14:54:00.942370+00:00"
   ],
   "lobsters:bmza6p": [
    92,
    "2026-12-12T14:54:00.942370+00:00"
   ],
-  "tg:hacker_news_feed/134734": [
-   156,
-   "2026-12-12T14:54:00.942370+00:00"
-  ],
-  "tg:hacker_news_feed/134735": [
-   151,
-   "2026-12-12T14:54:00.942370+00:00"
-  ],
-  "tg:hacker_news_feed/134736": [
-   151,
-   "2026-12-12T14:54:00.942370+00:00"
-  ],
   "gh:CopilotKit/OpenBot": [
    223,
-   "2026-12-12T14:54:00.942370+00:00"
-  ],
-  "gh:weave-os/router": [
-   293,
    "2026-12-12T14:54:00.942370+00:00"
   ],
   "gh:twobirdsfly/Hentai-Park": [
    1638,
    "2026-12-12T14:54:00.942370+00:00"
   ],
-  "hn:50864336": [
-   299,
-   "2026-12-12T14:54:00.942370+00:00"
-  ],
-  "tg:hacker_news_feed/134740": [
-   159,
-   "2026-12-12T14:54:00.942370+00:00"
-  ],
-  "tg:hacker_news_feed/134741": [
-   160,
-   "2026-12-12T14:54:00.942370+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4hygzjqtd2r": [
-   217,
-   "2026-12-12T14:54:00.942370+00:00"
-  ],
-  "hn:50864434": [
-   122,
-   "2026-12-12T14:54:00.942370+00:00"
-  ],
   "tg:hacker_news_feed/134742": [
    150,
    "2026-12-12T14:54:00.942370+00:00"
+  ],
+  "gh:mksglu/context-mode": [
+   1273,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   648,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "tg:hacker_news_feed/134732": [
+   156,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "tg:hacker_news_feed/134733": [
+   180,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "tg:hacker_news_feed/134734": [
+   156,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "tg:hacker_news_feed/134735": [
+   151,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "tg:hacker_news_feed/134736": [
+   151,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "gh:weave-os/router": [
+   293,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "hn:50864336": [
+   414,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "tg:hacker_news_feed/134740": [
+   160,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "tg:hacker_news_feed/134741": [
+   162,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4hygzjqtd2r": [
+   262,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "hn:50864434": [
+   179,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "hn:50864711": [
+   244,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "hn:50864702": [
+   149,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "lobsters:z9qzw8": [
+   26,
+   "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "tg:hacker_news_feed/134743": [
+   160,
+   "2026-12-12T15:53:49.560982+00:00"
   ]
  },
  "skips": {
@@ -11806,7 +11819,7 @@
   "Lobsters": 11,
   "Hacker News": 88,
   "The Next Web": 1,
-  "404 Media": 33,
+  "404 Media": 34,
   "Emily M. Bender": 12,
   "Simon Willison": 4,
   "Xe Iaso": 10,
@@ -11870,7 +11883,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 35,
-  "Hacker News Feed": 97
+  "Hacker News Feed": 98
  },
  "last_post": {
   "Engadget": "2026-12-12T14:04:59.284781+00:00",
@@ -11916,7 +11929,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-12T15:04:59.533190+00:00",
-  "Hacker News Feed": "2026-12-12T12:04:56.394237+00:00"
+  "Hacker News Feed": "2026-12-12T16:04:47.012141+00:00"
  },
  "posts": {
   "1": {
@@ -16513,8 +16526,22 @@
    "votes": {},
    "message_id": 1935,
    "chat_id": -1004399820759
+  },
+  "328": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "title": "ثبت‌نام اجباری مشتریان در سرویس‌های اشتراکی اپل بدون رضایت آگاهانه",
+   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+   "at": "2026-12-12T15:53:52.272977+00:00",
+   "votes": {},
+   "message_id": 1936,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 328,
+ "next_post_id": 329,
  "last_update_id": 276814760
 }
