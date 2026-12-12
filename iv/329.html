@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weave Router: مسیریاب هوشمند برای مدل‌های هوش مصنوعی</title>
+<meta name="description" content="Weave Router یک پروکسی است که برای هر درخواست API، یک مدل مناسب انتخاب می‌کند. این ابزار با APIهای Anthropic، OpenAI و Gemini سازگار است، بنابراین می‌…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Weave Router: مسیریاب هوشمند برای مدل‌های هوش مصنوعی">
+<meta property="og:description" content="Weave Router یک پروکسی است که برای هر درخواست API، یک مدل مناسب انتخاب می‌کند. این ابزار با APIهای Anthropic، OpenAI و Gemini سازگار است، بنابراین می‌…">
+<meta property="og:url" content="https://github.com/weave-os/router">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/0e5902546d0f07a4c725f9d1e127367dccd9e39d4587e2b4d30063474089dd0d/weave-os/router">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Weave Router: مسیریاب هوشمند برای مدل‌های هوش مصنوعی">
+<meta name="twitter:description" content="Weave Router یک پروکسی است که برای هر درخواست API، یک مدل مناسب انتخاب می‌کند. این ابزار با APIهای Anthropic، OpenAI و Gemini سازگار است، بنابراین می‌…">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/0e5902546d0f07a4c725f9d1e127367dccd9e39d4587e2b4d30063474089dd0d/weave-os/router">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/0e5902546d0f07a4c725f9d1e127367dccd9e39d4587e2b4d30063474089dd0d/weave-os/router" alt="" loading="lazy">
+<h1>Weave Router: مسیریاب هوشمند برای مدل‌های هوش مصنوعی</h1>
+<p class="meta">GitHub Trending  ·  2026-12-12</p>
+<p>Weave Router یک پروکسی است که برای هر درخواست API، یک مدل مناسب انتخاب می‌کند. این ابزار با APIهای Anthropic، OpenAI و Gemini سازگار است، بنابراین می‌توانید از آن در ابزارهای کدنویسی یا اپلیکیشن شخصی خود استفاده کنید. شما می‌توانید از مسیریاب میزبانی‌شده (hosted) استفاده کنید یا آن را با کلیدهای ارائه‌دهنده خودتان اجرا نمایید. برای کسب بهترین تجربه، از مسیریاب مدیریت‌شده توسط Weave استفاده کنید.</p>
+<p>نکته:</p>
+<p>آیا می‌خواهید با پرداخت ۱۰ دلار در ماه، بیشترین بهره را از مدل‌های متن‌باز ببرید؟ Weave Max را امتحان کنید؛ ماه اول رایگان است!</p>
+<p>این مسیریاب از یک سیاست طبقه‌بندی HMM برای انتخاب از میان مدل‌های فعال استفاده می‌کند. این ابزار از استریمینگ (streaming)، فراخوانی ابزارها (tool calls) و بینایی ماشین (vision) پشتیبانی می‌کند.</p>
+<p>برای استفاده از مسیریاب میزبانی‌شده، نصب‌کننده را اجرا کرده و دستورالعمل‌های راه‌اندازی را دنبال کنید:</p>
+<p>npx @weave-os/router</p>
+<p>شما به Node 18 یا بالاتر نیاز دارید. صفحه راه‌اندازی میزبانی‌شده می‌تواند به شما در دریافت کلید مسیریاب کمک کند؛ همچنین می‌توانید یک کلید در داشبورد Weave در بخش Settings → API keys ایجاد کنید. برای انتخاب مستقیم یک ابزار، از یکی از دستورات زیر استفاده کنید:</p>
+<p>npx @weave-os/router --claude</p>
+<p>npx @weave-os/router --codex</p>
+<p>npx @weave-os/router --copilot</p>
+<p>npx @weave-os/router --opencode</p>
+<p>npx @weave-os/router --pi</p>
+<p>نصب‌کننده، ابزار انتخابی شما را برای استفاده از Weave پیکربندی می‌کند. برای Copilot، این ابزار، Weave Router را به انتخابگر مدل اضافه می‌کند؛ همچنین می‌توانید آن را با دستور copilot --model weave/auto اجرا کنید.</p>
+<p>برای مثال، برای بازگرداندن Codex به ارائه‌دهنده قبلی‌اش، دستور npx @weave-os/router off --codex را اجرا کنید. از on --codex برای بازگشت به Weave، یا از --uninstall --codex برای حذف پیکربندی استفاده کنید. برای اطلاع از تغییرات هر ابزار، راه‌اندازی در سطح پروژه و تمام گزینه‌های موجود، به راهنمای نصب مراجعه کنید.</p>
+<p>برای راه‌اندازی اختصاصی کلاینت، بررسی اتصال، بازگشت به حالت قبل و حذف نصب، به راهنمای شروع سریع Router، راهنمای Claude Code و راهنمای Codex CLI مراجعه کنید.</p>
+<p>متغیر WEAVE_ROUTER_API_KEY را روی یک کلید مسیریابی Weave Router (با پیشوند rk_…) تنظیم کنید و از ارائه‌دهنده OpenAI Responses در FreeHand استفاده کنید. نیازی به ورود جداگانه به FreeHand نیست.</p>
+<p>freehand --provider openai-responses \</p>
+<p>--api-base https://router.weaveos.com/v1 \</p>
+<p>--api-key-env WEAVE_ROUTER_API_KEY \</p>
+<p>--model weave-auto</p>
+<p>برای راه‌اندازی‌های خود-میزبان (self-hosted)، از URL مسیریاب خود که به /v1 ختم می‌شود استفاده کنید. FreeHand می‌تواند دستورات شل را بدون تایید اجرا کند؛ برای محیط‌های کاری یا پرامپت‌های غیرقابل اعتماد، از یک sandbox بدون اعتبارنامه‌های نامرتبط استفاده کنید.</p>
+<p>شما به Docker، Go 1.26 یا بالاتر، یک کلید API ارائه‌دهنده و یک کپی محلی از مخزن نیاز دارید. برای مثال، با استفاده از کلید OpenRouter:</p>
+<p>git clone https://github.com/weave-os/router.git</p>
+<p>cd router</p>
+<p>echo &#x27;OPENROUTER_API_KEY=sk-or-v1-...&#x27; &gt;&gt; .env.local</p>
+<p>echo &#x27;ROUTER_ADMIN_PASSWORD=replace-with-a-strong-password&#x27; &gt;&gt; .env.local</p>
+<p>make full-setup</p>
+<p>این دستور مسیریاب و Postgres را اجرا کرده، یک کلید مسیریاب ایجاد می‌کند و پیشنهاد راه‌اندازی Claude Code را می‌دهد. مسیریاب روی http://localhost:8080 گوش می‌دهد و داشبورد در http://localhost:8080/ui/ در دسترس است. کلید مسیریاب (rk_...) در حین راه‌اندازی چاپ می‌شود؛ از آن برای احراز هویت کلاینت‌ها استفاده کنید. کلید ارائه‌دهنده شما جداست و در فایل .env.local باقی می‌ماند. بدون رمز عبور مدیریت، استنتاج (inference) همچنان کار می‌کند اما مدیریت داشبورد غیرفعال است.</p>
+<p>برای اتصال یک ابزار پشتیبانی‌شده دیگر به مسیریاب محلی، --local را به دستور نصب آن اضافه کنید، برای مثال:</p>
+<p>npx @weave-os/router --codex --local</p>
+<p>Cursor چت‌های Agent و Ask خود را از طریق مسیریاب هدایت می‌کند. Cursor آدرس پایه (base URL) را از سرورهای خودش فراخوانی می‌کند، نه از دستگاه شما، بنابراین مسیریاب localhost در دسترس نیست: از مسیریاب میزبانی‌شده یا یک URL خود-میزبان که به صورت عمومی قابل دسترسی باشد استفاده کنید. در Cursor، به مسیر Settings → Models بروید، OpenAI API Key را با کلید مسیریاب rk_... خود فعال کنید، گزینه Override OpenAI Base URL را روی &lt;base-url&gt;/v1 تنظیم کنید و یک مدل سفارشی به نام Weave Auto اضافه کنید (مسیریاب همچنین weave-auto را می‌پذیرد و سایر نام‌های با پیشوند weave- را رد می‌کند). تکمیل خودکار Tab و قابلیت Apply روی مدل‌های خودِ Cursor باقی می‌مانند و BYOK نیاز به اشتراک پولی Cursor دارد.</p>
+<p>مسیریاب خود-میزبان، پرامپت‌ها را به ارائه‌دهنده پیکربندی‌شده شما ارسال می‌کند. این ابزار همچنین از OpenTelemetry برای ردیابی (tracing) پشتیبانی می‌کند. برای پیکربندی، جزئیات استقرار و سایر گزینه‌های ارائه‌دهنده، به مرجع پیکربندی مراجعه کنید.</p>
+<p>قابلیت اختیاری HMM خود-میزبان، یک نسخه پایه و ثابت از سیاست مسیریابی است. این نسخه شامل آموزش، یادگیری آنلاین یا رجیستری سرویس مدیریت‌شده نیست. برای بهترین تجربه، از مسیریاب مدیریت‌شده توسط Weave استفاده کنید. پشته خود-میزبان به صورت پیش‌فرض از آن (hmm_embedding) استفاده می‌کند. پشته محلی compose روی یک طبقه‌بندی‌کننده stub مخصوص توسعه محلی (smoke/hmmstub) بوت می‌شود که هر نوبت را در یک گروه مسیریابی قرار می‌دهد؛ دستور make up-hmm (که فقط برای توسعه محلی است) آن را با sidecar واقعی جایگزین می‌کند. برای راه‌اندازی به راهنمای HMM مراجعه کنید.</p>
+<p>مسیریاب، sidecar سیاست HMM، پایگاه داده و داشبورد به صورت محلی اجرا می‌شوند. درخواست‌ها از مسیریاب به ارائه‌دهنده مدل پیکربندی‌شده شما می‌روند؛ همچنین می‌توانید ردیابی‌ها را به یک جمع‌آوری‌کننده OpenTelemetry ارسال کنید. sidecar مدل HMM از یک سرویس embedding سازگار استفاده می‌کند؛ پیکربندی پیش‌فرض آن، API مدل embedding گوگل را فراخوانی می‌کند.</p>
+<p>استقرار در چندین نسخه (Multi-replica) همچنین به Pub/Sub برای ابطال حافظه پنهان (cache invalidation) نیاز دارد؛ Docker Compose یک شبیه‌ساز را به صورت محلی اجرا می‌کند.</p>
+<p>مسیریاب درخواست‌های Anthropic Messages (/v1/messages)، OpenAI Chat Completions (/v1/chat/completions)، OpenAI Responses (/v1/responses) و درخواست‌های Gemini (/v1beta/models/:action) را می‌پذیرد. برای بررسی یک تصمیم مسیریابی بدون ارسال درخواست به مدل، از POST /v1/route استفاده کنید. مرجع endpoint شامل بررسی‌های سلامت، هزینه‌های پاسخ و سایر endpointها است.</p>
+<p>برای مثال، با استفاده از مسیریاب محلی:</p>
+<p>curl http://localhost:8080/v1/chat/completions \</p>
+<p>-H &#x27;Authorization: Bearer rk_...&#x27; \</p>
+<p>-H &#x27;Content-Type: application/json&#x27; \</p>
+<p>-d &#x27;{&quot;model&quot;:&quot;gpt-4o-mini&quot;,&quot;messages&quot;:[{&quot;role&quot;:&quot;user&quot;,&quot;content&quot;:&quot;Hi&quot;}]}&#x27;</p>
+<p>برای تنظیمات مسیریاب به مرجع پیکربندی، برای صادرات تصمیمات مسیریابی به راهنمای تحلیل (analytics) و برای اطلاع از میزان استفاده و صرفه‌جویی‌ها به راهنمای هزینه نشست (session cost) مراجعه کنید.</p>
+<p>برای مطالعه سایر بخش‌های مستندات، از جمله اصطلاحات مسیریابی و یکپارچه‌سازی سیاست‌ها، به فهرست مستندات مراجعه کنید.</p>
+<p>برای راه‌اندازی توسعه و تست‌ها، فایل CONTRIBUTING.md را ببینید. راهنمای معماری، طرح‌بندی بسته را شرح می‌دهد و راهنمای بنچمارک، ابزار ارزیابی را پوشش می‌دهد.</p>
+<p>مجوز Apache License 2.0. برای انتساب و مجوزهای شخص ثالث، فایل‌های NOTICE و THIRD_PARTY.md را ببینید.</p>
+<p>خط انتشار Apache-2.0 با router-v0.2.24 شروع می‌شود؛ نسخه‌های قبلی مجوزهایی را که با آن‌ها عرضه شده‌اند، حفظ می‌کنند.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/weave-os/router">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
