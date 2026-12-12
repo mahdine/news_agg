@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.techspot.com/news/114356-grand-theft-auto-vi-huge-210-gb-download.html",
   "https://www.neowin.net/news/looks-like-grand-theft-auto-vi-could-require-a-massive-210gb-download/",
   "https://www.langchain.com/blog/the-art-of-loop-engineering",
   "1393565",
@@ -2999,18 +2998,19 @@
   "tg:hacker_news_feed/134738",
   "hn:50863065",
   "https://news.slashdot.org/story/26/12/10/2357232/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "https://www.techspot.com/news/114939-putin-wants-put-ai-data-centers-abandoned-arctic.html"
+  "https://www.techspot.com/news/114939-putin-wants-put-ai-data-centers-abandoned-arctic.html",
+  "https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/"
  ],
  "posted": {
   "viral": 1100,
-  "editorial": 1102
+  "editorial": 1103
  },
  "recent_labels": [
-  "Hacker News",
   "InfoQ",
   "Phoronix",
   "Hacker News Feed",
-  "Slashdot"
+  "Slashdot",
+  "Engadget"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4767,20 +4767,22 @@
     "CLOUD"
    ],
    "at": "2026-12-12T12:53:54.696488+00:00"
+  },
+  {
+   "title": "راهکارهای رفع خطای بحرانی و صفحه‌ی سیاه در ویندوز",
+   "url": "https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/",
+   "source": "Engadget",
+   "label": "Engadget",
+   "pool": "editorial",
+   "score": 0.22948,
+   "topics": [
+    "TECH",
+    "WINDOWS"
+   ],
+   "at": "2026-12-12T14:04:59.284670+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "email",
-    "november",
-    "requirements",
-    "sender",
-    "spamhaus"
-   ],
-   "at": "2026-11-17T04:54:10.954333+00:00",
-   "url": "spamhaus.org/sender-guidelines"
-  },
   {
    "sig": [
     "compromised",
@@ -9351,25 +9353,21 @@
    ],
    "at": "2026-12-12T12:53:54.696488+00:00",
    "url": "news.slashdot.org/story/26/12/10/2357232/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us"
+  },
+  {
+   "sig": [
+    "fix",
+    "laptop",
+    "problem",
+    "ran",
+    "screen",
+    "windows"
+   ],
+   "at": "2026-12-12T14:04:59.284670+00:00",
+   "url": "engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134477": [
-   150,
-   "2026-12-05T17:53:48.992704+00:00"
-  ],
-  "tg:hacker_news_feed/134478": [
-   178,
-   "2026-12-05T17:53:48.992704+00:00"
-  ],
-  "hn:50770896": [
-   222,
-   "2026-12-05T17:53:48.992704+00:00"
-  ],
-  "hn:50771319": [
-   1084,
-   "2026-12-05T17:53:48.992704+00:00"
-  ],
   "tg:hacker_news_feed/134481": [
    161,
    "2026-12-05T17:53:48.992704+00:00"
@@ -11682,14 +11680,6 @@
    47,
    "2026-12-12T10:53:56.619729+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   1273,
-   "2026-12-12T12:53:52.265107+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   648,
-   "2026-12-12T12:53:52.265107+00:00"
-  ],
   "tg:hacker_news_feed/134726": [
    155,
    "2026-12-12T11:53:57.979571+00:00"
@@ -11698,61 +11688,85 @@
    168,
    "2026-12-12T11:53:57.979571+00:00"
   ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4guxsdkkk23": [
-   13,
-   "2026-12-12T12:53:52.265107+00:00"
-  ],
-  "tg:hacker_news_feed/134728": [
-   150,
-   "2026-12-12T12:53:52.265107+00:00"
-  ],
-  "tg:hacker_news_feed/134732": [
-   154,
-   "2026-12-12T12:53:52.265107+00:00"
-  ],
-  "tg:hacker_news_feed/134733": [
-   178,
-   "2026-12-12T12:53:52.265107+00:00"
-  ],
-  "hn:50861666": [
-   120,
-   "2026-12-12T12:53:52.265107+00:00"
-  ],
-  "lobsters:bmza6p": [
-   76,
-   "2026-12-12T12:53:52.265107+00:00"
-  ],
-  "tg:hacker_news_feed/134734": [
-   156,
-   "2026-12-12T12:53:52.265107+00:00"
-  ],
   "hn:50863065": [
    273,
    "2026-12-12T11:53:57.979571+00:00"
-  ],
-  "tg:hacker_news_feed/134735": [
-   150,
-   "2026-12-12T12:53:52.265107+00:00"
-  ],
-  "tg:hacker_news_feed/134736": [
-   151,
-   "2026-12-12T12:53:52.265107+00:00"
   ],
   "tg:hacker_news_feed/134738": [
    155,
    "2026-12-12T11:53:57.979571+00:00"
   ],
+  "hn:50861666": [
+   120,
+   "2026-12-12T12:53:52.265107+00:00"
+  ],
+  "gh:mksglu/context-mode": [
+   1273,
+   "2026-12-12T13:54:02.420645+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   648,
+   "2026-12-12T13:54:02.420645+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4guxsdkkk23": [
+   13,
+   "2026-12-12T13:54:02.420645+00:00"
+  ],
+  "tg:hacker_news_feed/134728": [
+   150,
+   "2026-12-12T13:54:02.420645+00:00"
+  ],
+  "tg:hacker_news_feed/134732": [
+   154,
+   "2026-12-12T13:54:02.420645+00:00"
+  ],
+  "tg:hacker_news_feed/134733": [
+   179,
+   "2026-12-12T13:54:02.420645+00:00"
+  ],
+  "lobsters:bmza6p": [
+   85,
+   "2026-12-12T13:54:02.420645+00:00"
+  ],
+  "tg:hacker_news_feed/134734": [
+   156,
+   "2026-12-12T13:54:02.420645+00:00"
+  ],
+  "tg:hacker_news_feed/134735": [
+   150,
+   "2026-12-12T13:54:02.420645+00:00"
+  ],
+  "tg:hacker_news_feed/134736": [
+   151,
+   "2026-12-12T13:54:02.420645+00:00"
+  ],
   "gh:CopilotKit/OpenBot": [
    223,
-   "2026-12-12T12:53:52.265107+00:00"
+   "2026-12-12T13:54:02.420645+00:00"
   ],
   "gh:weave-os/router": [
    293,
-   "2026-12-12T12:53:52.265107+00:00"
+   "2026-12-12T13:54:02.420645+00:00"
   ],
   "gh:twobirdsfly/Hentai-Park": [
    1638,
-   "2026-12-12T12:53:52.265107+00:00"
+   "2026-12-12T13:54:02.420645+00:00"
+  ],
+  "hn:50864336": [
+   151,
+   "2026-12-12T13:54:02.420645+00:00"
+  ],
+  "tg:hacker_news_feed/134740": [
+   158,
+   "2026-12-12T13:54:02.420645+00:00"
+  ],
+  "tg:hacker_news_feed/134741": [
+   154,
+   "2026-12-12T13:54:02.420645+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4hygzjqtd2r": [
+   156,
+   "2026-12-12T13:54:02.420645+00:00"
   ]
  },
  "skips": {
@@ -11784,7 +11798,7 @@
   "GitHub Trending": 3
  },
  "posts_by_label": {
-  "Engadget": 46,
+  "Engadget": 47,
   "Neowin": 28,
   "Wired": 28,
   "TechRadar": 38,
@@ -11830,7 +11844,7 @@
   "Hacker News Feed": 97
  },
  "last_post": {
-  "Engadget": "2026-12-11T13:04:43.544854+00:00",
+  "Engadget": "2026-12-12T14:04:59.284781+00:00",
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-12-12T08:05:02.444878+00:00",
@@ -16441,8 +16455,22 @@
    "votes": {},
    "message_id": 1933,
    "chat_id": -1004399820759
+  },
+  "326": {
+   "label": "Engadget",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "WINDOWS"
+   ],
+   "title": "راهکارهای رفع خطای بحرانی و صفحه‌ی سیاه در ویندوز",
+   "url": "https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/",
+   "at": "2026-12-12T13:54:04.415283+00:00",
+   "votes": {},
+   "message_id": 1934,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 326,
+ "next_post_id": 327,
  "last_update_id": 276814760
 }
