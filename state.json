@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3182578",
-  "https://9to5mac.com/?p=1076237",
-  "hn:50276940",
-  "a40708e8ef577f832c095261c2055c19",
   "https://www.engadget.com/2300009/heres-how-the-touchscreen-on-the-macbook-pro-with-proled-display-works/",
   "https://www.engadget.com/2299925/apples-redesigned-macbook-pro-has-an-oled-touchscreen-weighs-just-three-pounds/",
   "DsfZ2gq6hxmHznVMir4jua",
@@ -2999,18 +2995,22 @@
   "https://www.neowin.net/news/openai-releases-gpt-63-astra-to-challenge-gemini-4-neon-and-claude-fable-52/",
   "hn:50859326",
   "tg:hacker_news_feed/134725",
-  "tg:hacker_news_feed/134731"
+  "tg:hacker_news_feed/134731",
+  "6a073db707b42501c2710c6c",
+  "6a907aa2df5e45f6df862c54",
+  "69e798e7faff384ee0aab356",
+  "gh:DietrichGebert/ponytail"
  ],
  "posted": {
-  "viral": 1097,
+  "viral": 1098,
   "editorial": 1098
  },
  "recent_labels": [
-  "LangChain Blog",
   "Slashdot",
   "GitHub Trending",
   "Neowin",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4675,17 +4675,21 @@
     "RUST"
    ],
    "at": "2026-12-12T06:04:53.161041+00:00"
+  },
+  {
+   "title": "ابزار Ponytail برای بهینه‌سازی کدهای تولید شده توسط هوش مصنوعی",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.75063,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-12T07:05:11.669772+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "checked",
-    "lean",
-    "proof"
-   ],
-   "at": "2026-11-16T13:53:45.539110+00:00"
-  },
   {
    "sig": [
     "back",
@@ -9242,17 +9246,32 @@
    ],
    "at": "2026-12-12T06:04:53.161041+00:00",
    "url": "simedw.com/2026/12/10/skiva-retro-console"
+  },
+  {
+   "sig": [
+    "agent",
+    "best",
+    "code",
+    "dev",
+    "dietrichgebert",
+    "javascript",
+    "laziest",
+    "like",
+    "never",
+    "ponytail",
+    "room",
+    "senior",
+    "stars",
+    "think",
+    "today",
+    "total",
+    "wrote"
+   ],
+   "at": "2026-12-12T07:05:11.669772+00:00",
+   "url": "github.com/dietrichgebert/ponytail"
   }
  ],
  "snapshots": {
-  "hn:50769342": [
-   506,
-   "2026-12-05T13:53:56.596165+00:00"
-  ],
-  "tg:hacker_news_feed/134471": [
-   150,
-   "2026-12-05T13:53:56.596165+00:00"
-  ],
   "lobsters:1xfdnt": [
    32,
    "2026-12-05T13:53:56.596165+00:00"
@@ -11481,62 +11500,6 @@
    154,
    "2026-12-12T04:53:52.601545+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   468,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   1080,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "gh:MiniMax-AI/minimax-code": [
-   413,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "gh:KKKKhazix/khazix-skills": [
-   178,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "gh:DietrichGebert/ponytail": [
-   643,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "gh:xtool-org/xtool": [
-   530,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "gh:forcedotcom/sf-skills": [
-   213,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "hn:50860362": [
-   269,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "hn:50859662": [
-   298,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "hn:50859578": [
-   580,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "hn:50859459": [
-   243,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "hn:50858627": [
-   583,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "hn:50858350": [
-   77,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "hn:50857431": [
-   2743,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
   "hn:50857365": [
    469,
    "2026-12-12T05:53:57.346803+00:00"
@@ -11577,42 +11540,6 @@
    167,
    "2026-12-12T05:53:57.346803+00:00"
   ],
-  "tg:hacker_news_feed/134715": [
-   192,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "tg:hacker_news_feed/134716": [
-   227,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "tg:hacker_news_feed/134718": [
-   176,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "tg:hacker_news_feed/134719": [
-   155,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "tg:hacker_news_feed/134721": [
-   152,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "tg:hacker_news_feed/134722": [
-   155,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "tg:hacker_news_feed/134723": [
-   151,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "tg:hacker_news_feed/134726": [
-   153,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "tg:hacker_news_feed/134727": [
-   160,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4fyqllrgz2c": [
    470,
    "2026-12-12T05:53:57.346803+00:00"
@@ -11621,35 +11548,135 @@
    635,
    "2026-12-12T05:53:57.346803+00:00"
   ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4guxsdkkk23": [
-   13,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
-  "tg:hacker_news_feed/134728": [
-   150,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
   "tg:hacker_news_feed/134731": [
    156,
    "2026-12-12T05:53:57.346803+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   468,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   1080,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "gh:MiniMax-AI/minimax-code": [
+   413,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "gh:KKKKhazix/khazix-skills": [
+   178,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "gh:DietrichGebert/ponytail": [
+   643,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "gh:xtool-org/xtool": [
+   530,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "gh:forcedotcom/sf-skills": [
+   213,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "hn:50860362": [
+   309,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "hn:50859662": [
+   340,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "hn:50859578": [
+   616,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "hn:50859459": [
+   263,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "hn:50858627": [
+   597,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "hn:50858350": [
+   77,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "hn:50857431": [
+   2802,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "tg:hacker_news_feed/134715": [
+   192,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "tg:hacker_news_feed/134716": [
+   227,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "tg:hacker_news_feed/134718": [
+   177,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "tg:hacker_news_feed/134719": [
+   155,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "tg:hacker_news_feed/134721": [
+   152,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "tg:hacker_news_feed/134722": [
+   157,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "tg:hacker_news_feed/134723": [
+   151,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "tg:hacker_news_feed/134726": [
+   153,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "tg:hacker_news_feed/134727": [
+   161,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4guxsdkkk23": [
+   13,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "tg:hacker_news_feed/134728": [
+   150,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
   "hn:50860741": [
-   83,
-   "2026-12-12T05:53:57.346803+00:00"
+   117,
+   "2026-12-12T06:54:09.258099+00:00"
   ],
   "tg:hacker_news_feed/134732": [
    151,
-   "2026-12-12T05:53:57.346803+00:00"
+   "2026-12-12T06:54:09.258099+00:00"
   ],
   "tg:hacker_news_feed/134733": [
-   158,
-   "2026-12-12T05:53:57.346803+00:00"
+   167,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "hn:50860283": [
+   105,
+   "2026-12-12T06:54:09.258099+00:00"
+  ],
+  "lobsters:jcvm3y": [
+   29,
+   "2026-12-12T06:54:09.258099+00:00"
   ]
  },
  "skips": {
   "Tom's Hardware": 9,
   "Article 19": 1,
-  "Wired": 30,
+  "Wired": 31,
   "TechRadar": 10,
   "Lobsters": 11,
   "Hacker News": 88,
@@ -11717,7 +11744,7 @@
   "Google AI": 2,
   "Rest of World": 1,
   "LangChain Blog": 2,
-  "GitHub Trending": 33,
+  "GitHub Trending": 34,
   "Hacker News Feed": 96
  },
  "last_post": {
@@ -11763,7 +11790,7 @@
   "Google AI": "2026-12-10T10:05:19.032273+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
-  "GitHub Trending": "2026-12-12T04:05:13.322314+00:00",
+  "GitHub Trending": "2026-12-12T07:05:11.669908+00:00",
   "Hacker News Feed": "2026-12-12T06:04:53.161195+00:00"
  },
  "posts": {
@@ -16233,8 +16260,21 @@
    "votes": {},
    "message_id": 1926,
    "chat_id": -1004399820759
+  },
+  "319": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI"
+   ],
+   "title": "ابزار Ponytail برای بهینه‌سازی کدهای تولید شده توسط هوش مصنوعی",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "at": "2026-12-12T06:54:17.291285+00:00",
+   "votes": {},
+   "message_id": 1927,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 319,
+ "next_post_id": 320,
  "last_update_id": 276814760
 }
