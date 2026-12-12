@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://tech.slashdot.org/story/26/10/28/0313217/google-begins-certifying-registered-app-stores-for-android?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3myxc5zvdrm2o",
   "https://www.techspot.com/news/114356-grand-theft-auto-vi-huge-210-gb-download.html",
   "https://www.neowin.net/news/looks-like-grand-theft-auto-vi-could-require-a-massive-210gb-download/",
   "https://www.langchain.com/blog/the-art-of-loop-engineering",
@@ -2999,18 +2997,20 @@
   "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
   "tg:hacker_news_feed/134738",
-  "hn:50863065"
+  "hn:50863065",
+  "https://news.slashdot.org/story/26/12/10/2357232/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.techspot.com/news/114939-putin-wants-put-ai-data-centers-abandoned-arctic.html"
  ],
  "posted": {
   "viral": 1100,
-  "editorial": 1101
+  "editorial": 1102
  },
  "recent_labels": [
-  "TechRadar",
   "Hacker News",
   "InfoQ",
   "Phoronix",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Slashdot"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4754,23 +4754,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-12T12:04:56.394118+00:00"
+  },
+  {
+   "title": "طرح پوتین برای تبدیل معادن زغال‌سنگ قطبی به مراکز داده هوش مصنوعی",
+   "url": "https://news.slashdot.org/story/26/12/10/2357232/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "label": "Slashdot",
+   "pool": "editorial",
+   "score": 0.43626,
+   "topics": [
+    "AI",
+    "CLOUD"
+   ],
+   "at": "2026-12-12T12:53:54.696488+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agents",
-    "coding",
-    "collecting",
-    "data",
-    "developer",
-    "tools",
-    "which",
-    "windows"
-   ],
-   "at": "2026-11-17T03:54:00.809332+00:00",
-   "url": "xusheng.dev/posts/windows-coding-agent-telemetry"
-  },
   {
    "sig": [
     "email",
@@ -9332,6 +9331,26 @@
    ],
    "at": "2026-12-12T12:04:56.394118+00:00",
    "url": "danshapiro.com/blog/2026/12/search-smuggling"
+  },
+  {
+   "sig": [
+    "abandoned",
+    "arctic",
+    "centers",
+    "coal",
+    "convert",
+    "data",
+    "help",
+    "mines",
+    "put",
+    "putin",
+    "seeking",
+    "tech",
+    "underground",
+    "wants"
+   ],
+   "at": "2026-12-12T12:53:54.696488+00:00",
+   "url": "news.slashdot.org/story/26/12/10/2357232/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us"
   }
  ],
  "snapshots": {
@@ -11665,11 +11684,11 @@
   ],
   "gh:mksglu/context-mode": [
    1273,
-   "2026-12-12T11:53:57.979571+00:00"
+   "2026-12-12T12:53:52.265107+00:00"
   ],
   "gh:zed-industries/gpui": [
    648,
-   "2026-12-12T11:53:57.979571+00:00"
+   "2026-12-12T12:53:52.265107+00:00"
   ],
   "tg:hacker_news_feed/134726": [
    155,
@@ -11681,31 +11700,31 @@
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4guxsdkkk23": [
    13,
-   "2026-12-12T11:53:57.979571+00:00"
+   "2026-12-12T12:53:52.265107+00:00"
   ],
   "tg:hacker_news_feed/134728": [
    150,
-   "2026-12-12T11:53:57.979571+00:00"
+   "2026-12-12T12:53:52.265107+00:00"
   ],
   "tg:hacker_news_feed/134732": [
    154,
-   "2026-12-12T11:53:57.979571+00:00"
+   "2026-12-12T12:53:52.265107+00:00"
   ],
   "tg:hacker_news_feed/134733": [
    178,
-   "2026-12-12T11:53:57.979571+00:00"
+   "2026-12-12T12:53:52.265107+00:00"
   ],
   "hn:50861666": [
-   114,
-   "2026-12-12T11:53:57.979571+00:00"
+   120,
+   "2026-12-12T12:53:52.265107+00:00"
   ],
   "lobsters:bmza6p": [
-   69,
-   "2026-12-12T11:53:57.979571+00:00"
+   76,
+   "2026-12-12T12:53:52.265107+00:00"
   ],
   "tg:hacker_news_feed/134734": [
    156,
-   "2026-12-12T11:53:57.979571+00:00"
+   "2026-12-12T12:53:52.265107+00:00"
   ],
   "hn:50863065": [
    273,
@@ -11713,11 +11732,11 @@
   ],
   "tg:hacker_news_feed/134735": [
    150,
-   "2026-12-12T11:53:57.979571+00:00"
+   "2026-12-12T12:53:52.265107+00:00"
   ],
   "tg:hacker_news_feed/134736": [
    151,
-   "2026-12-12T11:53:57.979571+00:00"
+   "2026-12-12T12:53:52.265107+00:00"
   ],
   "tg:hacker_news_feed/134738": [
    155,
@@ -11725,15 +11744,15 @@
   ],
   "gh:CopilotKit/OpenBot": [
    223,
-   "2026-12-12T11:53:57.979571+00:00"
+   "2026-12-12T12:53:52.265107+00:00"
   ],
   "gh:weave-os/router": [
    293,
-   "2026-12-12T11:53:57.979571+00:00"
+   "2026-12-12T12:53:52.265107+00:00"
   ],
   "gh:twobirdsfly/Hentai-Park": [
    1638,
-   "2026-12-12T11:53:57.979571+00:00"
+   "2026-12-12T12:53:52.265107+00:00"
   ]
  },
  "skips": {
@@ -11769,7 +11788,7 @@
   "Neowin": 28,
   "Wired": 28,
   "TechRadar": 38,
-  "Slashdot": 34,
+  "Slashdot": 35,
   "404 Media": 74,
   "Xe Iaso": 6,
   "The Verge": 22,
@@ -11815,7 +11834,7 @@
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-12-12T08:05:02.444878+00:00",
-  "Slashdot": "2026-12-12T02:53:58.652983+00:00",
+  "Slashdot": "2026-12-12T12:53:54.696578+00:00",
   "404 Media": "2026-12-10T16:54:28.243171+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-11-11T15:54:22.068826+00:00",
@@ -16408,8 +16427,22 @@
    "votes": {},
    "message_id": 1932,
    "chat_id": -1004399820759
+  },
+  "325": {
+   "label": "Slashdot",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "CLOUD"
+   ],
+   "title": "طرح پوتین برای تبدیل معادن زغال‌سنگ قطبی به مراکز داده هوش مصنوعی",
+   "url": "https://news.slashdot.org/story/26/12/10/2357232/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "at": "2026-12-12T12:53:54.322422+00:00",
+   "votes": {},
+   "message_id": 1933,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 325,
+ "next_post_id": 326,
  "last_update_id": 276814760
 }
