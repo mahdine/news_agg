@@ -1,8 +1,5 @@
 {
  "seen": [
-  "hn:50276998",
-  "hn:50279308",
-  "hn:50280178",
   "lobsters:m3gsln",
   "hn:50280197",
   "hn:50280662",
@@ -2999,18 +2996,21 @@
   "gh:CopilotKit/OpenBot",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4hygzjqtd2r",
   "tg:hacker_news_feed/134743",
-  "hn:50864336"
+  "hn:50864336",
+  "https://9to5mac.com/?p=1088447",
+  "https://www.theverge.com/?p=1055093",
+  "gh:weave-os/router"
  ],
  "posted": {
-  "viral": 1102,
+  "viral": 1103,
   "editorial": 1103
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Slashdot",
   "Engadget",
   "GitHub Trending",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4807,20 +4807,22 @@
     "APPLE"
    ],
    "at": "2026-12-12T16:04:47.012018+00:00"
+  },
+  {
+   "title": "ابزار Weave Router برای مدیریت هوشمند و کاهش هزینه‌های مدل‌های زبانی",
+   "url": "https://github.com/weave-os/router",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.65225,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-12T17:04:45.127234+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "ontology",
-    "platform",
-    "self-hosted",
-    "show",
-    "sutra-os"
-   ],
-   "at": "2026-11-17T07:53:52.816021+00:00",
-   "url": "github.com/0nelight/sutra-os"
-  },
   {
    "sig": [
     "improving",
@@ -9407,17 +9409,33 @@
    ],
    "at": "2026-12-12T16:04:47.012018+00:00",
    "url": "consumerrights.wiki/w/apple_store_subscription_trial_sign-ups"
+  },
+  {
+   "sig": [
+    "40-70",
+    "50ms",
+    "agentic",
+    "change",
+    "costs",
+    "cut",
+    "endpoint",
+    "every",
+    "model",
+    "prompt",
+    "right",
+    "router",
+    "routes",
+    "stars",
+    "systems",
+    "today",
+    "total",
+    "weave-os"
+   ],
+   "at": "2026-12-12T17:04:45.127234+00:00",
+   "url": "github.com/weave-os/router"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134488": [
-   162,
-   "2026-12-05T17:53:48.992704+00:00"
-  ],
-  "hn:50772881": [
-   114,
-   "2026-12-05T17:53:48.992704+00:00"
-  ],
   "hn:50773105": [
    128,
    "2026-12-05T17:53:48.992704+00:00"
@@ -11742,73 +11760,81 @@
    150,
    "2026-12-12T14:54:00.942370+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   1273,
-   "2026-12-12T15:53:49.560982+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   648,
-   "2026-12-12T15:53:49.560982+00:00"
-  ],
-  "tg:hacker_news_feed/134732": [
-   156,
-   "2026-12-12T15:53:49.560982+00:00"
-  ],
-  "tg:hacker_news_feed/134733": [
-   180,
-   "2026-12-12T15:53:49.560982+00:00"
-  ],
-  "tg:hacker_news_feed/134734": [
-   156,
-   "2026-12-12T15:53:49.560982+00:00"
-  ],
-  "tg:hacker_news_feed/134735": [
-   151,
-   "2026-12-12T15:53:49.560982+00:00"
-  ],
-  "tg:hacker_news_feed/134736": [
-   151,
-   "2026-12-12T15:53:49.560982+00:00"
-  ],
-  "gh:weave-os/router": [
-   293,
-   "2026-12-12T15:53:49.560982+00:00"
-  ],
   "hn:50864336": [
    414,
-   "2026-12-12T15:53:49.560982+00:00"
-  ],
-  "tg:hacker_news_feed/134740": [
-   160,
-   "2026-12-12T15:53:49.560982+00:00"
-  ],
-  "tg:hacker_news_feed/134741": [
-   162,
    "2026-12-12T15:53:49.560982+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4hygzjqtd2r": [
    262,
    "2026-12-12T15:53:49.560982+00:00"
   ],
-  "hn:50864434": [
-   179,
-   "2026-12-12T15:53:49.560982+00:00"
-  ],
-  "hn:50864711": [
-   244,
-   "2026-12-12T15:53:49.560982+00:00"
-  ],
-  "hn:50864702": [
-   149,
-   "2026-12-12T15:53:49.560982+00:00"
-  ],
-  "lobsters:z9qzw8": [
-   26,
-   "2026-12-12T15:53:49.560982+00:00"
-  ],
   "tg:hacker_news_feed/134743": [
    160,
    "2026-12-12T15:53:49.560982+00:00"
+  ],
+  "gh:mksglu/context-mode": [
+   1273,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   648,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "tg:hacker_news_feed/134732": [
+   157,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "tg:hacker_news_feed/134733": [
+   180,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "tg:hacker_news_feed/134734": [
+   156,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "tg:hacker_news_feed/134735": [
+   151,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "tg:hacker_news_feed/134736": [
+   151,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "gh:weave-os/router": [
+   293,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "tg:hacker_news_feed/134740": [
+   161,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "tg:hacker_news_feed/134741": [
+   165,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "hn:50864434": [
+   243,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "hn:50864711": [
+   339,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "hn:50864702": [
+   173,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "lobsters:z9qzw8": [
+   27,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "hn:50865757": [
+   165,
+   "2026-12-12T16:53:48.806752+00:00"
+  ],
+  "hn:50865159": [
+   157,
+   "2026-12-12T16:53:48.806752+00:00"
   ]
  },
  "skips": {
@@ -11832,7 +11858,7 @@
   "Google AI": 1,
   "Neowin": 1,
   "TechSpot": 1,
-  "9to5Mac": 6,
+  "9to5Mac": 7,
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
@@ -11882,7 +11908,7 @@
   "Google AI": 2,
   "Rest of World": 1,
   "LangChain Blog": 2,
-  "GitHub Trending": 35,
+  "GitHub Trending": 36,
   "Hacker News Feed": 98
  },
  "last_post": {
@@ -11928,7 +11954,7 @@
   "Google AI": "2026-12-10T10:05:19.032273+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
-  "GitHub Trending": "2026-12-12T15:04:59.533190+00:00",
+  "GitHub Trending": "2026-12-12T17:04:45.127366+00:00",
   "Hacker News Feed": "2026-12-12T16:04:47.012141+00:00"
  },
  "posts": {
@@ -16540,8 +16566,22 @@
    "votes": {},
    "message_id": 1936,
    "chat_id": -1004399820759
+  },
+  "329": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "ابزار Weave Router برای مدیریت هوشمند و کاهش هزینه‌های مدل‌های زبانی",
+   "url": "https://github.com/weave-os/router",
+   "at": "2026-12-12T16:53:51.447518+00:00",
+   "votes": {},
+   "message_id": 1937,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 329,
+ "next_post_id": 330,
  "last_update_id": 276814760
 }
