@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.neowin.net/news/looks-like-grand-theft-auto-vi-could-require-a-massive-210gb-download/",
-  "https://www.langchain.com/blog/the-art-of-loop-engineering",
-  "1393565",
   "hn:50275887",
   "lobsters:exwlmn",
   "hn:50276883",
@@ -2999,18 +2996,21 @@
   "hn:50863065",
   "https://news.slashdot.org/story/26/12/10/2357232/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.techspot.com/news/114939-putin-wants-put-ai-data-centers-abandoned-arctic.html",
-  "https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/"
+  "https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/",
+  "tg:hacker_news_feed/134742",
+  "gh:twobirdsfly/Hentai-Park",
+  "gh:CopilotKit/OpenBot"
  ],
  "posted": {
-  "viral": 1100,
+  "viral": 1101,
   "editorial": 1103
  },
  "recent_labels": [
-  "InfoQ",
   "Phoronix",
   "Hacker News Feed",
   "Slashdot",
-  "Engadget"
+  "Engadget",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4780,21 +4780,23 @@
     "WINDOWS"
    ],
    "at": "2026-12-12T14:04:59.284670+00:00"
+  },
+  {
+   "title": "معرفی OpenBot به عنوان جایگزین متن‌باز و خودمیزبان برای ربات‌های هوش مصنوعی",
+   "url": "https://github.com/CopilotKit/OpenBot",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 1.23663,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-12T15:04:59.533080+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "compromised",
-    "gitlab",
-    "malware",
-    "optimizely",
-    "served",
-    "zoom"
-   ],
-   "at": "2026-11-17T05:53:43.774192+00:00",
-   "url": "blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely"
-  },
   {
    "sig": [
     "aaa",
@@ -9365,17 +9367,36 @@
    ],
    "at": "2026-12-12T14:04:59.284670+00:00",
    "url": "engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix"
+  },
+  {
+   "sig": [
+    "agent",
+    "alternative",
+    "any",
+    "bots",
+    "closed",
+    "copilotkit",
+    "customizable",
+    "every",
+    "fully",
+    "model",
+    "open",
+    "openbot",
+    "plugs",
+    "production-ready",
+    "self-hostable",
+    "stack",
+    "stars",
+    "today",
+    "tool",
+    "total",
+    "typescript"
+   ],
+   "at": "2026-12-12T15:04:59.533080+00:00",
+   "url": "github.com/copilotkit/openbot"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134481": [
-   161,
-   "2026-12-05T17:53:48.992704+00:00"
-  ],
-  "tg:hacker_news_feed/134482": [
-   158,
-   "2026-12-05T17:53:48.992704+00:00"
-  ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wcio46kw2u": [
    377,
    "2026-12-05T17:53:48.992704+00:00"
@@ -11700,73 +11721,81 @@
    120,
    "2026-12-12T12:53:52.265107+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   1273,
-   "2026-12-12T13:54:02.420645+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   648,
-   "2026-12-12T13:54:02.420645+00:00"
-  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4guxsdkkk23": [
    13,
    "2026-12-12T13:54:02.420645+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   1273,
+   "2026-12-12T14:54:00.942370+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   648,
+   "2026-12-12T14:54:00.942370+00:00"
+  ],
   "tg:hacker_news_feed/134728": [
    150,
-   "2026-12-12T13:54:02.420645+00:00"
+   "2026-12-12T14:54:00.942370+00:00"
   ],
   "tg:hacker_news_feed/134732": [
-   154,
-   "2026-12-12T13:54:02.420645+00:00"
+   156,
+   "2026-12-12T14:54:00.942370+00:00"
   ],
   "tg:hacker_news_feed/134733": [
-   179,
-   "2026-12-12T13:54:02.420645+00:00"
+   180,
+   "2026-12-12T14:54:00.942370+00:00"
   ],
   "lobsters:bmza6p": [
-   85,
-   "2026-12-12T13:54:02.420645+00:00"
+   92,
+   "2026-12-12T14:54:00.942370+00:00"
   ],
   "tg:hacker_news_feed/134734": [
    156,
-   "2026-12-12T13:54:02.420645+00:00"
+   "2026-12-12T14:54:00.942370+00:00"
   ],
   "tg:hacker_news_feed/134735": [
-   150,
-   "2026-12-12T13:54:02.420645+00:00"
+   151,
+   "2026-12-12T14:54:00.942370+00:00"
   ],
   "tg:hacker_news_feed/134736": [
    151,
-   "2026-12-12T13:54:02.420645+00:00"
+   "2026-12-12T14:54:00.942370+00:00"
   ],
   "gh:CopilotKit/OpenBot": [
    223,
-   "2026-12-12T13:54:02.420645+00:00"
+   "2026-12-12T14:54:00.942370+00:00"
   ],
   "gh:weave-os/router": [
    293,
-   "2026-12-12T13:54:02.420645+00:00"
+   "2026-12-12T14:54:00.942370+00:00"
   ],
   "gh:twobirdsfly/Hentai-Park": [
    1638,
-   "2026-12-12T13:54:02.420645+00:00"
+   "2026-12-12T14:54:00.942370+00:00"
   ],
   "hn:50864336": [
-   151,
-   "2026-12-12T13:54:02.420645+00:00"
+   299,
+   "2026-12-12T14:54:00.942370+00:00"
   ],
   "tg:hacker_news_feed/134740": [
-   158,
-   "2026-12-12T13:54:02.420645+00:00"
+   159,
+   "2026-12-12T14:54:00.942370+00:00"
   ],
   "tg:hacker_news_feed/134741": [
-   154,
-   "2026-12-12T13:54:02.420645+00:00"
+   160,
+   "2026-12-12T14:54:00.942370+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4hygzjqtd2r": [
-   156,
-   "2026-12-12T13:54:02.420645+00:00"
+   217,
+   "2026-12-12T14:54:00.942370+00:00"
+  ],
+  "hn:50864434": [
+   122,
+   "2026-12-12T14:54:00.942370+00:00"
+  ],
+  "tg:hacker_news_feed/134742": [
+   150,
+   "2026-12-12T14:54:00.942370+00:00"
   ]
  },
  "skips": {
@@ -11794,8 +11823,8 @@
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 46,
-  "GitHub Trending": 3
+  "Hacker News Feed": 47,
+  "GitHub Trending": 4
  },
  "posts_by_label": {
   "Engadget": 47,
@@ -11840,7 +11869,7 @@
   "Google AI": 2,
   "Rest of World": 1,
   "LangChain Blog": 2,
-  "GitHub Trending": 34,
+  "GitHub Trending": 35,
   "Hacker News Feed": 97
  },
  "last_post": {
@@ -11886,7 +11915,7 @@
   "Google AI": "2026-12-10T10:05:19.032273+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
-  "GitHub Trending": "2026-12-12T07:05:11.669908+00:00",
+  "GitHub Trending": "2026-12-12T15:04:59.533190+00:00",
   "Hacker News Feed": "2026-12-12T12:04:56.394237+00:00"
  },
  "posts": {
@@ -16469,8 +16498,23 @@
    "votes": {},
    "message_id": 1934,
    "chat_id": -1004399820759
+  },
+  "327": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "معرفی OpenBot به عنوان جایگزین متن‌باز و خودمیزبان برای ربات‌های هوش مصنوعی",
+   "url": "https://github.com/CopilotKit/OpenBot",
+   "at": "2026-12-12T14:54:04.485859+00:00",
+   "votes": {},
+   "message_id": 1935,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 327,
+ "next_post_id": 328,
  "last_update_id": 276814760
 }
