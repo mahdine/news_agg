@@ -1,7 +1,5 @@
 {
  "seen": [
-  "DsfZ2gq6hxmHznVMir4jua",
-  "hn:50275373",
   "https://www.theregister.com/a/5306090",
   "AevphxvmYVYDXtqDM3nbYW",
   "https://thehackernews.com/2026/10/google-to-allow-one-tap-android-app.html",
@@ -2999,18 +2997,20 @@
   "69e798e7faff384ee0aab356",
   "gh:DietrichGebert/ponytail",
   "ieFL5wcrAdPfVZhg2ALMr9",
-  "hn:50863491"
+  "hn:50863491",
+  "3316253",
+  "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
  ],
  "posted": {
   "viral": 1099,
-  "editorial": 1099
+  "editorial": 1100
  },
  "recent_labels": [
-  "Neowin",
   "Hacker News Feed",
   "GitHub Trending",
   "TechRadar",
-  "Hacker News"
+  "Hacker News",
+  "InfoQ"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4714,24 +4714,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-12T09:05:01.042675+00:00"
+  },
+  {
+   "title": "مدیریت و کنترل مهارت‌های عامل‌های هوش مصنوعی با Cloudsmith",
+   "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "label": "InfoQ",
+   "pool": "editorial",
+   "score": 0.217,
+   "topics": [
+    "AI",
+    "CLOUD"
+   ],
+   "at": "2026-12-12T10:05:13.279613+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agree",
-    "any",
-    "clearly",
-    "here",
-    "human",
-    "something",
-    "there",
-    "would",
-    "wrong"
-   ],
-   "at": "2026-11-16T19:47:53.509392+00:00",
-   "url": "404media.co/ai-powered-copyright-hell"
-  },
   {
    "sig": [
     "anthropic",
@@ -9308,6 +9306,18 @@
    ],
    "at": "2026-12-12T09:05:01.042675+00:00",
    "url": "spectrum.ieee.org/human-vs-machine-rights"
+  },
+  {
+   "sig": [
+    "agent",
+    "cloudsmith",
+    "governance",
+    "launches",
+    "registry",
+    "skills"
+   ],
+   "at": "2026-12-12T10:05:13.279613+00:00",
+   "url": "infoq.com/news/2026/12/cloudsmith-ai-skill-registry"
   }
  ],
  "snapshots": {
@@ -11593,31 +11603,31 @@
   ],
   "gh:mksglu/context-mode": [
    468,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "gh:zed-industries/gpui": [
    1080,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "gh:MiniMax-AI/minimax-code": [
    413,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "gh:KKKKhazix/khazix-skills": [
    178,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "gh:xtool-org/xtool": [
    530,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "gh:forcedotcom/sf-skills": [
    213,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "hn:50860362": [
-   342,
-   "2026-12-12T08:54:04.171881+00:00"
+   353,
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "hn:50859662": [
    414,
@@ -11637,79 +11647,79 @@
   ],
   "tg:hacker_news_feed/134721": [
    152,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "tg:hacker_news_feed/134722": [
-   157,
-   "2026-12-12T08:54:04.171881+00:00"
+   158,
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "tg:hacker_news_feed/134723": [
    151,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "tg:hacker_news_feed/134726": [
    153,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "tg:hacker_news_feed/134727": [
-   163,
-   "2026-12-12T08:54:04.171881+00:00"
+   164,
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4guxsdkkk23": [
    13,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "tg:hacker_news_feed/134728": [
    150,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "hn:50860741": [
-   153,
-   "2026-12-12T08:54:04.171881+00:00"
+   179,
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "tg:hacker_news_feed/134732": [
    152,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "tg:hacker_news_feed/134733": [
-   173,
-   "2026-12-12T08:54:04.171881+00:00"
+   177,
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "hn:50860283": [
-   119,
-   "2026-12-12T08:54:04.171881+00:00"
+   122,
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "lobsters:jcvm3y": [
-   38,
-   "2026-12-12T08:54:04.171881+00:00"
+   43,
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "hn:50861666": [
-   100,
-   "2026-12-12T08:54:04.171881+00:00"
+   105,
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "lobsters:bmza6p": [
-   50,
-   "2026-12-12T08:54:04.171881+00:00"
+   54,
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "tg:hacker_news_feed/134734": [
    153,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "hn:50863491": [
    127,
    "2026-12-12T08:54:04.171881+00:00"
   ],
   "hn:50863065": [
-   98,
-   "2026-12-12T08:54:04.171881+00:00"
+   137,
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "tg:hacker_news_feed/134735": [
    150,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "tg:hacker_news_feed/134736": [
    151,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T09:54:13.031209+00:00"
   ]
  },
  "skips": {
@@ -11726,7 +11736,7 @@
   "Xe Iaso": 10,
   "Simon Willison RSS": 1,
   "CNews": 20,
-  "vc.ru": 2,
+  "vc.ru": 3,
   "Hi-Tech Mail": 9,
   "Slashdot": 5,
   "The Register": 9,
@@ -11760,7 +11770,7 @@
   "TechSpot": 23,
   "The Hacker News": 40,
   "Latent Space": 7,
-  "InfoQ": 18,
+  "InfoQ": 19,
   "The Register": 30,
   "Phoronix": 27,
   "The Next Web": 29,
@@ -11806,7 +11816,7 @@
   "TechSpot": "2026-12-11T03:05:17.013517+00:00",
   "The Hacker News": "2026-12-11T12:05:23.386211+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
-  "InfoQ": "2026-11-13T09:54:17.521781+00:00",
+  "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-11T02:05:14.074889+00:00",
   "Phoronix": "2026-11-13T15:55:06.778710+00:00",
   "The Next Web": "2026-12-10T04:05:15.076308+00:00",
@@ -16341,8 +16351,22 @@
    "votes": {},
    "message_id": 1929,
    "chat_id": -1004399820759
+  },
+  "322": {
+   "label": "InfoQ",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "CLOUD"
+   ],
+   "title": "مدیریت و کنترل مهارت‌های عامل‌های هوش مصنوعی با Cloudsmith",
+   "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "at": "2026-12-12T09:54:17.542863+00:00",
+   "votes": {},
+   "message_id": 1930,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 322,
+ "next_post_id": 323,
  "last_update_id": 276814760
 }
