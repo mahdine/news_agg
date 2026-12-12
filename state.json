@@ -1,7 +1,5 @@
 {
  "seen": [
-  "AevphxvmYVYDXtqDM3nbYW",
-  "https://thehackernews.com/2026/10/google-to-allow-one-tap-android-app.html",
   "https://tech.slashdot.org/story/26/10/28/0313217/google-begins-certifying-registered-app-stores-for-android?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3myxc5zvdrm2o",
   "https://www.techspot.com/news/114356-grand-theft-auto-vi-huge-210-gb-download.html",
@@ -2999,18 +2997,20 @@
   "hn:50863491",
   "3316253",
   "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview"
+  "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
+  "tg:hacker_news_feed/134738",
+  "hn:50863065"
  ],
  "posted": {
-  "viral": 1099,
+  "viral": 1100,
   "editorial": 1101
  },
  "recent_labels": [
-  "GitHub Trending",
   "TechRadar",
   "Hacker News",
   "InfoQ",
-  "Phoronix"
+  "Phoronix",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4740,23 +4740,23 @@
     "LINUX"
    ],
    "at": "2026-12-12T11:04:55.863913+00:00"
+  },
+  {
+   "title": "سوگیری در جستجوی هوش مصنوعی با روش قاچاق داده",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "source": "danshapiro.com",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.88499,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-12T12:04:56.394118+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "carnegie",
-    "computer",
-    "courses",
-    "free",
-    "mellon",
-    "putting",
-    "science",
-    "youtube"
-   ],
-   "at": "2026-11-17T02:53:50.786176+00:00",
-   "url": "cs.cmu.edu/learn"
-  },
   {
    "sig": [
     "agents",
@@ -9320,25 +9320,21 @@
    ],
    "at": "2026-12-12T11:04:55.863913+00:00",
    "url": "phoronix.com/news/ubuntu-24.04-lts-pqc-preview"
+  },
+  {
+   "sig": [
+    "point",
+    "prove",
+    "research",
+    "rigs",
+    "search",
+    "smuggling"
+   ],
+   "at": "2026-12-12T12:04:56.394118+00:00",
+   "url": "danshapiro.com/blog/2026/12/search-smuggling"
   }
  ],
  "snapshots": {
-  "hn:50772179": [
-   348,
-   "2026-12-05T16:54:00.694798+00:00"
-  ],
-  "tg:hacker_news_feed/134489": [
-   162,
-   "2026-12-05T16:54:00.694798+00:00"
-  ],
-  "lobsters:zr7ndo": [
-   35,
-   "2026-12-05T16:54:00.694798+00:00"
-  ],
-  "tg:hacker_news_feed/134476": [
-   163,
-   "2026-12-05T17:53:48.992704+00:00"
-  ],
   "tg:hacker_news_feed/134477": [
    150,
    "2026-12-05T17:53:48.992704+00:00"
@@ -11603,13 +11599,45 @@
    177,
    "2026-12-12T07:54:09.543763+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   468,
-   "2026-12-12T10:53:56.619729+00:00"
+  "hn:50859662": [
+   414,
+   "2026-12-12T08:54:04.171881+00:00"
   ],
-  "gh:zed-industries/gpui": [
-   1080,
-   "2026-12-12T10:53:56.619729+00:00"
+  "hn:50859578": [
+   699,
+   "2026-12-12T08:54:04.171881+00:00"
+  ],
+  "hn:50859459": [
+   288,
+   "2026-12-12T08:54:04.171881+00:00"
+  ],
+  "tg:hacker_news_feed/134719": [
+   155,
+   "2026-12-12T08:54:04.171881+00:00"
+  ],
+  "hn:50863491": [
+   127,
+   "2026-12-12T08:54:04.171881+00:00"
+  ],
+  "hn:50860362": [
+   353,
+   "2026-12-12T09:54:13.031209+00:00"
+  ],
+  "tg:hacker_news_feed/134721": [
+   152,
+   "2026-12-12T09:54:13.031209+00:00"
+  ],
+  "tg:hacker_news_feed/134722": [
+   158,
+   "2026-12-12T09:54:13.031209+00:00"
+  ],
+  "tg:hacker_news_feed/134723": [
+   151,
+   "2026-12-12T09:54:13.031209+00:00"
+  ],
+  "hn:50860283": [
+   122,
+   "2026-12-12T09:54:13.031209+00:00"
   ],
   "gh:MiniMax-AI/minimax-code": [
    413,
@@ -11627,101 +11655,85 @@
    213,
    "2026-12-12T10:53:56.619729+00:00"
   ],
-  "hn:50860362": [
-   353,
-   "2026-12-12T09:54:13.031209+00:00"
-  ],
-  "hn:50859662": [
-   414,
-   "2026-12-12T08:54:04.171881+00:00"
-  ],
-  "hn:50859578": [
-   699,
-   "2026-12-12T08:54:04.171881+00:00"
-  ],
-  "hn:50859459": [
-   288,
-   "2026-12-12T08:54:04.171881+00:00"
-  ],
-  "tg:hacker_news_feed/134719": [
-   155,
-   "2026-12-12T08:54:04.171881+00:00"
-  ],
-  "tg:hacker_news_feed/134721": [
-   152,
-   "2026-12-12T09:54:13.031209+00:00"
-  ],
-  "tg:hacker_news_feed/134722": [
-   158,
-   "2026-12-12T09:54:13.031209+00:00"
-  ],
-  "tg:hacker_news_feed/134723": [
-   151,
-   "2026-12-12T09:54:13.031209+00:00"
-  ],
-  "tg:hacker_news_feed/134726": [
-   155,
-   "2026-12-12T10:53:56.619729+00:00"
-  ],
-  "tg:hacker_news_feed/134727": [
-   165,
-   "2026-12-12T10:53:56.619729+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4guxsdkkk23": [
-   13,
-   "2026-12-12T10:53:56.619729+00:00"
-  ],
-  "tg:hacker_news_feed/134728": [
-   150,
-   "2026-12-12T10:53:56.619729+00:00"
-  ],
   "hn:50860741": [
    192,
    "2026-12-12T10:53:56.619729+00:00"
-  ],
-  "tg:hacker_news_feed/134732": [
-   152,
-   "2026-12-12T10:53:56.619729+00:00"
-  ],
-  "tg:hacker_news_feed/134733": [
-   177,
-   "2026-12-12T10:53:56.619729+00:00"
-  ],
-  "hn:50860283": [
-   122,
-   "2026-12-12T09:54:13.031209+00:00"
   ],
   "lobsters:jcvm3y": [
    47,
    "2026-12-12T10:53:56.619729+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   1273,
+   "2026-12-12T11:53:57.979571+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   648,
+   "2026-12-12T11:53:57.979571+00:00"
+  ],
+  "tg:hacker_news_feed/134726": [
+   155,
+   "2026-12-12T11:53:57.979571+00:00"
+  ],
+  "tg:hacker_news_feed/134727": [
+   168,
+   "2026-12-12T11:53:57.979571+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4guxsdkkk23": [
+   13,
+   "2026-12-12T11:53:57.979571+00:00"
+  ],
+  "tg:hacker_news_feed/134728": [
+   150,
+   "2026-12-12T11:53:57.979571+00:00"
+  ],
+  "tg:hacker_news_feed/134732": [
+   154,
+   "2026-12-12T11:53:57.979571+00:00"
+  ],
+  "tg:hacker_news_feed/134733": [
+   178,
+   "2026-12-12T11:53:57.979571+00:00"
+  ],
   "hn:50861666": [
-   107,
-   "2026-12-12T10:53:56.619729+00:00"
+   114,
+   "2026-12-12T11:53:57.979571+00:00"
   ],
   "lobsters:bmza6p": [
-   60,
-   "2026-12-12T10:53:56.619729+00:00"
+   69,
+   "2026-12-12T11:53:57.979571+00:00"
   ],
   "tg:hacker_news_feed/134734": [
    156,
-   "2026-12-12T10:53:56.619729+00:00"
-  ],
-  "hn:50863491": [
-   127,
-   "2026-12-12T08:54:04.171881+00:00"
+   "2026-12-12T11:53:57.979571+00:00"
   ],
   "hn:50863065": [
-   202,
-   "2026-12-12T10:53:56.619729+00:00"
+   273,
+   "2026-12-12T11:53:57.979571+00:00"
   ],
   "tg:hacker_news_feed/134735": [
    150,
-   "2026-12-12T10:53:56.619729+00:00"
+   "2026-12-12T11:53:57.979571+00:00"
   ],
   "tg:hacker_news_feed/134736": [
    151,
-   "2026-12-12T10:53:56.619729+00:00"
+   "2026-12-12T11:53:57.979571+00:00"
+  ],
+  "tg:hacker_news_feed/134738": [
+   155,
+   "2026-12-12T11:53:57.979571+00:00"
+  ],
+  "gh:CopilotKit/OpenBot": [
+   223,
+   "2026-12-12T11:53:57.979571+00:00"
+  ],
+  "gh:weave-os/router": [
+   293,
+   "2026-12-12T11:53:57.979571+00:00"
+  ],
+  "gh:twobirdsfly/Hentai-Park": [
+   1638,
+   "2026-12-12T11:53:57.979571+00:00"
   ]
  },
  "skips": {
@@ -11796,7 +11808,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 34,
-  "Hacker News Feed": 96
+  "Hacker News Feed": 97
  },
  "last_post": {
   "Engadget": "2026-12-11T13:04:43.544854+00:00",
@@ -11842,7 +11854,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-12T07:05:11.669908+00:00",
-  "Hacker News Feed": "2026-12-12T06:04:53.161195+00:00"
+  "Hacker News Feed": "2026-12-12T12:04:56.394237+00:00"
  },
  "posts": {
   "1": {
@@ -16381,8 +16393,23 @@
    "votes": {},
    "message_id": 1931,
    "chat_id": -1004399820759
+  },
+  "324": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "سوگیری در جستجوی هوش مصنوعی با روش قاچاق داده",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "at": "2026-12-12T11:54:00.525007+00:00",
+   "votes": {},
+   "message_id": 1932,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 324,
+ "next_post_id": 325,
  "last_update_id": 276814760
 }
