@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.neowin.net/news/google-gemini-4-carbon-dethrones-gpt-6-astra-and-claude-opus-55-at-a-fraction-of-the-price/",
-  "https://www.theverge.com/?p=1021339",
   "hn:50282538",
   "https://9to5mac.com/?p=1076440",
   "hn:50284089",
@@ -2999,18 +2997,20 @@
   "TRNTrHkjPShqojRS9xCKnb",
   "https://games.slashdot.org/story/26/12/12/2127227/ai-powered-cyberattacks-can-be-disrupted-with-tetris-pong-and-nethack?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://yro.slashdot.org/story/26/12/12/0248239/trump-orders-us-agencies-to-use-ai-for-cyber-defense?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "TheNextWeb=83e12ac1265c07c3e5cae7060026d16f"
+  "TheNextWeb=83e12ac1265c07c3e5cae7060026d16f",
+  "hn:50875995",
+  "https://www.engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update/"
  ],
  "posted": {
   "viral": 1110,
-  "editorial": 1109
+  "editorial": 1110
  },
  "recent_labels": [
-  "GitHub Trending",
   "404 Media",
   "GitHub Trending",
   "Tom's Hardware",
-  "Slashdot"
+  "Slashdot",
+  "Engadget"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4988,28 +4988,22 @@
     "AI"
    ],
    "at": "2026-12-13T12:53:57.798972+00:00"
+  },
+  {
+   "title": "تغییر در قابلیت چندوظیفگی سیستم‌عامل iPadOS 27.2",
+   "url": "https://www.engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update/",
+   "source": "Engadget",
+   "label": "Engadget",
+   "pool": "editorial",
+   "score": 0.18845,
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "at": "2026-12-13T14:04:53.537236+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "access",
-    "agent",
-    "because",
-    "did",
-    "facebook",
-    "federal",
-    "file",
-    "gave",
-    "guy",
-    "lawsuit",
-    "locked",
-    "meta",
-    "page"
-   ],
-   "at": "2026-11-18T04:53:50.188963+00:00",
-   "url": "bsky.app/profile/404media.co/post/3n2jvmvnjkc27"
-  },
   {
    "sig": [
     "next",
@@ -9728,17 +9722,21 @@
    ],
    "at": "2026-12-13T12:53:57.798972+00:00",
    "url": "yro.slashdot.org/story/26/12/12/0248239/trump-orders-us-agencies-to-use-ai-for-cyber-defense"
+  },
+  {
+   "sig": [
+    "duo-like",
+    "experience",
+    "give",
+    "ipad",
+    "iphone",
+    "update"
+   ],
+   "at": "2026-12-13T14:04:53.537236+00:00",
+   "url": "engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134502": [
-   159,
-   "2026-12-06T11:53:57.014331+00:00"
-  ],
-  "tg:hacker_news_feed/134503": [
-   162,
-   "2026-12-06T11:53:57.014331+00:00"
-  ],
   "hn:50779630": [
    220,
    "2026-12-06T11:53:57.014331+00:00"
@@ -12075,61 +12073,69 @@
    152,
    "2026-12-13T12:53:55.562629+00:00"
   ],
-  "tg:hacker_news_feed/134754": [
-   161,
-   "2026-12-13T12:53:55.562629+00:00"
-  ],
-  "tg:hacker_news_feed/134755": [
-   161,
-   "2026-12-13T12:53:55.562629+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
-   473,
-   "2026-12-13T12:53:55.562629+00:00"
-  ],
   "hn:50871717": [
    129,
    "2026-12-13T12:53:55.562629+00:00"
   ],
+  "tg:hacker_news_feed/134754": [
+   161,
+   "2026-12-13T13:53:57.858313+00:00"
+  ],
+  "tg:hacker_news_feed/134755": [
+   161,
+   "2026-12-13T13:53:57.858313+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
+   488,
+   "2026-12-13T13:53:57.858313+00:00"
+  ],
   "hn:50872883": [
-   143,
-   "2026-12-13T12:53:55.562629+00:00"
+   165,
+   "2026-12-13T13:53:57.858313+00:00"
   ],
   "tg:hacker_news_feed/134760": [
    164,
-   "2026-12-13T12:53:55.562629+00:00"
+   "2026-12-13T13:53:57.858313+00:00"
   ],
   "hn:50872367": [
-   97,
-   "2026-12-13T12:53:55.562629+00:00"
+   99,
+   "2026-12-13T13:53:57.858313+00:00"
   ],
   "hn:50872798": [
-   1174,
-   "2026-12-13T12:53:55.562629+00:00"
+   1474,
+   "2026-12-13T13:53:57.858313+00:00"
   ],
   "gh:AlexsJones/llmfit": [
    193,
-   "2026-12-13T12:53:55.562629+00:00"
+   "2026-12-13T13:53:57.858313+00:00"
   ],
   "gh:abhinavxd/libredesk": [
    169,
-   "2026-12-13T12:53:55.562629+00:00"
+   "2026-12-13T13:53:57.858313+00:00"
   ],
   "hn:50872936": [
-   207,
-   "2026-12-13T12:53:55.562629+00:00"
+   280,
+   "2026-12-13T13:53:57.858313+00:00"
   ],
   "hn:50872481": [
-   73,
-   "2026-12-13T12:53:55.562629+00:00"
+   77,
+   "2026-12-13T13:53:57.858313+00:00"
   ],
   "lobsters:fo3c2p": [
-   31,
-   "2026-12-13T12:53:55.562629+00:00"
+   38,
+   "2026-12-13T13:53:57.858313+00:00"
   ],
   "lobsters:uw6jqr": [
-   27,
-   "2026-12-13T12:53:55.562629+00:00"
+   33,
+   "2026-12-13T13:53:57.858313+00:00"
+  ],
+  "hn:50875995": [
+   163,
+   "2026-12-13T13:53:57.858313+00:00"
+  ],
+  "hn:50873021": [
+   66,
+   "2026-12-13T13:53:57.858313+00:00"
   ]
  },
  "skips": {
@@ -12138,7 +12144,7 @@
   "Wired": 33,
   "TechRadar": 10,
   "Lobsters": 11,
-  "Hacker News": 88,
+  "Hacker News": 89,
   "The Next Web": 1,
   "404 Media": 34,
   "Emily M. Bender": 12,
@@ -12161,7 +12167,7 @@
   "GitHub Trending": 4
  },
  "posts_by_label": {
-  "Engadget": 47,
+  "Engadget": 48,
   "Neowin": 28,
   "Wired": 28,
   "TechRadar": 38,
@@ -12207,7 +12213,7 @@
   "Hacker News Feed": 99
  },
  "last_post": {
-  "Engadget": "2026-12-12T14:04:59.284781+00:00",
+  "Engadget": "2026-12-13T14:04:53.537377+00:00",
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-12-12T08:05:02.444878+00:00",
@@ -17056,8 +17062,22 @@
    "votes": {},
    "message_id": 1950,
    "chat_id": -1004399820759
+  },
+  "343": {
+   "label": "Engadget",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "title": "تغییر در قابلیت چندوظیفگی سیستم‌عامل iPadOS 27.2",
+   "url": "https://www.engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update/",
+   "at": "2026-12-13T13:54:00.108592+00:00",
+   "votes": {},
+   "message_id": 1951,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 343,
+ "next_post_id": 344,
  "last_update_id": 276814760
 }
