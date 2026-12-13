@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://yro.slashdot.org/story/26/10/28/2247205/bank-of-america-kindly-asks-that-you-dont-share-your-password-with-your-ai-assistant?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "https://techcrunch.com/?p=3182297",
   "https://www.neowin.net/news/google-gemini-4-carbon-dethrones-gpt-6-astra-and-claude-opus-55-at-a-fraction-of-the-price/",
   "https://www.theverge.com/?p=1021339",
   "hn:50282538",
@@ -2999,18 +2997,20 @@
   "6b1af22a41555c19547a7967",
   "gh:MervinPraison/PraisonAI",
   "TRNTrHkjPShqojRS9xCKnb",
-  "https://games.slashdot.org/story/26/12/12/2127227/ai-powered-cyberattacks-can-be-disrupted-with-tetris-pong-and-nethack?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+  "https://games.slashdot.org/story/26/12/12/2127227/ai-powered-cyberattacks-can-be-disrupted-with-tetris-pong-and-nethack?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://yro.slashdot.org/story/26/12/12/0248239/trump-orders-us-agencies-to-use-ai-for-cyber-defense?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "TheNextWeb=83e12ac1265c07c3e5cae7060026d16f"
  ],
  "posted": {
   "viral": 1110,
-  "editorial": 1108
+  "editorial": 1109
  },
  "recent_labels": [
-  "Hacker News",
   "GitHub Trending",
   "404 Media",
   "GitHub Trending",
-  "Tom's Hardware"
+  "Tom's Hardware",
+  "Slashdot"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4976,20 +4976,21 @@
     "LLM"
    ],
    "at": "2026-12-13T12:04:40.265198+00:00"
+  },
+  {
+   "title": "دستور ترامپ برای استفاده از هوش مصنوعی در دفاع سایبری دولت آمریکا",
+   "url": "https://yro.slashdot.org/story/26/12/12/0248239/trump-orders-us-agencies-to-use-ai-for-cyber-defense?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "label": "Slashdot",
+   "pool": "editorial",
+   "score": 0.41541,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-13T12:53:57.798972+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "base64",
-    "java4shell",
-    "openjdk",
-    "processing",
-    "rce"
-   ],
-   "at": "2026-11-18T03:53:51.513418+00:00",
-   "url": "calif.io/java4shell"
-  },
   {
    "sig": [
     "access",
@@ -9712,21 +9713,24 @@
    ],
    "at": "2026-12-13T12:04:40.265198+00:00",
    "url": "tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent"
+  },
+  {
+   "sig": [
+    "agencies",
+    "cyber",
+    "defense",
+    "find",
+    "orders",
+    "own",
+    "spots",
+    "trump",
+    "weak"
+   ],
+   "at": "2026-12-13T12:53:57.798972+00:00",
+   "url": "yro.slashdot.org/story/26/12/12/0248239/trump-orders-us-agencies-to-use-ai-for-cyber-defense"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134513": [
-   161,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
-  "tg:hacker_news_feed/134515": [
-   160,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
-  "gh:ArnasDon/wacrm": [
-   357,
-   "2026-12-06T11:53:57.014331+00:00"
-  ],
   "tg:hacker_news_feed/134502": [
    159,
    "2026-12-06T11:53:57.014331+00:00"
@@ -12059,10 +12063,6 @@
    151,
    "2026-12-13T11:53:46.488590+00:00"
   ],
-  "tg:hacker_news_feed/134752": [
-   152,
-   "2026-12-13T11:53:46.488590+00:00"
-  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
    14,
    "2026-12-13T11:53:46.488590+00:00"
@@ -12071,49 +12071,65 @@
    386,
    "2026-12-13T11:53:46.488590+00:00"
   ],
+  "tg:hacker_news_feed/134752": [
+   152,
+   "2026-12-13T12:53:55.562629+00:00"
+  ],
   "tg:hacker_news_feed/134754": [
    161,
-   "2026-12-13T11:53:46.488590+00:00"
+   "2026-12-13T12:53:55.562629+00:00"
   ],
   "tg:hacker_news_feed/134755": [
    161,
-   "2026-12-13T11:53:46.488590+00:00"
+   "2026-12-13T12:53:55.562629+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
-   459,
-   "2026-12-13T11:53:46.488590+00:00"
+   473,
+   "2026-12-13T12:53:55.562629+00:00"
   ],
   "hn:50871717": [
-   127,
-   "2026-12-13T11:53:46.488590+00:00"
+   129,
+   "2026-12-13T12:53:55.562629+00:00"
   ],
   "hn:50872883": [
-   126,
-   "2026-12-13T11:53:46.488590+00:00"
+   143,
+   "2026-12-13T12:53:55.562629+00:00"
   ],
   "tg:hacker_news_feed/134760": [
-   162,
-   "2026-12-13T11:53:46.488590+00:00"
+   164,
+   "2026-12-13T12:53:55.562629+00:00"
   ],
   "hn:50872367": [
-   96,
-   "2026-12-13T11:53:46.488590+00:00"
+   97,
+   "2026-12-13T12:53:55.562629+00:00"
   ],
   "hn:50872798": [
-   885,
-   "2026-12-13T11:53:46.488590+00:00"
+   1174,
+   "2026-12-13T12:53:55.562629+00:00"
   ],
   "gh:AlexsJones/llmfit": [
    193,
-   "2026-12-13T11:53:46.488590+00:00"
+   "2026-12-13T12:53:55.562629+00:00"
   ],
   "gh:abhinavxd/libredesk": [
    169,
-   "2026-12-13T11:53:46.488590+00:00"
+   "2026-12-13T12:53:55.562629+00:00"
   ],
   "hn:50872936": [
-   130,
-   "2026-12-13T11:53:46.488590+00:00"
+   207,
+   "2026-12-13T12:53:55.562629+00:00"
+  ],
+  "hn:50872481": [
+   73,
+   "2026-12-13T12:53:55.562629+00:00"
+  ],
+  "lobsters:fo3c2p": [
+   31,
+   "2026-12-13T12:53:55.562629+00:00"
+  ],
+  "lobsters:uw6jqr": [
+   27,
+   "2026-12-13T12:53:55.562629+00:00"
   ]
  },
  "skips": {
@@ -12149,7 +12165,7 @@
   "Neowin": 28,
   "Wired": 28,
   "TechRadar": 38,
-  "Slashdot": 35,
+  "Slashdot": 36,
   "404 Media": 76,
   "Xe Iaso": 6,
   "The Verge": 22,
@@ -12195,7 +12211,7 @@
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-12-12T08:05:02.444878+00:00",
-  "Slashdot": "2026-12-12T12:53:54.696578+00:00",
+  "Slashdot": "2026-12-13T12:53:57.799088+00:00",
   "404 Media": "2026-12-13T10:04:52.619841+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-11-11T15:54:22.068826+00:00",
@@ -17027,8 +17043,21 @@
    "votes": {},
    "message_id": 1949,
    "chat_id": -1004399820759
+  },
+  "342": {
+   "label": "Slashdot",
+   "pool": "editorial",
+   "topics": [
+    "AI"
+   ],
+   "title": "دستور ترامپ برای استفاده از هوش مصنوعی در دفاع سایبری دولت آمریکا",
+   "url": "https://yro.slashdot.org/story/26/12/12/0248239/trump-orders-us-agencies-to-use-ai-for-cyber-defense?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "at": "2026-12-13T12:53:57.255209+00:00",
+   "votes": {},
+   "message_id": 1950,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 342,
+ "next_post_id": 343,
  "last_update_id": 276814760
 }
