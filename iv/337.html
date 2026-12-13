@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معرفی Safe C و Safe C++ برای حذف خطاهای حافظه در زمان کامپایل</title>
+<meta name="description" content="زبان خود را حفظ کنید.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="معرفی Safe C و Safe C++ برای حذف خطاهای حافظه در زمان کامپایل">
+<meta property="og:description" content="زبان خود را حفظ کنید.">
+<meta property="og:url" content="https://safe-c-project.github.io/">
+<meta property="og:site_name" content="PersianTech">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="معرفی Safe C و Safe C++ برای حذف خطاهای حافظه در زمان کامپایل">
+<meta name="twitter:description" content="زبان خود را حفظ کنید.">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<h1>معرفی Safe C و Safe C++ برای حذف خطاهای حافظه در زمان کامپایل</h1>
+<p class="meta">Hacker News  ·  2026-12-13</p>
+<p>زبان خود را حفظ کنید.</p>
+<p>از شر باگ‌های حافظه خلاص شوید.</p>
+<p>Safe C و Safe C++ زیرمجموعه‌ای از ISO C و C++ را می‌پذیرند که قابل بررسی است. خطاهای رایج و خطرناک (footguns) حذف شده‌اند: استفاده مستقیم از new و delete، محاسبات اشاره‌گر (pointer math)، تبدیل‌های نوع (cast) کنترل‌نشده، و ارجاع‌هایی که طول عمرشان از شیء مورد اشاره بیشتر است. بهترین شیوه‌هایی که معمولاً در بازبینی کد بر آن‌ها تأکید می‌کنید (مانند RAII، استفاده از std::span به‌جای اشاره‌گر و طول، و عدم استفاده پس از انتقال/move)، توسط کامپایلر اعمال می‌شوند. هر چیزی که کامپایلر نتواند ایمنی آن را اثبات کند، یک خطا محسوب می‌شود و هر خطا با یک راهکار پیشنهادی همراه است.</p>
+<p>بدون ریسک از آن استفاده کنید</p>
+<p>آن را به عنوان یک بررسی ایستا (static check) در CI اجرا کنید. فرآیند ساخت (build) و کامپایلر شما بدون تغییر باقی می‌ماند و هیچ‌کدام از یافته‌های این ابزار نمی‌تواند آن‌ها را مختل کند. شما فهرستی از خطاها را دریافت می‌کنید که می‌توانید با سرعت دلخواه خود به آن‌ها رسیدگی کنید.</p>
+<p>یک زیرمجموعه، نه یک زبان جدید</p>
+<p>بیشتر اصلاحات، بازنویسی‌های کوچک به ISO C++ استاندارد هستند: استفاده از یک ایندکس به‌جای ارجاع، یا استفاده از std::span به‌جای اشاره‌گر و طول.</p>
+<p>- int sum(const int *a, int n)</p>
+<p>+ int sum(std::span&lt;const int&gt; a)</p>
+<p>خطاها همراه با راهکار</p>
+<p>هر خطا به جایگزین ایمن اشاره می‌کند، بنابراین یک فرد یا یک عامل کدنویسی (coding agent) می‌تواند آن را در یک مرحله اصلاح کند.</p>
+<p>error: indexing a C array or raw pointer is not allowed in Safe C++; use std::array, std::vector or std::span, whose operator[] is checked</p>
+<p>اثبات‌شده، سپس مورد حمله قرار گرفته</p>
+<p>قوانین در Lean اثبات شده و سپس با استفاده از Fuzzing، مجموعه Juliet متعلق به NIST و CVEهای واقعی مورد حمله و آزمایش قرار گرفته‌اند.</p>
+<p>یک فایل در هر زمان</p>
+<p>فایل‌های بررسی‌شده و بررسی‌نشده به یکدیگر لینک می‌شوند. کدی که هنوز قابل بررسی نیست، در بلوک __unsafe قرار می‌گیرد.</p>
+<p>__unsafe {</p>
+<p>// کد قدیمی، همچنان برای بازبینی توسط شما</p>
+<p>}</p>
+<p>هزینه‌ای مشابه Rust</p>
+<p>طول عمرها (Lifetimes)، انتقال‌ها (moves) و رشته‌ها (threads) در زمان کامپایل بررسی می‌شوند. در زمان اجرا، تنها بررسی‌های محدوده (bounds checks) که کامپایلر نتوانسته حذف کند و همچنین تله‌هایی برای برخی رفتارهای تعریف‌نشده (undefined behavior) وجود دارند.</p>
+<p>C هم همین‌طور</p>
+<p>safecc زبان C را با حاشیه‌نویسی‌های مالکیت (ownership annotations) مانند _Owned و __counted_by بررسی می‌کند. این‌ها ماکرو هستند، بنابراین فایل همچنان با هر کامپایلر C ساخته می‌شود.</p>
+<p>char *_Owned buf = malloc(n);</p>
+<p>از کاربران اولیه</p>
+<p>«safecc پس از چند ساعت حاشیه‌نویسی کد من، ۳ باگ را کشف کرد.»</p>
+<p>«فکر می‌کنم این بسیار بسیار امیدوارکننده است و من برخی مشکلات را در کد خودمان پیدا کردم!»</p>
+<p>«بسیار عالی»</p>
+<p>آن را روی کد خود امتحان کنید</p>
+<p>آن را نصب کرده و safec++ -fsyntax-only را در کنار فرآیند ساخت خود اجرا کنید. هیچ‌چیز در فرآیند ساخت شما تغییر نمی‌کند.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://safe-c-project.github.io/">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
