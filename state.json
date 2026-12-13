@@ -1,8 +1,5 @@
 {
  "seen": [
-  "UUMyMTiKcKcJZij7ofqk3A",
-  "https://www.androidpolice.com/amazon-google-pixel-10-pro-deal-last-gen-savings/",
-  "6ae1052df71e5beea7b81bb4",
   "hn:50280864",
   "https://yro.slashdot.org/story/26/10/28/2158201/massive-leak-exposes-41000-homeland-security-workers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.accessnow.org/?post_type=press-release&p=109062",
@@ -2999,18 +2996,21 @@
   "https://www.neowin.net/news/gumtree-urges-affected-users-to-act-after-data-breach/",
   "https://www.neowin.net/news/githubs-may-2026-data-breach-was-bigger-than-it-first-reported/",
   "tg:hacker_news_feed/134758",
-  "hn:50873078"
+  "hn:50873078",
+  "9cc7e1b9a8232f093f0a0cc152a397b8",
+  "https://www.theregister.com/a/5316115",
+  "gh:mksglu/context-mode"
  ],
  "posted": {
-  "viral": 1107,
+  "viral": 1108,
   "editorial": 1107
  },
  "recent_labels": [
-  "Tom's Hardware",
   "OpenAI",
   "The Hacker News",
   "Hacker News Feed",
-  "Hacker News"
+  "Hacker News",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4924,28 +4924,21 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-13T08:04:51.674709+00:00"
+  },
+  {
+   "title": "افزایش کارایی ایجنت‌های برنامه‌نویسی با پلاگین متن‌باز Context Mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.37251,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-13T09:05:06.632536+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "asserting",
-    "attention",
-    "economists",
-    "gotten",
-    "hostile",
-    "largely",
-    "lot",
-    "people",
-    "post",
-    "seems",
-    "technical",
-    "thing",
-    "weirdest"
-   ],
-   "at": "2026-11-17T16:53:51.934076+00:00",
-   "url": "buttondown.com/maiht3k/archive/pangram-is-not-an-oracle"
-  },
   {
    "sig": [
     "best",
@@ -9595,17 +9588,49 @@
    ],
    "at": "2026-12-13T08:04:51.674709+00:00",
    "url": "safe-c-project.github.io"
+  },
+  {
+   "sig": [
+    "agent",
+    "agents",
+    "bytes",
+    "claude",
+    "cli",
+    "code",
+    "codex",
+    "coding",
+    "context",
+    "context-mode",
+    "copilot",
+    "fewer",
+    "free",
+    "fts5",
+    "gemini",
+    "javascript",
+    "keeps",
+    "local",
+    "mksglu",
+    "omp",
+    "opencode",
+    "output",
+    "plugin",
+    "sandbox",
+    "search",
+    "sqlite",
+    "stars",
+    "telemetry",
+    "today",
+    "tool",
+    "total",
+    "window",
+    "works",
+    "zero"
+   ],
+   "at": "2026-12-13T09:05:06.632536+00:00",
+   "url": "github.com/mksglu/context-mode"
   }
  ],
  "snapshots": {
-  "hn:50778103": [
-   84,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3y2skadno26": [
-   236,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
   "tg:hacker_news_feed/134498": [
    188,
    "2026-12-06T09:54:02.580969+00:00"
@@ -11882,34 +11907,6 @@
    26,
    "2026-12-13T06:53:54.709337+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   1274,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   649,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "hn:50870672": [
-   681,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "hn:50870018": [
-   924,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "hn:50869920": [
-   264,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "hn:50869674": [
-   127,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "hn:50869666": [
-   187,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
   "tg:hacker_news_feed/134746": [
    165,
    "2026-12-13T07:53:51.398772+00:00"
@@ -11922,81 +11919,117 @@
    162,
    "2026-12-13T07:53:51.398772+00:00"
   ],
-  "tg:hacker_news_feed/134750": [
-   163,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "tg:hacker_news_feed/134751": [
-   151,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "tg:hacker_news_feed/134752": [
-   152,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
-   74,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4iqrbgmcb2a": [
    383,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
-   10,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j2pywvz22c": [
-   30,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "hn:50871407": [
-   267,
    "2026-12-13T07:53:51.398772+00:00"
   ],
   "hn:50869295": [
    111,
    "2026-12-13T07:53:51.398772+00:00"
   ],
-  "tg:hacker_news_feed/134754": [
-   159,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4ixwrnvg22c": [
-   7,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "tg:hacker_news_feed/134755": [
-   158,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
-   401,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "hn:50871717": [
-   90,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "hn:50870425": [
-   99,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jnawajk22q": [
-   282,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
   "hn:50873078": [
    120,
    "2026-12-13T07:53:51.398772+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   1274,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   649,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "hn:50870672": [
+   720,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "hn:50870018": [
+   958,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "hn:50869920": [
+   264,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "hn:50869674": [
+   130,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "hn:50869666": [
+   191,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "tg:hacker_news_feed/134750": [
+   164,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "tg:hacker_news_feed/134751": [
+   151,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "tg:hacker_news_feed/134752": [
+   152,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
+   75,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
+   10,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j2pywvz22c": [
+   30,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "hn:50871407": [
+   307,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "tg:hacker_news_feed/134754": [
+   160,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4ixwrnvg22c": [
+   7,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "tg:hacker_news_feed/134755": [
+   159,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
+   414,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "hn:50871717": [
+   100,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "hn:50870425": [
+   100,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jnawajk22q": [
+   302,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
   "hn:50872883": [
-   60,
-   "2026-12-13T07:53:51.398772+00:00"
+   86,
+   "2026-12-13T08:54:07.452071+00:00"
   ],
   "tg:hacker_news_feed/134760": [
-   151,
-   "2026-12-13T07:53:51.398772+00:00"
+   153,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "hn:50872367": [
+   82,
+   "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "lobsters:sc7ltz": [
+   28,
+   "2026-12-13T08:54:07.452071+00:00"
   ]
  },
  "skips": {
@@ -12014,9 +12047,9 @@
   "Simon Willison RSS": 1,
   "CNews": 20,
   "vc.ru": 3,
-  "Hi-Tech Mail": 9,
+  "Hi-Tech Mail": 10,
   "Slashdot": 5,
-  "The Register": 10,
+  "The Register": 11,
   "Google AI": 1,
   "Neowin": 1,
   "TechSpot": 1,
@@ -12070,7 +12103,7 @@
   "Google AI": 2,
   "Rest of World": 1,
   "LangChain Blog": 2,
-  "GitHub Trending": 36,
+  "GitHub Trending": 37,
   "Hacker News Feed": 99
  },
  "last_post": {
@@ -12116,7 +12149,7 @@
   "Google AI": "2026-12-10T10:05:19.032273+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
-  "GitHub Trending": "2026-12-12T17:04:45.127366+00:00",
+  "GitHub Trending": "2026-12-13T09:05:06.632641+00:00",
   "Hacker News Feed": "2026-12-13T07:04:34.807672+00:00"
  },
  "posts": {
@@ -16854,8 +16887,21 @@
    "votes": {},
    "message_id": 1945,
    "chat_id": -1004399820759
+  },
+  "338": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI"
+   ],
+   "title": "افزایش کارایی ایجنت‌های برنامه‌نویسی با پلاگین متن‌باز Context Mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "at": "2026-12-13T08:54:12.571959+00:00",
+   "votes": {},
+   "message_id": 1946,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 338,
+ "next_post_id": 339,
  "last_update_id": 276814760
 }
