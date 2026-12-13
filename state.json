@@ -1,6 +1,5 @@
 {
  "seen": [
-  "TY59YNoBwpX2FTEqJWhCvZ",
   "https://www.theverge.com/?p=1021554",
   "UUMyMTiKcKcJZij7ofqk3A",
   "https://www.androidpolice.com/amazon-google-pixel-10-pro-deal-last-gen-savings/",
@@ -2999,18 +2998,19 @@
   "https://www.theverge.com/?p=1055404",
   "https://www.neowin.net/news/ledger-warns-some-bitcoin-users-their-funds-may-be-at-risk/",
   "https://www.neowin.net/news/gumtree-urges-affected-users-to-act-after-data-breach/",
-  "https://www.neowin.net/news/githubs-may-2026-data-breach-was-bigger-than-it-first-reported/"
+  "https://www.neowin.net/news/githubs-may-2026-data-breach-was-bigger-than-it-first-reported/",
+  "tg:hacker_news_feed/134758"
  ],
  "posted": {
-  "viral": 1105,
+  "viral": 1106,
   "editorial": 1107
  },
  "recent_labels": [
-  "TechCrunch AI",
   "404 Media",
   "Tom's Hardware",
   "OpenAI",
-  "The Hacker News"
+  "The Hacker News",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4900,20 +4900,21 @@
     "CRYPTO"
    ],
    "at": "2026-12-13T06:05:01.122497+00:00"
+  },
+  {
+   "title": "ابزار No Slop UI برای بهبود خروجی رابط کاربری در هوش مصنوعی",
+   "url": "https://no-slop-ui.dev/",
+   "source": "No Slop UI",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.47194,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-13T07:04:34.807548+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "anthropic",
-    "capture",
-    "metr",
-    "regulatory",
-    "through"
-   ],
-   "at": "2026-11-17T14:53:51.122284+00:00",
-   "url": "nitter.cf/kevinnbass/status/2099621874279817638"
-  },
   {
    "sig": [
     "case",
@@ -9558,13 +9559,32 @@
    ],
    "at": "2026-12-13T06:05:01.122497+00:00",
    "url": "thehackernews.com/2026/12/ledger-urges-affected-users-to-move"
+  },
+  {
+   "sig": [
+    "app",
+    "asking",
+    "borrow",
+    "claude",
+    "code",
+    "codex",
+    "fixes",
+    "free",
+    "kept",
+    "own",
+    "prompt",
+    "show",
+    "skill",
+    "slider",
+    "slop",
+    "try",
+    "turned"
+   ],
+   "at": "2026-12-13T07:04:34.807548+00:00",
+   "url": "no-slop-ui.dev"
   }
  ],
  "snapshots": {
-  "hn:50777858": [
-   470,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
   "lobsters:iczq80": [
    59,
    "2026-12-06T08:53:59.091338+00:00"
@@ -11837,34 +11857,6 @@
    857,
    "2026-12-13T04:53:52.141616+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   1274,
-   "2026-12-13T05:54:02.888573+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   649,
-   "2026-12-13T05:54:02.888573+00:00"
-  ],
-  "hn:50870672": [
-   581,
-   "2026-12-13T05:54:02.888573+00:00"
-  ],
-  "hn:50870018": [
-   848,
-   "2026-12-13T05:54:02.888573+00:00"
-  ],
-  "hn:50869920": [
-   261,
-   "2026-12-13T05:54:02.888573+00:00"
-  ],
-  "hn:50869674": [
-   120,
-   "2026-12-13T05:54:02.888573+00:00"
-  ],
-  "hn:50869666": [
-   184,
-   "2026-12-13T05:54:02.888573+00:00"
-  ],
   "hn:50868206": [
    164,
    "2026-12-13T05:54:02.888573+00:00"
@@ -11873,93 +11865,125 @@
    158,
    "2026-12-13T05:54:02.888573+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   1274,
+   "2026-12-13T06:53:54.709337+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   649,
+   "2026-12-13T06:53:54.709337+00:00"
+  ],
+  "hn:50870672": [
+   646,
+   "2026-12-13T06:53:54.709337+00:00"
+  ],
+  "hn:50870018": [
+   887,
+   "2026-12-13T06:53:54.709337+00:00"
+  ],
+  "hn:50869920": [
+   262,
+   "2026-12-13T06:53:54.709337+00:00"
+  ],
+  "hn:50869674": [
+   124,
+   "2026-12-13T06:53:54.709337+00:00"
+  ],
+  "hn:50869666": [
+   186,
+   "2026-12-13T06:53:54.709337+00:00"
+  ],
   "tg:hacker_news_feed/134744": [
    175,
-   "2026-12-13T05:54:02.888573+00:00"
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "tg:hacker_news_feed/134745": [
    151,
-   "2026-12-13T05:54:02.888573+00:00"
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "tg:hacker_news_feed/134746": [
    163,
-   "2026-12-13T05:54:02.888573+00:00"
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "tg:hacker_news_feed/134747": [
-   165,
-   "2026-12-13T05:54:02.888573+00:00"
+   166,
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "tg:hacker_news_feed/134748": [
    161,
-   "2026-12-13T05:54:02.888573+00:00"
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "tg:hacker_news_feed/134750": [
    161,
-   "2026-12-13T05:54:02.888573+00:00"
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "tg:hacker_news_feed/134751": [
    151,
-   "2026-12-13T05:54:02.888573+00:00"
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "tg:hacker_news_feed/134752": [
    152,
-   "2026-12-13T05:54:02.888573+00:00"
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
-   69,
-   "2026-12-13T05:54:02.888573+00:00"
+   70,
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4iqrbgmcb2a": [
-   376,
-   "2026-12-13T05:54:02.888573+00:00"
+   380,
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
    10,
-   "2026-12-13T05:54:02.888573+00:00"
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j2pywvz22c": [
    28,
-   "2026-12-13T05:54:02.888573+00:00"
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "hn:50871407": [
-   197,
-   "2026-12-13T05:54:02.888573+00:00"
+   235,
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "hn:50869295": [
-   92,
-   "2026-12-13T05:54:02.888573+00:00"
+   103,
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "tg:hacker_news_feed/134754": [
-   157,
-   "2026-12-13T05:54:02.888573+00:00"
+   158,
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4ixwrnvg22c": [
    7,
-   "2026-12-13T05:54:02.888573+00:00"
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "tg:hacker_news_feed/134755": [
    156,
-   "2026-12-13T05:54:02.888573+00:00"
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
-   317,
-   "2026-12-13T05:54:02.888573+00:00"
+   373,
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "hn:50871717": [
-   73,
-   "2026-12-13T05:54:02.888573+00:00"
+   81,
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "hn:50870425": [
-   91,
-   "2026-12-13T05:54:02.888573+00:00"
+   93,
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "tg:hacker_news_feed/134758": [
    152,
-   "2026-12-13T05:54:02.888573+00:00"
+   "2026-12-13T06:53:54.709337+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jnawajk22q": [
-   200,
-   "2026-12-13T05:54:02.888573+00:00"
+   260,
+   "2026-12-13T06:53:54.709337+00:00"
+  ],
+  "lobsters:6cvngk": [
+   26,
+   "2026-12-13T06:53:54.709337+00:00"
   ]
  },
  "skips": {
@@ -12034,7 +12058,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 36,
-  "Hacker News Feed": 98
+  "Hacker News Feed": 99
  },
  "last_post": {
   "Engadget": "2026-12-12T14:04:59.284781+00:00",
@@ -12080,7 +12104,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-12T17:04:45.127366+00:00",
-  "Hacker News Feed": "2026-12-12T16:04:47.012141+00:00"
+  "Hacker News Feed": "2026-12-13T07:04:34.807672+00:00"
  },
  "posts": {
   "1": {
@@ -16791,8 +16815,21 @@
    "votes": {},
    "message_id": 1943,
    "chat_id": -1004399820759
+  },
+  "336": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI"
+   ],
+   "title": "ابزار No Slop UI برای بهبود خروجی رابط کاربری در هوش مصنوعی",
+   "url": "https://no-slop-ui.dev/",
+   "at": "2026-12-13T06:53:58.795228+00:00",
+   "votes": {},
+   "message_id": 1944,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 336,
+ "next_post_id": 337,
  "last_update_id": 276814760
 }
