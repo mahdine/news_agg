@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50280864",
   "https://yro.slashdot.org/story/26/10/28/2158201/massive-leak-exposes-41000-homeland-security-workers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.accessnow.org/?post_type=press-release&p=109062",
   "https://www.article19.org/?post_type=resources&p=391463",
@@ -2999,18 +2998,19 @@
   "hn:50873078",
   "9cc7e1b9a8232f093f0a0cc152a397b8",
   "https://www.theregister.com/a/5316115",
-  "gh:mksglu/context-mode"
+  "gh:mksglu/context-mode",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jnawajk22q"
  ],
  "posted": {
-  "viral": 1108,
+  "viral": 1109,
   "editorial": 1107
  },
  "recent_labels": [
-  "OpenAI",
   "The Hacker News",
   "Hacker News Feed",
   "Hacker News",
-  "GitHub Trending"
+  "GitHub Trending",
+  "404 Media"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4936,19 +4936,22 @@
     "AI"
    ],
    "at": "2026-12-13T09:05:06.632536+00:00"
+  },
+  {
+   "title": "توسعه مراکز داده در ویرجینیای غربی با قانون جدید ایالتی",
+   "url": "https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/",
+   "source": "404media.co",
+   "label": "404 Media",
+   "pool": "viral",
+   "score": 0.15186,
+   "topics": [
+    "TECH",
+    "CLOUD"
+   ],
+   "at": "2026-12-13T10:04:52.619710+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "best",
-    "each",
-    "harness",
-    "model"
-   ],
-   "at": "2026-11-17T17:54:00.005234+00:00",
-   "url": "runta.com/blog/introducing-frontierharness-eval-v1-1"
-  },
   {
    "sig": [
     "dependency",
@@ -9628,17 +9631,38 @@
    ],
    "at": "2026-12-13T09:05:06.632536+00:00",
    "url": "github.com/mksglu/context-mode"
+  },
+  {
+   "sig": [
+    "again",
+    "ago",
+    "big-tech",
+    "centers",
+    "chance",
+    "coal",
+    "data",
+    "dead",
+    "drooling",
+    "easy",
+    "half-century",
+    "industry",
+    "law",
+    "left",
+    "making",
+    "microgrids",
+    "recent",
+    "state",
+    "time",
+    "virginia",
+    "west",
+    "west-virgini",
+    "www.404media.co"
+   ],
+   "at": "2026-12-13T10:04:52.619710+00:00",
+   "url": "404media.co/west-virginia-is-building-americas-data-center-dystopia"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134498": [
-   188,
-   "2026-12-06T09:54:02.580969+00:00"
-  ],
-  "tg:hacker_news_feed/134499": [
-   158,
-   "2026-12-06T09:54:02.580969+00:00"
-  ],
   "hn:50778581": [
    157,
    "2026-12-06T09:54:02.580969+00:00"
@@ -11935,14 +11959,6 @@
    1274,
    "2026-12-13T08:54:07.452071+00:00"
   ],
-  "gh:zed-industries/gpui": [
-   649,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "hn:50870672": [
-   720,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
   "hn:50870018": [
    958,
    "2026-12-13T08:54:07.452071+00:00"
@@ -11959,77 +11975,93 @@
    191,
    "2026-12-13T08:54:07.452071+00:00"
   ],
-  "tg:hacker_news_feed/134750": [
-   164,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "tg:hacker_news_feed/134751": [
-   151,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "tg:hacker_news_feed/134752": [
-   152,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
-   75,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
-   10,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j2pywvz22c": [
-   30,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "hn:50871407": [
-   307,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "tg:hacker_news_feed/134754": [
-   160,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4ixwrnvg22c": [
-   7,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "tg:hacker_news_feed/134755": [
-   159,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
-   414,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "hn:50871717": [
-   100,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "hn:50870425": [
-   100,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jnawajk22q": [
-   302,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "hn:50872883": [
-   86,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "tg:hacker_news_feed/134760": [
-   153,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "hn:50872367": [
-   82,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
   "lobsters:sc7ltz": [
    28,
    "2026-12-13T08:54:07.452071+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   649,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "hn:50870672": [
+   749,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "tg:hacker_news_feed/134750": [
+   164,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "tg:hacker_news_feed/134751": [
+   151,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "tg:hacker_news_feed/134752": [
+   152,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
+   75,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
+   12,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j2pywvz22c": [
+   30,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "hn:50871407": [
+   343,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "tg:hacker_news_feed/134754": [
+   160,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4ixwrnvg22c": [
+   7,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "tg:hacker_news_feed/134755": [
+   160,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
+   424,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "hn:50871717": [
+   106,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "hn:50870425": [
+   102,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jnawajk22q": [
+   318,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "hn:50872883": [
+   105,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "tg:hacker_news_feed/134760": [
+   156,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "hn:50872367": [
+   89,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "hn:50872798": [
+   368,
+   "2026-12-13T09:53:52.880731+00:00"
+  ],
+  "hn:50870982": [
+   236,
+   "2026-12-13T09:53:52.880731+00:00"
   ]
  },
  "skips": {
@@ -12066,7 +12098,7 @@
   "Wired": 28,
   "TechRadar": 38,
   "Slashdot": 35,
-  "404 Media": 75,
+  "404 Media": 76,
   "Xe Iaso": 6,
   "The Verge": 22,
   "Cloudflare": 3,
@@ -12112,7 +12144,7 @@
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-12-12T08:05:02.444878+00:00",
   "Slashdot": "2026-12-12T12:53:54.696578+00:00",
-  "404 Media": "2026-12-13T03:05:02.739162+00:00",
+  "404 Media": "2026-12-13T10:04:52.619841+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-11-11T15:54:22.068826+00:00",
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
@@ -16900,8 +16932,22 @@
    "votes": {},
    "message_id": 1946,
    "chat_id": -1004399820759
+  },
+  "339": {
+   "label": "404 Media",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "CLOUD"
+   ],
+   "title": "توسعه مراکز داده در ویرجینیای غربی با قانون جدید ایالتی",
+   "url": "https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/",
+   "at": "2026-12-13T09:53:54.671641+00:00",
+   "votes": {},
+   "message_id": 1947,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 339,
+ "next_post_id": 340,
  "last_update_id": 276814760
 }
