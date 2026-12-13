@@ -1,10 +1,5 @@
 {
  "seen": [
-  "hn:50277755",
-  "https://www.theregister.com/a/5306115",
-  "https://slashdot.org/story/26/10/28/2222217/anthropic-engineer-declares-the-coding-interview-dead?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "https://www.theregister.com/a/5306181",
-  "https://www.theverge.com/?p=1020811",
   "TY59YNoBwpX2FTEqJWhCvZ",
   "https://www.theverge.com/?p=1021554",
   "UUMyMTiKcKcJZij7ofqk3A",
@@ -2999,18 +2994,23 @@
   "XC8Ehsqj3X8FCRLdasrM9e",
   "hn:50871734",
   "https://openai.com/index/introducing-gpt-6-3-astra",
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4ijrrlntc2q"
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4ijrrlntc2q",
+  "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+  "https://www.theverge.com/?p=1055404",
+  "https://www.neowin.net/news/ledger-warns-some-bitcoin-users-their-funds-may-be-at-risk/",
+  "https://www.neowin.net/news/gumtree-urges-affected-users-to-act-after-data-breach/",
+  "https://www.neowin.net/news/githubs-may-2026-data-breach-was-bigger-than-it-first-reported/"
  ],
  "posted": {
   "viral": 1105,
-  "editorial": 1106
+  "editorial": 1107
  },
  "recent_labels": [
-  "Hacker News",
   "TechCrunch AI",
   "404 Media",
   "Tom's Hardware",
-  "OpenAI"
+  "OpenAI",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4886,18 +4886,23 @@
     "CHATBOT"
    ],
    "at": "2026-12-13T05:04:53.496635+00:00"
+  },
+  {
+   "title": "هشدار امنیتی Ledger برای کاربران کیف پول‌های سخت‌افزاری به دلیل نقص فنی",
+   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 0.64457,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY",
+    "CRYPTO"
+   ],
+   "at": "2026-12-13T06:05:01.122497+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "databases",
-    "deprecated",
-    "redict"
-   ],
-   "at": "2026-11-17T13:53:47.400412+00:00",
-   "url": "redict.io/posts/2026-11-17-redict-deprecated"
-  },
   {
    "sig": [
     "anthropic",
@@ -9520,25 +9525,42 @@
    ],
    "at": "2026-12-13T05:04:53.496635+00:00",
    "url": "openai.com/index/introducing-gpt-6-3-astra"
+  },
+  {
+   "sig": [
+    "act",
+    "affected",
+    "apps",
+    "bigger",
+    "bitcoin",
+    "breach",
+    "crypto",
+    "data",
+    "first",
+    "flaw",
+    "funds",
+    "github",
+    "gumtree",
+    "keys",
+    "ledger",
+    "may",
+    "move",
+    "private",
+    "reported",
+    "risk",
+    "risks",
+    "signing",
+    "taproot",
+    "tells",
+    "urges",
+    "users",
+    "warns"
+   ],
+   "at": "2026-12-13T06:05:01.122497+00:00",
+   "url": "thehackernews.com/2026/12/ledger-urges-affected-users-to-move"
   }
  ],
  "snapshots": {
-  "gh:Infisical/infisical": [
-   499,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "hn:50778049": [
-   407,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "hn:50777949": [
-   325,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "hn:50777899": [
-   227,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
   "hn:50777858": [
    470,
    "2026-12-06T08:53:59.091338+00:00"
@@ -11791,41 +11813,9 @@
    932,
    "2026-12-13T02:54:07.844969+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   1274,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   649,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "hn:50870672": [
-   543,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "hn:50870018": [
-   773,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "hn:50869920": [
-   260,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "hn:50869674": [
-   116,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "hn:50869666": [
-   183,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "hn:50868206": [
-   162,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "hn:50868134": [
-   151,
-   "2026-12-13T04:53:52.141616+00:00"
+  "hn:50871734": [
+   169,
+   "2026-12-13T03:54:02.240467+00:00"
   ],
   "hn:50867581": [
    482,
@@ -11843,85 +11833,133 @@
    28,
    "2026-12-13T04:53:52.141616+00:00"
   ],
-  "tg:hacker_news_feed/134744": [
-   174,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "tg:hacker_news_feed/134745": [
-   151,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "tg:hacker_news_feed/134746": [
-   163,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "tg:hacker_news_feed/134747": [
-   164,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "tg:hacker_news_feed/134748": [
-   160,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "tg:hacker_news_feed/134750": [
-   158,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "tg:hacker_news_feed/134751": [
-   151,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "tg:hacker_news_feed/134752": [
-   152,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
-   68,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4iqrbgmcb2a": [
-   376,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4ijrrlntc2q": [
    857,
    "2026-12-13T04:53:52.141616+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   1274,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   649,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "hn:50870672": [
+   581,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "hn:50870018": [
+   848,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "hn:50869920": [
+   261,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "hn:50869674": [
+   120,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "hn:50869666": [
+   184,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "hn:50868206": [
+   164,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "hn:50868134": [
+   158,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "tg:hacker_news_feed/134744": [
+   175,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "tg:hacker_news_feed/134745": [
+   151,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "tg:hacker_news_feed/134746": [
+   163,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "tg:hacker_news_feed/134747": [
+   165,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "tg:hacker_news_feed/134748": [
+   161,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "tg:hacker_news_feed/134750": [
+   161,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "tg:hacker_news_feed/134751": [
+   151,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "tg:hacker_news_feed/134752": [
+   152,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
+   69,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4iqrbgmcb2a": [
+   376,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
    10,
-   "2026-12-13T04:53:52.141616+00:00"
+   "2026-12-13T05:54:02.888573+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j2pywvz22c": [
-   22,
-   "2026-12-13T04:53:52.141616+00:00"
+   28,
+   "2026-12-13T05:54:02.888573+00:00"
   ],
   "hn:50871407": [
-   166,
-   "2026-12-13T04:53:52.141616+00:00"
+   197,
+   "2026-12-13T05:54:02.888573+00:00"
   ],
   "hn:50869295": [
-   80,
-   "2026-12-13T04:53:52.141616+00:00"
+   92,
+   "2026-12-13T05:54:02.888573+00:00"
   ],
   "tg:hacker_news_feed/134754": [
-   155,
-   "2026-12-13T04:53:52.141616+00:00"
+   157,
+   "2026-12-13T05:54:02.888573+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4ixwrnvg22c": [
-   6,
-   "2026-12-13T04:53:52.141616+00:00"
-  ],
-  "hn:50871734": [
-   169,
-   "2026-12-13T03:54:02.240467+00:00"
+   7,
+   "2026-12-13T05:54:02.888573+00:00"
   ],
   "tg:hacker_news_feed/134755": [
-   154,
-   "2026-12-13T04:53:52.141616+00:00"
+   156,
+   "2026-12-13T05:54:02.888573+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
-   247,
-   "2026-12-13T04:53:52.141616+00:00"
+   317,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "hn:50871717": [
+   73,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "hn:50870425": [
+   91,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "tg:hacker_news_feed/134758": [
+   152,
+   "2026-12-13T05:54:02.888573+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jnawajk22q": [
+   200,
+   "2026-12-13T05:54:02.888573+00:00"
   ]
  },
  "skips": {
@@ -11970,7 +12008,7 @@
   "EFF": 3,
   "Hacker News": 244,
   "TechSpot": 23,
-  "The Hacker News": 40,
+  "The Hacker News": 41,
   "Latent Space": 7,
   "InfoQ": 19,
   "The Register": 30,
@@ -12016,7 +12054,7 @@
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-12T18:04:59.131724+00:00",
   "TechSpot": "2026-12-11T03:05:17.013517+00:00",
-  "The Hacker News": "2026-12-11T12:05:23.386211+00:00",
+  "The Hacker News": "2026-12-13T06:05:01.122626+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-11T02:05:14.074889+00:00",
@@ -16738,8 +16776,23 @@
    "votes": {},
    "message_id": 1942,
    "chat_id": -1004399820759
+  },
+  "335": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY",
+    "CRYPTO"
+   ],
+   "title": "هشدار امنیتی Ledger برای کاربران کیف پول‌های سخت‌افزاری به دلیل نقص فنی",
+   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "at": "2026-12-13T05:54:05.570650+00:00",
+   "votes": {},
+   "message_id": 1943,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 335,
+ "next_post_id": 336,
  "last_update_id": 276814760
 }
