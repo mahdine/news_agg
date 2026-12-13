@@ -1,7 +1,5 @@
 {
  "seen": [
-  "8VcNnG6tXWYy3ZtntF55DS",
-  "rUZ5Svd5cozLytAYdkvnba",
   "https://yro.slashdot.org/story/26/10/28/2247205/bank-of-america-kindly-asks-that-you-dont-share-your-password-with-your-ai-assistant?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://techcrunch.com/?p=3182297",
   "https://www.neowin.net/news/google-gemini-4-carbon-dethrones-gpt-6-astra-and-claude-opus-55-at-a-fraction-of-the-price/",
@@ -2999,18 +2997,20 @@
   "6b172960f502d3d08971be2d",
   "50bdbafde98a1499b7614215f2a5c5e3",
   "6b1af22a41555c19547a7967",
-  "gh:MervinPraison/PraisonAI"
+  "gh:MervinPraison/PraisonAI",
+  "TRNTrHkjPShqojRS9xCKnb",
+  "https://games.slashdot.org/story/26/12/12/2127227/ai-powered-cyberattacks-can-be-disrupted-with-tetris-pong-and-nethack?utm_source=rss1.0mainlinkanon&utm_medium=feed"
  ],
  "posted": {
   "viral": 1110,
-  "editorial": 1107
+  "editorial": 1108
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Hacker News",
   "GitHub Trending",
   "404 Media",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4963,23 +4963,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-13T11:05:14.084995+00:00"
+  },
+  {
+   "title": "استفاده از بازی‌های کلاسیک برای منحرف کردن عوامل هوش مصنوعی در حملات سایبری",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.30926,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-13T12:04:40.265198+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "apple",
-    "archive",
-    "archiving",
-    "closes",
-    "community",
-    "november",
-    "support",
-    "team"
-   ],
-   "at": "2026-11-18T02:53:52.677245+00:00",
-   "url": "wiki.archiveteam.org/index.php/apple_discussions"
-  },
   {
    "sig": [
     "base64",
@@ -9689,13 +9688,33 @@
    ],
    "at": "2026-12-13T11:05:14.084995+00:00",
    "url": "github.com/mervinpraison/praisonai"
+  },
+  {
+   "sig": [
+    "agents",
+    "ai-powered",
+    "aws",
+    "burn",
+    "cyberattacks",
+    "defenders",
+    "disrupted",
+    "frogger",
+    "giving",
+    "hacking",
+    "hours",
+    "nethack",
+    "playing",
+    "pong",
+    "respond",
+    "tetris",
+    "time",
+    "traps"
+   ],
+   "at": "2026-12-13T12:04:40.265198+00:00",
+   "url": "tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent"
   }
  ],
  "snapshots": {
-  "hn:50781297": [
-   246,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
   "tg:hacker_news_feed/134513": [
    161,
    "2026-12-06T10:53:47.891565+00:00"
@@ -12020,77 +12039,81 @@
    164,
    "2026-12-13T10:54:10.137957+00:00"
   ],
-  "tg:hacker_news_feed/134751": [
-   151,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "tg:hacker_news_feed/134752": [
-   152,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
    76,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
-   12,
    "2026-12-13T10:54:10.137957+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j2pywvz22c": [
    30,
    "2026-12-13T10:54:10.137957+00:00"
   ],
-  "hn:50871407": [
-   360,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "tg:hacker_news_feed/134754": [
-   161,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "tg:hacker_news_feed/134755": [
-   160,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
-   442,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "hn:50871717": [
-   117,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "hn:50872883": [
-   119,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "tg:hacker_news_feed/134760": [
-   159,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "hn:50872367": [
-   90,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "hn:50872798": [
-   643,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
   "hn:50870982": [
    283,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "gh:AlexsJones/llmfit": [
-   193,
    "2026-12-13T10:54:10.137957+00:00"
   ],
   "gh:MervinPraison/PraisonAI": [
    203,
    "2026-12-13T10:54:10.137957+00:00"
   ],
+  "tg:hacker_news_feed/134751": [
+   151,
+   "2026-12-13T11:53:46.488590+00:00"
+  ],
+  "tg:hacker_news_feed/134752": [
+   152,
+   "2026-12-13T11:53:46.488590+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
+   14,
+   "2026-12-13T11:53:46.488590+00:00"
+  ],
+  "hn:50871407": [
+   386,
+   "2026-12-13T11:53:46.488590+00:00"
+  ],
+  "tg:hacker_news_feed/134754": [
+   161,
+   "2026-12-13T11:53:46.488590+00:00"
+  ],
+  "tg:hacker_news_feed/134755": [
+   161,
+   "2026-12-13T11:53:46.488590+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
+   459,
+   "2026-12-13T11:53:46.488590+00:00"
+  ],
+  "hn:50871717": [
+   127,
+   "2026-12-13T11:53:46.488590+00:00"
+  ],
+  "hn:50872883": [
+   126,
+   "2026-12-13T11:53:46.488590+00:00"
+  ],
+  "tg:hacker_news_feed/134760": [
+   162,
+   "2026-12-13T11:53:46.488590+00:00"
+  ],
+  "hn:50872367": [
+   96,
+   "2026-12-13T11:53:46.488590+00:00"
+  ],
+  "hn:50872798": [
+   885,
+   "2026-12-13T11:53:46.488590+00:00"
+  ],
+  "gh:AlexsJones/llmfit": [
+   193,
+   "2026-12-13T11:53:46.488590+00:00"
+  ],
   "gh:abhinavxd/libredesk": [
    169,
-   "2026-12-13T10:54:10.137957+00:00"
+   "2026-12-13T11:53:46.488590+00:00"
+  ],
+  "hn:50872936": [
+   130,
+   "2026-12-13T11:53:46.488590+00:00"
   ]
  },
  "skips": {
@@ -12133,7 +12156,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 20,
   "Lobsters": 37,
-  "Tom's Hardware": 42,
+  "Tom's Hardware": 43,
   "ZDNet": 7,
   "9to5Mac": 20,
   "EFF": 3,
@@ -12179,7 +12202,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-13T02:04:41.473262+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-13T04:05:04.255978+00:00",
+  "Tom's Hardware": "2026-12-13T12:04:40.265340+00:00",
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
@@ -16990,8 +17013,22 @@
    "votes": {},
    "message_id": 1948,
    "chat_id": -1004399820759
+  },
+  "341": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "استفاده از بازی‌های کلاسیک برای منحرف کردن عوامل هوش مصنوعی در حملات سایبری",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+   "at": "2026-12-13T11:53:47.970387+00:00",
+   "votes": {},
+   "message_id": 1949,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 341,
+ "next_post_id": 342,
  "last_update_id": 276814760
 }
