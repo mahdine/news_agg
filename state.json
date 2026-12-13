@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://yro.slashdot.org/story/26/10/28/2158201/massive-leak-exposes-41000-homeland-security-workers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "https://www.accessnow.org/?post_type=press-release&p=109062",
-  "https://www.article19.org/?post_type=resources&p=391463",
-  "https://www.phoronix.com/news/GXVK-3Dfx-Glide-Vulkan",
   "8VcNnG6tXWYy3ZtntF55DS",
   "rUZ5Svd5cozLytAYdkvnba",
   "https://yro.slashdot.org/story/26/10/28/2247205/bank-of-america-kindly-asks-that-you-dont-share-your-password-with-your-ai-assistant?utm_source=rss1.0mainlinkanon&utm_medium=feed",
@@ -2999,18 +2995,22 @@
   "9cc7e1b9a8232f093f0a0cc152a397b8",
   "https://www.theregister.com/a/5316115",
   "gh:mksglu/context-mode",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jnawajk22q"
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jnawajk22q",
+  "6b172960f502d3d08971be2d",
+  "50bdbafde98a1499b7614215f2a5c5e3",
+  "6b1af22a41555c19547a7967",
+  "gh:MervinPraison/PraisonAI"
  ],
  "posted": {
-  "viral": 1109,
+  "viral": 1110,
   "editorial": 1107
  },
  "recent_labels": [
-  "The Hacker News",
   "Hacker News Feed",
   "Hacker News",
   "GitHub Trending",
-  "404 Media"
+  "404 Media",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4949,21 +4949,23 @@
     "CLOUD"
    ],
    "at": "2026-12-13T10:04:52.619710+00:00"
+  },
+  {
+   "title": "فریم‌ورک متن‌باز PraisonAI برای اجرای ایجنت‌های هوش مصنوعی به‌صورت آفلاین",
+   "url": "https://github.com/MervinPraison/PraisonAI",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.78483,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-13T11:05:14.084995+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "dependency",
-    "domino",
-    "everything",
-    "seeing",
-    "tower",
-    "xkcd"
-   ],
-   "at": "2026-11-18T01:53:54.639001+00:00",
-   "url": "404media.co/breaking-everything"
-  },
   {
    "sig": [
     "apple",
@@ -9660,21 +9662,36 @@
    ],
    "at": "2026-12-13T10:04:52.619710+00:00",
    "url": "404media.co/west-virginia-is-building-americas-data-center-dystopia"
+  },
+  {
+   "sig": [
+    "agent",
+    "agents",
+    "anyone",
+    "computer",
+    "framework",
+    "fully",
+    "highly",
+    "mervinpraison",
+    "offline",
+    "open-source",
+    "own",
+    "praisonai",
+    "private",
+    "python",
+    "regulated",
+    "runs",
+    "stars",
+    "teams",
+    "today",
+    "total",
+    "wants"
+   ],
+   "at": "2026-12-13T11:05:14.084995+00:00",
+   "url": "github.com/mervinpraison/praisonai"
   }
  ],
  "snapshots": {
-  "hn:50778581": [
-   157,
-   "2026-12-06T09:54:02.580969+00:00"
-  ],
-  "hn:50781892": [
-   99,
-   "2026-12-06T09:54:02.580969+00:00"
-  ],
-  "tg:hacker_news_feed/134501": [
-   181,
-   "2026-12-06T10:53:47.891565+00:00"
-  ],
   "hn:50781297": [
    246,
    "2026-12-06T10:53:47.891565+00:00"
@@ -11987,52 +12004,8 @@
    749,
    "2026-12-13T09:53:52.880731+00:00"
   ],
-  "tg:hacker_news_feed/134750": [
-   164,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "tg:hacker_news_feed/134751": [
-   151,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "tg:hacker_news_feed/134752": [
-   152,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
-   75,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
-   12,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j2pywvz22c": [
-   30,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "hn:50871407": [
-   343,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "tg:hacker_news_feed/134754": [
-   160,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4ixwrnvg22c": [
    7,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "tg:hacker_news_feed/134755": [
-   160,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
-   424,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "hn:50871717": [
-   106,
    "2026-12-13T09:53:52.880731+00:00"
   ],
   "hn:50870425": [
@@ -12043,31 +12016,87 @@
    318,
    "2026-12-13T09:53:52.880731+00:00"
   ],
+  "tg:hacker_news_feed/134750": [
+   164,
+   "2026-12-13T10:54:10.137957+00:00"
+  ],
+  "tg:hacker_news_feed/134751": [
+   151,
+   "2026-12-13T10:54:10.137957+00:00"
+  ],
+  "tg:hacker_news_feed/134752": [
+   152,
+   "2026-12-13T10:54:10.137957+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
+   76,
+   "2026-12-13T10:54:10.137957+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
+   12,
+   "2026-12-13T10:54:10.137957+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j2pywvz22c": [
+   30,
+   "2026-12-13T10:54:10.137957+00:00"
+  ],
+  "hn:50871407": [
+   360,
+   "2026-12-13T10:54:10.137957+00:00"
+  ],
+  "tg:hacker_news_feed/134754": [
+   161,
+   "2026-12-13T10:54:10.137957+00:00"
+  ],
+  "tg:hacker_news_feed/134755": [
+   160,
+   "2026-12-13T10:54:10.137957+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
+   442,
+   "2026-12-13T10:54:10.137957+00:00"
+  ],
+  "hn:50871717": [
+   117,
+   "2026-12-13T10:54:10.137957+00:00"
+  ],
   "hn:50872883": [
-   105,
-   "2026-12-13T09:53:52.880731+00:00"
+   119,
+   "2026-12-13T10:54:10.137957+00:00"
   ],
   "tg:hacker_news_feed/134760": [
-   156,
-   "2026-12-13T09:53:52.880731+00:00"
+   159,
+   "2026-12-13T10:54:10.137957+00:00"
   ],
   "hn:50872367": [
-   89,
-   "2026-12-13T09:53:52.880731+00:00"
+   90,
+   "2026-12-13T10:54:10.137957+00:00"
   ],
   "hn:50872798": [
-   368,
-   "2026-12-13T09:53:52.880731+00:00"
+   643,
+   "2026-12-13T10:54:10.137957+00:00"
   ],
   "hn:50870982": [
-   236,
-   "2026-12-13T09:53:52.880731+00:00"
+   283,
+   "2026-12-13T10:54:10.137957+00:00"
+  ],
+  "gh:AlexsJones/llmfit": [
+   193,
+   "2026-12-13T10:54:10.137957+00:00"
+  ],
+  "gh:MervinPraison/PraisonAI": [
+   203,
+   "2026-12-13T10:54:10.137957+00:00"
+  ],
+  "gh:abhinavxd/libredesk": [
+   169,
+   "2026-12-13T10:54:10.137957+00:00"
   ]
  },
  "skips": {
   "Tom's Hardware": 9,
   "Article 19": 1,
-  "Wired": 31,
+  "Wired": 33,
   "TechRadar": 10,
   "Lobsters": 11,
   "Hacker News": 88,
@@ -12079,7 +12108,7 @@
   "Simon Willison RSS": 1,
   "CNews": 20,
   "vc.ru": 3,
-  "Hi-Tech Mail": 10,
+  "Hi-Tech Mail": 11,
   "Slashdot": 5,
   "The Register": 11,
   "Google AI": 1,
@@ -12135,7 +12164,7 @@
   "Google AI": 2,
   "Rest of World": 1,
   "LangChain Blog": 2,
-  "GitHub Trending": 37,
+  "GitHub Trending": 38,
   "Hacker News Feed": 99
  },
  "last_post": {
@@ -12181,7 +12210,7 @@
   "Google AI": "2026-12-10T10:05:19.032273+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
-  "GitHub Trending": "2026-12-13T09:05:06.632641+00:00",
+  "GitHub Trending": "2026-12-13T11:05:14.085102+00:00",
   "Hacker News Feed": "2026-12-13T07:04:34.807672+00:00"
  },
  "posts": {
@@ -16946,8 +16975,23 @@
    "votes": {},
    "message_id": 1947,
    "chat_id": -1004399820759
+  },
+  "340": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "فریم‌ورک متن‌باز PraisonAI برای اجرای ایجنت‌های هوش مصنوعی به‌صورت آفلاین",
+   "url": "https://github.com/MervinPraison/PraisonAI",
+   "at": "2026-12-13T10:54:18.138572+00:00",
+   "votes": {},
+   "message_id": 1948,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 340,
+ "next_post_id": 341,
  "last_update_id": 276814760
 }
