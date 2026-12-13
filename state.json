@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1021528",
-  "hn:50284329",
   "0a295d78856ff3378a42541e33f29f0f",
   "69a9a8ed48195f1e9629ff6f",
   "689106ddb62bf4a139ca3cca",
@@ -2999,18 +2997,20 @@
   "https://www.theverge.com/?p=1055366",
   "tg:hacker_news_feed/134763",
   "TheNextWeb=ea1fdc50cf99015895727b8ea3c85475",
-  "hn:50875702"
+  "hn:50875702",
+  "https://www.techspot.com/downloads/189-vmware-workstation-for-windows.html",
+  "https://www.cnews.ru/news/top/2026-12-11_polzovateli_millionami"
  ],
  "posted": {
   "viral": 1111,
-  "editorial": 1111
+  "editorial": 1112
  },
  "recent_labels": [
-  "Tom's Hardware",
   "Slashdot",
   "Engadget",
   "The Next Web",
-  "Hacker News"
+  "Hacker News",
+  "TechSpot"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5027,20 +5027,21 @@
     "APPLE"
    ],
    "at": "2026-12-13T15:54:03.053001+00:00"
+  },
+  {
+   "title": "رایگان شدن نرم‌افزار VMware Workstation Pro برای تمامی کاربران",
+   "url": "https://www.techspot.com/downloads/189-vmware-workstation-for-windows.html",
+   "source": "TechSpot",
+   "label": "TechSpot",
+   "pool": "editorial",
+   "score": 0.20482,
+   "topics": [
+    "TECH"
+   ],
+   "at": "2026-12-13T17:04:55.224182+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "answers",
-    "google",
-    "reducing",
-    "search",
-    "traffic"
-   ],
-   "at": "2026-11-18T07:53:44.815972+00:00",
-   "url": "revscope.co/blog/search-seo-geo-2026"
-  },
   {
    "sig": [
     "id.me",
@@ -9761,13 +9762,25 @@
    ],
    "at": "2026-12-13T15:54:03.053001+00:00",
    "url": "iforgot.apple.com"
+  },
+  {
+   "sig": [
+    "experiment",
+    "lets",
+    "linux",
+    "macos",
+    "pro",
+    "risking",
+    "vmware",
+    "windows",
+    "without",
+    "workstation"
+   ],
+   "at": "2026-12-13T17:04:55.224182+00:00",
+   "url": "techspot.com/downloads/189-vmware-workstation-for-windows"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134505": [
-   160,
-   "2026-12-06T13:53:45.677408+00:00"
-  ],
   "tg:hacker_news_feed/134506": [
    154,
    "2026-12-06T13:53:45.677408+00:00"
@@ -12112,57 +12125,61 @@
    193,
    "2026-12-13T15:53:57.716144+00:00"
   ],
-  "tg:hacker_news_feed/134760": [
-   167,
-   "2026-12-13T15:53:57.716144+00:00"
-  ],
   "hn:50872798": [
    1818,
-   "2026-12-13T15:53:57.716144+00:00"
-  ],
-  "gh:AlexsJones/llmfit": [
-   193,
-   "2026-12-13T15:53:57.716144+00:00"
-  ],
-  "gh:abhinavxd/libredesk": [
-   247,
    "2026-12-13T15:53:57.716144+00:00"
   ],
   "hn:50872936": [
    363,
    "2026-12-13T15:53:57.716144+00:00"
   ],
-  "lobsters:fo3c2p": [
-   47,
-   "2026-12-13T15:53:57.716144+00:00"
-  ],
-  "lobsters:uw6jqr": [
-   43,
-   "2026-12-13T15:53:57.716144+00:00"
-  ],
-  "hn:50873021": [
-   68,
-   "2026-12-13T15:53:57.716144+00:00"
-  ],
   "hn:50875702": [
    213,
-   "2026-12-13T15:53:57.716144+00:00"
-  ],
-  "hn:50875205": [
-   189,
-   "2026-12-13T15:53:57.716144+00:00"
-  ],
-  "tg:hacker_news_feed/134764": [
-   156,
-   "2026-12-13T15:53:57.716144+00:00"
-  ],
-  "hn:50876644": [
-   103,
    "2026-12-13T15:53:57.716144+00:00"
   ],
   "hn:50872944": [
    63,
    "2026-12-13T15:53:57.716144+00:00"
+  ],
+  "tg:hacker_news_feed/134760": [
+   167,
+   "2026-12-13T16:53:56.918455+00:00"
+  ],
+  "gh:AlexsJones/llmfit": [
+   193,
+   "2026-12-13T16:53:56.918455+00:00"
+  ],
+  "gh:abhinavxd/libredesk": [
+   247,
+   "2026-12-13T16:53:56.918455+00:00"
+  ],
+  "lobsters:fo3c2p": [
+   50,
+   "2026-12-13T16:53:56.918455+00:00"
+  ],
+  "lobsters:uw6jqr": [
+   53,
+   "2026-12-13T16:53:56.918455+00:00"
+  ],
+  "hn:50873021": [
+   68,
+   "2026-12-13T16:53:56.918455+00:00"
+  ],
+  "hn:50875205": [
+   234,
+   "2026-12-13T16:53:56.918455+00:00"
+  ],
+  "tg:hacker_news_feed/134764": [
+   160,
+   "2026-12-13T16:53:56.918455+00:00"
+  ],
+  "hn:50876644": [
+   213,
+   "2026-12-13T16:53:56.918455+00:00"
+  ],
+  "tg:hacker_news_feed/134765": [
+   156,
+   "2026-12-13T16:53:56.918455+00:00"
   ]
  },
  "skips": {
@@ -12210,7 +12227,7 @@
   "9to5Mac": 20,
   "EFF": 3,
   "Hacker News": 246,
-  "TechSpot": 23,
+  "TechSpot": 24,
   "The Hacker News": 41,
   "Latent Space": 7,
   "InfoQ": 19,
@@ -12256,7 +12273,7 @@
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-13T15:54:03.053144+00:00",
-  "TechSpot": "2026-12-11T03:05:17.013517+00:00",
+  "TechSpot": "2026-12-13T17:04:55.224314+00:00",
   "The Hacker News": "2026-12-13T06:05:01.122626+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
@@ -17131,8 +17148,21 @@
    "votes": {},
    "message_id": 1953,
    "chat_id": -1004399820759
+  },
+  "346": {
+   "label": "TechSpot",
+   "pool": "editorial",
+   "topics": [
+    "TECH"
+   ],
+   "title": "رایگان شدن نرم‌افزار VMware Workstation Pro برای تمامی کاربران",
+   "url": "https://www.techspot.com/downloads/189-vmware-workstation-for-windows.html",
+   "at": "2026-12-13T16:53:59.408404+00:00",
+   "votes": {},
+   "message_id": 1954,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 346,
+ "next_post_id": 347,
  "last_update_id": 276814760
 }
