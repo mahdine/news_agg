@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1021554",
   "UUMyMTiKcKcJZij7ofqk3A",
   "https://www.androidpolice.com/amazon-google-pixel-10-pro-deal-last-gen-savings/",
   "6ae1052df71e5beea7b81bb4",
@@ -2999,18 +2998,19 @@
   "https://www.neowin.net/news/ledger-warns-some-bitcoin-users-their-funds-may-be-at-risk/",
   "https://www.neowin.net/news/gumtree-urges-affected-users-to-act-after-data-breach/",
   "https://www.neowin.net/news/githubs-may-2026-data-breach-was-bigger-than-it-first-reported/",
-  "tg:hacker_news_feed/134758"
+  "tg:hacker_news_feed/134758",
+  "hn:50873078"
  ],
  "posted": {
-  "viral": 1106,
+  "viral": 1107,
   "editorial": 1107
  },
  "recent_labels": [
-  "404 Media",
   "Tom's Hardware",
   "OpenAI",
   "The Hacker News",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Hacker News"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4912,19 +4912,21 @@
     "AI"
    ],
    "at": "2026-12-13T07:04:34.807548+00:00"
+  },
+  {
+   "title": "معرفی Safe C و Safe C++ برای حذف خطاهای حافظه در زمان کامپایل",
+   "url": "https://safe-c-project.github.io/",
+   "source": "safe-c-project.github.io",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.37902,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-13T08:04:51.674709+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "case",
-    "chatgpt",
-    "defense",
-    "turned"
-   ],
-   "at": "2026-11-17T15:56:46.405457+00:00",
-   "url": "404media.co/the-department-of-justice-is-using-ai-detector-pangram-against-defense-attorneys"
-  },
   {
    "sig": [
     "asserting",
@@ -9582,21 +9584,20 @@
    ],
    "at": "2026-12-13T07:04:34.807548+00:00",
    "url": "no-slop-ui.dev"
+  },
+  {
+   "sig": [
+    "checked",
+    "compile",
+    "memory",
+    "safe",
+    "time"
+   ],
+   "at": "2026-12-13T08:04:51.674709+00:00",
+   "url": "safe-c-project.github.io"
   }
  ],
  "snapshots": {
-  "lobsters:iczq80": [
-   59,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "tg:hacker_news_feed/134497": [
-   167,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3xa42bcrc2a": [
-   41,
-   "2026-12-06T08:53:59.091338+00:00"
-  ],
   "hn:50778103": [
    84,
    "2026-12-06T08:53:59.091338+00:00"
@@ -11865,34 +11866,6 @@
    158,
    "2026-12-13T05:54:02.888573+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   1274,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   649,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "hn:50870672": [
-   646,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "hn:50870018": [
-   887,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "hn:50869920": [
-   262,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "hn:50869674": [
-   124,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "hn:50869666": [
-   186,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
   "tg:hacker_news_feed/134744": [
    175,
    "2026-12-13T06:53:54.709337+00:00"
@@ -11901,89 +11874,129 @@
    151,
    "2026-12-13T06:53:54.709337+00:00"
   ],
-  "tg:hacker_news_feed/134746": [
-   163,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "tg:hacker_news_feed/134747": [
-   166,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "tg:hacker_news_feed/134748": [
-   161,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "tg:hacker_news_feed/134750": [
-   161,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "tg:hacker_news_feed/134751": [
-   151,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "tg:hacker_news_feed/134752": [
-   152,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
-   70,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4iqrbgmcb2a": [
-   380,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
-   10,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j2pywvz22c": [
-   28,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "hn:50871407": [
-   235,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "hn:50869295": [
-   103,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "tg:hacker_news_feed/134754": [
-   158,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4ixwrnvg22c": [
-   7,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "tg:hacker_news_feed/134755": [
-   156,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
-   373,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "hn:50871717": [
-   81,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "hn:50870425": [
-   93,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
   "tg:hacker_news_feed/134758": [
    152,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jnawajk22q": [
-   260,
    "2026-12-13T06:53:54.709337+00:00"
   ],
   "lobsters:6cvngk": [
    26,
    "2026-12-13T06:53:54.709337+00:00"
+  ],
+  "gh:mksglu/context-mode": [
+   1274,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   649,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "hn:50870672": [
+   681,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "hn:50870018": [
+   924,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "hn:50869920": [
+   264,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "hn:50869674": [
+   127,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "hn:50869666": [
+   187,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "tg:hacker_news_feed/134746": [
+   165,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "tg:hacker_news_feed/134747": [
+   167,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "tg:hacker_news_feed/134748": [
+   162,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "tg:hacker_news_feed/134750": [
+   163,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "tg:hacker_news_feed/134751": [
+   151,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "tg:hacker_news_feed/134752": [
+   152,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
+   74,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4iqrbgmcb2a": [
+   383,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
+   10,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j2pywvz22c": [
+   30,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "hn:50871407": [
+   267,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "hn:50869295": [
+   111,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "tg:hacker_news_feed/134754": [
+   159,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4ixwrnvg22c": [
+   7,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "tg:hacker_news_feed/134755": [
+   158,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
+   401,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "hn:50871717": [
+   90,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "hn:50870425": [
+   99,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jnawajk22q": [
+   282,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "hn:50873078": [
+   120,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "hn:50872883": [
+   60,
+   "2026-12-13T07:53:51.398772+00:00"
+  ],
+  "tg:hacker_news_feed/134760": [
+   151,
+   "2026-12-13T07:53:51.398772+00:00"
   ]
  },
  "skips": {
@@ -12030,7 +12043,7 @@
   "ZDNet": 7,
   "9to5Mac": 20,
   "EFF": 3,
-  "Hacker News": 244,
+  "Hacker News": 245,
   "TechSpot": 23,
   "The Hacker News": 41,
   "Latent Space": 7,
@@ -12076,7 +12089,7 @@
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-12T18:04:59.131724+00:00",
+  "Hacker News": "2026-12-13T08:04:51.674841+00:00",
   "TechSpot": "2026-12-11T03:05:17.013517+00:00",
   "The Hacker News": "2026-12-13T06:05:01.122626+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
@@ -16828,8 +16841,21 @@
    "votes": {},
    "message_id": 1944,
    "chat_id": -1004399820759
+  },
+  "337": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "معرفی Safe C و Safe C++ برای حذف خطاهای حافظه در زمان کامپایل",
+   "url": "https://safe-c-project.github.io/",
+   "at": "2026-12-13T07:53:56.368806+00:00",
+   "votes": {},
+   "message_id": 1945,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 337,
+ "next_post_id": 338,
  "last_update_id": 276814760
 }
