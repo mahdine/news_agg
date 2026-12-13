@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فریم‌ورک متن‌باز PraisonAI برای اجرای ایجنت‌های هوش مصنوعی به‌صورت آفلاین</title>
+<meta name="description" content="عامل‌های هوش مصنوعی که روی کامپیوتر شخصی شما اجرا می‌شوند، حتی به‌صورت کاملاً آفلاین.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="فریم‌ورک متن‌باز PraisonAI برای اجرای ایجنت‌های هوش مصنوعی به‌صورت آفلاین">
+<meta property="og:description" content="عامل‌های هوش مصنوعی که روی کامپیوتر شخصی شما اجرا می‌شوند، حتی به‌صورت کاملاً آفلاین.">
+<meta property="og:url" content="https://github.com/MervinPraison/PraisonAI">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/d38dc9fb6afc4aa6110435c1ff5f2619133f128d131579810643039044fbcbc3/MervinPraison/PraisonAI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="فریم‌ورک متن‌باز PraisonAI برای اجرای ایجنت‌های هوش مصنوعی به‌صورت آفلاین">
+<meta name="twitter:description" content="عامل‌های هوش مصنوعی که روی کامپیوتر شخصی شما اجرا می‌شوند، حتی به‌صورت کاملاً آفلاین.">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/d38dc9fb6afc4aa6110435c1ff5f2619133f128d131579810643039044fbcbc3/MervinPraison/PraisonAI">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/d38dc9fb6afc4aa6110435c1ff5f2619133f128d131579810643039044fbcbc3/MervinPraison/PraisonAI" alt="" loading="lazy">
+<h1>فریم‌ورک متن‌باز PraisonAI برای اجرای ایجنت‌های هوش مصنوعی به‌صورت آفلاین</h1>
+<p class="meta">GitHub Trending  ·  2026-12-13</p>
+<p>عامل‌های هوش مصنوعی که روی کامپیوتر شخصی شما اجرا می‌شوند، حتی به‌صورت کاملاً آفلاین.</p>
+<p>بیش از ۲ میلیون دانلود · ۹.۳ هزار ستاره · بیش از ۶۰۰ انتشار در سال گذشته · بیش از ۸۰ مشارکت‌کننده · MIT</p>
+<p>یک اجرای واقعی با دستور pip install praisonai: یک مدل محلی Llama 3.2 از طریق Ollama، بدون تنظیم هیچ API key.</p>
+<p>یک کلید برای هر ارائه‌دهنده پشتیبانی‌شده (در اینجا OpenAI نشان داده شده) تنظیم کنید، یا از کلید صرف‌نظر کرده و مانند بخش بعدی از یک مدل محلی استفاده کنید.</p>
+<p>pip install praisonai</p>
+<p>export OPENAI_API_KEY=&quot;your-api-key&quot;</p>
+<p>from praisonai import Agent</p>
+<p>agent = Agent(instructions=&quot;You are a helpful assistant.&quot;)</p>
+<p>print(agent.start(&quot;In two sentences, why do some companies keep their data on their own computers?&quot;))</p>
+<p>فقط هسته سبک را می‌خواهید؟ pip install praisonaiagents را اجرا کنید و بنویسید from praisonaiagents import Agent؛ بقیه کد یکسان است.</p>
+<p>همان عامل را روی مدلی در کامپیوتر خودتان با استفاده از Ollama اجرا کنید. شما به هیچ API key نیاز ندارید و پرامپت‌ها و پاسخ‌های شما روی دستگاه باقی می‌مانند.</p>
+<p>بسته را نصب کنید و مدل را زمانی که هنوز به اینترنت متصل هستید دانلود (pull) کنید؛ پس از آن، عامل بدون هیچ‌گونه شبکه اجرا می‌شود. pip install praisonai شامل پشتیبانی از مدل محلی است؛ با استفاده از کتابخانه هسته (core library) به‌تنهایی، از pip install &quot;praisonaiagents[llm]&quot; استفاده کنید.</p>
+<p># ابتدا Ollama را اجرا کنید (اپلیکیشن، یا دستور &quot;ollama serve&quot; در یک ترمینال دیگر)</p>
+<p>ollama pull llama3.2</p>
+<p>export DO_NOT_TRACK=true   # تله‌متری را خاموش نگه می‌دارد (PraisonAI هیچ داده‌ای ارسال نمی‌کند مگر اینکه خودتان آن را فعال کنید)</p>
+<p>from praisonai import Agent</p>
+<p>agent = Agent(instructions=&quot;You are a helpful assistant.&quot;, model=&quot;ollama/llama3.2&quot;)</p>
+<p>print(agent.start(&quot;Why is the sky blue?&quot;))</p>
+<p>اگر Ollama روی کامپیوتر دیگری در شبکه شما اجرا می‌شود، base_url را پاس دهید (یا OLLAMA_API_BASE را تنظیم کنید):</p>
+<p>agent = Agent(instructions=&quot;...&quot;, model=&quot;ollama/llama3.2&quot;, base_url=&quot;http://192.168.1.10:11434&quot;)</p>
+<p>vLLM و LM Studio به همین روش کار می‌کنند: از hosted_vllm/ (برای vLLM) یا lm_studio/ با base_url سرور خود استفاده کنید. جزئیات بیشتر در راهنمای Ollama و مستندات Models موجود است.</p>
+<p>محصولات متن‌باز — ساخته‌شده مستقیماً روی PraisonAI بدون حتی یک خط کد تکراری:</p>
+<p>PraisonAI Ship (OpenShip) — ارسال متن‌باز PR، بررسی خودکار، PR Steward، و فایل اعتبارسنجی اعلانی .praisonai/approvals.yml روی هر LLM یا Ollama محلی (فقط برای PRهای پیش‌نویس؛ هرگز ادغام نمی‌کند). مشاهده همه محصولات در products/.</p>
+<p>بیشتر چارچوب‌ها یک یا دو لایه به شما می‌دهند و بقیه را به عنوان تکلیف به عهده خودتان می‌گذارند. PraisonAI هر پنج لایه را پوشش می‌دهد — به‌علاوه لایه بیرونی که تصمیم می‌گیرد عامل شما واقعاً کجا اجرا شود.</p>
+<p>هر لایه، لایه درونی خود را در بر می‌گیرد. وقتی یک عامل بدرفتاری می‌کند، لایه به شما می‌گوید کجا را بررسی کنید.</p>
+<p>نمایش یک مثال برای هر لایه، و عامل‌های مدیریت‌شده (Managed Agents)</p>
+<p>نقش، دستورالعمل‌ها، مثال‌ها، فرمت خروجی.</p>
+<p>from praisonai import Agent</p>
+<p>agent = Agent(</p>
+<p>role=&quot;Senior Data Analyst&quot;,</p>
+<p>goal=&quot;Turn raw numbers into decisions&quot;,</p>
+<p>output=&quot;verbose&quot;,              # خروجی با فرمت markdown</p>
+<p>)</p>
+<p>agent.start(&quot;Summarise Q3 revenue trends&quot;)</p>
+<p>نوشتن، انتخاب، فشرده‌سازی، جداسازی — چهار عملیات متنی، هر کدام با یک پارامتر.</p>
+<p>from praisonai import Agent</p>
+<p>agent = Agent(</p>
+<p>instructions=&quot;You are a support engineer.&quot;,</p>
+<p>memory={&quot;user_id&quot;: &quot;u-42&quot;},    # نوشتن — ماندگاری در طول اجراها (نیاز به user_id دارد)</p>
+<p>knowledge=[&quot;docs/&quot;],           # انتخاب — فقط موارد مرتبط را بازیابی می‌کند</p>
+<p>context=&quot;summarize&quot;,           # فشرده‌سازی — فشرده‌سازی خودکار قبل از رسیدن به محدودیت</p>
+<p>)</p>
+<p>جداسازی (Isolate) همان handoffs=[specialist] است — یک زیر-عامل، چند پیام آخر و اشتراک ابزارهای شما را به ارث می‌برد، نه کل متن گفتگو را. 📖 Handoffs</p>
+<p>عامل = مدل + مهار (Harness). ارسال ابزار، به‌علاوه راهنماهایی که قبل از عمل هدایت می‌کنند و حسگرهایی که بعد از آن مشاهده می‌کنند.</p>
+<p>from praisonai import Agent, MCP, tool</p>
+<p>@tool</p>
+<p>def deploy(env: str) -&gt; str:</p>
+<p>&quot;&quot;&quot;Deploy the current build to an environment.&quot;&quot;&quot;</p>
+<p>return f&quot;Deployed to {env}&quot;</p>
+<p>agent = Agent(</p>
+<p>name=&quot;ReleaseEngineer&quot;,</p>
+<p>instructions=&quot;You are a release engineer.&quot;,</p>
+<p>tools=[deploy, MCP(&quot;npx -y @modelcontextprotocol/server-filesystem /tmp&quot;)],</p>
+<p>approval=True,                 # راهنما — دروازه انسانی قبل از اجرای ابزارهای پرخطر</p>
+<p>)</p>
+<p>agent.start(&quot;Deploy to staging, then list the files you can read&quot;)</p>
+<p>سقف‌های سخت برای تکرار، محدودیت‌های بودجه، تشخیص عدم پیشرفت و بررسی‌های تکمیل — هر ترمز صریح و مشخص است.</p>
+<p>from praisonai import Agent, ExecutionConfig</p>
+<p>agent = Agent(</p>
+<p>instructions=&quot;Fix the failing tests.&quot;,</p>
+<p>execution=ExecutionConfig(max_iter=30, max_budget=0.50, on_budget_exceeded=&quot;stop&quot;),</p>
+<p>autonomy=True,                 # برای هدایت حلقه با run_autonomous() الزامی است</p>
+<p>)</p>
+<p>result = agent.run_autonomous(&quot;Refactor the auth module&quot;, max_iterations=5)</p>
+<p>print(result.completion_reason)</p>
+<p># goal | no_tool_calls | max_iterations | timeout | doom_loop | needs_help | error</p>
+<p># (با تنظیم on_budget_exceeded=&quot;stop&quot;، رسیدن به سقف بودجه باعث ایجاد BudgetExceededError می‌شود،</p>
+<p>#  که در اینجا به عنوان completion_reason=&quot;error&quot; ظاهر می‌شود)</p>
+<p>تشخیص حلقه مرگ (Doom-loop) به‌صورت پیش‌فرض فعال است. فراخوانی‌های ابزار تکراری و یکسان و نوسان A→B→A→B شناسایی می‌شوند — در حالی که یک فراخوان (poller) که خروجی‌اش مدام تغییر می‌کند، شناسایی نمی‌شود. 📖 Doom Loop Detection</p>
+<p>توپولوژی به عنوان یک مصنوع قابل نسخه‌گذاری: زنجیره‌سازی پرامپت، مسیریابی، موازی‌سازی، ارکستراتور-کارگر.</p>
+<p>from praisonai import AgentFlow</p>
+<p>from praisonai import route, parallel, repeat</p>
+<p>flow = AgentFlow(steps=[</p>
+<p>classifier,</p>
+<p>route({&quot;bug&quot;: [bug_agent], &quot;feature&quot;: [feature_agent], &quot;default&quot;: [triage]}),</p>
+<p>parallel([reviewer, tester]),                      # پخش کردن، ادغام خودکار</p>
+<p>repeat(editor, until=lambda ctx: &quot;approved&quot; in ctx.previous_result.lower(),</p>
+<p>max_iterations=3),                          # ارزیاب-بهینه‌ساز</p>
+<p>])</p>
+<p>flow.run(&quot;Ticket #123: login fails on Safari&quot;)</p>
+<p>همین نمودار بدون هیچ کد پایتونی در YAML قابل بیان است. 📖 AgentFlow</p>
+<p>مهار (Harness) در حال تبدیل شدن به یک کالا است؛ جایی که عامل اجرا می‌شود، ضریب بعدی است. به‌جای سوزاندن CPU لپ‌تاپ خود، به یک عامل یک محیط سندباکس ابری کوتاه‌مدت بدهید — مخزن، ابزارها و تست‌ها در آنجا اجرا می‌شوند.</p>
+<p>pip install praisonai</p>
+<p>ساده‌ترین راه استفاده از tools_run_on= است — یک تیم یا گردش‌کار کامل از یک سندباکس مشترک استفاده می‌کنند، بنابراین فایلی که توسط مرحله ۱ نوشته شده، برای مرحله ۲ در دسترس است. تفکر روی دستگاه شما باقی می‌ماند:</p>
+<p>from praisonai import Agent, AgentFlow</p>
+<p>writer = Agent(name=&quot;Writer&quot;, instructions=&quot;You write files.&quot;)</p>
+<p>reader = Agent(name=&quot;Reader&quot;, instructions=&quot;You read files.&quot;)</p>
+<p>flow = AgentFlow(tools_run_on=&quot;docker&quot;, steps=[writer, reader])  # یا e2b | modal | daytona | flyio</p>
+<p>flow.run(&quot;Write &#x27;hello&#x27; to /workspace/note.txt, then read it back&quot;)</p>
+<p>همین کار بدون هیچ کد پایتونی:</p>
+<p>name: remote-demo</p>
+<p>tools_run_on: docker      # هر مرحله یک سندباکس مشترک دارد</p>
+<p>agents:</p>
+<p>writer: {role: Writer, goal: Write files}</p>
+<p>reader: {role: Reader, goal: Read files}</p>
+<p>steps:</p>
+<p>- agent: writer</p>
+<p>action: &quot;Write &#x27;hello&#x27; to /workspace/note.txt&quot;</p>
+<p>- agent: reader</p>
+<p>action: &quot;Read /workspace/note.txt&quot;</p>
+<p>برای یک عامل واحد، دو کلمه آن را پوشش می‌دهد — و به سوالات متفاوتی پاسخ می‌دهند:</p>
+<p>from praisonai import Agent</p>
+<p># الف. فقط ابزارها حرکت می‌کنند. تفکر روی دستگاه شما باقی می‌ماند.</p>
+<p>agent = Agent(name=&quot;builder&quot;, instructions=&quot;You build things.&quot;,</p>
+<p>tools_run_on=&quot;docker&quot;)   # docker | e2b | modal | daytona | flyio</p>
+<p># tenki | sandlock | ssh | novita | subprocess</p>
+<p># ب. کل عامل حرکت می‌کند — فراخوانی‌های مدل، حلقه و ابزارها</p>
+<p>agent = Agent(name=&quot;teacher&quot;, instructions=&quot;You teach.&quot;, run_on=&quot;anthropic&quot;)  # میزبانی‌شده</p>
+<p>agent = Agent(name=&quot;builder&quot;, instructions=&quot;You build.&quot;, run_on=&quot;docker&quot;)     # خود-میزبانی‌شده</p>
+<p>agent.start(&quot;Write a Python script that prints the first 10 primes, then run it&quot;)</p>
+<p>از هر شیئی بپرسید کجا اجرا می‌شود، به شما خواهد گفت:</p>
+<p>&gt;&gt;&gt; Agent(name=&quot;builder&quot;, instructions=&quot;x&quot;, tools_run_on=&quot;docker&quot;)</p>
+<p>Agent(name=&#x27;builder&#x27;, thinks_on=&#x27;this machine&#x27;, tools_run_on=&#x27;a Docker container&#x27;)</p>
+<p>&gt;&gt;&gt; agent.where_does_it_run()</p>
+<p>تفکر (فراخوانی‌های مدل هوش مصنوعی) روی این دستگاه انجام می‌شود.</p>
+<p>ابزارها روی یک کانتینر Docker اجرا می‌شوند.</p>
+<p>ابزارهای خودتان (check_db) همچنان روی این دستگاه اجرا می‌شوند -- فقط ابزارهای شل، فایل و کد جابجا می‌شوند. آن‌ها فایل‌های این دستگاه را می‌خوانند و می‌نویسند.</p>
+<p>نام‌گذاری مکانی که نمی‌تواند کار را انجام دهد، یک اشتباه تایپی است، نه یک اولویت، بنابراین این‌طور می‌گوید:</p>
+<p>&gt;&gt;&gt; Agent(name=&quot;x&quot;, instructions=&quot;i&quot;, run_on=&quot;e2b&quot;)</p>
+<p>TypeError: Agent(run_on=&#x27;e2b&#x27;) is not valid: run_on= کل عامل را</p>
+<p>-- فراخوانی‌های مدل، حلقه و ابزارها -- روی یک محیط اجرای مدیریت‌شده قرار می‌دهد، و &#x27;e2b&#x27; دستورات را اجرا می‌کند اما نمی‌تواند میزبان حلقه عامل باشد.</p>
+<p>برای اجرای فقط ابزارها در آنجا: Agent(tools_run_on=&#x27;e2b&#x27;)</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/MervinPraison/PraisonAI">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
