@@ -1,9 +1,5 @@
 {
  "seen": [
-  "hn:50282538",
-  "https://9to5mac.com/?p=1076440",
-  "hn:50284089",
-  "hn:50284255",
   "6ae2a81b168dfe749932cb22",
   "https://www.theverge.com/?p=1021528",
   "hn:50284329",
@@ -2999,18 +2995,22 @@
   "https://yro.slashdot.org/story/26/12/12/0248239/trump-orders-us-agencies-to-use-ai-for-cyber-defense?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "TheNextWeb=83e12ac1265c07c3e5cae7060026d16f",
   "hn:50875995",
-  "https://www.engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update/"
+  "https://www.engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update/",
+  "https://9to5mac.com/?p=1088011",
+  "https://www.theverge.com/?p=1055366",
+  "tg:hacker_news_feed/134763",
+  "TheNextWeb=ea1fdc50cf99015895727b8ea3c85475"
  ],
  "posted": {
   "viral": 1110,
-  "editorial": 1110
+  "editorial": 1111
  },
  "recent_labels": [
-  "404 Media",
   "GitHub Trending",
   "Tom's Hardware",
   "Slashdot",
-  "Engadget"
+  "Engadget",
+  "The Next Web"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5001,19 +5001,22 @@
     "APPLE"
    ],
    "at": "2026-12-13T14:04:53.537236+00:00"
+  },
+  {
+   "title": "واکنش مدیر هوش مصنوعی مایکروسافت به انتقادات مدیرعامل Anthropic",
+   "url": "https://thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes",
+   "source": "The Next Web",
+   "label": "The Next Web",
+   "pool": "editorial",
+   "score": 0.20957,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-13T15:04:51.696931+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "next",
-    "nim",
-    "nimony",
-    "version"
-   ],
-   "at": "2026-11-18T05:53:47.905675+00:00",
-   "url": "nimony.org"
-  },
   {
    "sig": [
     "complex",
@@ -9734,25 +9737,23 @@
    ],
    "at": "2026-12-13T14:04:53.537236+00:00",
    "url": "engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update"
+  },
+  {
+   "sig": [
+    "amodei",
+    "answers",
+    "call",
+    "huang",
+    "humility",
+    "jab",
+    "microsoft",
+    "suleyman"
+   ],
+   "at": "2026-12-13T15:04:51.696931+00:00",
+   "url": "thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes"
   }
  ],
  "snapshots": {
-  "hn:50779630": [
-   220,
-   "2026-12-06T11:53:57.014331+00:00"
-  ],
-  "hn:50779417": [
-   210,
-   "2026-12-06T11:53:57.014331+00:00"
-  ],
-  "hn:50781026": [
-   87,
-   "2026-12-06T11:53:57.014331+00:00"
-  ],
-  "tg:hacker_news_feed/134516": [
-   153,
-   "2026-12-06T11:53:57.014331+00:00"
-  ],
   "tg:hacker_news_feed/134504": [
    185,
    "2026-12-06T12:53:46.151499+00:00"
@@ -12081,61 +12082,77 @@
    161,
    "2026-12-13T13:53:57.858313+00:00"
   ],
-  "tg:hacker_news_feed/134755": [
-   161,
-   "2026-12-13T13:53:57.858313+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
-   488,
-   "2026-12-13T13:53:57.858313+00:00"
-  ],
-  "hn:50872883": [
-   165,
-   "2026-12-13T13:53:57.858313+00:00"
-  ],
-  "tg:hacker_news_feed/134760": [
-   164,
-   "2026-12-13T13:53:57.858313+00:00"
-  ],
   "hn:50872367": [
    99,
-   "2026-12-13T13:53:57.858313+00:00"
-  ],
-  "hn:50872798": [
-   1474,
-   "2026-12-13T13:53:57.858313+00:00"
-  ],
-  "gh:AlexsJones/llmfit": [
-   193,
-   "2026-12-13T13:53:57.858313+00:00"
-  ],
-  "gh:abhinavxd/libredesk": [
-   169,
-   "2026-12-13T13:53:57.858313+00:00"
-  ],
-  "hn:50872936": [
-   280,
-   "2026-12-13T13:53:57.858313+00:00"
-  ],
-  "hn:50872481": [
-   77,
-   "2026-12-13T13:53:57.858313+00:00"
-  ],
-  "lobsters:fo3c2p": [
-   38,
-   "2026-12-13T13:53:57.858313+00:00"
-  ],
-  "lobsters:uw6jqr": [
-   33,
    "2026-12-13T13:53:57.858313+00:00"
   ],
   "hn:50875995": [
    163,
    "2026-12-13T13:53:57.858313+00:00"
   ],
+  "tg:hacker_news_feed/134755": [
+   161,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
+   509,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
+  "hn:50872883": [
+   185,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
+  "tg:hacker_news_feed/134760": [
+   165,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
+  "hn:50872798": [
+   1638,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
+  "gh:AlexsJones/llmfit": [
+   193,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
+  "gh:abhinavxd/libredesk": [
+   169,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
+  "hn:50872936": [
+   332,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
+  "hn:50872481": [
+   82,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
+  "lobsters:fo3c2p": [
+   44,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
+  "lobsters:uw6jqr": [
+   38,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
   "hn:50873021": [
-   66,
-   "2026-12-13T13:53:57.858313+00:00"
+   67,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
+  "hn:50875702": [
+   124,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
+  "hn:50875205": [
+   147,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
+  "tg:hacker_news_feed/134763": [
+   164,
+   "2026-12-13T14:53:58.190555+00:00"
+  ],
+  "tg:hacker_news_feed/134764": [
+   152,
+   "2026-12-13T14:53:58.190555+00:00"
   ]
  },
  "skips": {
@@ -12159,11 +12176,11 @@
   "Google AI": 1,
   "Neowin": 1,
   "TechSpot": 1,
-  "9to5Mac": 7,
+  "9to5Mac": 8,
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 47,
+  "Hacker News Feed": 48,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -12189,7 +12206,7 @@
   "InfoQ": 19,
   "The Register": 30,
   "Phoronix": 28,
-  "The Next Web": 29,
+  "The Next Web": 30,
   "Android Police": 20,
   "Ars Technica": 2,
   "Simon Willison": 6,
@@ -12235,7 +12252,7 @@
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-11T02:05:14.074889+00:00",
   "Phoronix": "2026-12-12T11:04:55.864031+00:00",
-  "The Next Web": "2026-12-10T04:05:15.076308+00:00",
+  "The Next Web": "2026-12-13T15:04:51.697061+00:00",
   "Android Police": "2026-11-11T05:54:23.447205+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-05T08:53:56.753907+00:00",
@@ -17076,8 +17093,22 @@
    "votes": {},
    "message_id": 1951,
    "chat_id": -1004399820759
+  },
+  "344": {
+   "label": "The Next Web",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "واکنش مدیر هوش مصنوعی مایکروسافت به انتقادات مدیرعامل Anthropic",
+   "url": "https://thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes",
+   "at": "2026-12-13T14:54:00.640786+00:00",
+   "votes": {},
+   "message_id": 1952,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 344,
+ "next_post_id": 345,
  "last_update_id": 276814760
 }
