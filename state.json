@@ -1,7 +1,5 @@
 {
  "seen": [
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3myxydphfjk2m",
-  "hn:50282838",
   "lobsters:mgy3tr",
   "hn:50276906",
   "hn:50277755",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/134753",
   "https://techcrunch.com/?p=3198263",
   "hn:50869544",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4iz6xcmyn26"
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4iz6xcmyn26",
+  "XC8Ehsqj3X8FCRLdasrM9e",
+  "hn:50871734"
  ],
  "posted": {
   "viral": 1105,
-  "editorial": 1104
+  "editorial": 1105
  },
  "recent_labels": [
-  "Hacker News Feed",
   "GitHub Trending",
   "Hacker News",
   "TechCrunch AI",
-  "404 Media"
+  "404 Media",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -4859,21 +4859,22 @@
     "LLM"
    ],
    "at": "2026-12-13T03:05:02.739005+00:00"
+  },
+  {
+   "title": "افزایش بی‌سابقه‌ی قیمت و فروش کامل ظرفیت تولید هارد دیسک‌های Seagate",
+   "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.24922,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-13T04:05:04.255836+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agents",
-    "coding",
-    "credentials",
-    "handing",
-    "running",
-    "without"
-   ],
-   "at": "2026-11-17T11:54:03.983496+00:00",
-   "url": "blog.antonio.cx/running-agents-with-lend"
-  },
   {
    "sig": [
     "access",
@@ -9481,21 +9482,25 @@
    ],
    "at": "2026-12-13T03:05:02.739005+00:00",
    "url": "404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin"
+  },
+  {
+   "sig": [
+    "demand",
+    "hdd",
+    "next",
+    "prices",
+    "raising",
+    "seagate",
+    "sold",
+    "supply",
+    "test",
+    "years"
+   ],
+   "at": "2026-12-13T04:05:04.255836+00:00",
+   "url": "tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
   }
  ],
  "snapshots": {
-  "hn:50778976": [
-   263,
-   "2026-12-06T07:54:05.021710+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3y5ebxspd2q": [
-   247,
-   "2026-12-06T07:54:05.021710+00:00"
-  ],
-  "tg:hacker_news_feed/134512": [
-   154,
-   "2026-12-06T07:54:05.021710+00:00"
-  ],
   "gh:Infisical/infisical": [
    499,
    "2026-12-06T08:53:59.091338+00:00"
@@ -11752,137 +11757,149 @@
    154,
    "2026-12-13T01:53:47.397258+00:00"
   ],
-  "gh:mksglu/context-mode": [
-   1274,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "gh:zed-industries/gpui": [
-   649,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
   "hn:50866224": [
    288,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "hn:50870672": [
-   392,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "hn:50870018": [
-   627,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "hn:50869920": [
-   247,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "hn:50869674": [
-   106,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "hn:50869666": [
-   179,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "hn:50868206": [
-   158,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "hn:50868134": [
-   119,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "hn:50867581": [
-   451,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "hn:50867211": [
-   451,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "hn:50867196": [
-   399,
    "2026-12-13T02:54:07.844969+00:00"
   ],
   "hn:50866496": [
    602,
    "2026-12-13T02:54:07.844969+00:00"
   ],
-  "lobsters:ya5mq2": [
-   28,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "tg:hacker_news_feed/134744": [
-   174,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "tg:hacker_news_feed/134745": [
-   151,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "tg:hacker_news_feed/134746": [
-   163,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "tg:hacker_news_feed/134747": [
-   164,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "tg:hacker_news_feed/134748": [
-   158,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "tg:hacker_news_feed/134750": [
-   157,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "tg:hacker_news_feed/134751": [
-   151,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "tg:hacker_news_feed/134752": [
-   152,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
-   65,
-   "2026-12-13T02:54:07.844969+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4iz6xcmyn26": [
    932,
    "2026-12-13T02:54:07.844969+00:00"
   ],
+  "gh:mksglu/context-mode": [
+   1274,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "gh:zed-industries/gpui": [
+   649,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "hn:50870672": [
+   488,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "hn:50870018": [
+   691,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "hn:50869920": [
+   253,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "hn:50869674": [
+   112,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "hn:50869666": [
+   180,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "hn:50868206": [
+   160,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "hn:50868134": [
+   137,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "hn:50867581": [
+   470,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "hn:50867211": [
+   462,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "hn:50867196": [
+   410,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "lobsters:ya5mq2": [
+   28,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "tg:hacker_news_feed/134744": [
+   174,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "tg:hacker_news_feed/134745": [
+   151,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "tg:hacker_news_feed/134746": [
+   163,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "tg:hacker_news_feed/134747": [
+   164,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "tg:hacker_news_feed/134748": [
+   158,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "tg:hacker_news_feed/134750": [
+   158,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "tg:hacker_news_feed/134751": [
+   151,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "tg:hacker_news_feed/134752": [
+   152,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
+   67,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4iqrbgmcb2a": [
-   370,
-   "2026-12-13T02:54:07.844969+00:00"
+   371,
+   "2026-12-13T03:54:02.240467+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4ijrrlntc2q": [
-   830,
-   "2026-12-13T02:54:07.844969+00:00"
+   848,
+   "2026-12-13T03:54:02.240467+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
    7,
-   "2026-12-13T02:54:07.844969+00:00"
+   "2026-12-13T03:54:02.240467+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j2pywvz22c": [
    21,
-   "2026-12-13T02:54:07.844969+00:00"
+   "2026-12-13T03:54:02.240467+00:00"
   ],
   "hn:50871407": [
-   91,
-   "2026-12-13T02:54:07.844969+00:00"
+   133,
+   "2026-12-13T03:54:02.240467+00:00"
   ],
   "hn:50869295": [
-   57,
-   "2026-12-13T02:54:07.844969+00:00"
+   68,
+   "2026-12-13T03:54:02.240467+00:00"
   ],
   "tg:hacker_news_feed/134754": [
    154,
-   "2026-12-13T02:54:07.844969+00:00"
+   "2026-12-13T03:54:02.240467+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4ixwrnvg22c": [
    6,
-   "2026-12-13T02:54:07.844969+00:00"
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "hn:50871734": [
+   169,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "tg:hacker_news_feed/134755": [
+   151,
+   "2026-12-13T03:54:02.240467+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i": [
+   154,
+   "2026-12-13T03:54:02.240467+00:00"
   ]
  },
  "skips": {
@@ -11925,7 +11942,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 20,
   "Lobsters": 37,
-  "Tom's Hardware": 41,
+  "Tom's Hardware": 42,
   "ZDNet": 7,
   "9to5Mac": 20,
   "EFF": 3,
@@ -11971,7 +11988,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-13T02:04:41.473262+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-11T11:05:14.782966+00:00",
+  "Tom's Hardware": "2026-12-13T04:05:04.255978+00:00",
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
@@ -16670,8 +16687,22 @@
    "votes": {},
    "message_id": 1940,
    "chat_id": -1004399820759
+  },
+  "333": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "افزایش بی‌سابقه‌ی قیمت و فروش کامل ظرفیت تولید هارد دیسک‌های Seagate",
+   "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+   "at": "2026-12-13T03:54:05.638974+00:00",
+   "votes": {},
+   "message_id": 1941,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 333,
+ "next_post_id": 334,
  "last_update_id": 276814760
 }
