@@ -1,7 +1,5 @@
 {
  "seen": [
-  "6761d31009e85beb9eef459b",
-  "6a206bc7b10c1400bea9fd32",
   "6859959712304f4d67bd7fd3",
   "695ff3f3f68acf71d298da25",
   "69b81ce77b39c7582d3336f8",
@@ -2999,18 +2997,20 @@
   "https://www.theverge.com/?p=1055420",
   "https://techcrunch.com/?p=3198282",
   "tg:hacker_news_feed/134779",
-  "lobsters:y0zb5t"
+  "lobsters:y0zb5t",
+  "https://www.theregister.com/a/5316267",
+  "https://slashdot.org/story/26/12/14/0244215/microsoft-has-broken-its-own-cloud-again---this-time-azure-storage-and-a-dozen-downstream-services?utm_source=rss1.0mainlinkanon&utm_medium=feed"
  ],
  "posted": {
   "viral": 1112,
-  "editorial": 1113
+  "editorial": 1114
  },
  "recent_labels": [
-  "The Next Web",
   "Hacker News",
   "TechSpot",
   "The Verge",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "The Register"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5065,18 +5065,23 @@
     "RUST"
    ],
    "at": "2026-12-14T02:05:17.973778+00:00"
+  },
+  {
+   "title": "شناسایی آسیب‌پذیری بحرانی در سرویس IIS مایکروسافت",
+   "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+   "source": "The Register",
+   "label": "The Register",
+   "pool": "editorial",
+   "score": 0.14684,
+   "topics": [
+    "SECURITY",
+    "MICROSOFT",
+    "VULNERABILITY"
+   ],
+   "at": "2026-12-14T03:05:08.385986+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "cerebras",
-    "disaggregated",
-    "inference"
-   ],
-   "at": "2026-11-18T10:54:00.652043+00:00",
-   "url": "cerebras.ai/blog/cerebras-launches-disaggregated-inference"
-  },
   {
    "sig": [
     "claude",
@@ -9802,13 +9807,26 @@
    ],
    "at": "2026-12-14T02:05:17.973778+00:00",
    "url": "jyn.dev/rust-needs-to-decentralize"
+  },
+  {
+   "sig": [
+    "again",
+    "azure",
+    "broken",
+    "cloud",
+    "downstream",
+    "dozen",
+    "microsoft",
+    "own",
+    "services",
+    "storage",
+    "time"
+   ],
+   "at": "2026-12-14T03:05:08.385986+00:00",
+   "url": "theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
   }
  ],
  "snapshots": {
-  "hn:50790598": [
-   89,
-   "2026-12-07T04:53:59.663971+00:00"
-  ],
   "hn:50788025": [
    230,
    "2026-12-07T05:54:07.111085+00:00"
@@ -12069,10 +12087,6 @@
    53,
    "2026-12-13T17:53:54.289763+00:00"
   ],
-  "gh:AlexsJones/llmfit": [
-   202,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
   "tg:hacker_news_feed/134764": [
    169,
    "2026-12-14T01:54:18.144091+00:00"
@@ -12081,129 +12095,137 @@
    591,
    "2026-12-14T01:54:18.144091+00:00"
   ],
-  "tg:hacker_news_feed/134765": [
-   173,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
   "hn:50876782": [
    333,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "tg:hacker_news_feed/134767": [
-   151,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "tg:hacker_news_feed/134768": [
-   160,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4kvnjxv5k2d": [
-   128,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "hn:50883369": [
-   86,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "hn:50881180": [
-   204,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "hn:50880582": [
-   208,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "hn:50880426": [
-   1261,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "hn:50880229": [
-   703,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "hn:50879862": [
-   815,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "hn:50879762": [
-   434,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "hn:50879699": [
-   189,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "hn:50879674": [
-   196,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "hn:50878719": [
-   202,
    "2026-12-14T01:54:18.144091+00:00"
   ],
   "lobsters:y0zb5t": [
    36,
    "2026-12-14T01:54:18.144091+00:00"
   ],
-  "tg:hacker_news_feed/134769": [
-   176,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "tg:hacker_news_feed/134770": [
-   209,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "tg:hacker_news_feed/134771": [
-   166,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "tg:hacker_news_feed/134772": [
-   159,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "tg:hacker_news_feed/134773": [
-   163,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "tg:hacker_news_feed/134775": [
-   179,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "tg:hacker_news_feed/134776": [
-   163,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
-  "tg:hacker_news_feed/134777": [
-   154,
-   "2026-12-14T01:54:18.144091+00:00"
-  ],
   "tg:hacker_news_feed/134779": [
    152,
    "2026-12-14T01:54:18.144091+00:00"
   ],
-  "tg:hacker_news_feed/134781": [
+  "gh:AlexsJones/llmfit": [
+   202,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "tg:hacker_news_feed/134765": [
+   173,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "tg:hacker_news_feed/134767": [
+   151,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "tg:hacker_news_feed/134768": [
+   160,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4kvnjxv5k2d": [
+   129,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "hn:50883369": [
+   166,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "hn:50881180": [
+   222,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "hn:50880582": [
+   225,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "hn:50880426": [
+   1350,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "hn:50880229": [
+   742,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "hn:50879862": [
+   840,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "hn:50879762": [
+   476,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "hn:50879699": [
+   197,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "hn:50879674": [
+   207,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "hn:50878719": [
+   206,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "tg:hacker_news_feed/134769": [
+   176,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "tg:hacker_news_feed/134770": [
+   209,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "tg:hacker_news_feed/134771": [
+   166,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "tg:hacker_news_feed/134772": [
+   159,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "tg:hacker_news_feed/134773": [
+   163,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "tg:hacker_news_feed/134775": [
+   179,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "tg:hacker_news_feed/134776": [
+   165,
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "tg:hacker_news_feed/134777": [
    154,
-   "2026-12-14T01:54:18.144091+00:00"
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "tg:hacker_news_feed/134781": [
+   155,
+   "2026-12-14T02:54:14.095860+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4lphgayxr2q": [
-   310,
-   "2026-12-14T01:54:18.144091+00:00"
+   374,
+   "2026-12-14T02:54:14.095860+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ld22m4gb2q": [
-   306,
-   "2026-12-14T01:54:18.144091+00:00"
+   315,
+   "2026-12-14T02:54:14.095860+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lhao6ikk2z": [
-   34,
-   "2026-12-14T01:54:18.144091+00:00"
+   38,
+   "2026-12-14T02:54:14.095860+00:00"
   ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4l5zknbws25": [
-   152,
-   "2026-12-14T01:54:18.144091+00:00"
+   159,
+   "2026-12-14T02:54:14.095860+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4llbdyy432d": [
    8,
-   "2026-12-14T01:54:18.144091+00:00"
+   "2026-12-14T02:54:14.095860+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lprwibis2c": [
+   35,
+   "2026-12-14T02:54:14.095860+00:00"
   ]
  },
  "skips": {
@@ -12255,7 +12277,7 @@
   "The Hacker News": 41,
   "Latent Space": 7,
   "InfoQ": 19,
-  "The Register": 30,
+  "The Register": 31,
   "Phoronix": 28,
   "The Next Web": 30,
   "Android Police": 20,
@@ -12301,7 +12323,7 @@
   "The Hacker News": "2026-12-13T06:05:01.122626+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
-  "The Register": "2026-12-11T02:05:14.074889+00:00",
+  "The Register": "2026-12-14T03:05:08.386106+00:00",
   "Phoronix": "2026-12-12T11:04:55.864031+00:00",
   "The Next Web": "2026-12-13T15:04:51.697061+00:00",
   "Android Police": "2026-11-11T05:54:23.447205+00:00",
@@ -17213,8 +17235,23 @@
    "votes": {},
    "message_id": 1956,
    "chat_id": -1004399820759
+  },
+  "349": {
+   "label": "The Register",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "MICROSOFT",
+    "VULNERABILITY"
+   ],
+   "title": "شناسایی آسیب‌پذیری بحرانی در سرویس IIS مایکروسافت",
+   "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+   "at": "2026-12-14T02:54:16.567770+00:00",
+   "votes": {},
+   "message_id": 1957,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 349,
+ "next_post_id": 350,
  "last_update_id": 276814760
 }
