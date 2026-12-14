@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شناسایی تلاش‌ها برای بهره‌برداری از آسیب‌پذیری جدید IIS2Bleed در Microsoft HTTP.sys</title>
+<meta name="description" content="طبق گزارش شرکت Previdian، مشاهده شده است که عوامل تهدید در حال بررسی و جست‌وجو برای بهره‌برداری از یک آسیب‌پذیری تازه وصله‌شده در Microsoft HTTP.sys ب…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="شناسایی تلاش‌ها برای بهره‌برداری از آسیب‌پذیری جدید IIS2Bleed در Microsoft HTTP.sys">
+<meta property="og:description" content="طبق گزارش شرکت Previdian، مشاهده شده است که عوامل تهدید در حال بررسی و جست‌وجو برای بهره‌برداری از یک آسیب‌پذیری تازه وصله‌شده در Microsoft HTTP.sys ب…">
+<meta property="og:url" content="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0Cj8SE-sjfhYYrAFk7M_C2UdvXFNRAUzcHcDTB0fSjUdUiMFQqTO0Itz1ZniRESQV2xq50m-dBawmTR263eNmLyNO6XNL7nsRsofYxBHLgrTXlSMNAjUdNNZ88VgM90J1WdtamWql9JcUA6N_O9QEH_bMDOyfDL6ctlAzsswWGr2jRs9gkkhF8X9OPsDs/s1700-nu-rw-lo-l85-e365/iis2bleed-hack.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="شناسایی تلاش‌ها برای بهره‌برداری از آسیب‌پذیری جدید IIS2Bleed در Microsoft HTTP.sys">
+<meta name="twitter:description" content="طبق گزارش شرکت Previdian، مشاهده شده است که عوامل تهدید در حال بررسی و جست‌وجو برای بهره‌برداری از یک آسیب‌پذیری تازه وصله‌شده در Microsoft HTTP.sys ب…">
+<meta name="twitter:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0Cj8SE-sjfhYYrAFk7M_C2UdvXFNRAUzcHcDTB0fSjUdUiMFQqTO0Itz1ZniRESQV2xq50m-dBawmTR263eNmLyNO6XNL7nsRsofYxBHLgrTXlSMNAjUdNNZ88VgM90J1WdtamWql9JcUA6N_O9QEH_bMDOyfDL6ctlAzsswWGr2jRs9gkkhF8X9OPsDs/s1700-nu-rw-lo-l85-e365/iis2bleed-hack.jpg">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0Cj8SE-sjfhYYrAFk7M_C2UdvXFNRAUzcHcDTB0fSjUdUiMFQqTO0Itz1ZniRESQV2xq50m-dBawmTR263eNmLyNO6XNL7nsRsofYxBHLgrTXlSMNAjUdNNZ88VgM90J1WdtamWql9JcUA6N_O9QEH_bMDOyfDL6ctlAzsswWGr2jRs9gkkhF8X9OPsDs/s1700-nu-rw-lo-l85-e365/iis2bleed-hack.jpg" alt="" loading="lazy">
+<h1>شناسایی تلاش‌ها برای بهره‌برداری از آسیب‌پذیری جدید IIS2Bleed در Microsoft HTTP.sys</h1>
+<p class="meta">The Hacker News  ·  2026-12-14</p>
+<p>طبق گزارش شرکت Previdian، مشاهده شده است که عوامل تهدید در حال بررسی و جست‌وجو برای بهره‌برداری از یک آسیب‌پذیری تازه وصله‌شده در Microsoft HTTP.sys با نام IIS2Bleed هستند.</p>
+<p>این شرکت اطلاعات تهدید اعلام کرد که فعالیت‌هایی را با هدف قرار دادن CVE-2026-145705 (با امتیاز CVSS: 7.5) علیه هانی‌پات‌های (honeypots) فریبنده خود شناسایی کرده است.</p>
+<p>این آسیب‌پذیری یک نقص «خواندن خارج از محدوده» (out-of-bounds read) با شدت بالا در درایور Windows HTTP.sys است که می‌تواند برای نشت محتویات فایل web.config، از جمله machineKey آن، مورد سوءاستفاده قرار گیرد؛ کلیدی که مهاجم می‌تواند از آن برای اجرای دستورات روی سرور استفاده کند. این نقص توسط Microsoft در به‌روزرسانی‌های Patch Tuesday ماه دسامبر ۲۰۲۶ وصله شد.</p>
+<p>تا زمان نگارش این خبر، Previdian تعداد ۶۱ تلاش برای بهره‌برداری از هفت آدرس IP منحصربه‌فرد واقع در چین، آلمان، فنلاند، هند، کره جنوبی، سوئیس و ایالات متحده را ثبت کرده است.</p>
+<p>رایان دیوهورست در بیانیه‌ای که با The Hacker News به اشتراک گذاشته شد، گفت: «این درخواست‌ها با اسکن برای یافتن این آسیب‌پذیری مطابقت دارند؛ آسیب‌پذیری‌ای که می‌تواند حافظه حساس سرور را در معرض مهاجمان احراز هویت‌نشده قرار دهد. تحت پیکربندی‌های خاص IIS، افشای اسرار رمزنگاری‌شده می‌تواند منجر به اجرای کد از راه دور (RCE) نیز شود.»</p>
+<p>«اگرچه ما هنوز بهره‌برداری موفقیت‌آمیز را تأیید نکرده‌ایم، اما اکنون شاهد شواهدی از علاقه واقعی در دنیای واقعی به این آسیب‌پذیری هستیم.»</p>
+<p>شایان ذکر است که اگرچه IIS2Bleed می‌تواند برای نشت machineKey که ASP.NET از آن برای محافظت از ViewState استفاده می‌کند به کار گرفته شود و نیازی به هیچ‌گونه اعتبارنامه‌ای ندارد، اما این آسیب‌پذیری به چند پیش‌شرط وابسته است که ممکن است پتانسیل بهره‌برداری از آن را محدود کند:</p>
+<p>- پروتکل HTTP/2 یا HTTP/3 باید فعال باشد (HTTP/2 برای سایت‌های HTTPS در IIS 10 پیش‌فرض است)</p>
+<p>- فایل web.config دارای نام کوتاه 8.3 باشد</p>
+<p>- ASP.NET همه درخواست‌ها را مدیریت نکند (یعنی runAllManagedModulesForAllRequests برابر با true نباشد)</p>
+<p>- فایل web.config حاوی یک machineKey صریح باشد</p>
+<p>شرکت Symantec که تحت مالکیت Broadcom است، اعلام کرد: «کلیدهایی که ASP.NET به‌طور خودکار تولید می‌کند، خارج از فایل web.config ذخیره می‌شوند. سایت‌های ASP.NET Core نیز خارج از مسیر web.config قرار دارند.»</p>
+<p>با توجه به تلاش‌های صورت‌گرفته برای بررسی این نقص، به سازمان‌ها توصیه می‌شود که اعمال به‌روزرسانی‌های امنیتی دسامبر ویندوز از سوی Microsoft را، به‌ویژه بر روی سرورهای IIS که در معرض اینترنت قرار دارند، در اولویت قرار دهند.</p>
+<p>این تحولات در حالی رخ می‌دهد که دو نقص امنیتی دیگر که ASP.NET (با شناسه CVE-2026-142748 معروف به NemesIIS و امتیاز CVSS: 9.8) و IIS (با شناسه CVE-2026-105519 و امتیاز CVSS: 8.1) را تحت تأثیر قرار می‌دهند، به‌طور فعال در دنیای واقعی مورد بهره‌برداری قرار گرفته‌اند؛ به‌طوری که مورد اول تاکنون نزدیک به ۲۴,۰۰۰ تلاش برای بهره‌برداری را ثبت کرده است.</p>
+<p>شرکت Huntress اعلام کرد: «فعالیت‌های بهره‌برداری [با هدف قرار دادن CVE-2026-142748] از ۹ دسامبر آغاز شد. تا ساعت ۲۱:۱۶ UTC روز ۱۰ دسامبر، ما شاهد ۳,۲۴۷ سرور (در حدود ۲,۹۴۵ سازمان تحت ۱,۶۵۶ شریک) بودیم که تحت تأثیر بهره‌برداری NemesIIS قرار گرفته‌اند.»</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
