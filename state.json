@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.theregister.com/a/5305915",
-  "https://www.phoronix.com/news/Linux-7.4-KSMBD",
   "6adf415ece126e8759a833a7",
   "https://www.securityweek.com/?p=50383",
   "https://www.phoronix.com/news/Linux-7.5-drm-misc-next",
@@ -2999,18 +2997,20 @@
   "TheNextWeb=a53358bf3dd2cd4d9b3dc3e1857cc8ec",
   "https://www.neowin.net/news/south-koreas-ai-for-all-service-aims-to-lessen-reliance-on-foreign-ai-tech-like-chatgpt/",
   "6b1be488c5c4c89e6fbbfd70",
-  "gh:heygen-com/hyperframes"
+  "gh:heygen-com/hyperframes",
+  "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+  "https://www.securityweek.com/?p=51449"
  ],
  "posted": {
   "viral": 1116,
-  "editorial": 1117
+  "editorial": 1118
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Hi-Tech Mail",
   "GitHub Trending",
   "The Next Web",
-  "GitHub Trending"
+  "GitHub Trending",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5171,46 +5171,23 @@
     "AI"
    ],
    "at": "2026-12-14T11:05:03.500665+00:00"
+  },
+  {
+   "title": "حملات سایبری گسترده به سرورهای ویندوز با بهره‌برداری از آسیب‌پذیری‌های IIS",
+   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 0.32704,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY",
+    "MICROSOFT"
+   ],
+   "at": "2026-12-14T12:04:56.642638+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "across",
-    "attack",
-    "bug",
-    "bundle",
-    "classes",
-    "claude",
-    "claude-bughunter",
-    "code",
-    "commands",
-    "core",
-    "curated",
-    "disclosed-report",
-    "elementalsouls",
-    "enterprise",
-    "external",
-    "hunting",
-    "identity",
-    "infrastructure",
-    "matrices",
-    "patterns",
-    "plus",
-    "python",
-    "red-team",
-    "skill",
-    "skills",
-    "slash",
-    "stars",
-    "today",
-    "total",
-    "vulnerability",
-    "work"
-   ],
-   "at": "2026-11-18T20:20:44.793039+00:00",
-   "url": "github.com/elementalsouls/claude-bughunter"
-  },
   {
    "sig": [
     "advancing",
@@ -10000,17 +9977,29 @@
    ],
    "at": "2026-12-14T11:05:03.500665+00:00",
    "url": "github.com/heygen-com/hyperframes"
+  },
+  {
+   "sig": [
+    "ai-driven",
+    "attacks",
+    "begin",
+    "flaw",
+    "government",
+    "hacked",
+    "hackers",
+    "hit",
+    "iis2bleed",
+    "microsoft",
+    "nemesiis",
+    "probing",
+    "servers",
+    "via"
+   ],
+   "at": "2026-12-14T12:04:56.642638+00:00",
+   "url": "thehackernews.com/2026/12/hackers-begin-probing-microsoft"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134529": [
-   166,
-   "2026-12-07T07:53:54.585540+00:00"
-  ],
-  "hn:50787271": [
-   88,
-   "2026-12-07T07:53:54.585540+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n42nu2qpfd2a": [
    106,
    "2026-12-07T07:53:54.585540+00:00"
@@ -12183,10 +12172,6 @@
    167,
    "2026-12-13T17:53:54.289763+00:00"
   ],
-  "gh:abhinavxd/libredesk": [
-   247,
-   "2026-12-13T17:53:54.289763+00:00"
-  ],
   "lobsters:fo3c2p": [
    53,
    "2026-12-13T17:53:54.289763+00:00"
@@ -12355,53 +12340,65 @@
    153,
    "2026-12-14T09:54:12.330337+00:00"
   ],
-  "hn:50883369": [
-   504,
-   "2026-12-14T10:54:03.310676+00:00"
-  ],
-  "tg:hacker_news_feed/134781": [
-   159,
-   "2026-12-14T10:54:03.310676+00:00"
-  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4llbdyy432d": [
    10,
-   "2026-12-14T10:54:03.310676+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lprwibis2c": [
-   72,
-   "2026-12-14T10:54:03.310676+00:00"
-  ],
-  "tg:hacker_news_feed/134784": [
-   171,
-   "2026-12-14T10:54:03.310676+00:00"
-  ],
-  "tg:hacker_news_feed/134786": [
-   167,
-   "2026-12-14T10:54:03.310676+00:00"
-  ],
-  "hn:50883499": [
-   113,
-   "2026-12-14T10:54:03.310676+00:00"
-  ],
-  "tg:hacker_news_feed/134787": [
-   173,
-   "2026-12-14T10:54:03.310676+00:00"
-  ],
-  "hn:50883376": [
-   138,
    "2026-12-14T10:54:03.310676+00:00"
   ],
   "gh:heygen-com/hyperframes": [
    2731,
    "2026-12-14T10:54:03.310676+00:00"
   ],
+  "gh:abhinavxd/libredesk": [
+   773,
+   "2026-12-14T11:53:56.707258+00:00"
+  ],
+  "hn:50883369": [
+   517,
+   "2026-12-14T11:53:56.707258+00:00"
+  ],
+  "tg:hacker_news_feed/134781": [
+   160,
+   "2026-12-14T11:53:56.707258+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lprwibis2c": [
+   72,
+   "2026-12-14T11:53:56.707258+00:00"
+  ],
+  "tg:hacker_news_feed/134784": [
+   171,
+   "2026-12-14T11:53:56.707258+00:00"
+  ],
+  "tg:hacker_news_feed/134786": [
+   167,
+   "2026-12-14T11:53:56.707258+00:00"
+  ],
+  "hn:50883499": [
+   117,
+   "2026-12-14T11:53:56.707258+00:00"
+  ],
+  "tg:hacker_news_feed/134787": [
+   174,
+   "2026-12-14T11:53:56.707258+00:00"
+  ],
+  "hn:50883376": [
+   162,
+   "2026-12-14T11:53:56.707258+00:00"
+  ],
   "gh:Alishahryar1/free-claude-code": [
    500,
-   "2026-12-14T10:54:03.310676+00:00"
+   "2026-12-14T11:53:56.707258+00:00"
   ],
   "gh:Genymobile/scrcpy": [
    165,
-   "2026-12-14T10:54:03.310676+00:00"
+   "2026-12-14T11:53:56.707258+00:00"
+  ],
+  "hn:50883325": [
+   62,
+   "2026-12-14T11:53:56.707258+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   672,
+   "2026-12-14T11:53:56.707258+00:00"
   ]
  },
  "skips": {
@@ -12450,7 +12447,7 @@
   "EFF": 3,
   "Hacker News": 246,
   "TechSpot": 24,
-  "The Hacker News": 41,
+  "The Hacker News": 42,
   "Latent Space": 7,
   "InfoQ": 19,
   "The Register": 31,
@@ -12496,7 +12493,7 @@
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-13T15:54:03.053144+00:00",
   "TechSpot": "2026-12-13T17:04:55.224314+00:00",
-  "The Hacker News": "2026-12-13T06:05:01.122626+00:00",
+  "The Hacker News": "2026-12-14T12:04:56.642758+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-14T03:05:08.386106+00:00",
@@ -17525,8 +17522,23 @@
    "votes": {},
    "message_id": 1964,
    "chat_id": -1004399820759
+  },
+  "357": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY",
+    "MICROSOFT"
+   ],
+   "title": "حملات سایبری گسترده به سرورهای ویندوز با بهره‌برداری از آسیب‌پذیری‌های IIS",
+   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "at": "2026-12-14T11:54:01.366017+00:00",
+   "votes": {},
+   "message_id": 1965,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 357,
+ "next_post_id": 358,
  "last_update_id": 276814760
 }
