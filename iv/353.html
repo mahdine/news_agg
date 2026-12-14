@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opus و Sonnet همچنان قوانین مکتوب در مهارت‌ها را زیر پا می‌گذارند</title>
+<meta name="description" content="اگر ایجنت کدنویسی شما از یک مدل پیشرو (frontier model) استفاده می‌کند، Superpowers یا سایر مهارت‌ها را حذف کنید و تنها بررسی‌هایی (checks) را نگه داری…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Opus و Sonnet همچنان قوانین مکتوب در مهارت‌ها را زیر پا می‌گذارند">
+<meta property="og:description" content="اگر ایجنت کدنویسی شما از یک مدل پیشرو (frontier model) استفاده می‌کند، Superpowers یا سایر مهارت‌ها را حذف کنید و تنها بررسی‌هایی (checks) را نگه داری…">
+<meta property="og:url" content="https://ajaychavda.com/blog/turn-off-superpowers-frontier-models">
+<meta property="og:site_name" content="PersianTech">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Opus و Sonnet همچنان قوانین مکتوب در مهارت‌ها را زیر پا می‌گذارند">
+<meta name="twitter:description" content="اگر ایجنت کدنویسی شما از یک مدل پیشرو (frontier model) استفاده می‌کند، Superpowers یا سایر مهارت‌ها را حذف کنید و تنها بررسی‌هایی (checks) را نگه داری…">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<h1>Opus و Sonnet همچنان قوانین مکتوب در مهارت‌ها را زیر پا می‌گذارند</h1>
+<p class="meta">Hacker News Feed  ·  2026-12-14</p>
+<p>اگر ایجنت کدنویسی شما از یک مدل پیشرو (frontier model) استفاده می‌کند، Superpowers یا سایر مهارت‌ها را حذف کنید و تنها بررسی‌هایی (checks) را نگه دارید که نتیجه را آزمایش می‌کنند.</p>
+<p>Randal Olson تعداد ۴۲ مسئله واقعی را با استفاده از Codex و سه مدل مختلف، هر کدام با و بدون افزونه، اجرا کرد. سی مورد از این مسائل از بخش دشوار Longtail-SWE و دوازده مورد از SWE-bench-Live انتخاب شده بودند. با استفاده از Superpowers، مدل Sol به جای ۶۵.۵ درصد، ۵۴.۸ درصد از مسائل را حل کرد و میانه هزینه آن برای هر مسئله از ۰.۷۵ دلار به ۲.۱۹ دلار افزایش یافت. عملکرد Terra از ۵۶.۰ درصد به ۵۳.۶ درصد کاهش یافت. تنها Luna، که ضعیف‌ترین مدل در میان این سه بود، عملکرد بهتری داشت و از ۲۷.۴ درصد به ۳۴.۵ درصد رسید. میانه زمان اجرا و هزینه برای هر سه مدل افزایش یافت.</p>
+<p>Olson گمان می‌کند که این افزونه انرژی خود را صرف «آموزش نحوه انجام کاری» به یک مدل قدرتمند می‌کند که آن مدل خود قادر به حل آن است.</p>
+<p>گزارش‌های من نیز این موضوع را تأیید می‌کنند</p>
+<p>من Hatamoto را با استفاده از /pipeline ساختم؛ مجموعه‌ای از مهارت‌های ایجنت که بسیار شبیه به Superpowers است، به علاوه اسکریپت‌های shell. از ۲۶ اکتبر، یک افزونه کوچک تمام فراخوانی‌های ابزاری که مسدود کرده بود را ثبت کرد و این تعداد تا ۱۳ دسامبر به ۳,۷۸۷ مورد رسید.</p>
+<p>هر مسدودسازی به این دلیل بود که مدل، قانونی را که از قبل در متن مهارت نوشته شده بود، زیر پا می‌گذاشت؛ برای مثال، یک بازبین (reviewer) سعی می‌کرد کد را ویرایش کند در حالی که بازبین‌ها فقط دسترسی خواندن دارند، یا ارکستراتور (orchestrator) شاخه‌ای را ارسال می‌کرد که به او گفته شده بود باید به یک gate runner تحویل داده شود. Opus و Sonnet در طول هفت هفته، هزاران بار قوانین فرآیندی مکتوب ما را نقض کردند.</p>
+<p>اسکریپت‌ها بسیار بهتر عمل می‌کنند. دروازه ارسال (ship gate) بر اساس کد خروجی تصمیم می‌گیرد: تست‌ها سبز باشند، فایل بازبینی موجود باشد، یافته‌های P0 یا P1 باز وجود نداشته باشد و اسکرین‌شات‌ها با ماک‌آپ توافق‌شده مطابقت داشته باشند. این سیستم ۸۶۹ مورد اجرا را برای انتشار بدون نیاز به تأیید انسانی، تأیید کرد.</p>
+<p>در مدل‌های کوچک‌تری مانند Luna، اعداد و ارقام Olson نشان می‌دهد که بهتر است Superpowers نصب بماند.</p>
+<p>من هنوز بنچمارک او را روی /pipeline اجرا نکرده‌ام و تست او تنها شامل رفع یک مسئله در هر زمان است که محدودتر از ارسال یک ویژگی (feature) به محیط عملیاتی (production) است. مخزن بنچمارک او شامل اسکریپت‌هایی است که می‌توانید با استفاده از آن‌ها، مقایسه را با مهارت‌های خودتان دوباره انجام دهید.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://ajaychavda.com/blog/turn-off-superpowers-frontier-models">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
