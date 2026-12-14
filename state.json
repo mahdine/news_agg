@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.technologyreview.com/?p=1147824",
   "6ae023b4eaec5128172ae1c3",
   "6adf57da2ff5d06d81af7526",
   "6adf7da631eac9e54331b316",
@@ -2999,18 +2998,19 @@
   "tg:hacker_news_feed/134791",
   "hn:50888574",
   "tg:hacker_news_feed/134793",
-  "hn:50888073"
+  "hn:50888073",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n6ij4twc2h"
  ],
  "posted": {
-  "viral": 1118,
+  "viral": 1119,
   "editorial": 1119
  },
  "recent_labels": [
-  "GitHub Trending",
   "The Hacker News",
   "Slashdot",
   "Hacker News Feed",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "404 Media"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5223,24 +5223,21 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-14T15:05:26.174737+00:00"
+  },
+  {
+   "title": "ساخت مرکز داده ۵۰ میلیارد دلاری SpaceX در آریزونا",
+   "url": "https://bsky.app/profile/404media.co/post/3n4n6ij4twc2h",
+   "source": "404 Media",
+   "label": "404 Media",
+   "pool": "viral",
+   "score": 0.78277,
+   "topics": [
+    "TECH"
+   ],
+   "at": "2026-12-14T16:05:57.521219+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "5.5",
-    "competitor",
-    "gemini",
-    "introducing",
-    "like",
-    "looks",
-    "neon",
-    "opus",
-    "today"
-   ],
-   "at": "2026-11-19T04:54:04.721927+00:00",
-   "url": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon"
-  },
   {
    "sig": [],
    "at": "2026-11-19T05:54:00.570486+00:00",
@@ -10023,21 +10020,31 @@
    ],
    "at": "2026-12-14T15:05:26.174737+00:00",
    "url": "github.com/google-antigravity/antigravity-cli/issues/1641"
+  },
+  {
+   "sig": [
+    "approved",
+    "arizona",
+    "billion",
+    "center",
+    "cochise",
+    "community",
+    "construction",
+    "county",
+    "data",
+    "grueling",
+    "hour",
+    "meeting",
+    "nine",
+    "permit",
+    "project",
+    "spacex"
+   ],
+   "at": "2026-12-14T16:05:57.521219+00:00",
+   "url": "bsky.app/profile/404media.co/post/3n4n6ij4twc2h"
   }
  ],
  "snapshots": {
-  "hn:50788769": [
-   635,
-   "2026-12-07T09:53:50.423602+00:00"
-  ],
-  "tg:hacker_news_feed/134531": [
-   187,
-   "2026-12-07T09:53:50.423602+00:00"
-  ],
-  "hn:50790538": [
-   246,
-   "2026-12-07T09:53:50.423602+00:00"
-  ],
   "hn:50788870": [
    178,
    "2026-12-07T10:53:49.121628+00:00"
@@ -12366,65 +12373,77 @@
    216,
    "2026-12-14T13:54:17.264422+00:00"
   ],
-  "gh:abhinavxd/libredesk": [
-   773,
-   "2026-12-14T14:54:21.866744+00:00"
-  ],
   "tg:hacker_news_feed/134784": [
    175,
-   "2026-12-14T14:54:21.866744+00:00"
-  ],
-  "tg:hacker_news_feed/134786": [
-   169,
-   "2026-12-14T14:54:21.866744+00:00"
-  ],
-  "tg:hacker_news_feed/134787": [
-   180,
-   "2026-12-14T14:54:21.866744+00:00"
-  ],
-  "gh:Alishahryar1/free-claude-code": [
-   500,
-   "2026-12-14T14:54:21.866744+00:00"
-  ],
-  "gh:Genymobile/scrcpy": [
-   165,
-   "2026-12-14T14:54:21.866744+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   672,
    "2026-12-14T14:54:21.866744+00:00"
   ],
   "hn:50888073": [
    402,
    "2026-12-14T14:54:21.866744+00:00"
   ],
-  "hn:50888693": [
-   84,
-   "2026-12-14T14:54:21.866744+00:00"
-  ],
-  "hn:50885546": [
-   217,
-   "2026-12-14T14:54:21.866744+00:00"
-  ],
-  "tg:hacker_news_feed/134792": [
-   224,
-   "2026-12-14T14:54:21.866744+00:00"
-  ],
-  "hn:50889233": [
-   168,
-   "2026-12-14T14:54:21.866744+00:00"
-  ],
   "tg:hacker_news_feed/134793": [
    169,
    "2026-12-14T14:54:21.866744+00:00"
   ],
+  "gh:abhinavxd/libredesk": [
+   773,
+   "2026-12-14T15:54:02.264420+00:00"
+  ],
+  "tg:hacker_news_feed/134786": [
+   169,
+   "2026-12-14T15:54:02.264420+00:00"
+  ],
+  "tg:hacker_news_feed/134787": [
+   180,
+   "2026-12-14T15:54:02.264420+00:00"
+  ],
+  "gh:Alishahryar1/free-claude-code": [
+   500,
+   "2026-12-14T15:54:02.264420+00:00"
+  ],
+  "gh:Genymobile/scrcpy": [
+   165,
+   "2026-12-14T15:54:02.264420+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   672,
+   "2026-12-14T15:54:02.264420+00:00"
+  ],
+  "hn:50888693": [
+   95,
+   "2026-12-14T15:54:02.264420+00:00"
+  ],
+  "hn:50885546": [
+   223,
+   "2026-12-14T15:54:02.264420+00:00"
+  ],
+  "tg:hacker_news_feed/134792": [
+   228,
+   "2026-12-14T15:54:02.264420+00:00"
+  ],
+  "hn:50889233": [
+   362,
+   "2026-12-14T15:54:02.264420+00:00"
+  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n6ij4twc2h": [
-   114,
-   "2026-12-14T14:54:21.866744+00:00"
+   745,
+   "2026-12-14T15:54:02.264420+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n3j3hmqs2k": [
-   286,
-   "2026-12-14T14:54:21.866744+00:00"
+   353,
+   "2026-12-14T15:54:02.264420+00:00"
+  ],
+  "hn:50890747": [
+   360,
+   "2026-12-14T15:54:02.264420+00:00"
+  ],
+  "tg:hacker_news_feed/134794": [
+   155,
+   "2026-12-14T15:54:02.264420+00:00"
+  ],
+  "tg:hacker_news_feed/134795": [
+   165,
+   "2026-12-14T15:54:02.264420+00:00"
   ]
  },
  "skips": {
@@ -12461,7 +12480,7 @@
   "Wired": 28,
   "TechRadar": 38,
   "Slashdot": 37,
-  "404 Media": 77,
+  "404 Media": 78,
   "Xe Iaso": 6,
   "The Verge": 23,
   "Cloudflare": 3,
@@ -12507,7 +12526,7 @@
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-12-12T08:05:02.444878+00:00",
   "Slashdot": "2026-12-14T12:54:00.172054+00:00",
-  "404 Media": "2026-12-14T04:05:00.795925+00:00",
+  "404 Media": "2026-12-14T16:05:57.521338+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
@@ -17604,8 +17623,21 @@
    "votes": {},
    "message_id": 1968,
    "chat_id": -1004399820759
+  },
+  "361": {
+   "label": "404 Media",
+   "pool": "viral",
+   "topics": [
+    "TECH"
+   ],
+   "title": "ساخت مرکز داده ۵۰ میلیارد دلاری SpaceX در آریزونا",
+   "url": "https://bsky.app/profile/404media.co/post/3n4n6ij4twc2h",
+   "at": "2026-12-14T15:55:07.054815+00:00",
+   "votes": {},
+   "message_id": 1969,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 361,
+ "next_post_id": 362,
  "last_update_id": 276814760
 }
