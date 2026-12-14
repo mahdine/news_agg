@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.securityweek.com/?p=50387",
-  "6ac53d249637ad55744650f4",
   "https://www.technologyreview.com/?p=1147824",
   "6ae023b4eaec5128172ae1c3",
   "6adf57da2ff5d06d81af7526",
@@ -2999,17 +2997,19 @@
   "https://slashdot.org/story/26/12/14/0657203/anthropic-ceo-dario-amodei-says-we-dont-know-how-ai-models-work-but-believes-its-safer-than-predicted?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "TheNextWeb=cf0ed5aae1b1e64307c70cd6c24fb287",
   "tg:hacker_news_feed/134791",
-  "hn:50888574"
+  "hn:50888574",
+  "tg:hacker_news_feed/134793",
+  "hn:50888073"
  ],
  "posted": {
-  "viral": 1117,
+  "viral": 1118,
   "editorial": 1119
  },
  "recent_labels": [
-  "The Next Web",
   "GitHub Trending",
   "The Hacker News",
   "Slashdot",
+  "Hacker News Feed",
   "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
@@ -5211,38 +5211,21 @@
     "OPENSOURCE"
    ],
    "at": "2026-12-14T14:06:09.226767+00:00"
+  },
+  {
+   "title": "نقص فنی در ابزار Antigravity CLI باعث استهلاک شدید حافظه SSD می‌شود",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+   "source": "github.com",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.73567,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-14T15:05:26.174737+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "affaan-m",
-    "agent",
-    "beyond",
-    "claude",
-    "code",
-    "codex",
-    "cursor",
-    "development",
-    "ecc",
-    "harness",
-    "instincts",
-    "javascript",
-    "memory",
-    "opencode",
-    "optimization",
-    "performance",
-    "research-first",
-    "security",
-    "skills",
-    "stars",
-    "system",
-    "today",
-    "total"
-   ],
-   "at": "2026-11-19T03:54:14.395130+00:00",
-   "url": "github.com/affaan-m/ecc"
-  },
   {
    "sig": [
     "5.5",
@@ -10026,25 +10009,23 @@
    ],
    "at": "2026-12-14T14:06:09.226767+00:00",
    "url": "tadhglewis.dev/github-sponsors-not-paid"
+  },
+  {
+   "sig": [
+    "3.5h",
+    "antigravity",
+    "background",
+    "cli",
+    "google",
+    "log",
+    "task",
+    "written"
+   ],
+   "at": "2026-12-14T15:05:26.174737+00:00",
+   "url": "github.com/google-antigravity/antigravity-cli/issues/1641"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134530": [
-   166,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3zs4uzj722i": [
-   154,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "hn:50788056": [
-   66,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n423p4awpk2e": [
-   51,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
   "hn:50788769": [
    635,
    "2026-12-07T09:53:50.423602+00:00"
@@ -12377,57 +12358,73 @@
    62,
    "2026-12-14T11:53:56.707258+00:00"
   ],
-  "gh:abhinavxd/libredesk": [
-   773,
-   "2026-12-14T13:54:17.264422+00:00"
-  ],
-  "tg:hacker_news_feed/134784": [
-   172,
-   "2026-12-14T13:54:17.264422+00:00"
-  ],
-  "tg:hacker_news_feed/134786": [
-   167,
-   "2026-12-14T13:54:17.264422+00:00"
-  ],
-  "tg:hacker_news_feed/134787": [
-   176,
-   "2026-12-14T13:54:17.264422+00:00"
-  ],
-  "gh:Alishahryar1/free-claude-code": [
-   500,
-   "2026-12-14T13:54:17.264422+00:00"
-  ],
-  "gh:Genymobile/scrcpy": [
-   165,
-   "2026-12-14T13:54:17.264422+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   672,
-   "2026-12-14T13:54:17.264422+00:00"
-  ],
   "hn:50888574": [
    719,
-   "2026-12-14T13:54:17.264422+00:00"
-  ],
-  "hn:50888073": [
-   309,
    "2026-12-14T13:54:17.264422+00:00"
   ],
   "tg:hacker_news_feed/134791": [
    216,
    "2026-12-14T13:54:17.264422+00:00"
   ],
+  "gh:abhinavxd/libredesk": [
+   773,
+   "2026-12-14T14:54:21.866744+00:00"
+  ],
+  "tg:hacker_news_feed/134784": [
+   175,
+   "2026-12-14T14:54:21.866744+00:00"
+  ],
+  "tg:hacker_news_feed/134786": [
+   169,
+   "2026-12-14T14:54:21.866744+00:00"
+  ],
+  "tg:hacker_news_feed/134787": [
+   180,
+   "2026-12-14T14:54:21.866744+00:00"
+  ],
+  "gh:Alishahryar1/free-claude-code": [
+   500,
+   "2026-12-14T14:54:21.866744+00:00"
+  ],
+  "gh:Genymobile/scrcpy": [
+   165,
+   "2026-12-14T14:54:21.866744+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   672,
+   "2026-12-14T14:54:21.866744+00:00"
+  ],
+  "hn:50888073": [
+   402,
+   "2026-12-14T14:54:21.866744+00:00"
+  ],
   "hn:50888693": [
-   71,
-   "2026-12-14T13:54:17.264422+00:00"
+   84,
+   "2026-12-14T14:54:21.866744+00:00"
   ],
   "hn:50885546": [
-   207,
-   "2026-12-14T13:54:17.264422+00:00"
+   217,
+   "2026-12-14T14:54:21.866744+00:00"
   ],
   "tg:hacker_news_feed/134792": [
-   210,
-   "2026-12-14T13:54:17.264422+00:00"
+   224,
+   "2026-12-14T14:54:21.866744+00:00"
+  ],
+  "hn:50889233": [
+   168,
+   "2026-12-14T14:54:21.866744+00:00"
+  ],
+  "tg:hacker_news_feed/134793": [
+   169,
+   "2026-12-14T14:54:21.866744+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n6ij4twc2h": [
+   114,
+   "2026-12-14T14:54:21.866744+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n3j3hmqs2k": [
+   286,
+   "2026-12-14T14:54:21.866744+00:00"
   ]
  },
  "skips": {
@@ -12502,7 +12499,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 40,
-  "Hacker News Feed": 102
+  "Hacker News Feed": 103
  },
  "last_post": {
   "Engadget": "2026-12-13T14:04:53.537377+00:00",
@@ -12548,7 +12545,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-14T11:05:03.500773+00:00",
-  "Hacker News Feed": "2026-12-14T14:06:09.226881+00:00"
+  "Hacker News Feed": "2026-12-14T15:05:26.174859+00:00"
  },
  "posts": {
   "1": {
@@ -17594,8 +17591,21 @@
    "votes": {},
    "message_id": 1967,
    "chat_id": -1004399820759
+  },
+  "360": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "نقص فنی در ابزار Antigravity CLI باعث استهلاک شدید حافظه SSD می‌شود",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+   "at": "2026-12-14T14:54:25.034596+00:00",
+   "votes": {},
+   "message_id": 1968,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 360,
+ "next_post_id": 361,
  "last_update_id": 276814760
 }
