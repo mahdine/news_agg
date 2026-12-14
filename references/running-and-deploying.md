@@ -1,8 +1,9 @@
 # Running, dispatching, verifying
 
 ## Manual dispatch
-- `POST /repos/mahdine/news_agg/actions/workflows/publish.yml/dispatches` body `{"ref":"main"}` → 204. NOT `POST /repos/.../dispatches` — that is repository_dispatch and 422s without `event_type`. Token: GCM `get` (protocol=https, host=github.com, username from the stored credential).
+- `POST /repos/mahdine/news_agg/actions/workflows/publish.yml/dispatches` (or the numeric workflow id) body `{"ref":"main"}` → 204. NOT `POST /repos/.../dispatches` — that is repository_dispatch and 422s without `event_type`. Token: GCM `get` — invoke as `printf 'protocol=https\nhost=github.com\n\n' | git-credential-manager.exe get` and read the `password=` line from stdout (the bash `<<<` here-string does NOT reach GCM; a pipe does).
 - Poll `GET /actions/runs?per_page=2` for status/conclusion/head_sha. A full run takes ~1–3 min once a runner is up; runner queue time is unbounded (an hour+ has happened).
+- **Identify the run's `head_sha` against `git log --oneline` before assuming a parallel session pushed**: worker iv/feedback pushes and your own E2E test pushes also land on main within seconds of a dispatch — an unfamiliar sha is usually your own artifact, so resolve it (`git log -1 <sha>`) before suspecting another session.
 
 ## Reading run logs
 - `curl -sL -H "Authorization: token <t>" -o <file> https://api.github.com/repos/mahdine/news_agg/actions/runs/<id>/logs` — the URL 302s to a signed download; urllib mangles the signature following the redirect, curl -sL does not.
@@ -11,7 +12,15 @@
 
 ## Cron schedule (cron-job.org)
 - Job expression `23 5-21 * * *` runs in the **Asia/Tehran** timezone: 5:23–21:23 Tehran = 01:53–17:53 UTC. Dispatches therefore land at minute **:53 UTC, not :23**.
-- Before declaring the timer broken: fetch `/actions/runs` and check created_at against that pattern (hour range in Tehran, :53 UTC minute). "Missing" :23-UTC dispatches are simply outside the schedule — the false alarm cost a needless manual dispatch.
+- Before declaring the timer broken: fetch /actions/runs and check created_at against that pattern (hour range in Tehran, :53 UTC minute). "Missing" :23-UTC dispatches are simply outside the schedule — the false alarm cost a needless manual dispatch.
+
+## Outage: why did posts stop (nothing in the channel for hours/days)
+The heartbeat of a successful run is the `state: <UTC>` commit on origin/main. Diagnose in this order:
+1. `git fetch origin && git log origin/main --format="%h %ci %s" -8` → the newest `state:` commit's timestamp is the last successful run. If it is hours stale, the pipeline is down.
+2. Fetch `GET /actions/runs?per_page=15` — GCM token first; if GCM 401s (a stale/truncated stored OAuth entry), fall back to `.env` `GITHUB_TOKEN` (works for reads). Dump the JSON to a file before parsing — Persian `display_title` values carry control characters that break terminal-piped JSON.
+3. **No runs at all (hours of silence)** → the dispatch side (cron-job.org) is dead, most commonly because the GitHub API token stored in the job was revoked/rotated: dispatches 401 and no run is ever created. This machine CANNOT verify cron-job.org without the user's login (no saved vault login; the console needs a session) — ask the user to check the job's run history in console.cron-job.org for auth errors and to rotate the token with a fine-grained PAT for `mahdine/news_agg` with `Actions: read & write`.
+4. **Runs exist but fail** → read the log and distinguish: a failure in the FINAL Pages-deploy step only ("Fetching artifact metadata failed", "No artifacts named github-pages") is a transient GitHub-side flake — the bot post may still have gone out; verify via that run's state commit and the "ارسال شد" line in the bot step. Real failure = no state commit AND no "ارسال شد" — then read the failing step.
+5. Recovery by manual dispatch: token order GCM OAuth (full perms) → .env PAT (usually lacks Actions scope → 401/403 on the dispatch POST). If both are refused, the user must supply a new Actions-capable token; do not keep retrying.
 
 ## Local code tests
 - Anything importing `src.main` needs the project venv: `.venv/Scripts/python.exe` from the repo root (the execute_code kernel interpreter lacks project deps such as trafilatura and fails at import).
