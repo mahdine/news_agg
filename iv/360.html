@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مشکل تقویت نوشتار (Write Amplification) در لاگ‌های وظایف Antigravity CLI</title>
+<meta name="description" content="نسخه: Antigravity CLI 1.5.11، لینوکس x86_64، مدل Orchestrator (Carbon).">
+<meta property="og:type" content="article">
+<meta property="og:title" content="مشکل تقویت نوشتار (Write Amplification) در لاگ‌های وظایف Antigravity CLI">
+<meta property="og:description" content="نسخه: Antigravity CLI 1.5.11، لینوکس x86_64، مدل Orchestrator (Carbon).">
+<meta property="og:url" content="https://github.com/google-antigravity/antigravity-cli/issues/1641">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/0a363715d03f394c1fc6551fb7620a1382c16a73d63028fe0f20a74ad5ab4863/google-antigravity/antigravity-cli/issues/1641">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="مشکل تقویت نوشتار (Write Amplification) در لاگ‌های وظایف Antigravity CLI">
+<meta name="twitter:description" content="نسخه: Antigravity CLI 1.5.11، لینوکس x86_64، مدل Orchestrator (Carbon).">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/0a363715d03f394c1fc6551fb7620a1382c16a73d63028fe0f20a74ad5ab4863/google-antigravity/antigravity-cli/issues/1641">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/0a363715d03f394c1fc6551fb7620a1382c16a73d63028fe0f20a74ad5ab4863/google-antigravity/antigravity-cli/issues/1641" alt="" loading="lazy">
+<h1>مشکل تقویت نوشتار (Write Amplification) در لاگ‌های وظایف Antigravity CLI</h1>
+<p class="meta">Hacker News Feed  ·  2026-12-14</p>
+<p>نسخه: Antigravity CLI 1.5.11، لینوکس x86_64، مدل Orchestrator (Carbon).</p>
+<p>آنچه رخ می‌دهد</p>
+<p>یک مرحله run_command به پس‌زمینه رفت (WaitMsBeforeAsync 5000) و هرگز پایان نیافت: یک تست‌رانر (test runner) که وضعیت خود را یک بار در ثانیه بازنویسی می‌کند. نوبت مدل یک دقیقه بعد به پایان رسید (آخرین فراخوانی مدل در ساعت 21:01:40)، بنابراین هیچ‌چیز وظیفه را لغو یا مطالعه نکرد. از آن لحظه به بعد، پردازش agy فایل خروجی کامل وظیفه یعنی ~/.gemini/antigravity-cli/brain/&lt;conversation&gt;/.system_generated/tasks/task-107.log را تقریباً یک بار در ثانیه کوتاه (truncate) و بازنویسی می‌کرد. حجم فایل با نرخ ~1 KB/s رشد کرد و به 25 MB رسید.</p>
+<p>شواهد (اندازه‌گیری شده)</p>
+<p>- نمونه‌برداری از اندازه فایل هر 5 میلی‌ثانیه به مدت 6 ثانیه (با همان inode) نشان داد که حجم فایل 7 بار در عرض 6 ثانیه به صفر رسیده و دوباره تا 25 MB با گام‌های 1 MB بالا رفته است.</p>
+<p>- مقدار write_bytes در /proc/&lt;pid&gt;/io در عرض 10 ثانیه، 252 MB افزایش یافت؛ در مجموع 287 GB از زمان شروع. سایر پردازش‌های agy روی همان دستگاه: 0 تا 3 GB هر کدام در طول حداکثر سه روز.</p>
+<p>- پایگاه داده گفتگو کوچک باقی ماند (2.2 MB، 180 مرحله). فایل WAL آن در هر به‌روزرسانی وضعیت، همان 4 صفحه را بازنویسی می‌کرد: این همان [Bug]: Conversation SQLite writes ~80x its data to the WAL (32 KB pages, many small commits, status/type indexes rewritten every commit) #1486 است و در اینجا جزئی است (~0.5 MB/s).</p>
+<p>انتظار می‌رود</p>
+<p>خروجی جدید به لاگ وظیفه اضافه (Append) شود، نه اینکه کل آن بازنویسی گردد. در حالت ایده‌آل، توقف یا علامت‌گذاری یک وظیفه پس‌زمینه یتیم (orphaned) پس از پایان نوبت آن نیز مطلوب است.</p>
+<p>مرتبط: #1486 (تقویت نوشتار WAL). رشته گفتگو در انجمن Google AI به آدرس discuss.ai.google.dev/t/178195، « language_server causes extreme disk writes when terminal commands emit frequent \r progress updates »: 573 GB نوشتار برای یک لاگ وظیفه 38.9 MB (237,806 به‌روزرسانی با کاراکتر بازگشت به ابتدای خط). آن رشته علت را در بازنویسی‌های payload در SQLite می‌داند و فقط به لاگ مشکوک است؛ در اینجا بازنویسی لاگ به عنوان منبع اصلی و WAL به عنوان منبع ثانویه اندازه‌گیری شده است.</p>
+<p>فعالیت</p>
+<p>- در نسخه agy 1.5.23 روی macOS (arm64) نیز همچنان وجود دارد و فقط محدود به وظایف پس‌زمینه یتیم نیست: یک دستور معمولی که خروجی را حدود یک دقیقه استریم می‌کند و سپس خارج می‌شود، الگوی مشابهی را نشان می‌دهد. اندازه‌گیری با proc_pid_rusage (بایت‌های فیزیکی نوشته شده توسط پردازش agy) در حالی که یک دستور حدود 9.6 MB خروجی را در ~70 ثانیه استریم کرد:</p>
+<p>- فایل brain/&lt;conversation&gt;/.system_generated/tasks/task-N.log همان inode را حفظ می‌کند و همزمان با رسیدن خروجی جدید، حدود یک بار در ثانیه از ابتدا بازنویسی می‌شود. نرخ نوشتار با رشد لاگ از ~1 MB/s به 11–15 MB/s افزایش یافت.</p>
+<p>- مجموع نوشتارهای فیزیکی برای آن یک دستور: ~446 MB برای 9.6 MB خروجی (~46 برابر).</p>
+<p>- هنگامی که دستور ساکت است، نوشتاری وجود ندارد، اما خط بعدی خروجی، کل لاگ را دوباره بازنویسی می‌کند (بررسی شده با یک لاگ 5.4 MB و یک وقفه 60 ثانیه‌ای).</p>
+<p>- وقتی دستور پایان می‌یابد، لاگ یک بار دیگر در steps/N/output.txt کپی می‌شود، بنابراین خروجی هر دستور دو بار ذخیره می‌شود.</p>
+<p>همان دستور که از طریق دو CLI دیگرِ coding-agent روی همان دستگاه اجرا شد، تقریباً 1 برابر خروجی خود نوشتار داشت. از آنجا که هر بازنویسی به اندازه حجم فعلی لاگ هزینه دارد، مجموع نوشتارها با مجذور زمان اجرای یک دستور پرسر و صدا رشد می‌کند. یک سرور توسعه که ~1 KB/s چاپ می‌کند، در ساعت اول ~6.5 GB و در طول 8 ساعت ~400 GB نوشتار ایجاد می‌کند. +1 برای افزودن خروجی جدید به لاگ وظیفه به جای کوتاه کردن و بازنویسی آن. تا زمانی که این مورد اعمال نشود، تنظیمی برای محدود کردن یا غیرفعال کردن پایداری لاگ وظیفه کمک‌کننده خواهد بود.</p>
+<p>- همچنان در Antigravity CLI (agy) / Language Server 1.5.30 (Linux / Termux aarch64) قابل بازتولید است. بازتولید و اندازه‌گیری‌ها (/proc/&lt;ls_pid&gt;/io): یک بار 200 KB از stdout منتشر شد، سپس 8 بایت در ثانیه به مدت 5 ثانیه چاپ شد (در مجموع 40 بایت خروجی جدید):</p>
+<p>- برای 40 بایت خروجی جدید در یک وظیفه پس‌زمینه، سرور زبان 2.78 MB روی دیسک نوشت (~70,000 برابر تقویت نوشتار)، و فایل ~205 KB .system_generated/tasks/task-*.log را در هر تیک پیشرفت به همراه نوشتارهای سنگین 32 KB-page WAL بازنویسی کرد (به طور جداگانه در [Bug]: Conversation SQLite writes ~80x its data to the WAL #1486 ردیابی شده است).</p>
+<p>- این موضوع به‌ویژه برای حافظه‌های فلش موبایل/تعبیه‌شده (UFS/eMMC) و همچنین SSDهای دسکتاپ بسیار مخرب است. نوشتارهای فقط-افزودنی (Append-only) برای لاگ‌های وظیفه، تقویت نوشتار ناشی از بازنویسی کامل فایل را حذف می‌کند.</p>
+<p>- در agy 1.5.30، Linux x86_64 تأیید شد. بازتولید کنترل‌شده (جداسازی LogProgress از تقویت WAL در #1486):</p>
+<p>- دستور: چاپ یک انفجار ~4.04 MB (40,000 خط 101 بایتی، تخلیه شده)، سپس چاپ B\n (2 بایت) یک بار در ثانیه به مدت 20 ثانیه.</p>
+<p>- اندازه لاگ جدید task-*.log نمونه‌برداری شد و مجموع iowrite_bytes در درخت پردازش agy هر 0.5 ثانیه محاسبه گردید.</p>
+<p>هنگامی که لاگ به 4,080,036 بایت رسید، تنها +6 بایت در هر بازه ~2.2 ثانیه‌ای رشد کرد (چکه کردن)، اما write_bytes با نرخ کامل حجم لاگ در ثانیه به افزایش خود ادامه داد: شیب حالت پایدار 3.9–4.1 MB/s ≈ حجم لاگ × 1/s — دقیقاً یک بازنویسی کامل فایل در ثانیه در حالی که خروجی تغییر می‌کند. نوشتارهای فقط-افزودنی در مرحله چکه کردن، نرخ ~2 B/s را پیش‌بینی می‌کردند.</p>
+<p>- همچنان در ویندوز 11 x64 با agy.exe 1.5.30 (در حال اجرا در حالت agy acp) قابل بازتولید است. محیط:</p>
+<p>- سیستم‌عامل: Microsoft Windows 11 Pro (10.0.26200، 64 بیتی)</p>
+<p>- باینری: agy.exe 1.5.30 (win32-x64، حالت agy acp)</p>
+<p>بازتولید کنترل‌شده: یک وظیفه پس‌زمینه اجرا شد که یک انفجار 512 KB (512 خط 1024 بایتی) منتشر کرد، سپس یک خط ~45 بایتی در ثانیه به مدت 6 ثانیه چاپ کرد (حجم نهایی .system_generated/tasks/task-*.log: 525 KB). نمونه‌برداری از Win32_Process.WriteTransferCount روی پردازش والد agy.exe در هر تیک 1 ثانیه‌ای: (توجه: در ویندوز، WriteTransferCount مجموع نوشتارهای فایل + پایپ/IPC را می‌شمارد، که با بازنویسی کامل فایل 525 KB task-*.log در هر تیک پیشرفت 1 ثانیه‌ای به همراه نوشتارهای دیتابیس/WAL گفتگو و استریم ACP مطابقت دارد.)</p>
+<p>بازتولید حداقلی با PowerShell (اجرا به عنوان وظیفه پس‌زمینه):</p>
+<p>$agyPid = (Get-CimInstance Win32_Process | Where-Object { $_.Name -eq &#x27;agy.exe&#x27; } | Sort-Object CreationDate -Descending | Select-Object -First 1).ProcessId</p>
+<p>$w0 = (Get-CimInstance Win32_Process -Filter &quot;ProcessId=$agyPid&quot;).WriteTransferCount</p>
+<p>$chunk = &quot;X&quot; * 1024</p>
+<p>for ($i = 0; $i -lt 512; $i++) { Write-Output $chunk }</p>
+<p>for ($s = 1; $s -le 6; $s++) { Start-Sleep -Seconds 1; $ws = (Get-CimInstance Win32_Process -Filter &quot;ProcessId=$agyPid&quot;).WriteTransferCount; Write-Output &quot;TICK $s | agy WriteTransfer delta = $([math]::Round(($ws - $w0) / 1KB, 1)) KB&quot; }</p>
+<p>رفتار مورد انتظار: فقط بایت‌های تازه تولید شده را به task-*.log اضافه کنید (FILE_APPEND_DATA / O_APPEND) به جای کوتاه کردن و بازنویسی کل بافر انباشته شده در هر ثانیه، و در حالت ایده‌آل یک سقف حداکثر حجم لاگ وظیفه قابل تنظیم اعمال کنید تا دستورات طولانی‌مدت یا پرحجم نتوانند باعث تقویت نوشتار درجه دوم (quadratic) روی SSD شوند.</p>
+<p>- اعداد در سطح دستگاه برای این مورد، از آنجا که ارقام لینوکس در بالا همگی مربوط به /proc/&lt;pid&gt;/io هستند: بازنویسی‌ها واقعاً به دیسک می‌رسند. cancelled_write_bytes روی 0 باقی می‌ماند و فقط فشرده‌سازی سیستم فایل، آنچه را که روی فلش می‌نشیند کاهش می‌دهد. تنظیمات: agy 1.5.30، لینوکس 7.3.8 x86_64، btrfs (compress=zstd:1) روی dm-crypt روی NVMe. همان شکل بازتولید بالا: headless agy -p یک دستور پس‌زمینه را شروع می‌کند که یک انفجار 4.04 MB (40,000 خط 101 بایتی) چاپ می‌کند، سپس B\n یک بار در ثانیه به مدت 20 ثانیه. هر 0.25 ثانیه نمونه‌برداری کردم:</p>
+<p>- write_bytes و cancelled_write_bytes، مجموع تمام پردازش‌ها در cgroup مربوط به agy (agy در scope اختصاصی systemd خود اجرا شد)؛</p>
+<p>- سکتورهای نوشته شده از /sys/block/nvme0n1/stat. این کل دیسک است، بنابراین هر اجرا یک خط پایه بیکار (idle baseline) قبل از خود به عنوان کف نویز دارد؛</p>
+<p>- اندازه و inode لاگ وظیفه.</p>
+<p>پنجره چکه کردن (لاگ قبلاً 4.08 MB است و 60 بایت در کل پنجره به دست می‌آورد): کل اجرا به اضافه 75 ثانیه پس از خروج agy، خالص از کف بیکار: کنترل، اسکریپتی است که کوتاه و بازنویسی می‌کند.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/google-antigravity/antigravity-cli/issues/1641">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
