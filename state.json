@@ -1,8 +1,5 @@
 {
  "seen": [
-  "6ae023b4eaec5128172ae1c3",
-  "6adf57da2ff5d06d81af7526",
-  "6adf7da631eac9e54331b316",
   "9csEFbz9DcZuiPuFsJJ3dR",
   "https://www.engadget.com/2299912/fake-ps5-emulators-on-github-are-spreading-password-stealing-malware/",
   "7f2bee238856a1888021a1396878b16d",
@@ -2999,18 +2996,21 @@
   "hn:50888574",
   "tg:hacker_news_feed/134793",
   "hn:50888073",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n6ij4twc2h"
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n6ij4twc2h",
+  "https://9to5mac.com/?p=1088861",
+  "https://www.phoronix.com/news/Gravity-Linux-Apple-M4",
+  "https://www.engadget.com/2339503/why-you-should-never-turn-off-pc-during-windows-update/"
  ],
  "posted": {
   "viral": 1119,
-  "editorial": 1119
+  "editorial": 1120
  },
  "recent_labels": [
-  "The Hacker News",
   "Slashdot",
   "Hacker News Feed",
   "Hacker News Feed",
-  "404 Media"
+  "404 Media",
+  "Engadget"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5235,14 +5235,22 @@
     "TECH"
    ],
    "at": "2026-12-14T16:05:57.521219+00:00"
+  },
+  {
+   "title": "خطرات قطع ناگهانی کامپیوتر هنگام به‌روزرسانی ویندوز",
+   "url": "https://www.engadget.com/2339503/why-you-should-never-turn-off-pc-during-windows-update/",
+   "source": "Engadget",
+   "label": "Engadget",
+   "pool": "editorial",
+   "score": 0.229,
+   "topics": [
+    "TECH",
+    "WINDOWS"
+   ],
+   "at": "2026-12-14T17:05:07.523235+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [],
-   "at": "2026-11-19T05:54:00.570486+00:00",
-   "url": "colossus.com/article/ai-will-not-make-you-rich"
-  },
   {
    "sig": [
     "assisted",
@@ -10042,33 +10050,20 @@
    ],
    "at": "2026-12-14T16:05:57.521219+00:00",
    "url": "bsky.app/profile/404media.co/post/3n4n6ij4twc2h"
+  },
+  {
+   "sig": [
+    "never",
+    "should",
+    "turn",
+    "update",
+    "windows"
+   ],
+   "at": "2026-12-14T17:05:07.523235+00:00",
+   "url": "engadget.com/2339503/why-you-should-never-turn-off-pc-during-windows-update"
   }
  ],
  "snapshots": {
-  "hn:50788870": [
-   178,
-   "2026-12-07T10:53:49.121628+00:00"
-  ],
-  "tg:hacker_news_feed/134532": [
-   162,
-   "2026-12-07T10:53:49.121628+00:00"
-  ],
-  "hn:50788834": [
-   116,
-   "2026-12-07T10:53:49.121628+00:00"
-  ],
-  "tg:hacker_news_feed/134544": [
-   156,
-   "2026-12-07T10:53:49.121628+00:00"
-  ],
-  "tg:hacker_news_feed/134533": [
-   158,
-   "2026-12-07T11:54:00.916103+00:00"
-  ],
-  "tg:hacker_news_feed/134534": [
-   155,
-   "2026-12-07T11:54:00.916103+00:00"
-  ],
   "tg:hacker_news_feed/134547": [
    160,
    "2026-12-07T11:54:00.916103+00:00"
@@ -12385,65 +12380,89 @@
    169,
    "2026-12-14T14:54:21.866744+00:00"
   ],
-  "gh:abhinavxd/libredesk": [
-   773,
-   "2026-12-14T15:54:02.264420+00:00"
-  ],
   "tg:hacker_news_feed/134786": [
    169,
-   "2026-12-14T15:54:02.264420+00:00"
-  ],
-  "tg:hacker_news_feed/134787": [
-   180,
-   "2026-12-14T15:54:02.264420+00:00"
-  ],
-  "gh:Alishahryar1/free-claude-code": [
-   500,
-   "2026-12-14T15:54:02.264420+00:00"
-  ],
-  "gh:Genymobile/scrcpy": [
-   165,
-   "2026-12-14T15:54:02.264420+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   672,
-   "2026-12-14T15:54:02.264420+00:00"
-  ],
-  "hn:50888693": [
-   95,
-   "2026-12-14T15:54:02.264420+00:00"
-  ],
-  "hn:50885546": [
-   223,
-   "2026-12-14T15:54:02.264420+00:00"
-  ],
-  "tg:hacker_news_feed/134792": [
-   228,
-   "2026-12-14T15:54:02.264420+00:00"
-  ],
-  "hn:50889233": [
-   362,
    "2026-12-14T15:54:02.264420+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n6ij4twc2h": [
    745,
    "2026-12-14T15:54:02.264420+00:00"
   ],
+  "gh:abhinavxd/libredesk": [
+   773,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
+  "tg:hacker_news_feed/134787": [
+   182,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
+  "gh:Alishahryar1/free-claude-code": [
+   500,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
+  "gh:Genymobile/scrcpy": [
+   165,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   672,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
+  "hn:50888693": [
+   96,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
+  "hn:50885546": [
+   224,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
+  "tg:hacker_news_feed/134792": [
+   231,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
+  "hn:50889233": [
+   519,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n3j3hmqs2k": [
-   353,
-   "2026-12-14T15:54:02.264420+00:00"
+   435,
+   "2026-12-14T16:54:11.563511+00:00"
   ],
   "hn:50890747": [
-   360,
-   "2026-12-14T15:54:02.264420+00:00"
+   669,
+   "2026-12-14T16:54:11.563511+00:00"
   ],
   "tg:hacker_news_feed/134794": [
-   155,
-   "2026-12-14T15:54:02.264420+00:00"
+   160,
+   "2026-12-14T16:54:11.563511+00:00"
   ],
   "tg:hacker_news_feed/134795": [
-   165,
-   "2026-12-14T15:54:02.264420+00:00"
+   175,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
+  "hn:50891230": [
+   223,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
+  "hn:50891222": [
+   117,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
+  "hn:50889591": [
+   214,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ndgyzyoh2d": [
+   436,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ncbhiyi22d": [
+   4915,
+   "2026-12-14T16:54:11.563511+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n6klybv42r": [
+   61,
+   "2026-12-14T16:54:11.563511+00:00"
   ]
  },
  "skips": {
@@ -12467,7 +12486,7 @@
   "Google AI": 1,
   "Neowin": 1,
   "TechSpot": 1,
-  "9to5Mac": 8,
+  "9to5Mac": 9,
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
@@ -12475,7 +12494,7 @@
   "GitHub Trending": 4
  },
  "posts_by_label": {
-  "Engadget": 48,
+  "Engadget": 49,
   "Neowin": 28,
   "Wired": 28,
   "TechRadar": 38,
@@ -12521,7 +12540,7 @@
   "Hacker News Feed": 103
  },
  "last_post": {
-  "Engadget": "2026-12-13T14:04:53.537377+00:00",
+  "Engadget": "2026-12-14T17:05:07.523358+00:00",
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-12-12T08:05:02.444878+00:00",
@@ -17636,8 +17655,22 @@
    "votes": {},
    "message_id": 1969,
    "chat_id": -1004399820759
+  },
+  "362": {
+   "label": "Engadget",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "WINDOWS"
+   ],
+   "title": "خطرات قطع ناگهانی کامپیوتر هنگام به‌روزرسانی ویندوز",
+   "url": "https://www.engadget.com/2339503/why-you-should-never-turn-off-pc-during-windows-update/",
+   "at": "2026-12-14T16:54:15.481546+00:00",
+   "votes": {},
+   "message_id": 1970,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 362,
+ "next_post_id": 363,
  "last_update_id": 276814760
 }
