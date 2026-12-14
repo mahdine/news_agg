@@ -1,6 +1,5 @@
 {
  "seen": [
-  "6859959712304f4d67bd7fd3",
   "695ff3f3f68acf71d298da25",
   "69b81ce77b39c7582d3336f8",
   "5b55ad761827bfbc2fab42d7830caede",
@@ -2999,18 +2998,19 @@
   "tg:hacker_news_feed/134779",
   "lobsters:y0zb5t",
   "https://www.theregister.com/a/5316267",
-  "https://slashdot.org/story/26/12/14/0244215/microsoft-has-broken-its-own-cloud-again---this-time-azure-storage-and-a-dozen-downstream-services?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+  "https://slashdot.org/story/26/12/14/0244215/microsoft-has-broken-its-own-cloud-again---this-time-azure-storage-and-a-dozen-downstream-services?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4lphgayxr2q"
  ],
  "posted": {
-  "viral": 1112,
+  "viral": 1113,
   "editorial": 1114
  },
  "recent_labels": [
-  "Hacker News",
   "TechSpot",
   "The Verge",
   "Hacker News Feed",
-  "The Register"
+  "The Register",
+  "404 Media"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5079,20 +5079,21 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-14T03:05:08.385986+00:00"
+  },
+  {
+   "title": "انتشار اسناد نیروی هوایی آمریکا درباره ادعای جنجالی یک پهپاد هوش مصنوعی",
+   "url": "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
+   "source": "404media.co",
+   "label": "404 Media",
+   "pool": "viral",
+   "score": 0.32083,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-14T04:05:00.795773+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "claude",
-    "protein",
-    "scale",
-    "sequences",
-    "trained"
-   ],
-   "at": "2026-11-18T11:53:42.097279+00:00",
-   "url": "xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences"
-  },
   {
    "sig": [
     "carbon",
@@ -9824,21 +9825,31 @@
    ],
    "at": "2026-12-14T03:05:08.385986+00:00",
    "url": "theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+  },
+  {
+   "sig": [
+    "air",
+    "drone",
+    "finally",
+    "force",
+    "human",
+    "killed",
+    "official",
+    "operator",
+    "presentation",
+    "released",
+    "rogue",
+    "simulated",
+    "test",
+    "this-is-the",
+    "which",
+    "www.404media.co"
+   ],
+   "at": "2026-12-14T04:05:00.795773+00:00",
+   "url": "404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout"
   }
  ],
  "snapshots": {
-  "hn:50788025": [
-   230,
-   "2026-12-07T05:54:07.111085+00:00"
-  ],
-  "lobsters:s0vewy": [
-   35,
-   "2026-12-07T05:54:07.111085+00:00"
-  ],
-  "tg:hacker_news_feed/134526": [
-   159,
-   "2026-12-07T05:54:07.111085+00:00"
-  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3zfs4ymec2c": [
    5,
    "2026-12-07T05:54:07.111085+00:00"
@@ -12109,123 +12120,135 @@
   ],
   "gh:AlexsJones/llmfit": [
    202,
-   "2026-12-14T02:54:14.095860+00:00"
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "tg:hacker_news_feed/134765": [
    173,
-   "2026-12-14T02:54:14.095860+00:00"
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "tg:hacker_news_feed/134767": [
    151,
-   "2026-12-14T02:54:14.095860+00:00"
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "tg:hacker_news_feed/134768": [
    160,
-   "2026-12-14T02:54:14.095860+00:00"
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4kvnjxv5k2d": [
-   129,
-   "2026-12-14T02:54:14.095860+00:00"
+   130,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "hn:50883369": [
-   166,
-   "2026-12-14T02:54:14.095860+00:00"
+   246,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "hn:50881180": [
-   222,
-   "2026-12-14T02:54:14.095860+00:00"
+   247,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "hn:50880582": [
-   225,
-   "2026-12-14T02:54:14.095860+00:00"
+   234,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "hn:50880426": [
-   1350,
-   "2026-12-14T02:54:14.095860+00:00"
+   1449,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "hn:50880229": [
-   742,
-   "2026-12-14T02:54:14.095860+00:00"
+   777,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "hn:50879862": [
-   840,
-   "2026-12-14T02:54:14.095860+00:00"
+   859,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "hn:50879762": [
-   476,
-   "2026-12-14T02:54:14.095860+00:00"
+   516,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "hn:50879699": [
-   197,
-   "2026-12-14T02:54:14.095860+00:00"
+   202,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "hn:50879674": [
-   207,
-   "2026-12-14T02:54:14.095860+00:00"
+   208,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "hn:50878719": [
-   206,
-   "2026-12-14T02:54:14.095860+00:00"
+   211,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "tg:hacker_news_feed/134769": [
-   176,
-   "2026-12-14T02:54:14.095860+00:00"
+   178,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "tg:hacker_news_feed/134770": [
-   209,
-   "2026-12-14T02:54:14.095860+00:00"
+   210,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "tg:hacker_news_feed/134771": [
-   166,
-   "2026-12-14T02:54:14.095860+00:00"
+   167,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "tg:hacker_news_feed/134772": [
-   159,
-   "2026-12-14T02:54:14.095860+00:00"
+   160,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "tg:hacker_news_feed/134773": [
-   163,
-   "2026-12-14T02:54:14.095860+00:00"
+   165,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "tg:hacker_news_feed/134775": [
-   179,
-   "2026-12-14T02:54:14.095860+00:00"
+   180,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "tg:hacker_news_feed/134776": [
-   165,
-   "2026-12-14T02:54:14.095860+00:00"
+   166,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "tg:hacker_news_feed/134777": [
    154,
-   "2026-12-14T02:54:14.095860+00:00"
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "tg:hacker_news_feed/134781": [
-   155,
-   "2026-12-14T02:54:14.095860+00:00"
+   156,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4lphgayxr2q": [
-   374,
-   "2026-12-14T02:54:14.095860+00:00"
+   418,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ld22m4gb2q": [
-   315,
-   "2026-12-14T02:54:14.095860+00:00"
+   316,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lhao6ikk2z": [
    38,
-   "2026-12-14T02:54:14.095860+00:00"
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4l5zknbws25": [
-   159,
-   "2026-12-14T02:54:14.095860+00:00"
+   162,
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4llbdyy432d": [
    8,
-   "2026-12-14T02:54:14.095860+00:00"
+   "2026-12-14T03:54:05.852172+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lprwibis2c": [
-   35,
-   "2026-12-14T02:54:14.095860+00:00"
+   38,
+   "2026-12-14T03:54:05.852172+00:00"
+  ],
+  "hn:50883914": [
+   370,
+   "2026-12-14T03:54:05.852172+00:00"
+  ],
+  "hn:50882876": [
+   293,
+   "2026-12-14T03:54:05.852172+00:00"
+  ],
+  "tg:hacker_news_feed/134784": [
+   154,
+   "2026-12-14T03:54:05.852172+00:00"
   ]
  },
  "skips": {
@@ -12262,7 +12285,7 @@
   "Wired": 28,
   "TechRadar": 38,
   "Slashdot": 36,
-  "404 Media": 76,
+  "404 Media": 77,
   "Xe Iaso": 6,
   "The Verge": 23,
   "Cloudflare": 3,
@@ -12308,7 +12331,7 @@
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-12-12T08:05:02.444878+00:00",
   "Slashdot": "2026-12-13T12:53:57.799088+00:00",
-  "404 Media": "2026-12-13T10:04:52.619841+00:00",
+  "404 Media": "2026-12-14T04:05:00.795925+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
@@ -17250,8 +17273,21 @@
    "votes": {},
    "message_id": 1957,
    "chat_id": -1004399820759
+  },
+  "350": {
+   "label": "404 Media",
+   "pool": "viral",
+   "topics": [
+    "AI"
+   ],
+   "title": "انتشار اسناد نیروی هوایی آمریکا درباره ادعای جنجالی یک پهپاد هوش مصنوعی",
+   "url": "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
+   "at": "2026-12-14T03:54:07.463397+00:00",
+   "votes": {},
+   "message_id": 1958,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 350,
+ "next_post_id": 351,
  "last_update_id": 276814760
 }
