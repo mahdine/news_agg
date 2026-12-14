@@ -1,7 +1,5 @@
 {
  "seen": [
-  "9csEFbz9DcZuiPuFsJJ3dR",
-  "https://www.engadget.com/2299912/fake-ps5-emulators-on-github-are-spreading-password-stealing-malware/",
   "7f2bee238856a1888021a1396878b16d",
   "dcjgr2ReyLCs38iTGs9YkB",
   "https://www.theregister.com/a/5306084",
@@ -2999,18 +2997,20 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n6ij4twc2h",
   "https://9to5mac.com/?p=1088861",
   "https://www.phoronix.com/news/Gravity-Linux-Apple-M4",
-  "https://www.engadget.com/2339503/why-you-should-never-turn-off-pc-during-windows-update/"
+  "https://www.engadget.com/2339503/why-you-should-never-turn-off-pc-during-windows-update/",
+  "https://9to5mac.com/?p=1088812",
+  "https://www.theverge.com/?p=1055800"
  ],
  "posted": {
   "viral": 1119,
-  "editorial": 1120
+  "editorial": 1121
  },
  "recent_labels": [
-  "Slashdot",
   "Hacker News Feed",
   "Hacker News Feed",
   "404 Media",
-  "Engadget"
+  "Engadget",
+  "9to5Mac"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5248,19 +5248,22 @@
     "WINDOWS"
    ],
    "at": "2026-12-14T17:05:07.523235+00:00"
+  },
+  {
+   "title": "رویکرد اپل در توسعه هوش مصنوعی و کاربردهای شخصی Siri",
+   "url": "https://9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for/",
+   "source": "9to5Mac",
+   "label": "9to5Mac",
+   "pool": "editorial",
+   "score": 0.54014,
+   "topics": [
+    "AI",
+    "APPLE"
+   ],
+   "at": "2026-12-14T18:04:58.406921+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "assisted",
-    "engineering",
-    "llm",
-    "reverse"
-   ],
-   "at": "2026-11-19T06:54:13.567226+00:00",
-   "url": "slowchronicle.com/posts/llm-assisted-reverse-engineering"
-  },
   {
    "sig": [
     "automation",
@@ -10061,37 +10064,25 @@
    ],
    "at": "2026-12-14T17:05:07.523235+00:00",
    "url": "engadget.com/2339503/why-you-should-never-turn-off-pc-during-windows-update"
+  },
+  {
+   "sig": [
+    "apple",
+    "ceo",
+    "day",
+    "highlights",
+    "john",
+    "many",
+    "siri",
+    "ternus",
+    "things",
+    "times"
+   ],
+   "at": "2026-12-14T18:04:58.406921+00:00",
+   "url": "9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134547": [
-   160,
-   "2026-12-07T11:54:00.916103+00:00"
-  ],
-  "tg:hacker_news_feed/134535": [
-   156,
-   "2026-12-07T12:53:53.415276+00:00"
-  ],
-  "hn:50793627": [
-   145,
-   "2026-12-07T12:53:53.415276+00:00"
-  ],
-  "gh:bitcoin/bitcoin": [
-   573,
-   "2026-12-07T13:54:01.561159+00:00"
-  ],
-  "tg:hacker_news_feed/134536": [
-   158,
-   "2026-12-07T13:54:01.561159+00:00"
-  ],
-  "tg:hacker_news_feed/134537": [
-   220,
-   "2026-12-07T13:54:01.561159+00:00"
-  ],
-  "gh:lukasz-madon/awesome-remote-job": [
-   1076,
-   "2026-12-07T13:54:01.561159+00:00"
-  ],
   "gh:flectar/mail": [
    268,
    "2026-12-07T13:54:01.561159+00:00"
@@ -12388,81 +12379,109 @@
    745,
    "2026-12-14T15:54:02.264420+00:00"
   ],
-  "gh:abhinavxd/libredesk": [
-   773,
-   "2026-12-14T16:54:11.563511+00:00"
-  ],
   "tg:hacker_news_feed/134787": [
    182,
-   "2026-12-14T16:54:11.563511+00:00"
-  ],
-  "gh:Alishahryar1/free-claude-code": [
-   500,
-   "2026-12-14T16:54:11.563511+00:00"
-  ],
-  "gh:Genymobile/scrcpy": [
-   165,
-   "2026-12-14T16:54:11.563511+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   672,
-   "2026-12-14T16:54:11.563511+00:00"
-  ],
-  "hn:50888693": [
-   96,
    "2026-12-14T16:54:11.563511+00:00"
   ],
   "hn:50885546": [
    224,
    "2026-12-14T16:54:11.563511+00:00"
   ],
+  "gh:abhinavxd/libredesk": [
+   773,
+   "2026-12-14T17:54:05.805600+00:00"
+  ],
+  "gh:Alishahryar1/free-claude-code": [
+   500,
+   "2026-12-14T17:54:05.805600+00:00"
+  ],
+  "gh:Genymobile/scrcpy": [
+   310,
+   "2026-12-14T17:54:05.805600+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   672,
+   "2026-12-14T17:54:05.805600+00:00"
+  ],
+  "hn:50888693": [
+   98,
+   "2026-12-14T17:54:05.805600+00:00"
+  ],
   "tg:hacker_news_feed/134792": [
-   231,
-   "2026-12-14T16:54:11.563511+00:00"
+   235,
+   "2026-12-14T17:54:05.805600+00:00"
   ],
   "hn:50889233": [
-   519,
-   "2026-12-14T16:54:11.563511+00:00"
+   662,
+   "2026-12-14T17:54:05.805600+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n3j3hmqs2k": [
-   435,
-   "2026-12-14T16:54:11.563511+00:00"
+   455,
+   "2026-12-14T17:54:05.805600+00:00"
   ],
   "hn:50890747": [
-   669,
-   "2026-12-14T16:54:11.563511+00:00"
+   996,
+   "2026-12-14T17:54:05.805600+00:00"
   ],
   "tg:hacker_news_feed/134794": [
-   160,
-   "2026-12-14T16:54:11.563511+00:00"
+   161,
+   "2026-12-14T17:54:05.805600+00:00"
   ],
   "tg:hacker_news_feed/134795": [
-   175,
-   "2026-12-14T16:54:11.563511+00:00"
+   178,
+   "2026-12-14T17:54:05.805600+00:00"
   ],
   "hn:50891230": [
-   223,
-   "2026-12-14T16:54:11.563511+00:00"
+   308,
+   "2026-12-14T17:54:05.805600+00:00"
   ],
   "hn:50891222": [
-   117,
-   "2026-12-14T16:54:11.563511+00:00"
+   257,
+   "2026-12-14T17:54:05.805600+00:00"
   ],
   "hn:50889591": [
-   214,
-   "2026-12-14T16:54:11.563511+00:00"
+   267,
+   "2026-12-14T17:54:05.805600+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ndgyzyoh2d": [
-   436,
-   "2026-12-14T16:54:11.563511+00:00"
+   658,
+   "2026-12-14T17:54:05.805600+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ncbhiyi22d": [
-   4915,
-   "2026-12-14T16:54:11.563511+00:00"
+   9534,
+   "2026-12-14T17:54:05.805600+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n6klybv42r": [
-   61,
-   "2026-12-14T16:54:11.563511+00:00"
+   84,
+   "2026-12-14T17:54:05.805600+00:00"
+  ],
+  "hn:50892409": [
+   54,
+   "2026-12-14T17:54:05.805600+00:00"
+  ],
+  "hn:50891433": [
+   113,
+   "2026-12-14T17:54:05.805600+00:00"
+  ],
+  "hn:50891104": [
+   175,
+   "2026-12-14T17:54:05.805600+00:00"
+  ],
+  "hn:50890044": [
+   110,
+   "2026-12-14T17:54:05.805600+00:00"
+  ],
+  "hn:50888828": [
+   139,
+   "2026-12-14T17:54:05.805600+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ngsadm2u2g": [
+   187,
+   "2026-12-14T17:54:05.805600+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nfst2ktc2d": [
+   169,
+   "2026-12-14T17:54:05.805600+00:00"
   ]
  },
  "skips": {
@@ -12507,7 +12526,7 @@
   "Lobsters": 37,
   "Tom's Hardware": 43,
   "ZDNet": 7,
-  "9to5Mac": 20,
+  "9to5Mac": 21,
   "EFF": 3,
   "Hacker News": 246,
   "TechSpot": 24,
@@ -12553,7 +12572,7 @@
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
   "Tom's Hardware": "2026-12-13T12:04:40.265340+00:00",
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
-  "9to5Mac": "2026-11-13T17:54:10.685199+00:00",
+  "9to5Mac": "2026-12-14T18:04:58.407073+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-13T15:54:03.053144+00:00",
   "TechSpot": "2026-12-13T17:04:55.224314+00:00",
@@ -17669,8 +17688,22 @@
    "votes": {},
    "message_id": 1970,
    "chat_id": -1004399820759
+  },
+  "363": {
+   "label": "9to5Mac",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "APPLE"
+   ],
+   "title": "رویکرد اپل در توسعه هوش مصنوعی و کاربردهای شخصی Siri",
+   "url": "https://9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for/",
+   "at": "2026-12-14T17:54:07.601463+00:00",
+   "votes": {},
+   "message_id": 1971,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 363,
+ "next_post_id": 364,
  "last_update_id": 276814760
 }
