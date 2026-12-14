@@ -1,9 +1,5 @@
 {
  "seen": [
-  "urn:latent-space:post:post_211d308e-4494-4480-adc1-9d69c85efd19",
-  "https://restofworld.org/2026/ai-tokenizer-tax-non-english-languages-cost-inequity/",
-  "https://www.neowin.net/news/github-copilot-fusion-combines-multiple-ai-models-to-write-better-code-at-lower-cost/",
-  "hn:50282766",
   "hn:50282865",
   "https://www.infoq.com/news/2026/10/cloudflare-web-search-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "181bcae4e73dcb7f2348fd45f3912af7",
@@ -2999,18 +2995,22 @@
   "3319821",
   "https://www.neowin.net/news/facebook-instagram-whatsapp-and-other-meta-services-are-down-worldwide/",
   "https://www.androidpolice.com/meta-outage-takes-down-whatsapp-instagram-facebook-worldwide/",
-  "TheNextWeb=c79883380756f3e62a53918ee51a3b2e"
+  "TheNextWeb=c79883380756f3e62a53918ee51a3b2e",
+  "tg:hacker_news_feed/134789",
+  "tg:hacker_news_feed/134790",
+  "https://www.cnews.ru/news/line/2026-12-14_gv_development_organizoval",
+  "gh:AlexsJones/llmfit"
  ],
  "posted": {
-  "viral": 1114,
+  "viral": 1115,
   "editorial": 1116
  },
  "recent_labels": [
-  "The Register",
   "404 Media",
   "The Next Web",
   "Hacker News Feed",
-  "Hi-Tech Mail"
+  "Hi-Tech Mail",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5132,20 +5132,22 @@
     "SHUTDOWN"
    ],
    "at": "2026-12-14T08:04:20.209274+00:00"
+  },
+  {
+   "title": "ابزار llmfit برای بهینه‌سازی اجرای مدل‌های هوش مصنوعی روی سخت‌افزار شخصی",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.27351,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-14T09:05:17.290208+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "case",
-    "discussing",
-    "episode",
-    "full",
-    "today"
-   ],
-   "at": "2026-11-18T15:53:48.603880+00:00",
-   "url": "youtube.com/watch"
-  },
   {
    "sig": [
     "handling",
@@ -9925,6 +9927,25 @@
    ],
    "at": "2026-12-14T08:04:20.209274+00:00",
    "url": "hi-tech.mail.ru/news/145610-sboi-interneta-v-rossii"
+  },
+  {
+   "sig": [
+    "alexsjones",
+    "command",
+    "find",
+    "hardware",
+    "hundreds",
+    "llmfit",
+    "models",
+    "providers",
+    "runs",
+    "rust",
+    "stars",
+    "today",
+    "total"
+   ],
+   "at": "2026-12-14T09:05:17.290208+00:00",
+   "url": "github.com/alexsjones/llmfit"
   }
  ],
  "snapshots": {
@@ -12230,15 +12251,15 @@
   ],
   "gh:AlexsJones/llmfit": [
    202,
-   "2026-12-14T07:54:06.707162+00:00"
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "hn:50883369": [
-   434,
-   "2026-12-14T07:54:06.707162+00:00"
+   482,
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "hn:50881180": [
-   321,
-   "2026-12-14T07:54:06.707162+00:00"
+   330,
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "hn:50880582": [
    275,
@@ -12254,79 +12275,79 @@
   ],
   "tg:hacker_news_feed/134775": [
    182,
-   "2026-12-14T07:54:06.707162+00:00"
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "tg:hacker_news_feed/134776": [
-   173,
-   "2026-12-14T07:54:06.707162+00:00"
+   174,
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "tg:hacker_news_feed/134777": [
    158,
-   "2026-12-14T07:54:06.707162+00:00"
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "tg:hacker_news_feed/134781": [
    159,
-   "2026-12-14T07:54:06.707162+00:00"
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ld22m4gb2q": [
    327,
-   "2026-12-14T07:54:06.707162+00:00"
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lhao6ikk2z": [
-   45,
-   "2026-12-14T07:54:06.707162+00:00"
+   48,
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4llbdyy432d": [
    10,
-   "2026-12-14T07:54:06.707162+00:00"
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lprwibis2c": [
-   61,
-   "2026-12-14T07:54:06.707162+00:00"
+   67,
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "hn:50882876": [
-   461,
-   "2026-12-14T07:54:06.707162+00:00"
+   542,
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "tg:hacker_news_feed/134784": [
-   168,
-   "2026-12-14T07:54:06.707162+00:00"
+   170,
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "tg:hacker_news_feed/134786": [
-   161,
-   "2026-12-14T07:54:06.707162+00:00"
+   165,
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "hn:50883499": [
-   95,
-   "2026-12-14T07:54:06.707162+00:00"
+   103,
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "tg:hacker_news_feed/134787": [
    171,
-   "2026-12-14T07:54:06.707162+00:00"
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "hn:50886001": [
    67,
    "2026-12-14T07:54:06.707162+00:00"
   ],
   "hn:50883376": [
-   103,
-   "2026-12-14T07:54:06.707162+00:00"
+   108,
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "tg:hacker_news_feed/134788": [
    151,
-   "2026-12-14T07:54:06.707162+00:00"
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "tg:hacker_news_feed/134789": [
-   152,
-   "2026-12-14T07:54:06.707162+00:00"
+   154,
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "tg:hacker_news_feed/134790": [
    151,
-   "2026-12-14T07:54:06.707162+00:00"
+   "2026-12-14T08:54:03.482598+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4mb436gtg2i": [
-   124,
-   "2026-12-14T07:54:06.707162+00:00"
+   140,
+   "2026-12-14T08:54:03.482598+00:00"
   ]
  },
  "skips": {
@@ -12342,7 +12363,7 @@
   "Simon Willison": 4,
   "Xe Iaso": 10,
   "Simon Willison RSS": 1,
-  "CNews": 20,
+  "CNews": 21,
   "vc.ru": 3,
   "Hi-Tech Mail": 11,
   "Slashdot": 5,
@@ -12354,7 +12375,7 @@
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 48,
+  "Hacker News Feed": 50,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -12400,7 +12421,7 @@
   "Google AI": 2,
   "Rest of World": 1,
   "LangChain Blog": 2,
-  "GitHub Trending": 38,
+  "GitHub Trending": 39,
   "Hacker News Feed": 101
  },
  "last_post": {
@@ -12446,7 +12467,7 @@
   "Google AI": "2026-12-10T10:05:19.032273+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
-  "GitHub Trending": "2026-12-13T11:05:14.085102+00:00",
+  "GitHub Trending": "2026-12-14T09:05:17.290323+00:00",
   "Hacker News Feed": "2026-12-14T06:05:01.296896+00:00"
  },
  "posts": {
@@ -17408,8 +17429,22 @@
    "votes": {},
    "message_id": 1961,
    "chat_id": -1004399820759
+  },
+  "354": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "ابزار llmfit برای بهینه‌سازی اجرای مدل‌های هوش مصنوعی روی سخت‌افزار شخصی",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "at": "2026-12-14T08:54:15.482961+00:00",
+   "votes": {},
+   "message_id": 1962,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 354,
+ "next_post_id": 355,
  "last_update_id": 276814760
 }
