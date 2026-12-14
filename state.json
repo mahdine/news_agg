@@ -1,10 +1,5 @@
 {
  "seen": [
-  "hn:50282865",
-  "https://www.infoq.com/news/2026/10/cloudflare-web-search-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "181bcae4e73dcb7f2348fd45f3912af7",
-  "hn:50285452",
-  "hn:50285714",
   "6ae26ce68025c0ad4677bab7",
   "https://www.theregister.com/a/5306204",
   "https://www.theregister.com/a/5305915",
@@ -2999,18 +2994,23 @@
   "tg:hacker_news_feed/134789",
   "tg:hacker_news_feed/134790",
   "https://www.cnews.ru/news/line/2026-12-14_gv_development_organizoval",
-  "gh:AlexsJones/llmfit"
+  "gh:AlexsJones/llmfit",
+  "hn:50882876",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4mb436gtg2i",
+  "tg:hacker_news_feed/134788",
+  "TheNextWeb=a53358bf3dd2cd4d9b3dc3e1857cc8ec",
+  "https://www.neowin.net/news/south-koreas-ai-for-all-service-aims-to-lessen-reliance-on-foreign-ai-tech-like-chatgpt/"
  ],
  "posted": {
   "viral": 1115,
-  "editorial": 1116
+  "editorial": 1117
  },
  "recent_labels": [
-  "404 Media",
   "The Next Web",
   "Hacker News Feed",
   "Hi-Tech Mail",
-  "GitHub Trending"
+  "GitHub Trending",
+  "The Next Web"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5145,20 +5145,23 @@
     "LLM"
    ],
    "at": "2026-12-14T09:05:17.290208+00:00"
+  },
+  {
+   "title": "کره جنوبی سرویس هوش مصنوعی ملی خود را برای رقابت با ChatGPT راه‌اندازی کرد",
+   "url": "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch",
+   "source": "The Next Web",
+   "label": "The Next Web",
+   "pool": "editorial",
+   "score": 0.25663,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-14T10:05:19.992112+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "handling",
-    "http",
-    "nginx",
-    "pre-auth",
-    "rce"
-   ],
-   "at": "2026-11-18T16:53:58.985809+00:00",
-   "url": "wiz.io/blog/nginx-http2-rce-vulnerabilities"
-  },
   {
    "sig": [
     "happens",
@@ -9946,6 +9949,26 @@
    ],
    "at": "2026-12-14T09:05:17.290208+00:00",
    "url": "github.com/alexsjones/llmfit"
+  },
+  {
+   "sig": [
+    "aims",
+    "chatgpt",
+    "foreign",
+    "free",
+    "korea",
+    "launches",
+    "lessen",
+    "like",
+    "reliance",
+    "rival",
+    "service",
+    "south",
+    "tech",
+    "tuesday"
+   ],
+   "at": "2026-12-14T10:05:19.992112+00:00",
+   "url": "thenextweb.com/news/south-korea-ai-for-all-free-service-launch"
   }
  ],
  "snapshots": {
@@ -12254,8 +12277,8 @@
    "2026-12-14T08:54:03.482598+00:00"
   ],
   "hn:50883369": [
-   482,
-   "2026-12-14T08:54:03.482598+00:00"
+   494,
+   "2026-12-14T09:54:12.330337+00:00"
   ],
   "hn:50881180": [
    330,
@@ -12279,15 +12302,15 @@
   ],
   "tg:hacker_news_feed/134776": [
    174,
-   "2026-12-14T08:54:03.482598+00:00"
+   "2026-12-14T09:54:12.330337+00:00"
   ],
   "tg:hacker_news_feed/134777": [
    158,
-   "2026-12-14T08:54:03.482598+00:00"
+   "2026-12-14T09:54:12.330337+00:00"
   ],
   "tg:hacker_news_feed/134781": [
    159,
-   "2026-12-14T08:54:03.482598+00:00"
+   "2026-12-14T09:54:12.330337+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ld22m4gb2q": [
    327,
@@ -12295,47 +12318,47 @@
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lhao6ikk2z": [
    48,
-   "2026-12-14T08:54:03.482598+00:00"
+   "2026-12-14T09:54:12.330337+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4llbdyy432d": [
    10,
-   "2026-12-14T08:54:03.482598+00:00"
+   "2026-12-14T09:54:12.330337+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lprwibis2c": [
-   67,
-   "2026-12-14T08:54:03.482598+00:00"
+   68,
+   "2026-12-14T09:54:12.330337+00:00"
   ],
   "hn:50882876": [
-   542,
-   "2026-12-14T08:54:03.482598+00:00"
+   599,
+   "2026-12-14T09:54:12.330337+00:00"
   ],
   "tg:hacker_news_feed/134784": [
-   170,
-   "2026-12-14T08:54:03.482598+00:00"
+   171,
+   "2026-12-14T09:54:12.330337+00:00"
   ],
   "tg:hacker_news_feed/134786": [
    165,
-   "2026-12-14T08:54:03.482598+00:00"
+   "2026-12-14T09:54:12.330337+00:00"
   ],
   "hn:50883499": [
-   103,
-   "2026-12-14T08:54:03.482598+00:00"
+   111,
+   "2026-12-14T09:54:12.330337+00:00"
   ],
   "tg:hacker_news_feed/134787": [
-   171,
-   "2026-12-14T08:54:03.482598+00:00"
+   172,
+   "2026-12-14T09:54:12.330337+00:00"
   ],
   "hn:50886001": [
    67,
    "2026-12-14T07:54:06.707162+00:00"
   ],
   "hn:50883376": [
-   108,
-   "2026-12-14T08:54:03.482598+00:00"
+   123,
+   "2026-12-14T09:54:12.330337+00:00"
   ],
   "tg:hacker_news_feed/134788": [
    151,
-   "2026-12-14T08:54:03.482598+00:00"
+   "2026-12-14T09:54:12.330337+00:00"
   ],
   "tg:hacker_news_feed/134789": [
    154,
@@ -12346,8 +12369,8 @@
    "2026-12-14T08:54:03.482598+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4mb436gtg2i": [
-   140,
-   "2026-12-14T08:54:03.482598+00:00"
+   153,
+   "2026-12-14T09:54:12.330337+00:00"
   ]
  },
  "skips": {
@@ -12356,9 +12379,9 @@
   "Wired": 33,
   "TechRadar": 10,
   "Lobsters": 11,
-  "Hacker News": 89,
+  "Hacker News": 90,
   "The Next Web": 1,
-  "404 Media": 34,
+  "404 Media": 35,
   "Emily M. Bender": 12,
   "Simon Willison": 4,
   "Xe Iaso": 10,
@@ -12375,7 +12398,7 @@
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 50,
+  "Hacker News Feed": 51,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -12401,7 +12424,7 @@
   "InfoQ": 19,
   "The Register": 31,
   "Phoronix": 28,
-  "The Next Web": 31,
+  "The Next Web": 32,
   "Android Police": 20,
   "Ars Technica": 2,
   "Simon Willison": 6,
@@ -12447,7 +12470,7 @@
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-14T03:05:08.386106+00:00",
   "Phoronix": "2026-12-12T11:04:55.864031+00:00",
-  "The Next Web": "2026-12-14T05:04:57.277931+00:00",
+  "The Next Web": "2026-12-14T10:05:19.992226+00:00",
   "Android Police": "2026-11-11T05:54:23.447205+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-05T08:53:56.753907+00:00",
@@ -17443,8 +17466,23 @@
    "votes": {},
    "message_id": 1962,
    "chat_id": -1004399820759
+  },
+  "355": {
+   "label": "The Next Web",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "کره جنوبی سرویس هوش مصنوعی ملی خود را برای رقابت با ChatGPT راه‌اندازی کرد",
+   "url": "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch",
+   "at": "2026-12-14T09:54:27.488275+00:00",
+   "votes": {},
+   "message_id": 1963,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 355,
+ "next_post_id": 356,
  "last_update_id": 276814760
 }
