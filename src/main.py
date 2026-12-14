@@ -15,7 +15,7 @@ from pathlib import Path
 import httpx
 import yaml
 
-from . import article, cluster, images, ivpage, scoring, scorecard, sources, telegram, translate
+from . import article, cluster, images, ivpage, scoring, scorecard, semantic, sources, telegram, translate
 from .models import Item
 from .state import State, now_utc
 
@@ -79,6 +79,11 @@ def main() -> int:
     # آمار scorecard را از history قدیمی بازسازی می‌کنیم (یک‌باره).
     state.backfill(config)
 
+    # ایندکس dedup معنایی (embeddings.json) — sidecar برای state.json.
+    # بارگذاری‌اش fail-open است: اجرای بدون آن هم با لایه‌های لکسیکال کار می‌کند.
+    sem_index = semantic.SemanticIndex(ROOT / "embeddings.json")
+    sem_index.load()
+
     with httpx.Client(timeout=30, follow_redirects=True) as client:
         # بازخورد (واکنش/رأی/نظّم) را worker زنده به‌صورت مداوم جمع می‌کند
         # و در live/feedback.json push می‌کند. اینجا آخرین snapshot را پیش از
@@ -103,7 +108,7 @@ def main() -> int:
         else:
             publish(
                 chosen, state, settings, client, args,
-                token, channel, gemini_key, bot_username, channel_id,
+                token, channel, gemini_key, bot_username, channel_id, sem_index,
             )
 
         maybe_digest(state, settings, client, args, token, channel)
@@ -117,6 +122,11 @@ def main() -> int:
         log.info("dry-run — state ذخیره نشد.")
     else:
         state.save()
+        try:
+            sem_index.save()
+        except Exception as exc:
+            # ایندکس کمک‌ابزار dedup است؛ شکست نوشتنش اجرا را نمی‌شکند.
+            log.warning("embeddings.json نوشته نشد: %s", exc)
         # scorecard کنار state نوشته می‌شود تا workflow همان را commit کند.
         try:
             scorecard.generate(state, config, config_text, ROOT / "scorecard.html")
@@ -538,6 +548,7 @@ def publish(
     gemini_key: str,
     bot_username: str = "",
     channel_id: int | None = None,
+    sem_index: semantic.SemanticIndex | None = None,
 ) -> None:
     models = settings.get("gemini_models") or ["gemini-2.5-flash"]
     delay = settings.get("seconds_between_posts", 4)
@@ -594,6 +605,25 @@ def publish(
             _archive(state, item)
             continue
 
+        # dedup معنایی — عنوان فارسی آماده است، پیش از ثبت پست. لایه‌ی
+        # لکسیکال بالا همپوشانی سطحی می‌سنجد؛ دو تیتر که یک ماجرا را با
+        # زاویه‌های مختلف روایت می‌کنند فقط ۲۰–۳۰٪ توکن مشترک دارند و از
+        # همه‌ی لایه‌ها فرار کردند (2026-12-13: سه پست GPT-6.3 Astra —
+        # پیام‌های 1923/1925/1942). embedding معنا را می‌سنجد.
+        # Fail-open: خطای embedding → پست مثل قبل می‌رود.
+        sem_vec = None
+        if translating and title and sem_index is not None:
+            sem_vec = semantic.embed_one(title, gemini_key, client)
+            if sem_vec is not None and semantic.is_duplicate(
+                sem_vec, title, sem_index, gemini_key, models, client
+            ):
+                log.info(
+                    "dedup معنایی — همان ماجرای پست داخل پنجره، بایگانی شد: %s — %s",
+                    item.label, title[:60],
+                )
+                _archive(state, item)
+                continue
+
         # عکس را همین‌جا حل می‌کنیم نه زودتر: گزینه‌های یدکی معمولا‌ استفاده
         # نمی‌شوند و گرفتن عکسشان فقط درخواست هدررفته بود. تصویر کوچک‌تر از
         # min_image_side رد می‌شود؛ اگر هیچ تصویر مناسبی نبود، پست بی‌عکس می‌رود.
@@ -639,6 +669,8 @@ def publish(
                 datetime.now(timezone.utc),
                 cluster.url_key(item.url),
             )
+            if sem_vec is not None and sem_index is not None:
+                sem_index.add(pid, title or persian, sem_vec)
             state.count_post("viral" if item.ranked else "editorial", item.label)
             sent += 1
             continue
@@ -698,6 +730,8 @@ def publish(
         state.count_post("viral" if item.ranked else "editorial", item.label)
         state.remember(item, title or persian, now)
         state.remember_story(item.story_signature or item.signature, now, cluster.url_key(item.url))
+        if sem_vec is not None and sem_index is not None:
+            sem_index.add(pid, title or persian, sem_vec)
         sent += 1
 
         if sent < target:

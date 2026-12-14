@@ -68,9 +68,10 @@ jobs:
 
       - name: commit state
         run: |        
-          # حفظ state و scorecard تولیدشده در اجرای جاری
+          # حفظ state و scorecard و ایندکس معنایی تولیدشده در اجرای جاری
           cp state.json /tmp/generated-state.json
           cp scorecard.html /tmp/generated-scorecard.html
+          cp embeddings.json /tmp/generated-embeddings.json 2>/dev/null || true
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -82,11 +83,15 @@ jobs:
             # شروع از آخرین main و حذف وضعیت نیمه‌کاره قبلی
             git reset --hard origin/main
 
-            # بازگرداندن state و scorecard تولیدشده توسط اجرای جاری
+            # بازگرداندن فایل‌های تولیدشده توسط اجرای جاری
             cp /tmp/generated-state.json state.json
             cp /tmp/generated-scorecard.html scorecard.html
+            cp /tmp/generated-embeddings.json embeddings.json 2>/dev/null || true
 
             git add state.json scorecard.html
+            # embeddings.json از اولین اجرای دارای پست وجود دارد؛ قبل از آن
+            # git add روی مسیر ناموجود خطا می‌دهد (bash -e اجرا را می‌کشاند).
+            if [ -f embeddings.json ]; then git add embeddings.json; fi
 
             # اگر تغییری باقی نمانده، کار تمام است
             if git diff --cached --quiet; then

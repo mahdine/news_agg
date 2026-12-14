@@ -345,3 +345,54 @@ def translate_full(text: str, api_key: str, models: list[str], client: httpx.Cli
         return out
 
     raise TranslationError(" | ".join(errors) or "هیچ مدلی امتحان نشد")
+
+
+# ── tiebreaker باند میانی dedup معنایی (semantic.is_duplicate) ──────────
+# کالیبراسیون 2026-12-13 نشان داد باند 0.82–0.88 شباهت‌سنج *آمیخته* است:
+# تکراری واقعی (دوبین نشت داده، 0.864) و مثبت کاذب («مهاجرت به Codeberg» در
+# برابر «اختلال Codeberg»، 0.866) هر دو در آن‌اند. یک آستانه جدا نمی‌کند،
+# ولی قضاوت زبانی روی همان جفت مشخص می‌کند.
+
+SAME_PROMPT = """\
+آیا این دو تیتر فارسی درباره‌ی یک خبر/رویدادِ واحد هستند؟
+
+«یک خبر» یعنی رویداد اصلی‌شان یکی است، نه فقط موضوع مشترک. اینها «نه» هستند:
+دو داستان متفاوت درباره‌ی یک شرکت؛ یک رویداد و واکنش جداگانه به آن؛ دو جنبه‌ی
+مختلف از دو رویداد مرتبط.
+
+تیتر A: {a}
+تیتر B: {b}
+
+فقط یک کلمه بنویس: بله یا نه."""
+
+
+def same_story(a: str, b: str, api_key: str, models: list[str], client: httpx.Client) -> bool:
+    """tiebreaker بله/خیر برای دو تیتر. Fail-open: هر خطا → False (پست می‌رود).
+
+    برخلاف summarize، TranslationError بالا نمی‌دهد: این قضاوت یک لایه‌ی
+    کمکی است و شکستش نباید پست را بلوکه کند.
+    """
+    payload = {
+        "contents": [{"parts": [{"text": SAME_PROMPT.format(a=a[:200], b=b[:200])}]}],
+        "generationConfig": {"temperature": 0.0, "maxOutputTokens": 8},
+    }
+    errors = []
+    for model in models:
+        resp = _ask(model, payload, api_key, client)
+        if resp is None:
+            errors.append(f"{model}: شلوغ")
+            continue
+        if resp.status_code == EXHAUSTED:
+            errors.append(f"{model}: سهمیه تمام")
+            continue
+        if resp.status_code != 200:
+            errors.append(f"{model}: {resp.status_code}")
+            continue
+        candidates = resp.json().get("candidates") or []
+        parts = (candidates[0].get("content", {}).get("parts") if candidates else None) or []
+        out = "".join(p.get("text", "") for p in parts).strip()
+        verdict = out.lower().startswith(("بله", "yes"))
+        log.info("tiebreak same_story (%s): «%s» → %s", model, out[:20], "همان" if verdict else "مختلف")
+        return verdict
+    log.warning("tiebreak same_story جواب نداد — پست می‌رود: %s", " | ".join(errors))
+    return False
