@@ -1,7 +1,5 @@
 {
  "seen": [
-  "6adf415ece126e8759a833a7",
-  "https://www.securityweek.com/?p=50383",
   "https://www.phoronix.com/news/Linux-7.5-drm-misc-next",
   "https://thehackernews.com/2026/10/volt-typhoon-used-covert-silent-train.html",
   "https://www.securityweek.com/?p=50387",
@@ -2999,18 +2997,20 @@
   "6b1be488c5c4c89e6fbbfd70",
   "gh:heygen-com/hyperframes",
   "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-  "https://www.securityweek.com/?p=51449"
+  "https://www.securityweek.com/?p=51449",
+  "https://slashdot.org/story/26/12/14/0657203/anthropic-ceo-dario-amodei-says-we-dont-know-how-ai-models-work-but-believes-its-safer-than-predicted?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "TheNextWeb=cf0ed5aae1b1e64307c70cd6c24fb287"
  ],
  "posted": {
   "viral": 1116,
-  "editorial": 1118
+  "editorial": 1119
  },
  "recent_labels": [
-  "Hi-Tech Mail",
   "GitHub Trending",
   "The Next Web",
   "GitHub Trending",
-  "The Hacker News"
+  "The Hacker News",
+  "Slashdot"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5185,20 +5185,22 @@
     "MICROSOFT"
    ],
    "at": "2026-12-14T12:04:56.642638+00:00"
+  },
+  {
+   "title": "چالش‌های امنیتی و ابهام در عملکرد مدل‌های هوش مصنوعی Anthropic",
+   "url": "https://slashdot.org/story/26/12/14/0657203/anthropic-ceo-dario-amodei-says-we-dont-know-how-ai-models-work-but-believes-its-safer-than-predicted?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "label": "Slashdot",
+   "pool": "editorial",
+   "score": 0.40943,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-14T12:54:00.171930+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "advancing",
-    "chip",
-    "design",
-    "models",
-    "openai"
-   ],
-   "at": "2026-11-19T01:54:54.178482+00:00",
-   "url": "openai.com/index/advancing-chip-design-with-our-models"
-  },
   {
    "sig": [
     "a000",
@@ -9997,21 +9999,28 @@
    ],
    "at": "2026-12-14T12:04:56.642638+00:00",
    "url": "thehackernews.com/2026/12/hackers-begin-probing-microsoft"
+  },
+  {
+   "sig": [
+    "amodei",
+    "anthropic",
+    "believes",
+    "ceo",
+    "dario",
+    "don",
+    "know",
+    "minutes",
+    "models",
+    "predicted",
+    "safer",
+    "tells",
+    "work"
+   ],
+   "at": "2026-12-14T12:54:00.171930+00:00",
+   "url": "slashdot.org/story/26/12/14/0657203/anthropic-ceo-dario-amodei-says-we-dont-know-how-ai-models-work-but-believes-its-safer-than-predicted"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n42nu2qpfd2a": [
-   106,
-   "2026-12-07T07:53:54.585540+00:00"
-  ],
-  "tg:hacker_news_feed/134543": [
-   151,
-   "2026-12-07T07:53:54.585540+00:00"
-  ],
-  "hn:50788058": [
-   147,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
   "hn:50787943": [
    224,
    "2026-12-07T08:54:01.033664+00:00"
@@ -12348,10 +12357,6 @@
    2731,
    "2026-12-14T10:54:03.310676+00:00"
   ],
-  "gh:abhinavxd/libredesk": [
-   773,
-   "2026-12-14T11:53:56.707258+00:00"
-  ],
   "hn:50883369": [
    517,
    "2026-12-14T11:53:56.707258+00:00"
@@ -12364,41 +12369,57 @@
    72,
    "2026-12-14T11:53:56.707258+00:00"
   ],
-  "tg:hacker_news_feed/134784": [
-   171,
-   "2026-12-14T11:53:56.707258+00:00"
-  ],
-  "tg:hacker_news_feed/134786": [
-   167,
-   "2026-12-14T11:53:56.707258+00:00"
-  ],
   "hn:50883499": [
    117,
-   "2026-12-14T11:53:56.707258+00:00"
-  ],
-  "tg:hacker_news_feed/134787": [
-   174,
    "2026-12-14T11:53:56.707258+00:00"
   ],
   "hn:50883376": [
    162,
    "2026-12-14T11:53:56.707258+00:00"
   ],
-  "gh:Alishahryar1/free-claude-code": [
-   500,
-   "2026-12-14T11:53:56.707258+00:00"
-  ],
-  "gh:Genymobile/scrcpy": [
-   165,
-   "2026-12-14T11:53:56.707258+00:00"
-  ],
   "hn:50883325": [
    62,
    "2026-12-14T11:53:56.707258+00:00"
   ],
+  "gh:abhinavxd/libredesk": [
+   773,
+   "2026-12-14T12:53:55.726281+00:00"
+  ],
+  "tg:hacker_news_feed/134784": [
+   171,
+   "2026-12-14T12:53:55.726281+00:00"
+  ],
+  "tg:hacker_news_feed/134786": [
+   167,
+   "2026-12-14T12:53:55.726281+00:00"
+  ],
+  "tg:hacker_news_feed/134787": [
+   174,
+   "2026-12-14T12:53:55.726281+00:00"
+  ],
+  "gh:Alishahryar1/free-claude-code": [
+   500,
+   "2026-12-14T12:53:55.726281+00:00"
+  ],
+  "gh:Genymobile/scrcpy": [
+   165,
+   "2026-12-14T12:53:55.726281+00:00"
+  ],
   "gh:KeygraphHQ/shannon": [
    672,
-   "2026-12-14T11:53:56.707258+00:00"
+   "2026-12-14T12:53:55.726281+00:00"
+  ],
+  "hn:50888574": [
+   247,
+   "2026-12-14T12:53:55.726281+00:00"
+  ],
+  "hn:50888073": [
+   142,
+   "2026-12-14T12:53:55.726281+00:00"
+  ],
+  "tg:hacker_news_feed/134791": [
+   207,
+   "2026-12-14T12:53:55.726281+00:00"
   ]
  },
  "skips": {
@@ -12434,7 +12455,7 @@
   "Neowin": 28,
   "Wired": 28,
   "TechRadar": 38,
-  "Slashdot": 36,
+  "Slashdot": 37,
   "404 Media": 77,
   "Xe Iaso": 6,
   "The Verge": 23,
@@ -12480,7 +12501,7 @@
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-12-12T08:05:02.444878+00:00",
-  "Slashdot": "2026-12-13T12:53:57.799088+00:00",
+  "Slashdot": "2026-12-14T12:54:00.172054+00:00",
   "404 Media": "2026-12-14T04:05:00.795925+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
@@ -17537,8 +17558,22 @@
    "votes": {},
    "message_id": 1965,
    "chat_id": -1004399820759
+  },
+  "358": {
+   "label": "Slashdot",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "چالش‌های امنیتی و ابهام در عملکرد مدل‌های هوش مصنوعی Anthropic",
+   "url": "https://slashdot.org/story/26/12/14/0657203/anthropic-ceo-dario-amodei-says-we-dont-know-how-ai-models-work-but-believes-its-safer-than-predicted?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "at": "2026-12-14T12:53:59.796388+00:00",
+   "votes": {},
+   "message_id": 1966,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 358,
+ "next_post_id": 359,
  "last_update_id": 276814760
 }
