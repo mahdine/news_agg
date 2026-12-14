@@ -1,12 +1,5 @@
 {
  "seen": [
-  "3222772",
-  "lobsters:uimyck",
-  "https://www.theregister.com/a/5306189",
-  "https://www.neowin.net/news/microsoft-reports-record-923-billion-revenue-as-azure-hits-332-billion-in-a-quarter/",
-  "https://techcrunch.com/?p=3182841",
-  "https://techcrunch.com/?p=3182880",
-  "https://www.neowin.net/news/google-cloud-revenue-doubles-to-307-billion-but-ai-infra-spending-hits-51-billion/",
   "urn:latent-space:post:post_211d308e-4494-4480-adc1-9d69c85efd19",
   "https://restofworld.org/2026/ai-tokenizer-tax-non-english-languages-cost-inequity/",
   "https://www.neowin.net/news/github-copilot-fusion-combines-multiple-ai-models-to-write-better-code-at-lower-cost/",
@@ -2999,18 +2992,25 @@
   "https://www.neowin.net/news/payment-provider-apexx-data-breach-impacts-sensitive-ryanair-jet2-customer-data/",
   "https://www.securityweek.com/?p=51394",
   "tg:hacker_news_feed/134785",
-  "hn:50883914"
+  "hn:50883914",
+  "11a33438000ba28c415a0409fcad08b2",
+  "hn:50886001",
+  "4f12bd1624df201411253075f3a25e01",
+  "3319821",
+  "https://www.neowin.net/news/facebook-instagram-whatsapp-and-other-meta-services-are-down-worldwide/",
+  "https://www.androidpolice.com/meta-outage-takes-down-whatsapp-instagram-facebook-worldwide/",
+  "TheNextWeb=c79883380756f3e62a53918ee51a3b2e"
  ],
  "posted": {
   "viral": 1114,
-  "editorial": 1115
+  "editorial": 1116
  },
  "recent_labels": [
-  "Hacker News Feed",
   "The Register",
   "404 Media",
   "The Next Web",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Hi-Tech Mail"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5118,19 +5118,23 @@
     "CHATBOT"
    ],
    "at": "2026-12-14T06:05:01.296761+00:00"
+  },
+  {
+   "title": "گزارش اختلالات گسترده در دسترسی به اینترنت و سرویس‌های آنلاین در روسیه",
+   "url": "https://hi-tech.mail.ru/news/145610-sboi-interneta-v-rossii/",
+   "source": "Hi-Tech Mail",
+   "label": "Hi-Tech Mail",
+   "pool": "editorial",
+   "score": 1.16401,
+   "topics": [
+    "NETWORK",
+    "CENSORSHIP",
+    "SHUTDOWN"
+   ],
+   "at": "2026-12-14T08:04:20.209274+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "codeberg",
-    "dns",
-    "seems",
-    "vanished"
-   ],
-   "at": "2026-11-18T14:54:12.603948+00:00",
-   "url": "news.ycombinator.com/item"
-  },
   {
    "sig": [
     "case",
@@ -9896,33 +9900,34 @@
    ],
    "at": "2026-12-14T06:05:01.296761+00:00",
    "url": "kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content"
+  },
+  {
+   "sig": [
+    "disrupted",
+    "down",
+    "downdetector",
+    "facebook",
+    "genshin",
+    "global",
+    "impact",
+    "instagram",
+    "meta",
+    "muse",
+    "other",
+    "outage",
+    "products",
+    "services",
+    "steam",
+    "takes",
+    "threads",
+    "whatsapp",
+    "worldwide"
+   ],
+   "at": "2026-12-14T08:04:20.209274+00:00",
+   "url": "hi-tech.mail.ru/news/145610-sboi-interneta-v-rossii"
   }
  ],
  "snapshots": {
-  "hn:50787024": [
-   109,
-   "2026-12-07T06:53:54.644903+00:00"
-  ],
-  "hn:50790663": [
-   112,
-   "2026-12-07T06:53:54.644903+00:00"
-  ],
-  "gh:jundot/omlx": [
-   306,
-   "2026-12-07T07:53:54.585540+00:00"
-  ],
-  "hn:50787563": [
-   530,
-   "2026-12-07T07:53:54.585540+00:00"
-  ],
-  "hn:50787397": [
-   843,
-   "2026-12-07T07:53:54.585540+00:00"
-  ],
-  "hn:50787332": [
-   1314,
-   "2026-12-07T07:53:54.585540+00:00"
-  ],
   "hn:50787125": [
    133,
    "2026-12-07T07:53:54.585540+00:00"
@@ -12175,26 +12180,6 @@
    214,
    "2026-12-14T04:54:04.010289+00:00"
   ],
-  "gh:AlexsJones/llmfit": [
-   202,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
-  "hn:50883369": [
-   343,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
-  "hn:50881180": [
-   287,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
-  "hn:50880582": [
-   255,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
-  "hn:50880426": [
-   1667,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
   "hn:50880229": [
    850,
    "2026-12-14T05:54:05.467698+00:00"
@@ -12231,73 +12216,117 @@
    163,
    "2026-12-14T05:54:05.467698+00:00"
   ],
-  "tg:hacker_news_feed/134773": [
-   169,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
-  "tg:hacker_news_feed/134775": [
-   181,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
-  "tg:hacker_news_feed/134776": [
-   170,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
-  "tg:hacker_news_feed/134777": [
-   157,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
-  "tg:hacker_news_feed/134781": [
-   157,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ld22m4gb2q": [
-   324,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lhao6ikk2z": [
-   43,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4l5zknbws25": [
    168,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4llbdyy432d": [
-   9,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lprwibis2c": [
-   55,
    "2026-12-14T05:54:05.467698+00:00"
   ],
   "hn:50883914": [
    927,
    "2026-12-14T05:54:05.467698+00:00"
   ],
-  "hn:50882876": [
-   347,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
-  "tg:hacker_news_feed/134784": [
-   164,
-   "2026-12-14T05:54:05.467698+00:00"
-  ],
   "tg:hacker_news_feed/134785": [
    178,
    "2026-12-14T05:54:05.467698+00:00"
   ],
-  "tg:hacker_news_feed/134786": [
+  "gh:AlexsJones/llmfit": [
+   202,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "hn:50883369": [
+   434,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "hn:50881180": [
+   321,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "hn:50880582": [
+   275,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "hn:50880426": [
+   1850,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "tg:hacker_news_feed/134773": [
+   169,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "tg:hacker_news_feed/134775": [
+   182,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "tg:hacker_news_feed/134776": [
+   173,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "tg:hacker_news_feed/134777": [
    158,
-   "2026-12-14T05:54:05.467698+00:00"
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "tg:hacker_news_feed/134781": [
+   159,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ld22m4gb2q": [
+   327,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lhao6ikk2z": [
+   45,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4llbdyy432d": [
+   10,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lprwibis2c": [
+   61,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "hn:50882876": [
+   461,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "tg:hacker_news_feed/134784": [
+   168,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "tg:hacker_news_feed/134786": [
+   161,
+   "2026-12-14T07:54:06.707162+00:00"
   ],
   "hn:50883499": [
-   77,
-   "2026-12-14T05:54:05.467698+00:00"
+   95,
+   "2026-12-14T07:54:06.707162+00:00"
   ],
   "tg:hacker_news_feed/134787": [
-   159,
-   "2026-12-14T05:54:05.467698+00:00"
+   171,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "hn:50886001": [
+   67,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "hn:50883376": [
+   103,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "tg:hacker_news_feed/134788": [
+   151,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "tg:hacker_news_feed/134789": [
+   152,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "tg:hacker_news_feed/134790": [
+   151,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4mb436gtg2i": [
+   124,
+   "2026-12-14T07:54:06.707162+00:00"
   ]
  },
  "skips": {
@@ -12358,7 +12387,7 @@
   "Simon Willison RSS": 6,
   "vc.ru": 16,
   "SecurityWeek": 18,
-  "Hi-Tech Mail": 51,
+  "Hi-Tech Mail": 52,
   "MIT Tech Review": 1,
   "Filippo Valsorda": 4,
   "Dan Luu": 1,
@@ -12404,7 +12433,7 @@
   "Simon Willison RSS": "2026-11-09T05:54:14.907823+00:00",
   "vc.ru": "2026-11-22T08:55:23.450509+00:00",
   "SecurityWeek": "2026-11-13T15:54:47.415043+00:00",
-  "Hi-Tech Mail": "2026-11-22T09:53:04.153449+00:00",
+  "Hi-Tech Mail": "2026-12-14T08:04:20.209392+00:00",
   "MIT Tech Review": "2026-11-02T13:54:53.911216+00:00",
   "Filippo Valsorda": "2026-12-05T12:53:52.873959+00:00",
   "Dan Luu": "2026-11-03T05:54:58.391973+00:00",
@@ -17364,8 +17393,23 @@
    "votes": {},
    "message_id": 1960,
    "chat_id": -1004399820759
+  },
+  "353": {
+   "label": "Hi-Tech Mail",
+   "pool": "editorial",
+   "topics": [
+    "NETWORK",
+    "CENSORSHIP",
+    "SHUTDOWN"
+   ],
+   "title": "گزارش اختلالات گسترده در دسترسی به اینترنت و سرویس‌های آنلاین در روسیه",
+   "url": "https://hi-tech.mail.ru/news/145610-sboi-interneta-v-rossii/",
+   "at": "2026-12-14T07:54:13.973465+00:00",
+   "votes": {},
+   "message_id": 1961,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 353,
+ "next_post_id": 354,
  "last_update_id": 276814760
 }
