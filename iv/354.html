@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تشخیص مدل‌های زبانی بزرگ (LLM) مناسب برای سخت‌افزار شما</title>
+<meta name="description" content="ببینید کدام مدل‌های زبانی بزرگ (LLM) متن‌باز را می‌توانید به‌راحتی روی سخت‌افزار خود اجرا کنید. llmfit پردازنده (CPU)، رم سیستم، پردازنده گرافیکی (GPU…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="تشخیص مدل‌های زبانی بزرگ (LLM) مناسب برای سخت‌افزار شما">
+<meta property="og:description" content="ببینید کدام مدل‌های زبانی بزرگ (LLM) متن‌باز را می‌توانید به‌راحتی روی سخت‌افزار خود اجرا کنید. llmfit پردازنده (CPU)، رم سیستم، پردازنده گرافیکی (GPU…">
+<meta property="og:url" content="https://github.com/AlexsJones/llmfit">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/b45f79d1e454bc347f5071cb33493739ed4ef5edf73160a4935b0084173f09fc/AlexsJones/llmfit">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تشخیص مدل‌های زبانی بزرگ (LLM) مناسب برای سخت‌افزار شما">
+<meta name="twitter:description" content="ببینید کدام مدل‌های زبانی بزرگ (LLM) متن‌باز را می‌توانید به‌راحتی روی سخت‌افزار خود اجرا کنید. llmfit پردازنده (CPU)، رم سیستم، پردازنده گرافیکی (GPU…">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/b45f79d1e454bc347f5071cb33493739ed4ef5edf73160a4935b0084173f09fc/AlexsJones/llmfit">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/b45f79d1e454bc347f5071cb33493739ed4ef5edf73160a4935b0084173f09fc/AlexsJones/llmfit" alt="" loading="lazy">
+<h1>تشخیص مدل‌های زبانی بزرگ (LLM) مناسب برای سخت‌افزار شما</h1>
+<p class="meta">GitHub Trending  ·  2026-12-14</p>
+<p>ببینید کدام مدل‌های زبانی بزرگ (LLM) متن‌باز را می‌توانید به‌راحتی روی سخت‌افزار خود اجرا کنید. llmfit پردازنده (CPU)، رم سیستم، پردازنده گرافیکی (GPU)، حافظه ویدیویی (VRAM) و پیکربندی شتاب‌دهنده شما را بررسی می‌کند تا مدل‌های مناسب را در کوانتیزاسیون‌های محبوب پیشنهاد دهد.</p>
+<p>🖧 جدید: حالت کلاستر — بزرگ‌ترین مدلی که کلاستر GPU شما می‌تواند ارائه دهد. llmfit را به سمت یک کلاستر Kubernetes (با دستور llmfit cluster init --kubernetes)، یک داشبورد Ray یا یک فایل cluster.toml دست‌نویس هدایت کنید. این ابزار، مدل‌های قابل‌اجرا با vLLM از یک خانواده مدل را در برابر GPUهایی که در حال حاضر آزاد هستند رتبه‌بندی می‌کند، نشان می‌دهد که یک چیدمان موازی‌سازی تانسور/پایپ‌لاین چه مقدار از GPUها را اشغال می‌کند و تعداد نشست‌های همزمان را تخمین می‌زند. در محیط TUI کلید K را فشار دهید یا دستور llmfit cluster plan &lt;family&gt; را اجرا کنید. راهنمای کلاستر را مطالعه کنید →</p>
+<p>📊 جدید: بنچمارک و اشتراک‌گذاری — اعداد واقعی از دستگاه شما، تخمین‌های بهتر برای همه. یک مدل را دانلود و اجرا کنید و سرعت واقعی (tok/s) را روی سخت‌افزار خود بسنجید؛ سپس نتایج را مستقیماً از طریق TUI به عنوان یک PR به پروژه ارسال کنید. بدون نیاز به gh CLI یا حساب کاربری شخص ثالث. هر اجرا ابتدا به‌صورت محلی ذخیره می‌شود، اندازه‌گیری‌های شما جایگزین تخمین‌ها در جدول تناسب می‌شود و هر ارسالِ تأییدشده در نسخه بعدی منتشر می‌گردد: هر کسی که سخت‌افزار مشابهی داشته باشد، پیش از اجرای بنچمارک، اعداد اندازه‌گیری‌شده (✓) را مشاهده خواهد کرد. راهنمای گام‌به‌گام بنچمارک را مطالعه کنید →</p>
+<p>- تشخیص خودکار سخت‌افزار: شناسایی هسته‌های CPU، رم سیستم، GPUهای مجزا/یکپارچه موجود، VRAM و معماری حافظه یکپارچه (NVIDIA CUDA، Apple Silicon، AMD ROCm، Intel OneAPI).</p>
+<p>- موتور سازگاری مدل: تحلیل تعداد پارامترهای مدل، طول متن (Context) و فرمت‌های کوانتیزاسیون (GGUF، AWQ، GPTQ، EXL2) برای پیش‌بینی میزان اشغال حافظه و عملکرد توکن بر ثانیه.</p>
+<p>- رابط کاربری تعاملی TUI و داشبورد وب: انتخاب بین یک رابط ترمینال سبک و بدون وابستگی یا یک داشبورد وب با امکانات کامل.</p>
+<p>- نقطه پایانی REST API: ارائه نقاط پایانی استاندارد HTTP JSON (/api/v1/system و /api/v1/models) برای ادغام در ارکستراتورها، داشبوردها و خط لوله‌های استقرار خودکار.</p>
+<p>- پشتیبانی چند پلتفرمی: macOS (Apple Silicon و Intel)، Linux (x86_64 و ARM64) و Windows (x86_64).</p>
+<p>- صدها مدل و ارائه‌دهنده. تنها با یک دستور بفهمید چه چیزی روی سخت‌افزار شما اجرا می‌شود.</p>
+<p>یک ابزار ترمینالی که مدل‌های LLM را متناسب با رم، CPU و GPU سیستم شما تنظیم می‌کند. این ابزار سخت‌افزار شما را شناسایی کرده، هر مدل را از نظر کیفیت، سرعت، تناسب و ابعاد متن (Context) امتیازدهی می‌کند و به شما می‌گوید کدام‌یک واقعاً روی دستگاه شما به‌خوبی اجرا می‌شوند.</p>
+<p>این ابزار همراه با یک TUI تعاملی (پیش‌فرض) و حالت CLI کلاسیک عرضه می‌شود. از تنظیمات چند GPU، معماری‌های MoE، انتخاب پویای کوانتیزاسیون، تخمین سرعت و ارائه‌دهندگان زمان اجرای محلی (Ollama، llama.cpp، MLX، Docker Model Runner، LM Studio) پشتیبانی می‌کند.</p>
+<p>- sympozium — مدیریت ایجنت‌ها در Kubernetes.</p>
+<p>- llmserve — یک TUI ساده برای ارائه مدل‌های LLM محلی. یک مدل انتخاب کنید، یک بک‌اند انتخاب کنید و آن را اجرا کنید.</p>
+<p>- llama-panel — یک اپلیکیشن بومی macOS برای مدیریت نمونه‌های محلی llama-server.</p>
+<p>- llmfit-gui — یک نسخه بتای ویندوز که توسط جامعه کاربری نگهداری می‌شود (PowerShell + WinForms). پروژه llmfit آن را نگهداری نمی‌کند. این ابزار توصیه‌ها را مرور می‌کند، مدل‌ها را در LM Studio یا Ollama دانلود کرده و بنچمارک‌ها را از یک پنجره دسکتاپ اجرا می‌کند.</p>
+<p>winget install --exact --id AlexsJones.llmfit</p>
+<p>scoop install llmfit</p>
+<p>اگر Scoop نصب نیست، راهنمای نصب Scoop را دنبال کنید.</p>
+<p>باینری از پیش ساخته شده (توصیه‌شده، روی تمام نسخه‌های macOS/Linux کار می‌کند):</p>
+<p>brew install AlexsJones/llmfit/llmfit</p>
+<p>یا از فرمول homebrew-core که در نسخه‌های macOS بدون bottle، از سورس کامپایل می‌شود:</p>
+<p>brew install llmfit</p>
+<p>port install llmfit</p>
+<p>curl -fsSL https://llmfit.axjns.dev/install.sh | sh</p>
+<p>این دستور آخرین نسخه باینری را از GitHub دانلود کرده و در /usr/local/bin (یا ~/.local/bin در صورت عدم دسترسی sudo) نصب می‌کند.</p>
+<p>نصب در ~/.local/bin بدون sudo:</p>
+<p>curl -fsSL https://llmfit.axjns.dev/install.sh | sh -s -- --local</p>
+<p>برای نصب یا به‌روزرسانی llmfit:</p>
+<p>uv tool install -U llmfit</p>
+<p>برای اجرا بدون نصب:</p>
+<p>uvx llmfit</p>
+<p>شما همچنین می‌توانید llmfit را به عنوان یک بسته پایتون به روش معمول با ابزارهایی مانند pip یا uv نصب کنید.</p>
+<p>باینری‌های منتشر شده برای Linux، macOS و Windows را مستقیماً از صفحه GitHub Releases دانلود کنید. باینری‌های ویندوز تنها زمانی منتشر می‌شوند که job مربوط به sign-windows آن نسخه، آن‌ها را امضا، بسته‌بندی مجدد و چک‌سام‌گذاری کرده باشد؛ اگر امضا نادیده گرفته شود یا شکست بخورد، فایل‌های ویندوز نگه داشته شده و با اجرای مجدد گردش کار انتشار (با درخواست‌های امضای جدید تأیید شده) پیوست می‌شوند، نه اینکه بدون امضا ارسال شوند. نسخه‌های قبل از v1.1.19 این محافظت را نداشتند، بنابراین اگر به باینری امضا شده نیاز دارید، امضای فایل اجرایی را در نسخه‌های قدیمی‌تر بررسی کنید.</p>
+<p>llmfit یک ایمیج داکر چندمعماری (ghcr.io/alexsjones/llmfit) ارائه می‌دهد که از هر دو حالت CLI/TUI تعاملی و حالت بدون رابط کاربری (Headless) وب/API پشتیبانی می‌کند.</p>
+<p>برای اجرای TUI تعاملی، فلگ سراسری --tui را ارسال کنید:</p>
+<p>docker run -it --rm ghcr.io/alexsjones/llmfit --tui</p>
+<p>این دستور JSON را از دستور llmfit recommend چاپ می‌کند.</p>
+<p>docker run ghcr.io/alexsjones/llmfit</p>
+<p>این دستور JSON را از دستور llmfit recommend چاپ می‌کند. این JSON می‌تواند با jq بیشتر پرس‌وجو شود.</p>
+<p>podman run ghcr.io/alexsjones/llmfit recommend --use-case coding | jq &#x27;.models[].name&#x27;</p>
+<p>برای اجرای TUI تعاملی، فلگ سراسری --tui را ارسال کنید:</p>
+<p>docker run --rm -it ghcr.io/alexsjones/llmfit --tui</p>
+<p>git clone https://github.com/AlexsJones/llmfit.git</p>
+<p>cd llmfit</p>
+<p>cargo build --release</p>
+<p># باینری در target/release/llmfit قرار دارد</p>
+<p>llmfit را در ترمینال خود بدون فلگ اجرا کنید تا مرورگر تعاملی شروع شود:</p>
+<p>llmfit          # TUI تعاملی: سخت‌افزار شما، هر مدل، رتبه‌بندی شده</p>
+<p>TUI مشخصات شناسایی‌شده شما را در بالا و هر مدل را از نظر تناسب، سرعت، کیفیت و متن (Context) امتیازدهی شده نشان می‌دهد. برای ناوبری، برنامه‌ریزی، شبیه‌سازی، دانلود، جدول امتیازات جامعه و بنچمارک، راهنمای TUI را ببینید.</p>
+<p>کلیدهای میانبر در TUI:</p>
+<p>- b : باز کردن بنچمارک‌های جامعه؛ I : باز کردن بنچمارک‌های استنتاج زنده</p>
+<p>- h : نمایش راهنما و کلیدهای میانبر</p>
+<p>- ↑ / ↓ یا k / j : حرکت بین آیتم‌های لیست</p>
+<p>- / : فیلتر کردن مدل‌ها بر اساس نام، خانواده یا کوانتیزاسیون</p>
+<p>- Esc : پاک کردن جستجو / بازگشت</p>
+<p># چاپ تله‌متری سخت‌افزار و مدل‌های پیشنهادی در خروجی استاندارد</p>
+<p>llmfit recommend</p>
+<p># خروجی پروفایل سیستم و توصیه‌ها در قالب JSON خام</p>
+<p>llmfit recommend --json</p>
+<p># تخمین ظرفیت SSD برای نگهداری سه مدل قابل اجرا</p>
+<p>llmfit storage --keep 3 --selection largest --json</p>
+<p># شروع سرور API بومی HTTP</p>
+<p>llmfit serve --host 0.0.0.0 --port 8787</p>
+<p>برای انتخاب، رزرو سیستم‌عامل، فضای دانلود، فضای خالی و شبیه‌سازی سخت‌افزار، به بخش ذخیره‌سازی کتابخانه مدل مراجعه کنید.</p>
+<p>docker run -d -p 8787:8787 ghcr.io/alexsjones/llmfit serve</p>
+<p>services:</p>
+<p>llmfit:</p>
+<p>image: ghcr.io/alexsjones/llmfit:latest</p>
+<p>container_name: llmfit</p>
+<p>restart: unless-stopped</p>
+<p>command: [&quot;serve&quot;, &quot;--host&quot;, &quot;0.0.0.0&quot;, &quot;--port&quot;, &quot;8787&quot;]</p>
+<p>ports:</p>
+<p>- &quot;8787:8787&quot;</p>
+<p>healthcheck:</p>
+<p>test: [&quot;CMD&quot;, &quot;curl&quot;, &quot;-f&quot;, &quot;http://localhost:8787/health&quot;]</p>
+<p>interval: 15s</p>
+<p>timeout: 5s</p>
+<p>retries: 3</p>
+<p>start_period: 10s</p>
+<p>برای اسکریپت‌ها، ایجنت‌ها و خروجی ترمینال کلاسیک:</p>
+<p>llmfit fit                    # جدول تمام مدل‌ها رتبه‌بندی شده بر اساس تناسب</p>
+<p>llmfit fit --show-incompatible # نمایش مدل‌های ناسازگار با بک‌اند به عنوان غیرقابل اجرا</p>
+<p>llmfit recommend --json       # بهترین انتخاب‌ها به صورت JSON (برای مصرف ایجنت/اسکریپت)</p>
+<p>llmfit info &quot;&lt;model&gt;&quot;         # یک مدل: تحلیل تناسب، مبنای تخمین، تأیید دستورات</p>
+<p>llmfit bench                  # اندازه‌گیری tok/s و ارزیابی پرامپت Ollama در برابر ارائه‌دهنده در حال اجرای شما</p>
+<p>llmfit doctor                 # گزارش تشخیص سخت‌افزار برای گزارش‌های باگ</p>
+<p>llmfit serve                  # شروع رابط کاربری وب و API</p>
+<p>مرجع کامل: CLI و اتوماسیون.</p>
+<p>پیش‌نمایش: تاکنون فقط در برابر یک داشبورد Ray آزمایشی تست شده است. اگر Ray را اجرا می‌کنید، لطفاً خروجی curl &lt;dashboard&gt;/nodes?view=summary را در یک issue به اشتراک بگذارید.</p>
+<p>بررسی کنید کدام مدل‌ها در چندین دستگاه جا می‌شوند، مانند 3 × DGX Spark یا چند سرور چند-GPU که Ray و vLLM را اجرا می‌کنند:</p>
+<p>- پیش از راه‌اندازی بدانید: قبل از اینکه یک ساعت وقت صرف راه‌اندازی vLLM کنید، بفهمید آیا یک مدل در دستگاه‌های شما جا می‌شود یا خیر.</p>
+<p>- تقسیم‌بندی‌هایی که vLLM رد می‌کند را شناسایی کنید: اکثر مدل‌ها را نمی‌توان به 3 روش در 3 GPU تقسیم کرد. llmfit تقسیم‌بندی‌ای را انتخاب می‌کند که vLLM بپذیرد، یا اعلام می‌کند هیچ‌کدام جا نمی‌شوند، به‌جای اینکه اجازه دهد vLLM در هنگام راه‌اندازی کرش کند.</p>
+<p>- یک فایل قابل بررسی: کشف Ray یک فایل cluster.toml واحد می‌نویسد، بنابراین شما...</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/AlexsJones/llmfit">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
