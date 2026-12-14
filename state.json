@@ -1,8 +1,5 @@
 {
  "seen": [
-  "695ff3f3f68acf71d298da25",
-  "69b81ce77b39c7582d3336f8",
-  "5b55ad761827bfbc2fab42d7830caede",
   "c1dc17fa9a66cd274151b071cd621046",
   "264a65f4898154ee46162a8a3d53693f",
   "3222772",
@@ -2999,18 +2996,21 @@
   "lobsters:y0zb5t",
   "https://www.theregister.com/a/5316267",
   "https://slashdot.org/story/26/12/14/0244215/microsoft-has-broken-its-own-cloud-again---this-time-azure-storage-and-a-dozen-downstream-services?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4lphgayxr2q"
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4lphgayxr2q",
+  "TheNextWeb=2804856ec7c9a0d142282793e619bda6",
+  "https://www.neowin.net/news/payment-provider-apexx-data-breach-impacts-sensitive-ryanair-jet2-customer-data/",
+  "https://www.securityweek.com/?p=51394"
  ],
  "posted": {
   "viral": 1113,
-  "editorial": 1114
+  "editorial": 1115
  },
  "recent_labels": [
-  "TechSpot",
   "The Verge",
   "Hacker News Feed",
   "The Register",
-  "404 Media"
+  "404 Media",
+  "The Next Web"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5091,19 +5091,22 @@
     "AI"
    ],
    "at": "2026-12-14T04:05:00.795773+00:00"
+  },
+  {
+   "title": "نشت گسترده اطلاعات مسافران در پی حملات سایبری به شرکت‌های هواپیمایی",
+   "url": "https://thenextweb.com/news/apexx-breach-exposes-575000-ryanair-and-jet2-passengers-wizz-air-also-hit",
+   "source": "The Next Web",
+   "label": "The Next Web",
+   "pool": "editorial",
+   "score": 0.49601,
+   "topics": [
+    "SECURITY",
+    "BREACH"
+   ],
+   "at": "2026-12-14T05:04:57.277802+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "carbon",
-    "gemini",
-    "long",
-    "taking"
-   ],
-   "at": "2026-11-18T12:53:52.261066+00:00",
-   "url": "kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long"
-  },
   {
    "sig": [],
    "at": "2026-11-18T13:54:08.012987+00:00",
@@ -9847,17 +9850,34 @@
    ],
    "at": "2026-12-14T04:05:00.795773+00:00",
    "url": "404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout"
+  },
+  {
+   "sig": [
+    "air",
+    "apexx",
+    "avant",
+    "breach",
+    "close",
+    "customer",
+    "data",
+    "exposes",
+    "hit",
+    "impacts",
+    "jet2",
+    "million",
+    "passengers",
+    "payment",
+    "people",
+    "provider",
+    "ryanair",
+    "sensitive",
+    "wizz"
+   ],
+   "at": "2026-12-14T05:04:57.277802+00:00",
+   "url": "thenextweb.com/news/apexx-breach-exposes-575000-ryanair-and-jet2-passengers-wizz-air-also-hit"
   }
  ],
  "snapshots": {
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3zfs4ymec2c": [
-   5,
-   "2026-12-07T05:54:07.111085+00:00"
-  ],
-  "hn:50790856": [
-   114,
-   "2026-12-07T05:54:07.111085+00:00"
-  ],
   "tg:hacker_news_feed/134540": [
    150,
    "2026-12-07T05:54:07.111085+00:00"
@@ -12118,137 +12138,145 @@
    152,
    "2026-12-14T01:54:18.144091+00:00"
   ],
-  "gh:AlexsJones/llmfit": [
-   202,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
   "tg:hacker_news_feed/134765": [
    173,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "tg:hacker_news_feed/134767": [
-   151,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "tg:hacker_news_feed/134768": [
-   160,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4kvnjxv5k2d": [
-   130,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "hn:50883369": [
-   246,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "hn:50881180": [
-   247,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "hn:50880582": [
-   234,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "hn:50880426": [
-   1449,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "hn:50880229": [
-   777,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "hn:50879862": [
-   859,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "hn:50879762": [
-   516,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "hn:50879699": [
-   202,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "hn:50879674": [
-   208,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "hn:50878719": [
-   211,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "tg:hacker_news_feed/134769": [
-   178,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "tg:hacker_news_feed/134770": [
-   210,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "tg:hacker_news_feed/134771": [
-   167,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "tg:hacker_news_feed/134772": [
-   160,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "tg:hacker_news_feed/134773": [
-   165,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "tg:hacker_news_feed/134775": [
-   180,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "tg:hacker_news_feed/134776": [
-   166,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "tg:hacker_news_feed/134777": [
-   154,
-   "2026-12-14T03:54:05.852172+00:00"
-  ],
-  "tg:hacker_news_feed/134781": [
-   156,
    "2026-12-14T03:54:05.852172+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4lphgayxr2q": [
    418,
    "2026-12-14T03:54:05.852172+00:00"
   ],
+  "gh:AlexsJones/llmfit": [
+   202,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "tg:hacker_news_feed/134767": [
+   151,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "tg:hacker_news_feed/134768": [
+   160,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4kvnjxv5k2d": [
+   132,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "hn:50883369": [
+   292,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "hn:50881180": [
+   261,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "hn:50880582": [
+   244,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "hn:50880426": [
+   1566,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "hn:50880229": [
+   809,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "hn:50879862": [
+   874,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "hn:50879762": [
+   539,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "hn:50879699": [
+   217,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "hn:50879674": [
+   214,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "hn:50878719": [
+   214,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "tg:hacker_news_feed/134769": [
+   178,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "tg:hacker_news_feed/134770": [
+   211,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "tg:hacker_news_feed/134771": [
+   167,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "tg:hacker_news_feed/134772": [
+   162,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "tg:hacker_news_feed/134773": [
+   166,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "tg:hacker_news_feed/134775": [
+   180,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "tg:hacker_news_feed/134776": [
+   167,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "tg:hacker_news_feed/134777": [
+   154,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "tg:hacker_news_feed/134781": [
+   157,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ld22m4gb2q": [
-   316,
-   "2026-12-14T03:54:05.852172+00:00"
+   314,
+   "2026-12-14T04:54:04.010289+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lhao6ikk2z": [
-   38,
-   "2026-12-14T03:54:05.852172+00:00"
+   43,
+   "2026-12-14T04:54:04.010289+00:00"
   ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4l5zknbws25": [
-   162,
-   "2026-12-14T03:54:05.852172+00:00"
+   165,
+   "2026-12-14T04:54:04.010289+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4llbdyy432d": [
    8,
-   "2026-12-14T03:54:05.852172+00:00"
+   "2026-12-14T04:54:04.010289+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lprwibis2c": [
-   38,
-   "2026-12-14T03:54:05.852172+00:00"
+   48,
+   "2026-12-14T04:54:04.010289+00:00"
   ],
   "hn:50883914": [
-   370,
-   "2026-12-14T03:54:05.852172+00:00"
+   658,
+   "2026-12-14T04:54:04.010289+00:00"
   ],
   "hn:50882876": [
-   293,
-   "2026-12-14T03:54:05.852172+00:00"
+   316,
+   "2026-12-14T04:54:04.010289+00:00"
   ],
   "tg:hacker_news_feed/134784": [
-   154,
-   "2026-12-14T03:54:05.852172+00:00"
+   160,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "tg:hacker_news_feed/134785": [
+   166,
+   "2026-12-14T04:54:04.010289+00:00"
+  ],
+  "tg:hacker_news_feed/134786": [
+   150,
+   "2026-12-14T04:54:04.010289+00:00"
   ]
  },
  "skips": {
@@ -12302,7 +12330,7 @@
   "InfoQ": 19,
   "The Register": 31,
   "Phoronix": 28,
-  "The Next Web": 30,
+  "The Next Web": 31,
   "Android Police": 20,
   "Ars Technica": 2,
   "Simon Willison": 6,
@@ -12348,7 +12376,7 @@
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-14T03:05:08.386106+00:00",
   "Phoronix": "2026-12-12T11:04:55.864031+00:00",
-  "The Next Web": "2026-12-13T15:04:51.697061+00:00",
+  "The Next Web": "2026-12-14T05:04:57.277931+00:00",
   "Android Police": "2026-11-11T05:54:23.447205+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-05T08:53:56.753907+00:00",
@@ -17286,8 +17314,22 @@
    "votes": {},
    "message_id": 1958,
    "chat_id": -1004399820759
+  },
+  "351": {
+   "label": "The Next Web",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "BREACH"
+   ],
+   "title": "نشت گسترده اطلاعات مسافران در پی حملات سایبری به شرکت‌های هواپیمایی",
+   "url": "https://thenextweb.com/news/apexx-breach-exposes-575000-ryanair-and-jet2-passengers-wizz-air-also-hit",
+   "at": "2026-12-14T04:54:05.552239+00:00",
+   "votes": {},
+   "message_id": 1959,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 351,
+ "next_post_id": 352,
  "last_update_id": 276814760
 }
