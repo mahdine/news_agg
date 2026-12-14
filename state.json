@@ -1,7 +1,5 @@
 {
  "seen": [
-  "6ae26ce68025c0ad4677bab7",
-  "https://www.theregister.com/a/5306204",
   "https://www.theregister.com/a/5305915",
   "https://www.phoronix.com/news/Linux-7.4-KSMBD",
   "6adf415ece126e8759a833a7",
@@ -2999,18 +2997,20 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4mb436gtg2i",
   "tg:hacker_news_feed/134788",
   "TheNextWeb=a53358bf3dd2cd4d9b3dc3e1857cc8ec",
-  "https://www.neowin.net/news/south-koreas-ai-for-all-service-aims-to-lessen-reliance-on-foreign-ai-tech-like-chatgpt/"
+  "https://www.neowin.net/news/south-koreas-ai-for-all-service-aims-to-lessen-reliance-on-foreign-ai-tech-like-chatgpt/",
+  "6b1be488c5c4c89e6fbbfd70",
+  "gh:heygen-com/hyperframes"
  ],
  "posted": {
-  "viral": 1115,
+  "viral": 1116,
   "editorial": 1117
  },
  "recent_labels": [
-  "The Next Web",
   "Hacker News Feed",
   "Hi-Tech Mail",
   "GitHub Trending",
-  "The Next Web"
+  "The Next Web",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5159,22 +5159,21 @@
     "CHATBOT"
    ],
    "at": "2026-12-14T10:05:19.992112+00:00"
+  },
+  {
+   "title": "ابزار متن‌باز HyperFrames برای ساخت و ویرایش ویدیو با هوش مصنوعی",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.3536,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-14T11:05:03.500665+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "happens",
-    "language",
-    "prevent",
-    "regularly",
-    "users",
-    "way",
-    "where"
-   ],
-   "at": "2026-11-18T17:53:57.796949+00:00",
-   "url": "xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/cve-2026-123633"
-  },
   {
    "sig": [
     "across",
@@ -9969,21 +9968,41 @@
    ],
    "at": "2026-12-14T10:05:19.992112+00:00",
    "url": "thenextweb.com/news/south-korea-ai-for-all-free-service-launch"
+  },
+  {
+   "sig": [
+    "any",
+    "app",
+    "claude",
+    "code",
+    "codex",
+    "create",
+    "edit",
+    "editor",
+    "footage",
+    "free",
+    "heygen",
+    "heygen-com",
+    "html",
+    "hyperframes",
+    "mp4",
+    "open-source",
+    "own",
+    "remake",
+    "render",
+    "stars",
+    "studio",
+    "today",
+    "total",
+    "typescript",
+    "video",
+    "write"
+   ],
+   "at": "2026-12-14T11:05:03.500665+00:00",
+   "url": "github.com/heygen-com/hyperframes"
   }
  ],
  "snapshots": {
-  "hn:50787125": [
-   133,
-   "2026-12-07T07:53:54.585540+00:00"
-  ],
-  "tg:hacker_news_feed/134527": [
-   157,
-   "2026-12-07T07:53:54.585540+00:00"
-  ],
-  "tg:hacker_news_feed/134528": [
-   154,
-   "2026-12-07T07:53:54.585540+00:00"
-  ],
   "tg:hacker_news_feed/134529": [
    166,
    "2026-12-07T07:53:54.585540+00:00"
@@ -12272,18 +12291,6 @@
    178,
    "2026-12-14T05:54:05.467698+00:00"
   ],
-  "gh:AlexsJones/llmfit": [
-   202,
-   "2026-12-14T08:54:03.482598+00:00"
-  ],
-  "hn:50883369": [
-   494,
-   "2026-12-14T09:54:12.330337+00:00"
-  ],
-  "hn:50881180": [
-   330,
-   "2026-12-14T08:54:03.482598+00:00"
-  ],
   "hn:50880582": [
    275,
    "2026-12-14T07:54:06.707162+00:00"
@@ -12296,8 +12303,32 @@
    169,
    "2026-12-14T07:54:06.707162+00:00"
   ],
+  "hn:50886001": [
+   67,
+   "2026-12-14T07:54:06.707162+00:00"
+  ],
+  "gh:AlexsJones/llmfit": [
+   202,
+   "2026-12-14T08:54:03.482598+00:00"
+  ],
+  "hn:50881180": [
+   330,
+   "2026-12-14T08:54:03.482598+00:00"
+  ],
   "tg:hacker_news_feed/134775": [
    182,
+   "2026-12-14T08:54:03.482598+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ld22m4gb2q": [
+   327,
+   "2026-12-14T08:54:03.482598+00:00"
+  ],
+  "tg:hacker_news_feed/134789": [
+   154,
+   "2026-12-14T08:54:03.482598+00:00"
+  ],
+  "tg:hacker_news_feed/134790": [
+   151,
    "2026-12-14T08:54:03.482598+00:00"
   ],
   "tg:hacker_news_feed/134776": [
@@ -12308,75 +12339,75 @@
    158,
    "2026-12-14T09:54:12.330337+00:00"
   ],
-  "tg:hacker_news_feed/134781": [
-   159,
-   "2026-12-14T09:54:12.330337+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ld22m4gb2q": [
-   327,
-   "2026-12-14T08:54:03.482598+00:00"
-  ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lhao6ikk2z": [
    48,
-   "2026-12-14T09:54:12.330337+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4llbdyy432d": [
-   10,
-   "2026-12-14T09:54:12.330337+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lprwibis2c": [
-   68,
    "2026-12-14T09:54:12.330337+00:00"
   ],
   "hn:50882876": [
    599,
    "2026-12-14T09:54:12.330337+00:00"
   ],
-  "tg:hacker_news_feed/134784": [
-   171,
-   "2026-12-14T09:54:12.330337+00:00"
-  ],
-  "tg:hacker_news_feed/134786": [
-   165,
-   "2026-12-14T09:54:12.330337+00:00"
-  ],
-  "hn:50883499": [
-   111,
-   "2026-12-14T09:54:12.330337+00:00"
-  ],
-  "tg:hacker_news_feed/134787": [
-   172,
-   "2026-12-14T09:54:12.330337+00:00"
-  ],
-  "hn:50886001": [
-   67,
-   "2026-12-14T07:54:06.707162+00:00"
-  ],
-  "hn:50883376": [
-   123,
-   "2026-12-14T09:54:12.330337+00:00"
-  ],
   "tg:hacker_news_feed/134788": [
    151,
    "2026-12-14T09:54:12.330337+00:00"
   ],
-  "tg:hacker_news_feed/134789": [
-   154,
-   "2026-12-14T08:54:03.482598+00:00"
-  ],
-  "tg:hacker_news_feed/134790": [
-   151,
-   "2026-12-14T08:54:03.482598+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4mb436gtg2i": [
    153,
    "2026-12-14T09:54:12.330337+00:00"
+  ],
+  "hn:50883369": [
+   504,
+   "2026-12-14T10:54:03.310676+00:00"
+  ],
+  "tg:hacker_news_feed/134781": [
+   159,
+   "2026-12-14T10:54:03.310676+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4llbdyy432d": [
+   10,
+   "2026-12-14T10:54:03.310676+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lprwibis2c": [
+   72,
+   "2026-12-14T10:54:03.310676+00:00"
+  ],
+  "tg:hacker_news_feed/134784": [
+   171,
+   "2026-12-14T10:54:03.310676+00:00"
+  ],
+  "tg:hacker_news_feed/134786": [
+   167,
+   "2026-12-14T10:54:03.310676+00:00"
+  ],
+  "hn:50883499": [
+   113,
+   "2026-12-14T10:54:03.310676+00:00"
+  ],
+  "tg:hacker_news_feed/134787": [
+   173,
+   "2026-12-14T10:54:03.310676+00:00"
+  ],
+  "hn:50883376": [
+   138,
+   "2026-12-14T10:54:03.310676+00:00"
+  ],
+  "gh:heygen-com/hyperframes": [
+   2731,
+   "2026-12-14T10:54:03.310676+00:00"
+  ],
+  "gh:Alishahryar1/free-claude-code": [
+   500,
+   "2026-12-14T10:54:03.310676+00:00"
+  ],
+  "gh:Genymobile/scrcpy": [
+   165,
+   "2026-12-14T10:54:03.310676+00:00"
   ]
  },
  "skips": {
   "Tom's Hardware": 9,
   "Article 19": 1,
-  "Wired": 33,
+  "Wired": 34,
   "TechRadar": 10,
   "Lobsters": 11,
   "Hacker News": 90,
@@ -12444,7 +12475,7 @@
   "Google AI": 2,
   "Rest of World": 1,
   "LangChain Blog": 2,
-  "GitHub Trending": 39,
+  "GitHub Trending": 40,
   "Hacker News Feed": 101
  },
  "last_post": {
@@ -12490,7 +12521,7 @@
   "Google AI": "2026-12-10T10:05:19.032273+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
-  "GitHub Trending": "2026-12-14T09:05:17.290323+00:00",
+  "GitHub Trending": "2026-12-14T11:05:03.500773+00:00",
   "Hacker News Feed": "2026-12-14T06:05:01.296896+00:00"
  },
  "posts": {
@@ -17481,8 +17512,21 @@
    "votes": {},
    "message_id": 1963,
    "chat_id": -1004399820759
+  },
+  "356": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI"
+   ],
+   "title": "ابزار متن‌باز HyperFrames برای ساخت و ویرایش ویدیو با هوش مصنوعی",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "at": "2026-12-14T10:54:07.618694+00:00",
+   "votes": {},
+   "message_id": 1964,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 356,
+ "next_post_id": 357,
  "last_update_id": 276814760
 }
