@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.phoronix.com/news/Linux-7.5-drm-misc-next",
-  "https://thehackernews.com/2026/10/volt-typhoon-used-covert-silent-train.html",
   "https://www.securityweek.com/?p=50387",
   "6ac53d249637ad55744650f4",
   "https://www.technologyreview.com/?p=1147824",
@@ -2999,18 +2997,20 @@
   "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
   "https://www.securityweek.com/?p=51449",
   "https://slashdot.org/story/26/12/14/0657203/anthropic-ceo-dario-amodei-says-we-dont-know-how-ai-models-work-but-believes-its-safer-than-predicted?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "TheNextWeb=cf0ed5aae1b1e64307c70cd6c24fb287"
+  "TheNextWeb=cf0ed5aae1b1e64307c70cd6c24fb287",
+  "tg:hacker_news_feed/134791",
+  "hn:50888574"
  ],
  "posted": {
-  "viral": 1116,
+  "viral": 1117,
   "editorial": 1119
  },
  "recent_labels": [
-  "GitHub Trending",
   "The Next Web",
   "GitHub Trending",
   "The Hacker News",
-  "Slashdot"
+  "Slashdot",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5198,29 +5198,22 @@
     "LLM"
    ],
    "at": "2026-12-14T12:54:00.171930+00:00"
+  },
+  {
+   "title": "تأخیر و عدم پرداخت درآمدهای توسعه‌دهندگان در پلتفرم GitHub Sponsors",
+   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "source": "tadhglewis.dev",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 1.02144,
+   "topics": [
+    "PROGRAMMING",
+    "OPENSOURCE"
+   ],
+   "at": "2026-12-14T14:06:09.226767+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "a000",
-    "addresses",
-    "answers",
-    "born",
-    "called",
-    "chip",
-    "cpu",
-    "dos",
-    "each",
-    "format",
-    "little-endian",
-    "registers",
-    "story",
-    "x86"
-   ],
-   "at": "2026-11-19T02:54:11.857869+00:00",
-   "url": "pikuma.com/blog/history-of-x86-4004-to-486"
-  },
   {
    "sig": [
     "affaan-m",
@@ -10018,21 +10011,24 @@
    ],
    "at": "2026-12-14T12:54:00.171930+00:00",
    "url": "slashdot.org/story/26/12/14/0657203/anthropic-ceo-dario-amodei-says-we-dont-know-how-ai-models-work-but-believes-its-safer-than-predicted"
+  },
+  {
+   "sig": [
+    "devs",
+    "dollars",
+    "github",
+    "open",
+    "paying",
+    "source",
+    "sponsors",
+    "still",
+    "thousands"
+   ],
+   "at": "2026-12-14T14:06:09.226767+00:00",
+   "url": "tadhglewis.dev/github-sponsors-not-paid"
   }
  ],
  "snapshots": {
-  "hn:50787943": [
-   224,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "hn:50787683": [
-   102,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
-  "lobsters:cljmxt": [
-   82,
-   "2026-12-07T08:54:01.033664+00:00"
-  ],
   "tg:hacker_news_feed/134530": [
    166,
    "2026-12-07T08:54:01.033664+00:00"
@@ -12383,43 +12379,55 @@
   ],
   "gh:abhinavxd/libredesk": [
    773,
-   "2026-12-14T12:53:55.726281+00:00"
+   "2026-12-14T13:54:17.264422+00:00"
   ],
   "tg:hacker_news_feed/134784": [
-   171,
-   "2026-12-14T12:53:55.726281+00:00"
+   172,
+   "2026-12-14T13:54:17.264422+00:00"
   ],
   "tg:hacker_news_feed/134786": [
    167,
-   "2026-12-14T12:53:55.726281+00:00"
+   "2026-12-14T13:54:17.264422+00:00"
   ],
   "tg:hacker_news_feed/134787": [
-   174,
-   "2026-12-14T12:53:55.726281+00:00"
+   176,
+   "2026-12-14T13:54:17.264422+00:00"
   ],
   "gh:Alishahryar1/free-claude-code": [
    500,
-   "2026-12-14T12:53:55.726281+00:00"
+   "2026-12-14T13:54:17.264422+00:00"
   ],
   "gh:Genymobile/scrcpy": [
    165,
-   "2026-12-14T12:53:55.726281+00:00"
+   "2026-12-14T13:54:17.264422+00:00"
   ],
   "gh:KeygraphHQ/shannon": [
    672,
-   "2026-12-14T12:53:55.726281+00:00"
+   "2026-12-14T13:54:17.264422+00:00"
   ],
   "hn:50888574": [
-   247,
-   "2026-12-14T12:53:55.726281+00:00"
+   719,
+   "2026-12-14T13:54:17.264422+00:00"
   ],
   "hn:50888073": [
-   142,
-   "2026-12-14T12:53:55.726281+00:00"
+   309,
+   "2026-12-14T13:54:17.264422+00:00"
   ],
   "tg:hacker_news_feed/134791": [
+   216,
+   "2026-12-14T13:54:17.264422+00:00"
+  ],
+  "hn:50888693": [
+   71,
+   "2026-12-14T13:54:17.264422+00:00"
+  ],
+  "hn:50885546": [
    207,
-   "2026-12-14T12:53:55.726281+00:00"
+   "2026-12-14T13:54:17.264422+00:00"
+  ],
+  "tg:hacker_news_feed/134792": [
+   210,
+   "2026-12-14T13:54:17.264422+00:00"
   ]
  },
  "skips": {
@@ -12494,7 +12502,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 40,
-  "Hacker News Feed": 101
+  "Hacker News Feed": 102
  },
  "last_post": {
   "Engadget": "2026-12-13T14:04:53.537377+00:00",
@@ -12540,7 +12548,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-14T11:05:03.500773+00:00",
-  "Hacker News Feed": "2026-12-14T06:05:01.296896+00:00"
+  "Hacker News Feed": "2026-12-14T14:06:09.226881+00:00"
  },
  "posts": {
   "1": {
@@ -17572,8 +17580,22 @@
    "votes": {},
    "message_id": 1966,
    "chat_id": -1004399820759
+  },
+  "359": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING",
+    "OPENSOURCE"
+   ],
+   "title": "تأخیر و عدم پرداخت درآمدهای توسعه‌دهندگان در پلتفرم GitHub Sponsors",
+   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "at": "2026-12-14T13:55:15.988529+00:00",
+   "votes": {},
+   "message_id": 1967,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 359,
+ "next_post_id": 360,
  "last_update_id": 276814760
 }
