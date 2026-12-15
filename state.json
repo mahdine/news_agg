@@ -1,7 +1,5 @@
 {
  "seen": [
-  "1348725",
-  "hn:50289418",
   "TheNextWeb=2d592cd6f6338d99d879cddeb9e51219",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3myzhxsimik2c",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3myzi47oeoi2i",
@@ -2999,18 +2997,20 @@
   "LzoWdEWYKNyULUcGETfLpi",
   "https://techcrunch.com/?p=3198785",
   "https://www.techspot.com/news/114968-nvidia-suspends-shipments-several-ai-chips-china-amid.html",
-  "https://www.neowin.net/reports/nvidia-faces-a-new-setback-in-its-ai-chip-business-in-china/"
+  "https://www.neowin.net/reports/nvidia-faces-a-new-setback-in-its-ai-chip-business-in-china/",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4pozfocfr2f",
+  "hn:50905789"
  ],
  "posted": {
-  "viral": 1126,
+  "viral": 1127,
   "editorial": 1129
  },
  "recent_labels": [
-  "9to5Mac",
   "Hacker News Feed",
   "Hacker News Feed",
   "The Hacker News",
-  "Tom's Hardware"
+  "Tom's Hardware",
+  "Hacker News"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5460,28 +5460,21 @@
     "CHIP"
    ],
    "at": "2026-12-15T16:05:05.086940+00:00"
+  },
+  {
+   "title": "تفاوت مهندسی نرم‌افزار و کدنویسی با هوش مصنوعی",
+   "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
+   "source": "blog.404oops.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.43038,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-15T17:05:24.772964+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agentic",
-    "development",
-    "framework",
-    "methodology",
-    "obra",
-    "shell",
-    "skills",
-    "software",
-    "stars",
-    "superpowers",
-    "today",
-    "total",
-    "works"
-   ],
-   "at": "2026-11-20T05:54:06.684440+00:00",
-   "url": "github.com/obra/superpowers"
-  },
   {
    "sig": [
     "cerf",
@@ -10348,29 +10341,19 @@
    ],
    "at": "2026-12-15T16:05:05.086940+00:00",
    "url": "tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
+  },
+  {
+   "sig": [
+    "difference",
+    "programmer",
+    "there",
+    "vibecoder"
+   ],
+   "at": "2026-12-15T17:05:24.772964+00:00",
+   "url": "blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder"
   }
  ],
  "snapshots": {
-  "gh:jesdga95/basalt": [
-   616,
-   "2026-12-08T15:54:10.631485+00:00"
-  ],
-  "hn:50807506": [
-   105,
-   "2026-12-08T15:54:10.631485+00:00"
-  ],
-  "hn:50809429": [
-   127,
-   "2026-12-08T16:54:08.132069+00:00"
-  ],
-  "tg:hacker_news_feed/134565": [
-   555,
-   "2026-12-08T17:53:57.661424+00:00"
-  ],
-  "tg:hacker_news_feed/134568": [
-   380,
-   "2026-12-08T17:53:57.661424+00:00"
-  ],
   "tg:hacker_news_feed/134569": [
    360,
    "2026-12-08T17:53:57.661424+00:00"
@@ -12703,53 +12686,73 @@
    105,
    "2026-12-15T14:54:02.853055+00:00"
   ],
-  "tg:hacker_news_feed/134815": [
-   156,
-   "2026-12-15T15:54:07.122309+00:00"
-  ],
   "lobsters:wmzyo6": [
    106,
-   "2026-12-15T15:54:07.122309+00:00"
-  ],
-  "tg:hacker_news_feed/134818": [
-   151,
    "2026-12-15T15:54:07.122309+00:00"
   ],
   "gh:shiyu-coder/Kronos": [
    321,
    "2026-12-15T15:54:07.122309+00:00"
   ],
+  "tg:hacker_news_feed/134815": [
+   156,
+   "2026-12-15T16:54:18.199044+00:00"
+  ],
+  "tg:hacker_news_feed/134818": [
+   151,
+   "2026-12-15T16:54:18.199044+00:00"
+  ],
   "gh:danieldaeschle/rusty-teams": [
    616,
-   "2026-12-15T15:54:07.122309+00:00"
+   "2026-12-15T16:54:18.199044+00:00"
   ],
   "hn:50903585": [
-   630,
-   "2026-12-15T15:54:07.122309+00:00"
+   807,
+   "2026-12-15T16:54:18.199044+00:00"
   ],
   "tg:hacker_news_feed/134821": [
    166,
-   "2026-12-15T15:54:07.122309+00:00"
+   "2026-12-15T16:54:18.199044+00:00"
   ],
   "tg:hacker_news_feed/134822": [
-   154,
-   "2026-12-15T15:54:07.122309+00:00"
+   155,
+   "2026-12-15T16:54:18.199044+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4pozfocfr2f": [
-   208,
-   "2026-12-15T15:54:07.122309+00:00"
+   350,
+   "2026-12-15T16:54:18.199044+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4plixmfhs2y": [
-   349,
-   "2026-12-15T15:54:07.122309+00:00"
+   392,
+   "2026-12-15T16:54:18.199044+00:00"
   ],
   "hn:50905789": [
-   210,
-   "2026-12-15T15:54:07.122309+00:00"
+   285,
+   "2026-12-15T16:54:18.199044+00:00"
   ],
   "hn:50903429": [
-   71,
-   "2026-12-15T15:54:07.122309+00:00"
+   91,
+   "2026-12-15T16:54:18.199044+00:00"
+  ],
+  "hn:50906571": [
+   458,
+   "2026-12-15T16:54:18.199044+00:00"
+  ],
+  "hn:50906074": [
+   300,
+   "2026-12-15T16:54:18.199044+00:00"
+  ],
+  "hn:50903761": [
+   310,
+   "2026-12-15T16:54:18.199044+00:00"
+  ],
+  "lobsters:jtfdpl": [
+   31,
+   "2026-12-15T16:54:18.199044+00:00"
+  ],
+  "tg:hacker_news_feed/134823": [
+   214,
+   "2026-12-15T16:54:18.199044+00:00"
   ]
  },
  "skips": {
@@ -12796,7 +12799,7 @@
   "ZDNet": 7,
   "9to5Mac": 22,
   "EFF": 3,
-  "Hacker News": 246,
+  "Hacker News": 247,
   "TechSpot": 26,
   "The Hacker News": 44,
   "Latent Space": 7,
@@ -12842,7 +12845,7 @@
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-12-15T12:05:39.474077+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-13T15:54:03.053144+00:00",
+  "Hacker News": "2026-12-15T17:05:24.773088+00:00",
   "TechSpot": "2026-12-15T10:04:49.066121+00:00",
   "The Hacker News": "2026-12-15T15:04:55.466903+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
@@ -18184,8 +18187,21 @@
    "votes": {},
    "message_id": 1986,
    "chat_id": -1004399820759
+  },
+  "379": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "تفاوت مهندسی نرم‌افزار و کدنویسی با هوش مصنوعی",
+   "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
+   "at": "2026-12-15T16:54:31.933441+00:00",
+   "votes": {},
+   "message_id": 1987,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 379,
+ "next_post_id": 380,
  "last_update_id": 276814760
 }
