@@ -1,7 +1,5 @@
 {
  "seen": [
-  "lobsters:dqexzg",
-  "hn:50287448",
   "https://www.engadget.com/2300741/doordash-acquires-instacart-in-dollar17-billion-delivery-service-merger/",
   "https://www.theverge.com/?p=1021981",
   "https://www.techspot.com/news/114355-doordash-reportedly-talks-acquire-instacart-17-billion-deal.html",
@@ -2999,18 +2997,20 @@
   "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
   "https://www.neowin.net/news/official-installer-of-email-client-mailbird-next-compromised-to-distribute-malware/",
   "https://www.techspot.com/news/114956-apple-preparing-massive-product-blitz-iphone-20th-anniversary.html",
-  "a5abc3ae17047a875d85f9d431c3b793"
+  "a5abc3ae17047a875d85f9d431c3b793",
+  "hn:50902382",
+  "tg:hacker_news_feed/134817"
  ],
  "posted": {
-  "viral": 1123,
+  "viral": 1124,
   "editorial": 1126
  },
  "recent_labels": [
-  "Engadget",
   "Emily M. Bender",
   "Hacker News Feed",
   "The Hacker News",
-  "TechSpot"
+  "TechSpot",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5382,24 +5382,21 @@
     "APPLE"
    ],
    "at": "2026-12-15T10:04:49.066005+00:00"
+  },
+  {
+   "title": "مهاجرت به گواهی‌های امنیتی P-384 در سرویس Let's Encrypt",
+   "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+   "source": "sslboard.com",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.92071,
+   "topics": [
+    "SECURITY"
+   ],
+   "at": "2026-12-15T11:05:08.891559+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "aes",
-    "dumping",
-    "garage",
-    "key",
-    "myq",
-    "offline",
-    "opener",
-    "rebooting",
-    "stop"
-   ],
-   "at": "2026-11-19T16:54:11.889336+00:00",
-   "url": "kusha.me/blog/stop_myq_homebridge_819lmb_rebooting"
-  },
   {
    "sig": [
     "everything",
@@ -10231,17 +10228,19 @@
    ],
    "at": "2026-12-15T10:04:49.066005+00:00",
    "url": "techspot.com/news/114956-apple-preparing-massive-product-blitz-iphone-20th-anniversary"
+  },
+  {
+   "sig": [
+    "certificates",
+    "encrypt",
+    "let",
+    "p-384"
+   ],
+   "at": "2026-12-15T11:05:08.891559+00:00",
+   "url": "sslboard.com/blog/p384-certificates-lets-encrypt.md"
   }
  ],
  "snapshots": {
-  "hn:50803168": [
-   215,
-   "2026-12-08T07:54:00.924800+00:00"
-  ],
-  "hn:50802686": [
-   138,
-   "2026-12-08T08:53:54.892232+00:00"
-  ],
   "hn:50803268": [
    515,
    "2026-12-08T09:53:51.139340+00:00"
@@ -12542,36 +12541,8 @@
    248,
    "2026-12-15T08:54:07.716013+00:00"
   ],
-  "gh:abhinavxd/libredesk": [
-   768,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
-  "gh:Alishahryar1/free-claude-code": [
-   496,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
-  "gh:Genymobile/scrcpy": [
-   174,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   673,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
   "tg:hacker_news_feed/134807": [
    172,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
-  "tg:hacker_news_feed/134808": [
-   159,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
-  "tg:hacker_news_feed/134810": [
-   172,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
-  "tg:hacker_news_feed/134811": [
-   162,
    "2026-12-15T09:53:52.815782+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nyfutofg2l": [
@@ -12586,53 +12557,89 @@
    576,
    "2026-12-15T09:53:52.815782+00:00"
   ],
-  "hn:50899404": [
-   1142,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
-  "tg:hacker_news_feed/134813": [
-   213,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
-   1046,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
-  "hn:50899093": [
-   261,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
-  "hn:50899866": [
-   182,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
-  "hn:50899849": [
-   147,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
-  "lobsters:3dxee8": [
-   68,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
-  "tg:hacker_news_feed/134815": [
-   152,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
   "hn:50897868": [
    79,
    "2026-12-15T09:53:52.815782+00:00"
   ],
+  "gh:abhinavxd/libredesk": [
+   768,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "gh:Alishahryar1/free-claude-code": [
+   496,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "gh:Genymobile/scrcpy": [
+   174,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   673,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "tg:hacker_news_feed/134808": [
+   160,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "tg:hacker_news_feed/134810": [
+   174,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "tg:hacker_news_feed/134811": [
+   162,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "hn:50899404": [
+   1217,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "tg:hacker_news_feed/134813": [
+   217,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
+   1087,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "hn:50899093": [
+   274,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "hn:50899866": [
+   218,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "hn:50899849": [
+   155,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "lobsters:3dxee8": [
+   79,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "tg:hacker_news_feed/134815": [
+   153,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
   "lobsters:wmzyo6": [
-   34,
-   "2026-12-15T09:53:52.815782+00:00"
+   44,
+   "2026-12-15T10:54:10.343716+00:00"
   ],
   "hn:50899739": [
-   96,
-   "2026-12-15T09:53:52.815782+00:00"
+   115,
+   "2026-12-15T10:54:10.343716+00:00"
   ],
   "lobsters:5ma13f": [
-   25,
-   "2026-12-15T09:53:52.815782+00:00"
+   29,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "hn:50902382": [
+   168,
+   "2026-12-15T10:54:10.343716+00:00"
+  ],
+  "tg:hacker_news_feed/134817": [
+   151,
+   "2026-12-15T10:54:10.343716+00:00"
   ]
  },
  "skips": {
@@ -12641,7 +12648,7 @@
   "Wired": 34,
   "TechRadar": 10,
   "Lobsters": 11,
-  "Hacker News": 90,
+  "Hacker News": 91,
   "The Next Web": 1,
   "404 Media": 35,
   "Emily M. Bender": 12,
@@ -12707,7 +12714,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 40,
-  "Hacker News Feed": 105
+  "Hacker News Feed": 106
  },
  "last_post": {
   "Engadget": "2026-12-15T06:05:19.216147+00:00",
@@ -12753,7 +12760,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-14T11:05:03.500773+00:00",
-  "Hacker News Feed": "2026-12-15T08:05:31.243857+00:00"
+  "Hacker News Feed": "2026-12-15T11:05:08.891663+00:00"
  },
  "posts": {
   "1": {
@@ -17983,8 +17990,21 @@
    "votes": {},
    "message_id": 1980,
    "chat_id": -1004399820759
+  },
+  "373": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY"
+   ],
+   "title": "مهاجرت به گواهی‌های امنیتی P-384 در سرویس Let's Encrypt",
+   "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+   "at": "2026-12-15T10:54:14.808099+00:00",
+   "votes": {},
+   "message_id": 1981,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 373,
+ "next_post_id": 374,
  "last_update_id": 276814760
 }
