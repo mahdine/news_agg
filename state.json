@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1022140",
-  "https://www.phoronix.com/news/NetBSD-New-Text-Editor",
-  "hn:50287599",
-  "lobsters:m6fw0x",
   "https://www.engadget.com/2299633/the-xreal-aura-smartglasses-are-now-on-sale-for-a-discounted-launch-price/",
   "0e181e5aeaf9774a8e53a2ec62997f33",
   "hn:50284342",
@@ -2999,18 +2995,22 @@
   "DuGjYRy8aVv9GUGCwTHfEh",
   "https://9to5mac.com/?p=1089083",
   "tg:hacker_news_feed/134819",
-  "tg:hacker_news_feed/134820"
+  "tg:hacker_news_feed/134820",
+  "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+  "y76MuZ8LQdrcz35XsdFsHW",
+  "https://9to5mac.com/?p=1089155",
+  "https://9to5mac.com/?p=1089007"
  ],
  "posted": {
   "viral": 1126,
-  "editorial": 1127
+  "editorial": 1128
  },
  "recent_labels": [
-  "TechSpot",
   "Hacker News Feed",
   "9to5Mac",
   "Hacker News Feed",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5433,23 +5433,23 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-15T14:05:28.386861+00:00"
+  },
+  {
+   "title": "بازگشت باگ نشت آی‌پی در سرویس iCloud Private Relay اپل",
+   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 0.56338,
+   "topics": [
+    "SECURITY",
+    "APPLE",
+    "PRIVACY"
+   ],
+   "at": "2026-12-15T15:04:55.466775+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "9.8",
-    "buffer",
-    "cve-2026-121481",
-    "cvss",
-    "encodeblock",
-    "evp",
-    "openssl",
-    "overflow"
-   ],
-   "at": "2026-11-20T03:54:12.594611+00:00",
-   "url": "github.com/openssl/openssl/pull/33652"
-  },
   {
    "sig": [
     "across",
@@ -10304,25 +10304,35 @@
    ],
    "at": "2026-12-15T14:05:28.386861+00:00",
    "url": "taggart-tech.com/edge"
+  },
+  {
+   "sig": [
+    "27.3",
+    "addresses",
+    "apple",
+    "back",
+    "brings",
+    "bug",
+    "exposing",
+    "failure",
+    "full",
+    "here",
+    "icloud",
+    "ios",
+    "iphone",
+    "notes",
+    "privacy",
+    "private",
+    "real",
+    "relay",
+    "release",
+    "returns"
+   ],
+   "at": "2026-12-15T15:04:55.466775+00:00",
+   "url": "thehackernews.com/2026/12/apple-ios-273-brings-back-icloud"
   }
  ],
  "snapshots": {
-  "hn:50807349": [
-   162,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n45y4pwfz22b": [
-   120,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
-  "lobsters:7v6byd": [
-   45,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "hn:50807583": [
-   142,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n462r4n7y72e": [
    63,
    "2026-12-08T14:53:56.192766+00:00"
@@ -12671,41 +12681,57 @@
    1213,
    "2026-12-15T13:54:02.165987+00:00"
   ],
-  "lobsters:3dxee8": [
-   102,
-   "2026-12-15T13:54:02.165987+00:00"
-  ],
-  "tg:hacker_news_feed/134815": [
-   155,
-   "2026-12-15T13:54:02.165987+00:00"
-  ],
-  "lobsters:wmzyo6": [
-   97,
-   "2026-12-15T13:54:02.165987+00:00"
-  ],
   "hn:50900215": [
    118,
-   "2026-12-15T13:54:02.165987+00:00"
-  ],
-  "tg:hacker_news_feed/134818": [
-   151,
-   "2026-12-15T13:54:02.165987+00:00"
-  ],
-  "gh:shiyu-coder/Kronos": [
-   321,
-   "2026-12-15T13:54:02.165987+00:00"
-  ],
-  "gh:danieldaeschle/rusty-teams": [
-   616,
-   "2026-12-15T13:54:02.165987+00:00"
-  ],
-  "hn:50903585": [
-   289,
    "2026-12-15T13:54:02.165987+00:00"
   ],
   "tg:hacker_news_feed/134820": [
    151,
    "2026-12-15T13:54:02.165987+00:00"
+  ],
+  "lobsters:3dxee8": [
+   105,
+   "2026-12-15T14:54:02.853055+00:00"
+  ],
+  "tg:hacker_news_feed/134815": [
+   156,
+   "2026-12-15T14:54:02.853055+00:00"
+  ],
+  "lobsters:wmzyo6": [
+   100,
+   "2026-12-15T14:54:02.853055+00:00"
+  ],
+  "tg:hacker_news_feed/134818": [
+   151,
+   "2026-12-15T14:54:02.853055+00:00"
+  ],
+  "gh:shiyu-coder/Kronos": [
+   321,
+   "2026-12-15T14:54:02.853055+00:00"
+  ],
+  "gh:danieldaeschle/rusty-teams": [
+   616,
+   "2026-12-15T14:54:02.853055+00:00"
+  ],
+  "hn:50903585": [
+   441,
+   "2026-12-15T14:54:02.853055+00:00"
+  ],
+  "tg:hacker_news_feed/134821": [
+   163,
+   "2026-12-15T14:54:02.853055+00:00"
+  ],
+  "tg:hacker_news_feed/134822": [
+   151,
+   "2026-12-15T14:54:02.853055+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4pozfocfr2f": [
+   61,
+   "2026-12-15T14:54:02.853055+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4plixmfhs2y": [
+   254,
+   "2026-12-15T14:54:02.853055+00:00"
   ]
  },
  "skips": {
@@ -12754,7 +12780,7 @@
   "EFF": 3,
   "Hacker News": 246,
   "TechSpot": 26,
-  "The Hacker News": 43,
+  "The Hacker News": 44,
   "Latent Space": 7,
   "InfoQ": 19,
   "The Register": 31,
@@ -12800,7 +12826,7 @@
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-13T15:54:03.053144+00:00",
   "TechSpot": "2026-12-15T10:04:49.066121+00:00",
-  "The Hacker News": "2026-12-15T09:05:07.736315+00:00",
+  "The Hacker News": "2026-12-15T15:04:55.466903+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-14T03:05:08.386106+00:00",
@@ -18111,8 +18137,23 @@
    "votes": {},
    "message_id": 1984,
    "chat_id": -1004399820759
+  },
+  "377": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "APPLE",
+    "PRIVACY"
+   ],
+   "title": "بازگشت باگ نشت آی‌پی در سرویس iCloud Private Relay اپل",
+   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "at": "2026-12-15T14:54:04.656557+00:00",
+   "votes": {},
+   "message_id": 1985,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 377,
+ "next_post_id": 378,
  "last_update_id": 276814760
 }
