@@ -1,6 +1,5 @@
 {
  "seen": [
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3myzfv47ct22e",
   "https://www.theverge.com/?p=1022140",
   "https://www.phoronix.com/news/NetBSD-New-Text-Editor",
   "hn:50287599",
@@ -2999,17 +2998,18 @@
   "1483000",
   "DuGjYRy8aVv9GUGCwTHfEh",
   "https://9to5mac.com/?p=1089083",
-  "tg:hacker_news_feed/134819"
+  "tg:hacker_news_feed/134819",
+  "tg:hacker_news_feed/134820"
  ],
  "posted": {
-  "viral": 1125,
+  "viral": 1126,
   "editorial": 1127
  },
  "recent_labels": [
-  "The Hacker News",
   "TechSpot",
   "Hacker News Feed",
   "9to5Mac",
+  "Hacker News Feed",
   "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
@@ -5420,30 +5420,22 @@
     "LLM"
    ],
    "at": "2026-12-15T13:05:01.954467+00:00"
+  },
+  {
+   "title": "تغییر استراتژی دفاعی شبکه در برابر حملات خودکار و آسیب‌پذیری‌های لبه",
+   "url": "https://taggart-tech.com/edge/",
+   "source": "Taggart-Tech",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.1336,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "at": "2026-12-15T14:05:28.386861+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agents",
-    "api",
-    "data",
-    "firecrawl",
-    "infrastructure",
-    "knowledge",
-    "providers",
-    "scrape",
-    "search",
-    "smarter",
-    "stars",
-    "through",
-    "today",
-    "total",
-    "typescript"
-   ],
-   "at": "2026-11-20T02:54:15.817149+00:00",
-   "url": "github.com/firecrawl/firecrawl"
-  },
   {
    "sig": [
     "9.8",
@@ -10301,13 +10293,20 @@
    ],
    "at": "2026-12-15T13:05:01.954467+00:00",
    "url": "slissner.com/posts/has-the-tech-industry-just-gone-mad"
+  },
+  {
+   "sig": [
+    "darlings",
+    "edge",
+    "kill",
+    "needs",
+    "network"
+   ],
+   "at": "2026-12-15T14:05:28.386861+00:00",
+   "url": "taggart-tech.com/edge"
   }
  ],
  "snapshots": {
-  "hn:50803342": [
-   105,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
   "hn:50807349": [
    162,
    "2026-12-08T13:53:56.440598+00:00"
@@ -12644,14 +12643,6 @@
    162,
    "2026-12-15T12:54:06.026947+00:00"
   ],
-  "tg:hacker_news_feed/134813": [
-   219,
-   "2026-12-15T12:54:06.026947+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
-   1181,
-   "2026-12-15T12:54:06.026947+00:00"
-  ],
   "hn:50899866": [
    268,
    "2026-12-15T12:54:06.026947+00:00"
@@ -12660,49 +12651,61 @@
    174,
    "2026-12-15T12:54:06.026947+00:00"
   ],
-  "lobsters:3dxee8": [
-   96,
-   "2026-12-15T12:54:06.026947+00:00"
-  ],
-  "tg:hacker_news_feed/134815": [
-   154,
-   "2026-12-15T12:54:06.026947+00:00"
-  ],
-  "lobsters:wmzyo6": [
-   68,
-   "2026-12-15T12:54:06.026947+00:00"
-  ],
   "hn:50899739": [
    142,
-   "2026-12-15T12:54:06.026947+00:00"
-  ],
-  "hn:50900215": [
-   103,
-   "2026-12-15T12:54:06.026947+00:00"
-  ],
-  "tg:hacker_news_feed/134818": [
-   151,
    "2026-12-15T12:54:06.026947+00:00"
   ],
   "tg:hacker_news_feed/134819": [
    167,
    "2026-12-15T12:54:06.026947+00:00"
   ],
-  "gh:shiyu-coder/Kronos": [
-   321,
-   "2026-12-15T12:54:06.026947+00:00"
-  ],
-  "gh:danieldaeschle/rusty-teams": [
-   616,
-   "2026-12-15T12:54:06.026947+00:00"
-  ],
-  "hn:50903585": [
-   137,
-   "2026-12-15T12:54:06.026947+00:00"
-  ],
   "hn:50899701": [
    142,
    "2026-12-15T12:54:06.026947+00:00"
+  ],
+  "tg:hacker_news_feed/134813": [
+   224,
+   "2026-12-15T13:54:02.165987+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
+   1213,
+   "2026-12-15T13:54:02.165987+00:00"
+  ],
+  "lobsters:3dxee8": [
+   102,
+   "2026-12-15T13:54:02.165987+00:00"
+  ],
+  "tg:hacker_news_feed/134815": [
+   155,
+   "2026-12-15T13:54:02.165987+00:00"
+  ],
+  "lobsters:wmzyo6": [
+   97,
+   "2026-12-15T13:54:02.165987+00:00"
+  ],
+  "hn:50900215": [
+   118,
+   "2026-12-15T13:54:02.165987+00:00"
+  ],
+  "tg:hacker_news_feed/134818": [
+   151,
+   "2026-12-15T13:54:02.165987+00:00"
+  ],
+  "gh:shiyu-coder/Kronos": [
+   321,
+   "2026-12-15T13:54:02.165987+00:00"
+  ],
+  "gh:danieldaeschle/rusty-teams": [
+   616,
+   "2026-12-15T13:54:02.165987+00:00"
+  ],
+  "hn:50903585": [
+   289,
+   "2026-12-15T13:54:02.165987+00:00"
+  ],
+  "tg:hacker_news_feed/134820": [
+   151,
+   "2026-12-15T13:54:02.165987+00:00"
   ]
  },
  "skips": {
@@ -12777,7 +12780,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 40,
-  "Hacker News Feed": 107
+  "Hacker News Feed": 108
  },
  "last_post": {
   "Engadget": "2026-12-15T06:05:19.216147+00:00",
@@ -12823,7 +12826,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-14T11:05:03.500773+00:00",
-  "Hacker News Feed": "2026-12-15T13:05:01.954582+00:00"
+  "Hacker News Feed": "2026-12-15T14:05:28.387053+00:00"
  },
  "posts": {
   "1": {
@@ -18094,8 +18097,22 @@
    "votes": {},
    "message_id": 1983,
    "chat_id": -1004399820759
+  },
+  "376": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "title": "تغییر استراتژی دفاعی شبکه در برابر حملات خودکار و آسیب‌پذیری‌های لبه",
+   "url": "https://taggart-tech.com/edge/",
+   "at": "2026-12-15T13:54:31.373190+00:00",
+   "votes": {},
+   "message_id": 1984,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 376,
+ "next_post_id": 377,
  "last_update_id": 276814760
 }
