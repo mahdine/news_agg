@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.androidpolice.com/att-samsung-galaxy-z-fold-8-deal-1200-off/",
-  "https://thehackernews.com/2026/10/researcher-reveals-how-logic-bugs-alone.html",
   "hn:50285319",
   "https://thehackernews.com/2026/10/github-launches-npm-firewall-to-block.html",
   "https://thehackernews.com/2026/10/cisco-patches-actively-exploited-asa.html",
@@ -2999,18 +2997,20 @@
   "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
   "https://9to5mac.com/?p=1089051",
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4o6kpzyts2z",
-  "https://simonwillison.net/2026/Dec/14/refactoring-tables/"
+  "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+  "https://games.slashdot.org/story/26/12/14/230212/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.techspot.com/news/114951-xbox-suspended-players-unlocking-gta-vi-achievement-containing.html"
  ],
  "posted": {
   "viral": 1120,
-  "editorial": 1122
+  "editorial": 1123
  },
  "recent_labels": [
-  "404 Media",
   "Engadget",
   "9to5Mac",
   "TechSpot",
-  "Simon Willison"
+  "Simon Willison",
+  "Slashdot"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5288,32 +5288,22 @@
     "DATABASE"
    ],
    "at": "2026-12-15T03:05:09.120921+00:00"
+  },
+  {
+   "title": "سوءاستفاده از سیستم گزارش‌دهی Xbox برای مسدودسازی کاربران",
+   "url": "https://games.slashdot.org/story/26/12/14/230212/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "label": "Slashdot",
+   "pool": "editorial",
+   "score": 0.36722,
+   "topics": [
+    "SECURITY",
+    "MICROSOFT"
+   ],
+   "at": "2026-12-15T03:54:10.245128+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "active",
-    "bash",
-    "manage",
-    "manager",
-    "multiple",
-    "node",
-    "node.js",
-    "nvm",
-    "nvm-sh",
-    "posix-compliant",
-    "script",
-    "shell",
-    "stars",
-    "today",
-    "total",
-    "version",
-    "versions"
-   ],
-   "at": "2026-11-19T09:54:09.707434+00:00",
-   "url": "github.com/nvm-sh/nvm"
-  },
   {
    "sig": [
     "down",
@@ -10131,17 +10121,26 @@
    ],
    "at": "2026-12-15T03:05:09.120921+00:00",
    "url": "datasette.io/videos/day-14-extract-columns"
+  },
+  {
+   "sig": [
+    "achievement",
+    "containing",
+    "exploit",
+    "gta",
+    "moderation",
+    "players",
+    "profanity",
+    "suspended",
+    "trolls",
+    "unlocking",
+    "xbox"
+   ],
+   "at": "2026-12-15T03:54:10.245128+00:00",
+   "url": "games.slashdot.org/story/26/12/14/230212/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement"
   }
  ],
  "snapshots": {
-  "hn:50797974": [
-   118,
-   "2026-12-08T04:53:56.046899+00:00"
-  ],
-  "hn:50797630": [
-   136,
-   "2026-12-08T04:53:56.046899+00:00"
-  ],
   "hn:50797568": [
    117,
    "2026-12-08T04:53:56.046899+00:00"
@@ -12314,22 +12313,6 @@
    210,
    "2026-12-15T01:54:17.548977+00:00"
   ],
-  "gh:abhinavxd/libredesk": [
-   768,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "gh:Alishahryar1/free-claude-code": [
-   496,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "gh:Genymobile/scrcpy": [
-   174,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   673,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
   "tg:hacker_news_feed/134794": [
    172,
    "2026-12-15T02:54:13.943398+00:00"
@@ -12346,76 +12329,12 @@
    478,
    "2026-12-15T02:54:13.943398+00:00"
   ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ndgyzyoh2d": [
-   849,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ncbhiyi22d": [
-   18078,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50892409": [
-   625,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
   "hn:50891433": [
    245,
    "2026-12-15T02:54:13.943398+00:00"
   ],
   "hn:50891104": [
    327,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ngsadm2u2g": [
-   386,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nfst2ktc2d": [
-   463,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50897197": [
-   206,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50896804": [
-   340,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50895210": [
-   334,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50894458": [
-   878,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50894420": [
-   287,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50893962": [
-   507,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50893491": [
-   264,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50893397": [
-   195,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50893372": [
-   101,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50892628": [
-   276,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50892557": [
-   348,
    "2026-12-15T02:54:13.943398+00:00"
   ],
   "hn:50891739": [
@@ -12430,109 +12349,197 @@
    177,
    "2026-12-15T02:54:13.943398+00:00"
   ],
-  "lobsters:ur8sep": [
-   39,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
   "lobsters:mksrel": [
    58,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "lobsters:qnpm6s": [
-   43,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "tg:hacker_news_feed/134797": [
-   176,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "tg:hacker_news_feed/134798": [
-   190,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "tg:hacker_news_feed/134799": [
-   157,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "tg:hacker_news_feed/134800": [
-   175,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "tg:hacker_news_feed/134802": [
-   169,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "tg:hacker_news_feed/134803": [
-   158,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "tg:hacker_news_feed/134804": [
-   160,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "tg:hacker_news_feed/134805": [
-   163,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "tg:hacker_news_feed/134807": [
-   162,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "tg:hacker_news_feed/134808": [
-   156,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "tg:hacker_news_feed/134810": [
-   165,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "tg:hacker_news_feed/134811": [
-   157,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nyfutofg2l": [
-   138,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nxjtprtq2i": [
-   326,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nwkhkntc26": [
-   436,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuzplzmu26": [
-   241,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuyyh5dk2w": [
-   78,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ntsvfloc2k": [
-   234,
    "2026-12-15T02:54:13.943398+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4o6kpzyts2z": [
    36,
    "2026-12-15T02:54:13.943398+00:00"
   ],
+  "gh:abhinavxd/libredesk": [
+   768,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "gh:Alishahryar1/free-claude-code": [
+   496,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "gh:Genymobile/scrcpy": [
+   174,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   673,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ndgyzyoh2d": [
+   856,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ncbhiyi22d": [
+   18329,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "hn:50892409": [
+   632,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ngsadm2u2g": [
+   390,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nfst2ktc2d": [
+   467,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "hn:50897197": [
+   230,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "hn:50896804": [
+   368,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "hn:50895210": [
+   365,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "hn:50894458": [
+   899,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "hn:50894420": [
+   339,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "hn:50893962": [
+   527,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "hn:50893491": [
+   276,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "hn:50893397": [
+   204,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "hn:50893372": [
+   102,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "hn:50892628": [
+   279,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "hn:50892557": [
+   362,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "lobsters:ur8sep": [
+   39,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "lobsters:qnpm6s": [
+   44,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "tg:hacker_news_feed/134797": [
+   176,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "tg:hacker_news_feed/134798": [
+   190,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "tg:hacker_news_feed/134799": [
+   157,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "tg:hacker_news_feed/134800": [
+   175,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "tg:hacker_news_feed/134802": [
+   169,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "tg:hacker_news_feed/134803": [
+   158,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "tg:hacker_news_feed/134804": [
+   160,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "tg:hacker_news_feed/134805": [
+   163,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "tg:hacker_news_feed/134807": [
+   163,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "tg:hacker_news_feed/134808": [
+   157,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "tg:hacker_news_feed/134810": [
+   166,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "tg:hacker_news_feed/134811": [
+   158,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nyfutofg2l": [
+   140,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nxjtprtq2i": [
+   337,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nwkhkntc26": [
+   472,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuzplzmu26": [
+   248,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuyyh5dk2w": [
+   79,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ntsvfloc2k": [
+   236,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
   "hn:50899404": [
-   300,
-   "2026-12-15T02:54:13.943398+00:00"
+   483,
+   "2026-12-15T03:54:07.859750+00:00"
   ],
   "tg:hacker_news_feed/134812": [
-   155,
-   "2026-12-15T02:54:13.943398+00:00"
+   156,
+   "2026-12-15T03:54:07.859750+00:00"
   ],
   "tg:hacker_news_feed/134813": [
-   162,
-   "2026-12-15T02:54:13.943398+00:00"
+   177,
+   "2026-12-15T03:54:07.859750+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
-   183,
-   "2026-12-15T02:54:13.943398+00:00"
+   401,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "hn:50892901": [
+   123,
+   "2026-12-15T03:54:07.859750+00:00"
+  ],
+  "tg:hacker_news_feed/134814": [
+   151,
+   "2026-12-15T03:54:07.859750+00:00"
   ]
  },
  "skips": {
@@ -12568,7 +12575,7 @@
   "Neowin": 28,
   "Wired": 28,
   "TechRadar": 38,
-  "Slashdot": 37,
+  "Slashdot": 38,
   "404 Media": 78,
   "Xe Iaso": 6,
   "The Verge": 23,
@@ -12614,7 +12621,7 @@
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-12-12T08:05:02.444878+00:00",
-  "Slashdot": "2026-12-14T12:54:00.172054+00:00",
+  "Slashdot": "2026-12-15T03:54:10.245181+00:00",
   "404 Media": "2026-12-14T16:05:57.521338+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
@@ -17782,8 +17789,22 @@
    "votes": {},
    "message_id": 1973,
    "chat_id": -1004399820759
+  },
+  "366": {
+   "label": "Slashdot",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "MICROSOFT"
+   ],
+   "title": "سوءاستفاده از سیستم گزارش‌دهی Xbox برای مسدودسازی کاربران",
+   "url": "https://games.slashdot.org/story/26/12/14/230212/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "at": "2026-12-15T03:54:09.826393+00:00",
+   "votes": {},
+   "message_id": 1974,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 366,
+ "next_post_id": 367,
  "last_update_id": 276814760
 }
