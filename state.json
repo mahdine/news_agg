@@ -1,6 +1,5 @@
 {
  "seen": [
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3myze7zdhbc2c",
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3myzfv47ct22e",
   "https://www.theverge.com/?p=1022140",
   "https://www.phoronix.com/news/NetBSD-New-Text-Editor",
@@ -2999,18 +2998,19 @@
   "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
   "1483000",
   "DuGjYRy8aVv9GUGCwTHfEh",
-  "https://9to5mac.com/?p=1089083"
+  "https://9to5mac.com/?p=1089083",
+  "tg:hacker_news_feed/134819"
  ],
  "posted": {
-  "viral": 1124,
+  "viral": 1125,
   "editorial": 1127
  },
  "recent_labels": [
-  "Hacker News Feed",
   "The Hacker News",
   "TechSpot",
   "Hacker News Feed",
-  "9to5Mac"
+  "9to5Mac",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5407,18 +5407,22 @@
     "APPLE"
    ],
    "at": "2026-12-15T12:05:39.473948+00:00"
+  },
+  {
+   "title": "انتقاد از اولویت‌دهی به سرعت تولید کد با هوش مصنوعی",
+   "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+   "source": "Slissner",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.1996,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-15T13:05:01.954467+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "communication",
-    "gravity",
-    "unblockable"
-   ],
-   "at": "2026-11-20T01:54:22.389723+00:00",
-   "url": "science.org/doi/10.1126/sciadv.aee0802"
-  },
   {
    "sig": [
     "agents",
@@ -10283,17 +10287,23 @@
    ],
    "at": "2026-12-15T12:05:39.473948+00:00",
    "url": "9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch"
+  },
+  {
+   "sig": [
+    "discarding",
+    "engineering",
+    "fifty",
+    "industry",
+    "software",
+    "tech",
+    "wisdom",
+    "years"
+   ],
+   "at": "2026-12-15T13:05:01.954467+00:00",
+   "url": "slissner.com/posts/has-the-tech-industry-just-gone-mad"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134584": [
-   164,
-   "2026-12-08T12:54:04.827238+00:00"
-  ],
-  "hn:50803387": [
-   181,
-   "2026-12-08T13:53:56.440598+00:00"
-  ],
   "hn:50803342": [
    105,
    "2026-12-08T13:53:56.440598+00:00"
@@ -12614,77 +12624,85 @@
    164,
    "2026-12-15T11:54:38.259158+00:00"
   ],
-  "tg:hacker_news_feed/134810": [
-   175,
-   "2026-12-15T11:54:38.259158+00:00"
-  ],
-  "tg:hacker_news_feed/134811": [
-   162,
-   "2026-12-15T11:54:38.259158+00:00"
-  ],
   "hn:50899404": [
    1285,
-   "2026-12-15T11:54:38.259158+00:00"
-  ],
-  "tg:hacker_news_feed/134813": [
-   217,
-   "2026-12-15T11:54:38.259158+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
-   1126,
    "2026-12-15T11:54:38.259158+00:00"
   ],
   "hn:50899093": [
    295,
    "2026-12-15T11:54:38.259158+00:00"
   ],
-  "hn:50899866": [
-   240,
-   "2026-12-15T11:54:38.259158+00:00"
-  ],
-  "hn:50899849": [
-   163,
-   "2026-12-15T11:54:38.259158+00:00"
-  ],
-  "lobsters:3dxee8": [
-   88,
-   "2026-12-15T11:54:38.259158+00:00"
-  ],
-  "tg:hacker_news_feed/134815": [
-   153,
-   "2026-12-15T11:54:38.259158+00:00"
-  ],
-  "lobsters:wmzyo6": [
-   53,
-   "2026-12-15T11:54:38.259158+00:00"
-  ],
-  "hn:50899739": [
-   122,
-   "2026-12-15T11:54:38.259158+00:00"
-  ],
   "lobsters:5ma13f": [
    29,
    "2026-12-15T11:54:38.259158+00:00"
   ],
-  "hn:50900215": [
+  "tg:hacker_news_feed/134810": [
+   175,
+   "2026-12-15T12:54:06.026947+00:00"
+  ],
+  "tg:hacker_news_feed/134811": [
+   162,
+   "2026-12-15T12:54:06.026947+00:00"
+  ],
+  "tg:hacker_news_feed/134813": [
+   219,
+   "2026-12-15T12:54:06.026947+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
+   1181,
+   "2026-12-15T12:54:06.026947+00:00"
+  ],
+  "hn:50899866": [
+   268,
+   "2026-12-15T12:54:06.026947+00:00"
+  ],
+  "hn:50899849": [
+   174,
+   "2026-12-15T12:54:06.026947+00:00"
+  ],
+  "lobsters:3dxee8": [
    96,
-   "2026-12-15T11:54:38.259158+00:00"
+   "2026-12-15T12:54:06.026947+00:00"
+  ],
+  "tg:hacker_news_feed/134815": [
+   154,
+   "2026-12-15T12:54:06.026947+00:00"
+  ],
+  "lobsters:wmzyo6": [
+   68,
+   "2026-12-15T12:54:06.026947+00:00"
+  ],
+  "hn:50899739": [
+   142,
+   "2026-12-15T12:54:06.026947+00:00"
+  ],
+  "hn:50900215": [
+   103,
+   "2026-12-15T12:54:06.026947+00:00"
   ],
   "tg:hacker_news_feed/134818": [
    151,
-   "2026-12-15T11:54:38.259158+00:00"
+   "2026-12-15T12:54:06.026947+00:00"
   ],
   "tg:hacker_news_feed/134819": [
-   163,
-   "2026-12-15T11:54:38.259158+00:00"
+   167,
+   "2026-12-15T12:54:06.026947+00:00"
   ],
   "gh:shiyu-coder/Kronos": [
    321,
-   "2026-12-15T11:54:38.259158+00:00"
+   "2026-12-15T12:54:06.026947+00:00"
   ],
   "gh:danieldaeschle/rusty-teams": [
    616,
-   "2026-12-15T11:54:38.259158+00:00"
+   "2026-12-15T12:54:06.026947+00:00"
+  ],
+  "hn:50903585": [
+   137,
+   "2026-12-15T12:54:06.026947+00:00"
+  ],
+  "hn:50899701": [
+   142,
+   "2026-12-15T12:54:06.026947+00:00"
   ]
  },
  "skips": {
@@ -12759,7 +12777,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 40,
-  "Hacker News Feed": 106
+  "Hacker News Feed": 107
  },
  "last_post": {
   "Engadget": "2026-12-15T06:05:19.216147+00:00",
@@ -12805,7 +12823,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-14T11:05:03.500773+00:00",
-  "Hacker News Feed": "2026-12-15T11:05:08.891663+00:00"
+  "Hacker News Feed": "2026-12-15T13:05:01.954582+00:00"
  },
  "posts": {
   "1": {
@@ -18062,8 +18080,22 @@
    "votes": {},
    "message_id": 1982,
    "chat_id": -1004399820759
+  },
+  "375": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "انتقاد از اولویت‌دهی به سرعت تولید کد با هوش مصنوعی",
+   "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+   "at": "2026-12-15T12:54:09.006499+00:00",
+   "votes": {},
+   "message_id": 1983,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 375,
+ "next_post_id": 376,
  "last_update_id": 276814760
 }
