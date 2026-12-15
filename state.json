@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://thehackernews.com/2026/10/cisco-patches-actively-exploited-asa.html",
-  "hn:50287001",
-  "https://www.securityweek.com/?p=50391",
-  "https://www.infoq.com/news/2026/10/qcon-ai-newyork-2026-pc-picks/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "1391452",
   "6QvY6jJb3U69fEEi3BMWmU",
   "hn:50287359",
   "https://9to5mac.com/?p=1076458",
@@ -2999,18 +2994,23 @@
   "https://games.slashdot.org/story/26/12/14/230212/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.techspot.com/news/114951-xbox-suspended-players-unlocking-gta-vi-achievement-containing.html",
   "tg:hacker_news_feed/134814",
-  "hn:50897197"
+  "hn:50897197",
+  "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+  "tg:hacker_news_feed/134812",
+  "https://www.neowin.net/news/you-can-now-ask-claude-to-build-widgets-for-your-phones-home-screen/",
+  "https://www.androidpolice.com/claude-build-android-widget-always-wanted/",
+  "https://www.androidpolice.com/replaced-android-home-screen-minimalist-open-source-launcher/"
  ],
  "posted": {
   "viral": 1121,
-  "editorial": 1123
+  "editorial": 1124
  },
  "recent_labels": [
-  "9to5Mac",
   "TechSpot",
   "Simon Willison",
   "Slashdot",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Engadget"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5315,21 +5315,23 @@
     "BREACH"
    ],
    "at": "2026-12-15T05:05:09.640569+00:00"
+  },
+  {
+   "title": "قابلیت ساخت ویجت‌های شخصی‌سازی‌شده توسط هوش مصنوعی Claude",
+   "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+   "source": "Engadget",
+   "label": "Engadget",
+   "pool": "editorial",
+   "score": 0.68543,
+   "topics": [
+    "AI",
+    "CHATBOT",
+    "MOBILE"
+   ],
+   "at": "2026-12-15T06:05:19.216015+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "15m",
-    "dpdk",
-    "servers",
-    "smoltcp",
-    "web",
-    "xdp"
-   ],
-   "at": "2026-11-19T11:54:12.708286+00:00",
-   "url": "kapteko.com/15-million-webservers"
-  },
   {
    "sig": [
     "hell",
@@ -10150,25 +10152,33 @@
    ],
    "at": "2026-12-15T05:05:09.640569+00:00",
    "url": "presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor"
+  },
+  {
+   "sig": [
+    "always",
+    "android",
+    "ask",
+    "build",
+    "claude",
+    "devices",
+    "home",
+    "icon-packed",
+    "ios",
+    "launcher",
+    "phone",
+    "screen",
+    "simulating",
+    "swapped",
+    "text-based",
+    "wanted",
+    "widget",
+    "widgets"
+   ],
+   "at": "2026-12-15T06:05:19.216015+00:00",
+   "url": "engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n43tjagtox2c": [
-   89,
-   "2026-12-08T04:53:56.046899+00:00"
-  ],
-  "hn:50802529": [
-   191,
-   "2026-12-08T04:53:56.046899+00:00"
-  ],
-  "hn:50802204": [
-   303,
-   "2026-12-08T05:54:02.507697+00:00"
-  ],
-  "hn:50798894": [
-   226,
-   "2026-12-08T05:54:02.507697+00:00"
-  ],
   "hn:50798847": [
    263,
    "2026-12-08T05:54:02.507697+00:00"
@@ -12381,22 +12391,6 @@
    39,
    "2026-12-15T03:54:07.859750+00:00"
   ],
-  "gh:abhinavxd/libredesk": [
-   768,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "gh:Alishahryar1/free-claude-code": [
-   496,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "gh:Genymobile/scrcpy": [
-   174,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   673,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ngsadm2u2g": [
    391,
    "2026-12-15T04:54:09.464077+00:00"
@@ -12407,26 +12401,6 @@
   ],
   "hn:50897197": [
    243,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "hn:50896804": [
-   387,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "hn:50895210": [
-   383,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "hn:50894458": [
-   922,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "hn:50894420": [
-   394,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "hn:50893962": [
-   548,
    "2026-12-15T04:54:09.464077+00:00"
   ],
   "hn:50893491": [
@@ -12441,98 +12415,6 @@
    103,
    "2026-12-15T04:54:09.464077+00:00"
   ],
-  "lobsters:qnpm6s": [
-   45,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "tg:hacker_news_feed/134797": [
-   176,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "tg:hacker_news_feed/134798": [
-   192,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "tg:hacker_news_feed/134799": [
-   157,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "tg:hacker_news_feed/134800": [
-   175,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "tg:hacker_news_feed/134802": [
-   169,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "tg:hacker_news_feed/134803": [
-   158,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "tg:hacker_news_feed/134804": [
-   162,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "tg:hacker_news_feed/134805": [
-   164,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "tg:hacker_news_feed/134807": [
-   164,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "tg:hacker_news_feed/134808": [
-   158,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "tg:hacker_news_feed/134810": [
-   168,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "tg:hacker_news_feed/134811": [
-   159,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nyfutofg2l": [
-   155,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nxjtprtq2i": [
-   343,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nwkhkntc26": [
-   485,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuzplzmu26": [
-   256,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuyyh5dk2w": [
-   81,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ntsvfloc2k": [
-   241,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "hn:50899404": [
-   604,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "tg:hacker_news_feed/134812": [
-   157,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "tg:hacker_news_feed/134813": [
-   183,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
-   651,
-   "2026-12-15T04:54:09.464077+00:00"
-  ],
   "hn:50892901": [
    123,
    "2026-12-15T04:54:09.464077+00:00"
@@ -12541,17 +12423,161 @@
    153,
    "2026-12-15T04:54:09.464077+00:00"
   ],
+  "gh:abhinavxd/libredesk": [
+   768,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "gh:Alishahryar1/free-claude-code": [
+   496,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "gh:Genymobile/scrcpy": [
+   174,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   673,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "hn:50896804": [
+   414,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "hn:50895210": [
+   403,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "hn:50894458": [
+   934,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "hn:50894420": [
+   461,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "hn:50893962": [
+   565,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "lobsters:qnpm6s": [
+   54,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134797": [
+   176,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134798": [
+   192,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134799": [
+   158,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134800": [
+   176,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134802": [
+   169,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134803": [
+   158,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134804": [
+   164,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134805": [
+   164,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134807": [
+   168,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134808": [
+   159,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134810": [
+   168,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134811": [
+   160,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nyfutofg2l": [
+   163,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nxjtprtq2i": [
+   354,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nwkhkntc26": [
+   503,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuzplzmu26": [
+   265,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuyyh5dk2w": [
+   85,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ntsvfloc2k": [
+   243,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "hn:50899404": [
+   702,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134812": [
+   158,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134813": [
+   189,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
+   772,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
   "hn:50899093": [
-   161,
-   "2026-12-15T04:54:09.464077+00:00"
+   198,
+   "2026-12-15T05:54:25.664514+00:00"
   ],
   "lobsters:eyhqyo": [
-   26,
-   "2026-12-15T04:54:09.464077+00:00"
+   27,
+   "2026-12-15T05:54:25.664514+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4ol6sjzu22b": [
-   236,
-   "2026-12-15T04:54:09.464077+00:00"
+   545,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "hn:50899866": [
+   92,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "hn:50899849": [
+   95,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "lobsters:3dxee8": [
+   31,
+   "2026-12-15T05:54:25.664514+00:00"
+  ],
+  "tg:hacker_news_feed/134815": [
+   150,
+   "2026-12-15T05:54:25.664514+00:00"
   ]
  },
  "skips": {
@@ -12583,7 +12609,7 @@
   "GitHub Trending": 4
  },
  "posts_by_label": {
-  "Engadget": 49,
+  "Engadget": 50,
   "Neowin": 28,
   "Wired": 28,
   "TechRadar": 38,
@@ -12629,7 +12655,7 @@
   "Hacker News Feed": 104
  },
  "last_post": {
-  "Engadget": "2026-12-14T17:05:07.523358+00:00",
+  "Engadget": "2026-12-15T06:05:19.216147+00:00",
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-12-12T08:05:02.444878+00:00",
@@ -17830,8 +17856,23 @@
    "votes": {},
    "message_id": 1975,
    "chat_id": -1004399820759
+  },
+  "368": {
+   "label": "Engadget",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "CHATBOT",
+    "MOBILE"
+   ],
+   "title": "قابلیت ساخت ویجت‌های شخصی‌سازی‌شده توسط هوش مصنوعی Claude",
+   "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+   "at": "2026-12-15T05:54:27.690117+00:00",
+   "votes": {},
+   "message_id": 1976,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 368,
+ "next_post_id": 369,
  "last_update_id": 276814760
 }
