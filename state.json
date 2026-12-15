@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50285319",
-  "https://thehackernews.com/2026/10/github-launches-npm-firewall-to-block.html",
   "https://thehackernews.com/2026/10/cisco-patches-actively-exploited-asa.html",
   "hn:50287001",
   "https://www.securityweek.com/?p=50391",
@@ -2999,18 +2997,20 @@
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4o6kpzyts2z",
   "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
   "https://games.slashdot.org/story/26/12/14/230212/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "https://www.techspot.com/news/114951-xbox-suspended-players-unlocking-gta-vi-achievement-containing.html"
+  "https://www.techspot.com/news/114951-xbox-suspended-players-unlocking-gta-vi-achievement-containing.html",
+  "tg:hacker_news_feed/134814",
+  "hn:50897197"
  ],
  "posted": {
-  "viral": 1120,
+  "viral": 1121,
   "editorial": 1123
  },
  "recent_labels": [
-  "Engadget",
   "9to5Mac",
   "TechSpot",
   "Simon Willison",
-  "Slashdot"
+  "Slashdot",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5301,24 +5301,23 @@
     "MICROSOFT"
    ],
    "at": "2026-12-15T03:54:10.245128+00:00"
+  },
+  {
+   "title": "حمله سایبری به سیستم‌های وزارت اقتصاد فرانسه",
+   "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+   "source": "presse.economie.gouv.fr",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.668,
+   "topics": [
+    "SECURITY",
+    "MICROSOFT",
+    "BREACH"
+   ],
+   "at": "2026-12-15T05:05:09.640569+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "down",
-    "going",
-    "half",
-    "next",
-    "prices",
-    "second",
-    "ssd",
-    "start",
-    "year"
-   ],
-   "at": "2026-11-19T10:54:01.995551+00:00",
-   "url": "drivevault.io/blog/when-will-hard-drive-prices-come-down"
-  },
   {
    "sig": [
     "15m",
@@ -10138,21 +10137,22 @@
    ],
    "at": "2026-12-15T03:54:10.245128+00:00",
    "url": "games.slashdot.org/story/26/12/14/230212/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement"
+  },
+  {
+   "sig": [
+    "access",
+    "finance",
+    "france",
+    "information",
+    "ministry",
+    "system",
+    "unauthorized"
+   ],
+   "at": "2026-12-15T05:05:09.640569+00:00",
+   "url": "presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor"
   }
  ],
  "snapshots": {
-  "hn:50797568": [
-   117,
-   "2026-12-08T04:53:56.046899+00:00"
-  ],
-  "hn:50797510": [
-   1045,
-   "2026-12-08T04:53:56.046899+00:00"
-  ],
-  "hn:50797440": [
-   398,
-   "2026-12-08T04:53:56.046899+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n43tjagtox2c": [
    89,
    "2026-12-08T04:53:56.046899+00:00"
@@ -12357,22 +12357,6 @@
    36,
    "2026-12-15T02:54:13.943398+00:00"
   ],
-  "gh:abhinavxd/libredesk": [
-   768,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
-  "gh:Alishahryar1/free-claude-code": [
-   496,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
-  "gh:Genymobile/scrcpy": [
-   174,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   673,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ndgyzyoh2d": [
    856,
    "2026-12-15T03:54:07.859750+00:00"
@@ -12383,50 +12367,6 @@
   ],
   "hn:50892409": [
    632,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ngsadm2u2g": [
-   390,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nfst2ktc2d": [
-   467,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
-  "hn:50897197": [
-   230,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
-  "hn:50896804": [
-   368,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
-  "hn:50895210": [
-   365,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
-  "hn:50894458": [
-   899,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
-  "hn:50894420": [
-   339,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
-  "hn:50893962": [
-   527,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
-  "hn:50893491": [
-   276,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
-  "hn:50893397": [
-   204,
-   "2026-12-15T03:54:07.859750+00:00"
-  ],
-  "hn:50893372": [
-   102,
    "2026-12-15T03:54:07.859750+00:00"
   ],
   "hn:50892628": [
@@ -12441,105 +12381,177 @@
    39,
    "2026-12-15T03:54:07.859750+00:00"
   ],
+  "gh:abhinavxd/libredesk": [
+   768,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "gh:Alishahryar1/free-claude-code": [
+   496,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "gh:Genymobile/scrcpy": [
+   174,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   673,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ngsadm2u2g": [
+   391,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nfst2ktc2d": [
+   467,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "hn:50897197": [
+   243,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "hn:50896804": [
+   387,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "hn:50895210": [
+   383,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "hn:50894458": [
+   922,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "hn:50894420": [
+   394,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "hn:50893962": [
+   548,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "hn:50893491": [
+   286,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "hn:50893397": [
+   208,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "hn:50893372": [
+   103,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
   "lobsters:qnpm6s": [
-   44,
-   "2026-12-15T03:54:07.859750+00:00"
+   45,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134797": [
    176,
-   "2026-12-15T03:54:07.859750+00:00"
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134798": [
-   190,
-   "2026-12-15T03:54:07.859750+00:00"
+   192,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134799": [
    157,
-   "2026-12-15T03:54:07.859750+00:00"
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134800": [
    175,
-   "2026-12-15T03:54:07.859750+00:00"
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134802": [
    169,
-   "2026-12-15T03:54:07.859750+00:00"
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134803": [
    158,
-   "2026-12-15T03:54:07.859750+00:00"
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134804": [
-   160,
-   "2026-12-15T03:54:07.859750+00:00"
+   162,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134805": [
-   163,
-   "2026-12-15T03:54:07.859750+00:00"
+   164,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134807": [
-   163,
-   "2026-12-15T03:54:07.859750+00:00"
+   164,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134808": [
-   157,
-   "2026-12-15T03:54:07.859750+00:00"
+   158,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134810": [
-   166,
-   "2026-12-15T03:54:07.859750+00:00"
+   168,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134811": [
-   158,
-   "2026-12-15T03:54:07.859750+00:00"
+   159,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nyfutofg2l": [
-   140,
-   "2026-12-15T03:54:07.859750+00:00"
+   155,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nxjtprtq2i": [
-   337,
-   "2026-12-15T03:54:07.859750+00:00"
+   343,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nwkhkntc26": [
-   472,
-   "2026-12-15T03:54:07.859750+00:00"
+   485,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuzplzmu26": [
-   248,
-   "2026-12-15T03:54:07.859750+00:00"
+   256,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuyyh5dk2w": [
-   79,
-   "2026-12-15T03:54:07.859750+00:00"
+   81,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ntsvfloc2k": [
-   236,
-   "2026-12-15T03:54:07.859750+00:00"
+   241,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "hn:50899404": [
-   483,
-   "2026-12-15T03:54:07.859750+00:00"
+   604,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134812": [
-   156,
-   "2026-12-15T03:54:07.859750+00:00"
+   157,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134813": [
-   177,
-   "2026-12-15T03:54:07.859750+00:00"
+   183,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
-   401,
-   "2026-12-15T03:54:07.859750+00:00"
+   651,
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "hn:50892901": [
    123,
-   "2026-12-15T03:54:07.859750+00:00"
+   "2026-12-15T04:54:09.464077+00:00"
   ],
   "tg:hacker_news_feed/134814": [
-   151,
-   "2026-12-15T03:54:07.859750+00:00"
+   153,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "hn:50899093": [
+   161,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "lobsters:eyhqyo": [
+   26,
+   "2026-12-15T04:54:09.464077+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4ol6sjzu22b": [
+   236,
+   "2026-12-15T04:54:09.464077+00:00"
   ]
  },
  "skips": {
@@ -12614,7 +12626,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 40,
-  "Hacker News Feed": 103
+  "Hacker News Feed": 104
  },
  "last_post": {
   "Engadget": "2026-12-14T17:05:07.523358+00:00",
@@ -12660,7 +12672,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-14T11:05:03.500773+00:00",
-  "Hacker News Feed": "2026-12-14T15:05:26.174859+00:00"
+  "Hacker News Feed": "2026-12-15T05:05:09.640687+00:00"
  },
  "posts": {
   "1": {
@@ -17803,8 +17815,23 @@
    "votes": {},
    "message_id": 1974,
    "chat_id": -1004399820759
+  },
+  "367": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "MICROSOFT",
+    "BREACH"
+   ],
+   "title": "حمله سایبری به سیستم‌های وزارت اقتصاد فرانسه",
+   "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+   "at": "2026-12-15T04:54:19.055519+00:00",
+   "votes": {},
+   "message_id": 1975,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 367,
+ "next_post_id": 368,
  "last_update_id": 276814760
 }
