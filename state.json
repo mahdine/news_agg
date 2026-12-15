@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.engadget.com/2299633/the-xreal-aura-smartglasses-are-now-on-sale-for-a-discounted-launch-price/",
-  "0e181e5aeaf9774a8e53a2ec62997f33",
-  "hn:50284342",
-  "hn:50288867",
   "1348725",
   "hn:50289418",
   "TheNextWeb=2d592cd6f6338d99d879cddeb9e51219",
@@ -2999,18 +2995,22 @@
   "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
   "y76MuZ8LQdrcz35XsdFsHW",
   "https://9to5mac.com/?p=1089155",
-  "https://9to5mac.com/?p=1089007"
+  "https://9to5mac.com/?p=1089007",
+  "LzoWdEWYKNyULUcGETfLpi",
+  "https://techcrunch.com/?p=3198785",
+  "https://www.techspot.com/news/114968-nvidia-suspends-shipments-several-ai-chips-china-amid.html",
+  "https://www.neowin.net/reports/nvidia-faces-a-new-setback-in-its-ai-chip-business-in-china/"
  ],
  "posted": {
   "viral": 1126,
-  "editorial": 1128
+  "editorial": 1129
  },
  "recent_labels": [
-  "Hacker News Feed",
   "9to5Mac",
   "Hacker News Feed",
   "Hacker News Feed",
-  "The Hacker News"
+  "The Hacker News",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5447,34 +5447,22 @@
     "PRIVACY"
    ],
    "at": "2026-12-15T15:04:55.466775+00:00"
+  },
+  {
+   "title": "توقف عرضه تراشه‌های هوش مصنوعی Nvidia به چین در پی محدودیت‌های صادراتی",
+   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.75181,
+   "topics": [
+    "TECH",
+    "CHIP"
+   ],
+   "at": "2026-12-15T16:05:05.086940+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "across",
-    "agent",
-    "any",
-    "grounded",
-    "last30days-skill",
-    "mvanhorn",
-    "polymarket",
-    "python",
-    "reddit",
-    "researches",
-    "skill",
-    "stars",
-    "summary",
-    "synthesizes",
-    "today",
-    "topic",
-    "total",
-    "web",
-    "youtube"
-   ],
-   "at": "2026-11-20T04:54:18.001742+00:00",
-   "url": "github.com/mvanhorn/last30days-skill"
-  },
   {
    "sig": [
     "agentic",
@@ -10330,17 +10318,39 @@
    ],
    "at": "2026-12-15T15:04:55.466775+00:00",
    "url": "thehackernews.com/2026/12/apple-ios-273-brings-back-icloud"
+  },
+  {
+   "sig": [
+    "amid",
+    "business",
+    "cancels",
+    "china",
+    "chip",
+    "chips",
+    "export",
+    "faces",
+    "mounting",
+    "nvidia",
+    "pauses",
+    "permitted",
+    "planned",
+    "pro",
+    "reportedly",
+    "rtx",
+    "rules",
+    "scrutiny",
+    "servers",
+    "setback",
+    "several",
+    "shipments",
+    "suspends",
+    "under"
+   ],
+   "at": "2026-12-15T16:05:05.086940+00:00",
+   "url": "tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n462r4n7y72e": [
-   63,
-   "2026-12-08T14:53:56.192766+00:00"
-  ],
-  "gh:magnitudedev/magnitude": [
-   1416,
-   "2026-12-08T15:54:10.631485+00:00"
-  ],
   "gh:jesdga95/basalt": [
    616,
    "2026-12-08T15:54:10.631485+00:00"
@@ -12695,43 +12705,51 @@
   ],
   "tg:hacker_news_feed/134815": [
    156,
-   "2026-12-15T14:54:02.853055+00:00"
+   "2026-12-15T15:54:07.122309+00:00"
   ],
   "lobsters:wmzyo6": [
-   100,
-   "2026-12-15T14:54:02.853055+00:00"
+   106,
+   "2026-12-15T15:54:07.122309+00:00"
   ],
   "tg:hacker_news_feed/134818": [
    151,
-   "2026-12-15T14:54:02.853055+00:00"
+   "2026-12-15T15:54:07.122309+00:00"
   ],
   "gh:shiyu-coder/Kronos": [
    321,
-   "2026-12-15T14:54:02.853055+00:00"
+   "2026-12-15T15:54:07.122309+00:00"
   ],
   "gh:danieldaeschle/rusty-teams": [
    616,
-   "2026-12-15T14:54:02.853055+00:00"
+   "2026-12-15T15:54:07.122309+00:00"
   ],
   "hn:50903585": [
-   441,
-   "2026-12-15T14:54:02.853055+00:00"
+   630,
+   "2026-12-15T15:54:07.122309+00:00"
   ],
   "tg:hacker_news_feed/134821": [
-   163,
-   "2026-12-15T14:54:02.853055+00:00"
+   166,
+   "2026-12-15T15:54:07.122309+00:00"
   ],
   "tg:hacker_news_feed/134822": [
-   151,
-   "2026-12-15T14:54:02.853055+00:00"
+   154,
+   "2026-12-15T15:54:07.122309+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4pozfocfr2f": [
-   61,
-   "2026-12-15T14:54:02.853055+00:00"
+   208,
+   "2026-12-15T15:54:07.122309+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4plixmfhs2y": [
-   254,
-   "2026-12-15T14:54:02.853055+00:00"
+   349,
+   "2026-12-15T15:54:07.122309+00:00"
+  ],
+  "hn:50905789": [
+   210,
+   "2026-12-15T15:54:07.122309+00:00"
+  ],
+  "hn:50903429": [
+   71,
+   "2026-12-15T15:54:07.122309+00:00"
   ]
  },
  "skips": {
@@ -12774,7 +12792,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 20,
   "Lobsters": 37,
-  "Tom's Hardware": 43,
+  "Tom's Hardware": 44,
   "ZDNet": 7,
   "9to5Mac": 22,
   "EFF": 3,
@@ -12820,7 +12838,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-13T02:04:41.473262+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-13T12:04:40.265340+00:00",
+  "Tom's Hardware": "2026-12-15T16:05:05.087058+00:00",
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-12-15T12:05:39.474077+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
@@ -18152,8 +18170,22 @@
    "votes": {},
    "message_id": 1985,
    "chat_id": -1004399820759
+  },
+  "378": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "CHIP"
+   ],
+   "title": "توقف عرضه تراشه‌های هوش مصنوعی Nvidia به چین در پی محدودیت‌های صادراتی",
+   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+   "at": "2026-12-15T15:54:12.056551+00:00",
+   "votes": {},
+   "message_id": 1986,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 378,
+ "next_post_id": 379,
  "last_update_id": 276814760
 }
