@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://9to5mac.com/?p=1076458",
-  "https://www.neowin.net/news/macbook-neo-gets-another-price-hike-for-students/",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3myzakwmsn22k",
   "2uR5e7FD7w9vGuLvgjAhgH",
   "lobsters:dqexzg",
@@ -2999,18 +2997,20 @@
   "https://www.androidpolice.com/claude-build-android-widget-always-wanted/",
   "https://www.androidpolice.com/replaced-android-home-screen-minimalist-open-source-launcher/",
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4ol6sjzu22b",
-  "tg:hacker_news_feed/134816"
+  "tg:hacker_news_feed/134816",
+  "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+  "https://www.neowin.net/news/official-installer-of-email-client-mailbird-next-compromised-to-distribute-malware/"
  ],
  "posted": {
   "viral": 1123,
-  "editorial": 1124
+  "editorial": 1125
  },
  "recent_labels": [
-  "Slashdot",
   "Hacker News Feed",
   "Engadget",
   "Emily M. Bender",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5355,39 +5355,23 @@
     "LLM"
    ],
    "at": "2026-12-15T08:05:31.243771+00:00"
+  },
+  {
+   "title": "آلودگی نسخه‌های رسمی نرم‌افزار Mailbird به بدافزار",
+   "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 0.45318,
+   "topics": [
+    "SECURITY",
+    "MALWARE",
+    "WINDOWS"
+   ],
+   "at": "2026-12-15T09:05:07.736191+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "access",
-    "analytical",
-    "call",
-    "data",
-    "document",
-    "experts",
-    "ice",
-    "impact",
-    "internal",
-    "lawmakers",
-    "mass",
-    "may",
-    "media",
-    "obtained",
-    "paying",
-    "peoples",
-    "phone",
-    "program",
-    "raw",
-    "records",
-    "services",
-    "shows",
-    "surveillance",
-    "trillions"
-   ],
-   "at": "2026-11-19T14:54:20.801286+00:00",
-   "url": "404media.co/ice-is-paying-at-t-to-dig-through-a-mountain-of-call-records-hemisphere-data-analytical-services"
-  },
   {
    "sig": [
     "2.6",
@@ -10213,13 +10197,29 @@
    ],
    "at": "2026-12-15T08:05:31.243771+00:00",
    "url": "x.com/paulg/status/2132515722815316160"
+  },
+  {
+   "sig": [
+    "client",
+    "compromised",
+    "distribute",
+    "email",
+    "found",
+    "in-app",
+    "installer",
+    "installers",
+    "mailbird",
+    "malware",
+    "next",
+    "official",
+    "updates",
+    "windows"
+   ],
+   "at": "2026-12-15T09:05:07.736191+00:00",
+   "url": "thehackernews.com/2026/12/malware-found-in-official-mailbird"
   }
  ],
  "snapshots": {
-  "hn:50799160": [
-   413,
-   "2026-12-08T06:54:02.041098+00:00"
-  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n442u7u65c2t": [
    6,
    "2026-12-08T06:54:02.041098+00:00"
@@ -12500,121 +12500,125 @@
    637,
    "2026-12-15T06:54:00.269173+00:00"
   ],
-  "gh:abhinavxd/libredesk": [
-   768,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "gh:Alishahryar1/free-claude-code": [
-   496,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "gh:Genymobile/scrcpy": [
-   174,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   673,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
   "hn:50896804": [
    462,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "tg:hacker_news_feed/134803": [
-   159,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "tg:hacker_news_feed/134804": [
-   166,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "tg:hacker_news_feed/134805": [
-   165,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "tg:hacker_news_feed/134807": [
-   169,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "tg:hacker_news_feed/134808": [
-   159,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "tg:hacker_news_feed/134810": [
-   170,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "tg:hacker_news_feed/134811": [
-   161,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nyfutofg2l": [
-   175,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nxjtprtq2i": [
-   365,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nwkhkntc26": [
-   555,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuzplzmu26": [
-   272,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuyyh5dk2w": [
-   87,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ntsvfloc2k": [
-   247,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "hn:50899404": [
-   955,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "tg:hacker_news_feed/134813": [
-   203,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
-   931,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "hn:50899093": [
-   234,
    "2026-12-15T07:54:31.350939+00:00"
   ],
   "lobsters:eyhqyo": [
    30,
    "2026-12-15T07:54:31.350939+00:00"
   ],
-  "hn:50899866": [
-   147,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "hn:50899849": [
-   123,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "lobsters:3dxee8": [
-   46,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "tg:hacker_news_feed/134815": [
-   151,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
-  "hn:50897868": [
-   73,
-   "2026-12-15T07:54:31.350939+00:00"
-  ],
   "tg:hacker_news_feed/134816": [
    158,
    "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "gh:abhinavxd/libredesk": [
+   768,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "gh:Alishahryar1/free-claude-code": [
+   496,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "gh:Genymobile/scrcpy": [
+   174,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   673,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "tg:hacker_news_feed/134803": [
+   159,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "tg:hacker_news_feed/134804": [
+   166,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "tg:hacker_news_feed/134805": [
+   165,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "tg:hacker_news_feed/134807": [
+   170,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "tg:hacker_news_feed/134808": [
+   159,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "tg:hacker_news_feed/134810": [
+   172,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "tg:hacker_news_feed/134811": [
+   161,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nyfutofg2l": [
+   176,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nxjtprtq2i": [
+   369,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nwkhkntc26": [
+   568,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuzplzmu26": [
+   273,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuyyh5dk2w": [
+   88,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ntsvfloc2k": [
+   248,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "hn:50899404": [
+   1067,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "tg:hacker_news_feed/134813": [
+   209,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
+   995,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "hn:50899093": [
+   251,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "hn:50899866": [
+   163,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "hn:50899849": [
+   130,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "lobsters:3dxee8": [
+   60,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "tg:hacker_news_feed/134815": [
+   152,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "hn:50897868": [
+   74,
+   "2026-12-15T08:54:07.716013+00:00"
+  ],
+  "lobsters:wmzyo6": [
+   29,
+   "2026-12-15T08:54:07.716013+00:00"
   ]
  },
  "skips": {
@@ -12663,7 +12667,7 @@
   "EFF": 3,
   "Hacker News": 246,
   "TechSpot": 25,
-  "The Hacker News": 42,
+  "The Hacker News": 43,
   "Latent Space": 7,
   "InfoQ": 19,
   "The Register": 31,
@@ -12709,7 +12713,7 @@
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-13T15:54:03.053144+00:00",
   "TechSpot": "2026-12-15T02:05:13.934091+00:00",
-  "The Hacker News": "2026-12-14T12:04:56.642758+00:00",
+  "The Hacker News": "2026-12-15T09:05:07.736315+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-14T03:05:08.386106+00:00",
@@ -17936,8 +17940,23 @@
    "votes": {},
    "message_id": 1978,
    "chat_id": -1004399820759
+  },
+  "371": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "MALWARE",
+    "WINDOWS"
+   ],
+   "title": "آلودگی نسخه‌های رسمی نرم‌افزار Mailbird به بدافزار",
+   "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "at": "2026-12-15T08:54:09.976675+00:00",
+   "votes": {},
+   "message_id": 1979,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 371,
+ "next_post_id": 372,
  "last_update_id": 276814760
 }
