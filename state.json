@@ -1,7 +1,5 @@
 {
  "seen": [
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3myzakwmsn22k",
-  "2uR5e7FD7w9vGuLvgjAhgH",
   "lobsters:dqexzg",
   "hn:50287448",
   "https://www.engadget.com/2300741/doordash-acquires-instacart-in-dollar17-billion-delivery-service-merger/",
@@ -2999,18 +2997,20 @@
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4ol6sjzu22b",
   "tg:hacker_news_feed/134816",
   "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-  "https://www.neowin.net/news/official-installer-of-email-client-mailbird-next-compromised-to-distribute-malware/"
+  "https://www.neowin.net/news/official-installer-of-email-client-mailbird-next-compromised-to-distribute-malware/",
+  "https://www.techspot.com/news/114956-apple-preparing-massive-product-blitz-iphone-20th-anniversary.html",
+  "a5abc3ae17047a875d85f9d431c3b793"
  ],
  "posted": {
   "viral": 1123,
-  "editorial": 1125
+  "editorial": 1126
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Engadget",
   "Emily M. Bender",
   "Hacker News Feed",
-  "The Hacker News"
+  "The Hacker News",
+  "TechSpot"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5369,23 +5369,22 @@
     "WINDOWS"
    ],
    "at": "2026-12-15T09:05:07.736191+00:00"
+  },
+  {
+   "title": "برنامه‌های گسترده اپل برای بیستمین سالگرد عرضه آیفون در سال ۲۰۲۷",
+   "url": "https://www.techspot.com/news/114956-apple-preparing-massive-product-blitz-iphone-20th-anniversary.html",
+   "source": "TechSpot",
+   "label": "TechSpot",
+   "pool": "editorial",
+   "score": 0.38394,
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "at": "2026-12-15T10:04:49.066005+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "2.6",
-    "4.2",
-    "goes",
-    "majority-asian",
-    "majority-hispanic",
-    "neighborhoods",
-    "number",
-    "times"
-   ],
-   "at": "2026-11-19T15:54:21.585793+00:00",
-   "url": "404media.co/redlining-ai-data-centers-and-race-study"
-  },
   {
    "sig": [
     "aes",
@@ -10217,17 +10216,24 @@
    ],
    "at": "2026-12-15T09:05:07.736191+00:00",
    "url": "thehackernews.com/2026/12/malware-found-in-official-mailbird"
+  },
+  {
+   "sig": [
+    "20th",
+    "anniversary",
+    "apple",
+    "blitz",
+    "duo",
+    "iphone",
+    "massive",
+    "preparing",
+    "product"
+   ],
+   "at": "2026-12-15T10:04:49.066005+00:00",
+   "url": "techspot.com/news/114956-apple-preparing-massive-product-blitz-iphone-20th-anniversary"
   }
  ],
  "snapshots": {
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n442u7u65c2t": [
-   6,
-   "2026-12-08T06:54:02.041098+00:00"
-  ],
-  "hn:50802424": [
-   135,
-   "2026-12-08T07:54:00.924800+00:00"
-  ],
   "hn:50803168": [
    215,
    "2026-12-08T07:54:00.924800+00:00"
@@ -12512,22 +12518,6 @@
    158,
    "2026-12-15T07:54:31.350939+00:00"
   ],
-  "gh:abhinavxd/libredesk": [
-   768,
-   "2026-12-15T08:54:07.716013+00:00"
-  ],
-  "gh:Alishahryar1/free-claude-code": [
-   496,
-   "2026-12-15T08:54:07.716013+00:00"
-  ],
-  "gh:Genymobile/scrcpy": [
-   174,
-   "2026-12-15T08:54:07.716013+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   673,
-   "2026-12-15T08:54:07.716013+00:00"
-  ],
   "tg:hacker_news_feed/134803": [
    159,
    "2026-12-15T08:54:07.716013+00:00"
@@ -12538,34 +12528,6 @@
   ],
   "tg:hacker_news_feed/134805": [
    165,
-   "2026-12-15T08:54:07.716013+00:00"
-  ],
-  "tg:hacker_news_feed/134807": [
-   170,
-   "2026-12-15T08:54:07.716013+00:00"
-  ],
-  "tg:hacker_news_feed/134808": [
-   159,
-   "2026-12-15T08:54:07.716013+00:00"
-  ],
-  "tg:hacker_news_feed/134810": [
-   172,
-   "2026-12-15T08:54:07.716013+00:00"
-  ],
-  "tg:hacker_news_feed/134811": [
-   161,
-   "2026-12-15T08:54:07.716013+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nyfutofg2l": [
-   176,
-   "2026-12-15T08:54:07.716013+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nxjtprtq2i": [
-   369,
-   "2026-12-15T08:54:07.716013+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nwkhkntc26": [
-   568,
    "2026-12-15T08:54:07.716013+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuzplzmu26": [
@@ -12580,45 +12542,97 @@
    248,
    "2026-12-15T08:54:07.716013+00:00"
   ],
+  "gh:abhinavxd/libredesk": [
+   768,
+   "2026-12-15T09:53:52.815782+00:00"
+  ],
+  "gh:Alishahryar1/free-claude-code": [
+   496,
+   "2026-12-15T09:53:52.815782+00:00"
+  ],
+  "gh:Genymobile/scrcpy": [
+   174,
+   "2026-12-15T09:53:52.815782+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   673,
+   "2026-12-15T09:53:52.815782+00:00"
+  ],
+  "tg:hacker_news_feed/134807": [
+   172,
+   "2026-12-15T09:53:52.815782+00:00"
+  ],
+  "tg:hacker_news_feed/134808": [
+   159,
+   "2026-12-15T09:53:52.815782+00:00"
+  ],
+  "tg:hacker_news_feed/134810": [
+   172,
+   "2026-12-15T09:53:52.815782+00:00"
+  ],
+  "tg:hacker_news_feed/134811": [
+   162,
+   "2026-12-15T09:53:52.815782+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nyfutofg2l": [
+   176,
+   "2026-12-15T09:53:52.815782+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nxjtprtq2i": [
+   371,
+   "2026-12-15T09:53:52.815782+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nwkhkntc26": [
+   576,
+   "2026-12-15T09:53:52.815782+00:00"
+  ],
   "hn:50899404": [
-   1067,
-   "2026-12-15T08:54:07.716013+00:00"
+   1142,
+   "2026-12-15T09:53:52.815782+00:00"
   ],
   "tg:hacker_news_feed/134813": [
-   209,
-   "2026-12-15T08:54:07.716013+00:00"
+   213,
+   "2026-12-15T09:53:52.815782+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
-   995,
-   "2026-12-15T08:54:07.716013+00:00"
+   1046,
+   "2026-12-15T09:53:52.815782+00:00"
   ],
   "hn:50899093": [
-   251,
-   "2026-12-15T08:54:07.716013+00:00"
+   261,
+   "2026-12-15T09:53:52.815782+00:00"
   ],
   "hn:50899866": [
-   163,
-   "2026-12-15T08:54:07.716013+00:00"
+   182,
+   "2026-12-15T09:53:52.815782+00:00"
   ],
   "hn:50899849": [
-   130,
-   "2026-12-15T08:54:07.716013+00:00"
+   147,
+   "2026-12-15T09:53:52.815782+00:00"
   ],
   "lobsters:3dxee8": [
-   60,
-   "2026-12-15T08:54:07.716013+00:00"
+   68,
+   "2026-12-15T09:53:52.815782+00:00"
   ],
   "tg:hacker_news_feed/134815": [
    152,
-   "2026-12-15T08:54:07.716013+00:00"
+   "2026-12-15T09:53:52.815782+00:00"
   ],
   "hn:50897868": [
-   74,
-   "2026-12-15T08:54:07.716013+00:00"
+   79,
+   "2026-12-15T09:53:52.815782+00:00"
   ],
   "lobsters:wmzyo6": [
-   29,
-   "2026-12-15T08:54:07.716013+00:00"
+   34,
+   "2026-12-15T09:53:52.815782+00:00"
+  ],
+  "hn:50899739": [
+   96,
+   "2026-12-15T09:53:52.815782+00:00"
+  ],
+  "lobsters:5ma13f": [
+   25,
+   "2026-12-15T09:53:52.815782+00:00"
   ]
  },
  "skips": {
@@ -12666,7 +12680,7 @@
   "9to5Mac": 21,
   "EFF": 3,
   "Hacker News": 246,
-  "TechSpot": 25,
+  "TechSpot": 26,
   "The Hacker News": 43,
   "Latent Space": 7,
   "InfoQ": 19,
@@ -12712,7 +12726,7 @@
   "9to5Mac": "2026-12-14T18:04:58.407073+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-13T15:54:03.053144+00:00",
-  "TechSpot": "2026-12-15T02:05:13.934091+00:00",
+  "TechSpot": "2026-12-15T10:04:49.066121+00:00",
   "The Hacker News": "2026-12-15T09:05:07.736315+00:00",
   "Latent Space": "2026-11-13T04:55:00.976418+00:00",
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
@@ -17955,8 +17969,22 @@
    "votes": {},
    "message_id": 1979,
    "chat_id": -1004399820759
+  },
+  "372": {
+   "label": "TechSpot",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "title": "برنامه‌های گسترده اپل برای بیستمین سالگرد عرضه آیفون در سال ۲۰۲۷",
+   "url": "https://www.techspot.com/news/114956-apple-preparing-massive-product-blitz-iphone-20th-anniversary.html",
+   "at": "2026-12-15T09:53:58.826084+00:00",
+   "votes": {},
+   "message_id": 1980,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 372,
+ "next_post_id": 373,
  "last_update_id": 276814760
 }
