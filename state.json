@@ -1,6 +1,5 @@
 {
  "seen": [
-  "6QvY6jJb3U69fEEi3BMWmU",
   "hn:50287359",
   "https://9to5mac.com/?p=1076458",
   "https://www.neowin.net/news/macbook-neo-gets-another-price-hike-for-students/",
@@ -2999,18 +2998,19 @@
   "tg:hacker_news_feed/134812",
   "https://www.neowin.net/news/you-can-now-ask-claude-to-build-widgets-for-your-phones-home-screen/",
   "https://www.androidpolice.com/claude-build-android-widget-always-wanted/",
-  "https://www.androidpolice.com/replaced-android-home-screen-minimalist-open-source-launcher/"
+  "https://www.androidpolice.com/replaced-android-home-screen-minimalist-open-source-launcher/",
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4ol6sjzu22b"
  ],
  "posted": {
-  "viral": 1121,
+  "viral": 1122,
   "editorial": 1124
  },
  "recent_labels": [
-  "TechSpot",
   "Simon Willison",
   "Slashdot",
   "Hacker News Feed",
-  "Engadget"
+  "Engadget",
+  "Emily M. Bender"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5329,21 +5329,22 @@
     "MOBILE"
    ],
    "at": "2026-12-15T06:05:19.216015+00:00"
+  },
+  {
+   "title": "شکایت حقوقی از OpenAI به دلیل توصیه‌های پزشکی مرگبار",
+   "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4ol6sjzu22b",
+   "source": "Emily M. Bender",
+   "label": "Emily M. Bender",
+   "pool": "viral",
+   "score": 0.34425,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-15T06:54:02.895456+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "hell",
-    "pre-authentication",
-    "rails",
-    "rce",
-    "ruby2",
-    "stock"
-   ],
-   "at": "2026-11-19T12:53:58.000718+00:00",
-   "url": "verialabs.com/ruby2shell"
-  },
   {
    "sig": [
     "debate",
@@ -10176,13 +10177,28 @@
    ],
    "at": "2026-12-15T06:05:19.216015+00:00",
    "url": "engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices"
+  },
+  {
+   "sig": [
+    "advice",
+    "because",
+    "being",
+    "died",
+    "forget",
+    "let",
+    "literally",
+    "medical",
+    "openai",
+    "right",
+    "someone",
+    "sued",
+    "using"
+   ],
+   "at": "2026-12-15T06:54:02.895456+00:00",
+   "url": "bsky.app/profile/emilymbender.bsky.social/post/3n4ol6sjzu22b"
   }
  ],
  "snapshots": {
-  "hn:50798847": [
-   263,
-   "2026-12-08T05:54:02.507697+00:00"
-  ],
   "hn:50799396": [
    250,
    "2026-12-08T06:54:02.041098+00:00"
@@ -12423,30 +12439,6 @@
    153,
    "2026-12-15T04:54:09.464077+00:00"
   ],
-  "gh:abhinavxd/libredesk": [
-   768,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "gh:Alishahryar1/free-claude-code": [
-   496,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "gh:Genymobile/scrcpy": [
-   174,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   673,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "hn:50896804": [
-   414,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "hn:50895210": [
-   403,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
   "hn:50894458": [
    934,
    "2026-12-15T05:54:25.664514+00:00"
@@ -12467,117 +12459,145 @@
    176,
    "2026-12-15T05:54:25.664514+00:00"
   ],
-  "tg:hacker_news_feed/134798": [
-   192,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "tg:hacker_news_feed/134799": [
-   158,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "tg:hacker_news_feed/134800": [
-   176,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "tg:hacker_news_feed/134802": [
-   169,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "tg:hacker_news_feed/134803": [
-   158,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "tg:hacker_news_feed/134804": [
-   164,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "tg:hacker_news_feed/134805": [
-   164,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "tg:hacker_news_feed/134807": [
-   168,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "tg:hacker_news_feed/134808": [
-   159,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "tg:hacker_news_feed/134810": [
-   168,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "tg:hacker_news_feed/134811": [
-   160,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nyfutofg2l": [
-   163,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nxjtprtq2i": [
-   354,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nwkhkntc26": [
-   503,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuzplzmu26": [
-   265,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuyyh5dk2w": [
-   85,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ntsvfloc2k": [
-   243,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
-  "hn:50899404": [
-   702,
-   "2026-12-15T05:54:25.664514+00:00"
-  ],
   "tg:hacker_news_feed/134812": [
    158,
    "2026-12-15T05:54:25.664514+00:00"
   ],
+  "gh:abhinavxd/libredesk": [
+   768,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "gh:Alishahryar1/free-claude-code": [
+   496,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "gh:Genymobile/scrcpy": [
+   174,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   673,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "hn:50896804": [
+   438,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "hn:50895210": [
+   429,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "tg:hacker_news_feed/134798": [
+   195,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "tg:hacker_news_feed/134799": [
+   159,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "tg:hacker_news_feed/134800": [
+   177,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "tg:hacker_news_feed/134802": [
+   169,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "tg:hacker_news_feed/134803": [
+   158,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "tg:hacker_news_feed/134804": [
+   165,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "tg:hacker_news_feed/134805": [
+   164,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "tg:hacker_news_feed/134807": [
+   169,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "tg:hacker_news_feed/134808": [
+   159,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "tg:hacker_news_feed/134810": [
+   169,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "tg:hacker_news_feed/134811": [
+   161,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nyfutofg2l": [
+   171,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nxjtprtq2i": [
+   363,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nwkhkntc26": [
+   544,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuzplzmu26": [
+   270,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuyyh5dk2w": [
+   87,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ntsvfloc2k": [
+   246,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "hn:50899404": [
+   831,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
   "tg:hacker_news_feed/134813": [
-   189,
-   "2026-12-15T05:54:25.664514+00:00"
+   199,
+   "2026-12-15T06:54:00.269173+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
-   772,
-   "2026-12-15T05:54:25.664514+00:00"
+   880,
+   "2026-12-15T06:54:00.269173+00:00"
   ],
   "hn:50899093": [
-   198,
-   "2026-12-15T05:54:25.664514+00:00"
+   212,
+   "2026-12-15T06:54:00.269173+00:00"
   ],
   "lobsters:eyhqyo": [
-   27,
-   "2026-12-15T05:54:25.664514+00:00"
+   28,
+   "2026-12-15T06:54:00.269173+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4ol6sjzu22b": [
-   545,
-   "2026-12-15T05:54:25.664514+00:00"
+   637,
+   "2026-12-15T06:54:00.269173+00:00"
   ],
   "hn:50899866": [
-   92,
-   "2026-12-15T05:54:25.664514+00:00"
+   116,
+   "2026-12-15T06:54:00.269173+00:00"
   ],
   "hn:50899849": [
-   95,
-   "2026-12-15T05:54:25.664514+00:00"
+   111,
+   "2026-12-15T06:54:00.269173+00:00"
   ],
   "lobsters:3dxee8": [
-   31,
-   "2026-12-15T05:54:25.664514+00:00"
+   32,
+   "2026-12-15T06:54:00.269173+00:00"
   ],
   "tg:hacker_news_feed/134815": [
-   150,
-   "2026-12-15T05:54:25.664514+00:00"
+   151,
+   "2026-12-15T06:54:00.269173+00:00"
+  ],
+  "hn:50897868": [
+   67,
+   "2026-12-15T06:54:00.269173+00:00"
   ]
  },
  "skips": {
@@ -12643,7 +12663,7 @@
   "Filippo Valsorda": 4,
   "Dan Luu": 1,
   "CNews": 52,
-  "Emily M. Bender": 7,
+  "Emily M. Bender": 8,
   "antirez": 6,
   "OpenAI": 4,
   "Hugging Face": 2,
@@ -12689,7 +12709,7 @@
   "Filippo Valsorda": "2026-12-05T12:53:52.873959+00:00",
   "Dan Luu": "2026-11-03T05:54:58.391973+00:00",
   "CNews": "2026-11-13T11:54:14.744898+00:00",
-  "Emily M. Bender": "2026-12-07T08:54:03.041317+00:00",
+  "Emily M. Bender": "2026-12-15T06:54:02.895575+00:00",
   "antirez": "2026-11-14T17:53:47.726773+00:00",
   "OpenAI": "2026-12-13T05:04:53.496756+00:00",
   "Hugging Face": "2026-11-11T05:54:17.268131+00:00",
@@ -17871,8 +17891,22 @@
    "votes": {},
    "message_id": 1976,
    "chat_id": -1004399820759
+  },
+  "369": {
+   "label": "Emily M. Bender",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "شکایت حقوقی از OpenAI به دلیل توصیه‌های پزشکی مرگبار",
+   "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4ol6sjzu22b",
+   "at": "2026-12-15T06:54:02.460327+00:00",
+   "votes": {},
+   "message_id": 1977,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 369,
+ "next_post_id": 370,
  "last_update_id": 276814760
 }
