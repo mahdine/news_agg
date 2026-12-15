@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50287359",
   "https://9to5mac.com/?p=1076458",
   "https://www.neowin.net/news/macbook-neo-gets-another-price-hike-for-students/",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3myzakwmsn22k",
@@ -2999,18 +2998,19 @@
   "https://www.neowin.net/news/you-can-now-ask-claude-to-build-widgets-for-your-phones-home-screen/",
   "https://www.androidpolice.com/claude-build-android-widget-always-wanted/",
   "https://www.androidpolice.com/replaced-android-home-screen-minimalist-open-source-launcher/",
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4ol6sjzu22b"
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4ol6sjzu22b",
+  "tg:hacker_news_feed/134816"
  ],
  "posted": {
-  "viral": 1122,
+  "viral": 1123,
   "editorial": 1124
  },
  "recent_labels": [
-  "Simon Willison",
   "Slashdot",
   "Hacker News Feed",
   "Engadget",
-  "Emily M. Bender"
+  "Emily M. Bender",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5342,19 +5342,22 @@
     "LLM"
    ],
    "at": "2026-12-15T06:54:02.895456+00:00"
+  },
+  {
+   "title": "هوش مصنوعی و چالش اعتبارسنجی مقالات علوم انسانی",
+   "url": "https://x.com/paulg/status/2132515722815316160",
+   "source": "X (formerly Twitter)",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.92736,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-15T08:05:31.243771+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "debate",
-    "flaws",
-    "serious",
-    "superintelligence"
-   ],
-   "at": "2026-11-19T13:54:08.162215+00:00",
-   "url": "spectrum.ieee.org/ai-superintelligence-debate"
-  },
   {
    "sig": [
     "access",
@@ -10196,13 +10199,23 @@
    ],
    "at": "2026-12-15T06:54:02.895456+00:00",
    "url": "bsky.app/profile/emilymbender.bsky.social/post/3n4ol6sjzu22b"
+  },
+  {
+   "sig": [
+    "attention",
+    "humanities",
+    "papers",
+    "sciences",
+    "social",
+    "till",
+    "turns",
+    "wait"
+   ],
+   "at": "2026-12-15T08:05:31.243771+00:00",
+   "url": "x.com/paulg/status/2132515722815316160"
   }
  ],
  "snapshots": {
-  "hn:50799396": [
-   250,
-   "2026-12-08T06:54:02.041098+00:00"
-  ],
   "hn:50799160": [
    413,
    "2026-12-08T06:54:02.041098+00:00"
@@ -12463,26 +12476,6 @@
    158,
    "2026-12-15T05:54:25.664514+00:00"
   ],
-  "gh:abhinavxd/libredesk": [
-   768,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "gh:Alishahryar1/free-claude-code": [
-   496,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "gh:Genymobile/scrcpy": [
-   174,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   673,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "hn:50896804": [
-   438,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
   "hn:50895210": [
    429,
    "2026-12-15T06:54:00.269173+00:00"
@@ -12503,101 +12496,125 @@
    169,
    "2026-12-15T06:54:00.269173+00:00"
   ],
-  "tg:hacker_news_feed/134803": [
-   158,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "tg:hacker_news_feed/134804": [
-   165,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "tg:hacker_news_feed/134805": [
-   164,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "tg:hacker_news_feed/134807": [
-   169,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "tg:hacker_news_feed/134808": [
-   159,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "tg:hacker_news_feed/134810": [
-   169,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "tg:hacker_news_feed/134811": [
-   161,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nyfutofg2l": [
-   171,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nxjtprtq2i": [
-   363,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nwkhkntc26": [
-   544,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuzplzmu26": [
-   270,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuyyh5dk2w": [
-   87,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ntsvfloc2k": [
-   246,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "hn:50899404": [
-   831,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "tg:hacker_news_feed/134813": [
-   199,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
-   880,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "hn:50899093": [
-   212,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
-  "lobsters:eyhqyo": [
-   28,
-   "2026-12-15T06:54:00.269173+00:00"
-  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4ol6sjzu22b": [
    637,
    "2026-12-15T06:54:00.269173+00:00"
   ],
+  "gh:abhinavxd/libredesk": [
+   768,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "gh:Alishahryar1/free-claude-code": [
+   496,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "gh:Genymobile/scrcpy": [
+   174,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   673,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "hn:50896804": [
+   462,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "tg:hacker_news_feed/134803": [
+   159,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "tg:hacker_news_feed/134804": [
+   166,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "tg:hacker_news_feed/134805": [
+   165,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "tg:hacker_news_feed/134807": [
+   169,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "tg:hacker_news_feed/134808": [
+   159,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "tg:hacker_news_feed/134810": [
+   170,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "tg:hacker_news_feed/134811": [
+   161,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nyfutofg2l": [
+   175,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nxjtprtq2i": [
+   365,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nwkhkntc26": [
+   555,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuzplzmu26": [
+   272,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4nuyyh5dk2w": [
+   87,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ntsvfloc2k": [
+   247,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "hn:50899404": [
+   955,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "tg:hacker_news_feed/134813": [
+   203,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4of77uzuc2b": [
+   931,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "hn:50899093": [
+   234,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "lobsters:eyhqyo": [
+   30,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
   "hn:50899866": [
-   116,
-   "2026-12-15T06:54:00.269173+00:00"
+   147,
+   "2026-12-15T07:54:31.350939+00:00"
   ],
   "hn:50899849": [
-   111,
-   "2026-12-15T06:54:00.269173+00:00"
+   123,
+   "2026-12-15T07:54:31.350939+00:00"
   ],
   "lobsters:3dxee8": [
-   32,
-   "2026-12-15T06:54:00.269173+00:00"
+   46,
+   "2026-12-15T07:54:31.350939+00:00"
   ],
   "tg:hacker_news_feed/134815": [
    151,
-   "2026-12-15T06:54:00.269173+00:00"
+   "2026-12-15T07:54:31.350939+00:00"
   ],
   "hn:50897868": [
-   67,
-   "2026-12-15T06:54:00.269173+00:00"
+   73,
+   "2026-12-15T07:54:31.350939+00:00"
+  ],
+  "tg:hacker_news_feed/134816": [
+   158,
+   "2026-12-15T07:54:31.350939+00:00"
   ]
  },
  "skips": {
@@ -12672,7 +12689,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 40,
-  "Hacker News Feed": 104
+  "Hacker News Feed": 105
  },
  "last_post": {
   "Engadget": "2026-12-15T06:05:19.216147+00:00",
@@ -12718,7 +12735,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-14T11:05:03.500773+00:00",
-  "Hacker News Feed": "2026-12-15T05:05:09.640687+00:00"
+  "Hacker News Feed": "2026-12-15T08:05:31.243857+00:00"
  },
  "posts": {
   "1": {
@@ -17905,8 +17922,22 @@
    "votes": {},
    "message_id": 1977,
    "chat_id": -1004399820759
+  },
+  "370": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "هوش مصنوعی و چالش اعتبارسنجی مقالات علوم انسانی",
+   "url": "https://x.com/paulg/status/2132515722815316160",
+   "at": "2026-12-15T07:54:38.700339+00:00",
+   "votes": {},
+   "message_id": 1978,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 370,
+ "next_post_id": 371,
  "last_update_id": 276814760
 }
