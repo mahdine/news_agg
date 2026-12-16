@@ -1,10 +1,5 @@
 {
  "seen": [
-  "hn:50296486",
-  "hn:50291421",
-  "hn:50292727",
-  "hn:50293023",
-  "hn:50295450",
   "hn:50295821",
   "hn:50296585",
   "hn:50296602",
@@ -2999,18 +2994,23 @@
   "tg:hacker_news_feed/134855",
   "hn:50916849",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4s7ye27b22y",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4s7iglidy2h"
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4s7iglidy2h",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "tg:hacker_news_feed/134860",
+  "1483421",
+  "https://tech.slashdot.org/story/26/12/16/1656251/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.neowin.net/news/google-unveils-gemini-titanium-its-most-powerful-ai-cybersecurity-model-yet/"
  ],
  "posted": {
   "viral": 1136,
-  "editorial": 1136
+  "editorial": 1137
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Hacker News",
   "TechRadar",
   "Hacker News Feed",
-  "404 Media"
+  "404 Media",
+  "Google AI"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5679,21 +5679,21 @@
     "SECURITY"
    ],
    "at": "2026-12-16T17:05:54.384300+00:00"
+  },
+  {
+   "title": "معرفی مدل هوش مصنوعی Gemini Titanium برای تقویت امنیت سایبری",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "source": "Google AI",
+   "label": "Google AI",
+   "pool": "editorial",
+   "score": 1.64463,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-16T18:05:37.560450+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "advertisement",
-    "blackblaze",
-    "data",
-    "explicitly",
-    "selling",
-    "states"
-   ],
-   "at": "2026-11-21T05:53:59.956895+00:00",
-   "url": "backblaze.com/company/policy/privacy"
-  },
   {
    "sig": [
     "author",
@@ -10590,33 +10590,36 @@
    ],
    "at": "2026-12-16T17:05:54.384300+00:00",
    "url": "404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat"
+  },
+  {
+   "sig": [
+    "access",
+    "critical",
+    "cyber",
+    "cybersecurity",
+    "defense",
+    "found",
+    "frontier",
+    "gemini",
+    "google",
+    "hours",
+    "launches",
+    "model",
+    "performance",
+    "powerful",
+    "state-of-the-art",
+    "stricter",
+    "tier",
+    "titanium",
+    "unveils",
+    "vulnerabilities",
+    "yet"
+   ],
+   "at": "2026-12-16T18:05:37.560450+00:00",
+   "url": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
   }
  ],
  "snapshots": {
-  "hn:50831338": [
-   85,
-   "2026-12-10T01:53:59.463229+00:00"
-  ],
-  "hn:50823972": [
-   561,
-   "2026-12-10T02:54:18.306568+00:00"
-  ],
-  "hn:50823377": [
-   827,
-   "2026-12-10T02:54:18.306568+00:00"
-  ],
-  "tg:hacker_news_feed/134647": [
-   152,
-   "2026-12-10T02:54:18.306568+00:00"
-  ],
-  "tg:hacker_news_feed/134627": [
-   157,
-   "2026-12-10T03:53:57.154059+00:00"
-  ],
-  "tg:hacker_news_feed/134628": [
-   162,
-   "2026-12-10T03:53:57.154059+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ar3rrssj26": [
    159,
    "2026-12-10T03:53:57.154059+00:00"
@@ -12889,109 +12892,133 @@
    164,
    "2026-12-16T15:54:14.844211+00:00"
   ],
-  "gh:BitterSecurity/Decepticon": [
-   2615,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "tg:hacker_news_feed/134844": [
-   168,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "tg:hacker_news_feed/134845": [
-   192,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "tg:hacker_news_feed/134848": [
-   152,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "hn:50917360": [
-   475,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   899,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "hn:50916885": [
-   214,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "tg:hacker_news_feed/134850": [
-   150,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "lobsters:bxzaiy": [
-   62,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "tg:hacker_news_feed/134851": [
-   154,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "tg:hacker_news_feed/134852": [
-   158,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "tg:hacker_news_feed/134853": [
-   159,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "hn:50918356": [
-   319,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "hn:50917420": [
-   135,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "tg:hacker_news_feed/134854": [
-   165,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4s7iglidy2h": [
    210,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "hn:50920167": [
-   271,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "hn:50919789": [
-   199,
-   "2026-12-16T16:53:58.723495+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4scfvfz522y": [
-   382,
    "2026-12-16T16:53:58.723495+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4s7ye27b22y": [
    2229,
    "2026-12-16T16:53:58.723495+00:00"
   ],
+  "gh:BitterSecurity/Decepticon": [
+   2615,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "tg:hacker_news_feed/134844": [
+   169,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "tg:hacker_news_feed/134845": [
+   193,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "tg:hacker_news_feed/134848": [
+   152,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "hn:50917360": [
+   509,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   899,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "hn:50916885": [
+   220,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "tg:hacker_news_feed/134850": [
+   150,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "lobsters:bxzaiy": [
+   69,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "tg:hacker_news_feed/134851": [
+   154,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "tg:hacker_news_feed/134852": [
+   159,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "tg:hacker_news_feed/134853": [
+   161,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "hn:50918356": [
+   362,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "hn:50917420": [
+   146,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "tg:hacker_news_feed/134854": [
+   165,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "hn:50920167": [
+   383,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "hn:50919789": [
+   229,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4scfvfz522y": [
+   507,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
   "hn:50921426": [
-   194,
-   "2026-12-16T16:53:58.723495+00:00"
+   390,
+   "2026-12-16T17:54:40.139969+00:00"
   ],
   "hn:50920909": [
-   181,
-   "2026-12-16T16:53:58.723495+00:00"
+   282,
+   "2026-12-16T17:54:40.139969+00:00"
   ],
   "tg:hacker_news_feed/134857": [
-   155,
-   "2026-12-16T16:53:58.723495+00:00"
+   157,
+   "2026-12-16T17:54:40.139969+00:00"
   ],
   "tg:hacker_news_feed/134858": [
    156,
-   "2026-12-16T16:53:58.723495+00:00"
+   "2026-12-16T17:54:40.139969+00:00"
   ],
   "tg:hacker_news_feed/134859": [
-   157,
-   "2026-12-16T16:53:58.723495+00:00"
+   166,
+   "2026-12-16T17:54:40.139969+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4sf7kuhdh2g": [
-   93,
-   "2026-12-16T16:53:58.723495+00:00"
+   144,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "hn:50921838": [
+   214,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "hn:50921788": [
+   297,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "hn:50919046": [
+   141,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "tg:hacker_news_feed/134860": [
+   183,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "tg:hacker_news_feed/134861": [
+   168,
+   "2026-12-16T17:54:40.139969+00:00"
+  ],
+  "tg:hacker_news_feed/134862": [
+   156,
+   "2026-12-16T17:54:40.139969+00:00"
   ]
  },
  "skips": {
@@ -13062,7 +13089,7 @@
   "OpenAI": 4,
   "Hugging Face": 2,
   "Access Now": 1,
-  "Google AI": 2,
+  "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 41,
@@ -13108,7 +13135,7 @@
   "OpenAI": "2026-12-13T05:04:53.496756+00:00",
   "Hugging Face": "2026-11-11T05:54:17.268131+00:00",
   "Access Now": "2026-11-05T10:54:49.232575+00:00",
-  "Google AI": "2026-12-10T10:05:19.032273+00:00",
+  "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-16T07:05:20.781645+00:00",
@@ -18662,8 +18689,21 @@
    "votes": {},
    "message_id": 2003,
    "chat_id": -1004399820759
+  },
+  "396": {
+   "label": "Google AI",
+   "pool": "editorial",
+   "topics": [
+    "AI"
+   ],
+   "title": "معرفی مدل هوش مصنوعی Gemini Titanium برای تقویت امنیت سایبری",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "at": "2026-12-16T17:54:42.827282+00:00",
+   "votes": {},
+   "message_id": 2004,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 396,
+ "next_post_id": 397,
  "last_update_id": 276814760
 }
