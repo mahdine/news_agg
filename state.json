@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.neowin.net/news/the-elder-scrolls-vi-is-reportedly-titled-sentinel-reveal-coming-soon/",
-  "hn:50289590",
   "hn:50292233",
   "https://www.theregister.com/a/5306426",
   "https://www.phoronix.com/news/Ubuntu-Core-Desktop-2026",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/134843",
   "hn:50911359",
   "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
-  "https://www.cnews.ru/news/top/2026-12-16_mir_vot-vot_lishitsya_supernuzhnoj"
+  "https://www.cnews.ru/news/top/2026-12-16_mir_vot-vot_lishitsya_supernuzhnoj",
+  "https://www.theregister.com/a/5316723",
+  "CbboDh45huRSbxDFWsy8eV"
  ],
  "posted": {
   "viral": 1132,
-  "editorial": 1133
+  "editorial": 1134
  },
  "recent_labels": [
-  "Latent Space",
   "GitHub Trending",
   "Engadget",
   "Hacker News Feed",
-  "Phoronix"
+  "Phoronix",
+  "The Register"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5589,19 +5589,22 @@
     "OPENSOURCE"
    ],
    "at": "2026-12-16T10:05:28.669467+00:00"
+  },
+  {
+   "title": "حمله سایبری به آژانس گداخت هسته‌ای بریتانیا و قطع دسترسی به سرویس‌های مایکروسافت",
+   "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
+   "source": "The Register",
+   "label": "The Register",
+   "pool": "editorial",
+   "score": 0.34341,
+   "topics": [
+    "SECURITY",
+    "BREACH"
+   ],
+   "at": "2026-12-16T11:04:47.027665+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "privacy",
-    "protecting",
-    "serious",
-    "signal"
-   ],
-   "at": "2026-11-20T15:54:09.279460+00:00",
-   "url": "signal.org/blog/protecting-your-privacy"
-  },
   {
    "sig": [
     "browsers",
@@ -10467,13 +10470,32 @@
    ],
    "at": "2026-12-16T10:05:28.669467+00:00",
    "url": "phoronix.com/news/oracle-virtualbox-apparent-end"
+  },
+  {
+   "sig": [
+    "becomes",
+    "breach",
+    "christmas",
+    "data",
+    "data-grabbing",
+    "delivery",
+    "food",
+    "grinches",
+    "hit",
+    "latest",
+    "orders",
+    "safe",
+    "sainsbury",
+    "should",
+    "supermarket",
+    "target",
+    "top"
+   ],
+   "at": "2026-12-16T11:04:47.027665+00:00",
+   "url": "theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134601": [
-   151,
-   "2026-12-09T09:34:20.074212+00:00"
-  ],
   "tg:hacker_news_feed/134602": [
    151,
    "2026-12-09T09:34:20.074212+00:00"
@@ -12806,69 +12828,73 @@
    160,
    "2026-12-16T08:55:02.184223+00:00"
   ],
-  "hn:50913048": [
-   1338,
-   "2026-12-16T09:54:25.649544+00:00"
-  ],
   "tg:hacker_news_feed/134835": [
    165,
    "2026-12-16T09:54:25.649544+00:00"
   ],
+  "hn:50913048": [
+   1389,
+   "2026-12-16T10:53:52.150638+00:00"
+  ],
   "tg:hacker_news_feed/134836": [
    159,
-   "2026-12-16T09:54:25.649544+00:00"
+   "2026-12-16T10:53:52.150638+00:00"
   ],
   "tg:hacker_news_feed/134839": [
    164,
-   "2026-12-16T09:54:25.649544+00:00"
+   "2026-12-16T10:53:52.150638+00:00"
   ],
   "tg:hacker_news_feed/134841": [
    157,
-   "2026-12-16T09:54:25.649544+00:00"
+   "2026-12-16T10:53:52.150638+00:00"
   ],
   "hn:50912733": [
-   278,
-   "2026-12-16T09:54:25.649544+00:00"
+   296,
+   "2026-12-16T10:53:52.150638+00:00"
   ],
   "tg:hacker_news_feed/134842": [
    152,
-   "2026-12-16T09:54:25.649544+00:00"
+   "2026-12-16T10:53:52.150638+00:00"
   ],
   "hn:50913660": [
-   262,
-   "2026-12-16T09:54:25.649544+00:00"
+   274,
+   "2026-12-16T10:53:52.150638+00:00"
   ],
   "tg:hacker_news_feed/134844": [
-   162,
-   "2026-12-16T09:54:25.649544+00:00"
+   164,
+   "2026-12-16T10:53:52.150638+00:00"
   ],
   "hn:50914594": [
-   161,
-   "2026-12-16T09:54:25.649544+00:00"
+   190,
+   "2026-12-16T10:53:52.150638+00:00"
   ],
   "hn:50913292": [
-   200,
-   "2026-12-16T09:54:25.649544+00:00"
+   231,
+   "2026-12-16T10:53:52.150638+00:00"
   ],
   "tg:hacker_news_feed/134845": [
-   182,
-   "2026-12-16T09:54:25.649544+00:00"
+   188,
+   "2026-12-16T10:53:52.150638+00:00"
   ],
   "tg:hacker_news_feed/134847": [
-   170,
-   "2026-12-16T09:54:25.649544+00:00"
+   173,
+   "2026-12-16T10:53:52.150638+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4qw6gbmgk2j": [
-   33,
-   "2026-12-16T09:54:25.649544+00:00"
+   34,
+   "2026-12-16T10:53:52.150638+00:00"
   ],
   "hn:50914988": [
-   78,
-   "2026-12-16T09:54:25.649544+00:00"
+   88,
+   "2026-12-16T10:53:52.150638+00:00"
   ],
   "tg:hacker_news_feed/134848": [
-   150,
-   "2026-12-16T09:54:25.649544+00:00"
+   151,
+   "2026-12-16T10:53:52.150638+00:00"
+  ],
+  "hn:50916849": [
+   99,
+   "2026-12-16T10:53:52.150638+00:00"
   ]
  },
  "skips": {
@@ -12920,7 +12946,7 @@
   "The Hacker News": 44,
   "Latent Space": 8,
   "InfoQ": 19,
-  "The Register": 31,
+  "The Register": 32,
   "Phoronix": 29,
   "The Next Web": 32,
   "Android Police": 20,
@@ -12966,7 +12992,7 @@
   "The Hacker News": "2026-12-15T15:04:55.466903+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
-  "The Register": "2026-12-14T03:05:08.386106+00:00",
+  "The Register": "2026-12-16T11:04:47.027796+00:00",
   "Phoronix": "2026-12-16T10:05:28.669612+00:00",
   "The Next Web": "2026-12-14T10:05:19.992226+00:00",
   "Android Police": "2026-11-11T05:54:23.447205+00:00",
@@ -18442,8 +18468,22 @@
    "votes": {},
    "message_id": 1996,
    "chat_id": -1004399820759
+  },
+  "389": {
+   "label": "The Register",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "BREACH"
+   ],
+   "title": "حمله سایبری به آژانس گداخت هسته‌ای بریتانیا و قطع دسترسی به سرویس‌های مایکروسافت",
+   "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
+   "at": "2026-12-16T10:53:54.641703+00:00",
+   "votes": {},
+   "message_id": 1997,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 389,
+ "next_post_id": 390,
  "last_update_id": 276814760
 }
