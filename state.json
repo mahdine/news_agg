@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3182652",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3myzuoyjew32i",
-  "https://www.theverge.com/?p=1022440",
-  "https://www.engadget.com/2301410/meta-will-now-alert-parents-if-teens-repeatedly-search-for-self-harm-content-on-facebook/",
   "lobsters:siebde",
   "hn:50293879",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3myzy25ui5i2c",
@@ -2999,18 +2995,22 @@
   "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
   "gh:Zaneris/passenger",
   "tg:hacker_news_feed/134849",
-  "hn:50917761"
+  "hn:50917761",
+  "hn:50918608",
+  "DbsmHn3ZiNV3uNeaUHohQh",
+  "https://www.techspot.com/news/114989-jensen-huang-admits-least-two-more-extramarital-affairs.html",
+  "hn:50919111"
  ],
  "posted": {
-  "viral": 1133,
+  "viral": 1134,
   "editorial": 1135
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Phoronix",
   "The Register",
   "The Hacker News",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Hacker News"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5629,39 +5629,21 @@
     "LLM"
    ],
    "at": "2026-12-16T13:05:02.414122+00:00"
+  },
+  {
+   "title": "ابزار MailAccess برای شناسایی هویت فرستنده ایمیل در Gmail",
+   "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+   "source": "chromewebstore.google.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.71866,
+   "topics": [
+    "SECURITY"
+   ],
+   "at": "2026-12-16T14:05:12.271454+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "cathrynlavery",
-    "claude",
-    "code",
-    "codex",
-    "copilot",
-    "cursor",
-    "design",
-    "diagram",
-    "diagram-design",
-    "droid",
-    "editorial",
-    "factory",
-    "github",
-    "html",
-    "mermaid",
-    "qoder",
-    "self-contained",
-    "shadows",
-    "slop",
-    "stars",
-    "svg",
-    "today",
-    "total",
-    "types"
-   ],
-   "at": "2026-11-21T01:54:10.811731+00:00",
-   "url": "github.com/cathrynlavery/diagram-design"
-  },
   {
    "sig": [
     "agent",
@@ -10552,33 +10534,22 @@
    ],
    "at": "2026-12-16T13:05:02.414122+00:00",
    "url": "radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports"
+  },
+  {
+   "sig": [
+    "behind",
+    "email",
+    "extension",
+    "finds",
+    "gmail",
+    "person",
+    "show"
+   ],
+   "at": "2026-12-16T14:05:12.271454+00:00",
+   "url": "chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd"
   }
  ],
  "snapshots": {
-  "hn:50816582": [
-   162,
-   "2026-12-09T11:54:04.111449+00:00"
-  ],
-  "tg:hacker_news_feed/134622": [
-   150,
-   "2026-12-09T11:54:04.111449+00:00"
-  ],
-  "tg:hacker_news_feed/134609": [
-   150,
-   "2026-12-09T12:54:00.979873+00:00"
-  ],
-  "gh:XiaomingX/ai-money-maker-handbook": [
-   217,
-   "2026-12-09T12:54:00.979873+00:00"
-  ],
-  "lobsters:l9iu1f": [
-   27,
-   "2026-12-09T12:54:00.979873+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4agzryg372u": [
-   142,
-   "2026-12-09T13:53:55.774585+00:00"
-  ],
   "hn:50818115": [
    166,
    "2026-12-09T14:53:55.986884+00:00"
@@ -12871,98 +12842,122 @@
    521,
    "2026-12-16T11:54:17.179979+00:00"
   ],
-  "gh:BitterSecurity/Decepticon": [
-   2615,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
   "tg:hacker_news_feed/134839": [
    164,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
-  "tg:hacker_news_feed/134841": [
-   157,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
-  "tg:hacker_news_feed/134842": [
-   152,
    "2026-12-16T12:53:55.150569+00:00"
   ],
   "hn:50913660": [
    306,
    "2026-12-16T12:53:55.150569+00:00"
   ],
-  "tg:hacker_news_feed/134844": [
-   166,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
-  "hn:50914594": [
-   235,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
   "hn:50913292": [
    259,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
-  "tg:hacker_news_feed/134845": [
-   190,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
-  "tg:hacker_news_feed/134847": [
-   179,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4qw6gbmgk2j": [
-   43,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
-  "hn:50914988": [
-   107,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
-  "tg:hacker_news_feed/134848": [
-   152,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
-  "hn:50916849": [
-   250,
    "2026-12-16T12:53:55.150569+00:00"
   ],
   "hn:50917761": [
    563,
    "2026-12-16T12:53:55.150569+00:00"
   ],
-  "hn:50917360": [
-   157,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
-  "hn:50914832": [
-   168,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   160,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
-  "hn:50916885": [
-   117,
-   "2026-12-16T12:53:55.150569+00:00"
-  ],
   "tg:hacker_news_feed/134849": [
    156,
    "2026-12-16T12:53:55.150569+00:00"
   ],
+  "gh:BitterSecurity/Decepticon": [
+   2615,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "tg:hacker_news_feed/134841": [
+   158,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "tg:hacker_news_feed/134842": [
+   152,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "tg:hacker_news_feed/134844": [
+   167,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "hn:50914594": [
+   270,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "tg:hacker_news_feed/134845": [
+   191,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "tg:hacker_news_feed/134847": [
+   179,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4qw6gbmgk2j": [
+   47,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "hn:50914988": [
+   121,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "tg:hacker_news_feed/134848": [
+   152,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "hn:50916849": [
+   321,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "hn:50917360": [
+   247,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "hn:50914832": [
+   185,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   160,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "hn:50916885": [
+   148,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
   "tg:hacker_news_feed/134850": [
    150,
-   "2026-12-16T12:53:55.150569+00:00"
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "hn:50919111": [
+   83,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "hn:50918608": [
+   354,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "lobsters:bxzaiy": [
+   28,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "tg:hacker_news_feed/134851": [
+   152,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "tg:hacker_news_feed/134852": [
+   154,
+   "2026-12-16T13:54:08.702535+00:00"
+  ],
+  "tg:hacker_news_feed/134853": [
+   153,
+   "2026-12-16T13:54:08.702535+00:00"
   ]
  },
  "skips": {
-  "Tom's Hardware": 9,
+  "Tom's Hardware": 10,
   "Article 19": 1,
   "Wired": 34,
   "TechRadar": 10,
   "Lobsters": 11,
-  "Hacker News": 93,
+  "Hacker News": 94,
   "The Next Web": 1,
   "404 Media": 35,
   "Emily M. Bender": 12,
@@ -13000,7 +12995,7 @@
   "ZDNet": 7,
   "9to5Mac": 22,
   "EFF": 3,
-  "Hacker News": 248,
+  "Hacker News": 249,
   "TechSpot": 26,
   "The Hacker News": 45,
   "Latent Space": 8,
@@ -13046,7 +13041,7 @@
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-12-15T12:05:39.474077+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-16T05:05:01.934471+00:00",
+  "Hacker News": "2026-12-16T14:05:12.271577+00:00",
   "TechSpot": "2026-12-15T10:04:49.066121+00:00",
   "The Hacker News": "2026-12-16T12:05:21.692422+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -18570,8 +18565,21 @@
    "votes": {},
    "message_id": 1999,
    "chat_id": -1004399820759
+  },
+  "392": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "SECURITY"
+   ],
+   "title": "ابزار MailAccess برای شناسایی هویت فرستنده ایمیل در Gmail",
+   "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+   "at": "2026-12-16T13:54:19.866130+00:00",
+   "votes": {},
+   "message_id": 2000,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 392,
+ "next_post_id": 393,
  "last_update_id": 276814760
 }
