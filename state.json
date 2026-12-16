@@ -1,8 +1,5 @@
 {
  "seen": [
-  "lobsters:siebde",
-  "hn:50293879",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3myzy25ui5i2c",
   "hn:50294506",
   "hn:50294507",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3myzzn7ncdc2c",
@@ -2999,18 +2996,21 @@
   "hn:50918608",
   "DbsmHn3ZiNV3uNeaUHohQh",
   "https://www.techspot.com/news/114989-jensen-huang-admits-least-two-more-extramarital-affairs.html",
-  "hn:50919111"
+  "hn:50919111",
+  "tg:hacker_news_feed/134856",
+  "ZA3bhsg3zWBicB3AAhyGdc",
+  "tg:hacker_news_feed/134847"
  ],
  "posted": {
   "viral": 1134,
-  "editorial": 1135
+  "editorial": 1136
  },
  "recent_labels": [
-  "Phoronix",
   "The Register",
   "The Hacker News",
   "Hacker News Feed",
-  "Hacker News"
+  "Hacker News",
+  "TechRadar"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5641,26 +5641,22 @@
     "SECURITY"
    ],
    "at": "2026-12-16T14:05:12.271454+00:00"
+  },
+  {
+   "title": "تغییر سیاست سهمیه‌بندی OpenAI و اعتراض کاربران به محدودیت‌های جدید ChatGPT",
+   "url": "https://www.techradar.com/ai-platforms-assistants/theyve-ruined-the-very-thing-that-made-me-use-and-pay-for-chatgpt-for-years-chatgpts-new-usage-limits-have-left-some-paying-subscribers-feeling-shortchanged",
+   "source": "TechRadar",
+   "label": "TechRadar",
+   "pool": "editorial",
+   "score": 0.98094,
+   "topics": [
+    "AI",
+    "CHATBOT"
+   ],
+   "at": "2026-12-16T15:05:06.554611+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agent",
-    "created",
-    "department",
-    "justice",
-    "man",
-    "meta",
-    "muse",
-    "onlyfake",
-    "pangram",
-    "suing",
-    "using"
-   ],
-   "at": "2026-11-21T02:54:08.482407+00:00",
-   "url": "404media.co/podcast-i-spoke-to-an-ai-fraud-kingpin"
-  },
   {
    "sig": [
     "affine",
@@ -10547,33 +10543,26 @@
    ],
    "at": "2026-12-16T14:05:12.271454+00:00",
    "url": "chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd"
+  },
+  {
+   "sig": [
+    "angering",
+    "chat",
+    "chatgpt",
+    "codex",
+    "limits",
+    "merged",
+    "openai",
+    "share",
+    "subscribers",
+    "usage",
+    "work"
+   ],
+   "at": "2026-12-16T15:05:06.554611+00:00",
+   "url": "techradar.com/ai-platforms-assistants/theyve-ruined-the-very-thing-that-made-me-use-and-pay-for-chatgpt-for-years-chatgpts-new-usage-limits-have-left-some-paying-subscribers-feeling-shortchanged"
   }
  ],
  "snapshots": {
-  "hn:50818115": [
-   166,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
-  "tg:hacker_news_feed/134624": [
-   160,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
-  "lobsters:nz3htz": [
-   27,
-   "2026-12-09T14:53:55.986884+00:00"
-  ],
-  "hn:50818230": [
-   198,
-   "2026-12-09T15:54:05.704850+00:00"
-  ],
-  "hn:50823054": [
-   258,
-   "2026-12-09T15:54:05.704850+00:00"
-  ],
-  "tg:hacker_news_feed/134625": [
-   158,
-   "2026-12-09T15:54:05.704850+00:00"
-  ],
   "tg:hacker_news_feed/134614": [
    170,
    "2026-12-09T17:54:10.083112+00:00"
@@ -12862,68 +12851,12 @@
    156,
    "2026-12-16T12:53:55.150569+00:00"
   ],
-  "gh:BitterSecurity/Decepticon": [
-   2615,
-   "2026-12-16T13:54:08.702535+00:00"
-  ],
   "tg:hacker_news_feed/134841": [
    158,
    "2026-12-16T13:54:08.702535+00:00"
   ],
-  "tg:hacker_news_feed/134842": [
-   152,
-   "2026-12-16T13:54:08.702535+00:00"
-  ],
-  "tg:hacker_news_feed/134844": [
-   167,
-   "2026-12-16T13:54:08.702535+00:00"
-  ],
-  "hn:50914594": [
-   270,
-   "2026-12-16T13:54:08.702535+00:00"
-  ],
-  "tg:hacker_news_feed/134845": [
-   191,
-   "2026-12-16T13:54:08.702535+00:00"
-  ],
-  "tg:hacker_news_feed/134847": [
-   179,
-   "2026-12-16T13:54:08.702535+00:00"
-  ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4qw6gbmgk2j": [
    47,
-   "2026-12-16T13:54:08.702535+00:00"
-  ],
-  "hn:50914988": [
-   121,
-   "2026-12-16T13:54:08.702535+00:00"
-  ],
-  "tg:hacker_news_feed/134848": [
-   152,
-   "2026-12-16T13:54:08.702535+00:00"
-  ],
-  "hn:50916849": [
-   321,
-   "2026-12-16T13:54:08.702535+00:00"
-  ],
-  "hn:50917360": [
-   247,
-   "2026-12-16T13:54:08.702535+00:00"
-  ],
-  "hn:50914832": [
-   185,
-   "2026-12-16T13:54:08.702535+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   160,
-   "2026-12-16T13:54:08.702535+00:00"
-  ],
-  "hn:50916885": [
-   148,
-   "2026-12-16T13:54:08.702535+00:00"
-  ],
-  "tg:hacker_news_feed/134850": [
-   150,
    "2026-12-16T13:54:08.702535+00:00"
   ],
   "hn:50919111": [
@@ -12934,21 +12867,101 @@
    354,
    "2026-12-16T13:54:08.702535+00:00"
   ],
+  "gh:BitterSecurity/Decepticon": [
+   2615,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "tg:hacker_news_feed/134842": [
+   152,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "tg:hacker_news_feed/134844": [
+   167,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "hn:50914594": [
+   303,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "tg:hacker_news_feed/134845": [
+   191,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "tg:hacker_news_feed/134847": [
+   180,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "hn:50914988": [
+   129,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "tg:hacker_news_feed/134848": [
+   152,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "hn:50916849": [
+   417,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "hn:50917360": [
+   356,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "hn:50914832": [
+   236,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   160,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "hn:50916885": [
+   185,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "tg:hacker_news_feed/134850": [
+   150,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
   "lobsters:bxzaiy": [
-   28,
-   "2026-12-16T13:54:08.702535+00:00"
+   41,
+   "2026-12-16T14:54:05.211152+00:00"
   ],
   "tg:hacker_news_feed/134851": [
    152,
-   "2026-12-16T13:54:08.702535+00:00"
+   "2026-12-16T14:54:05.211152+00:00"
   ],
   "tg:hacker_news_feed/134852": [
-   154,
-   "2026-12-16T13:54:08.702535+00:00"
+   156,
+   "2026-12-16T14:54:05.211152+00:00"
   ],
   "tg:hacker_news_feed/134853": [
+   156,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "hn:50918356": [
+   152,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "hn:50917420": [
+   92,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "tg:hacker_news_feed/134854": [
+   160,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "tg:hacker_news_feed/134855": [
+   157,
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "tg:hacker_news_feed/134856": [
    153,
-   "2026-12-16T13:54:08.702535+00:00"
+   "2026-12-16T14:54:05.211152+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4s7iglidy2h": [
+   75,
+   "2026-12-16T14:54:05.211152+00:00"
   ]
  },
  "skips": {
@@ -12976,14 +12989,14 @@
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 51,
+  "Hacker News Feed": 52,
   "GitHub Trending": 4
  },
  "posts_by_label": {
   "Engadget": 52,
   "Neowin": 28,
   "Wired": 28,
-  "TechRadar": 38,
+  "TechRadar": 39,
   "Slashdot": 38,
   "404 Media": 78,
   "Xe Iaso": 6,
@@ -13029,7 +13042,7 @@
   "Engadget": "2026-12-16T08:05:12.038708+00:00",
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
   "Wired": "2026-12-10T06:05:01.060869+00:00",
-  "TechRadar": "2026-12-12T08:05:02.444878+00:00",
+  "TechRadar": "2026-12-16T15:05:06.554734+00:00",
   "Slashdot": "2026-12-15T03:54:10.245181+00:00",
   "404 Media": "2026-12-14T16:05:57.521338+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
@@ -18578,8 +18591,22 @@
    "votes": {},
    "message_id": 2000,
    "chat_id": -1004399820759
+  },
+  "393": {
+   "label": "TechRadar",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "CHATBOT"
+   ],
+   "title": "تغییر سیاست سهمیه‌بندی OpenAI و اعتراض کاربران به محدودیت‌های جدید ChatGPT",
+   "url": "https://www.techradar.com/ai-platforms-assistants/theyve-ruined-the-very-thing-that-made-me-use-and-pay-for-chatgpt-for-years-chatgpts-new-usage-limits-have-left-some-paying-subscribers-feeling-shortchanged",
+   "at": "2026-12-16T14:54:14.587841+00:00",
+   "votes": {},
+   "message_id": 2001,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 393,
+ "next_post_id": 394,
  "last_update_id": 276814760
 }
