@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.phoronix.com/news/Ubuntu-Core-Desktop-2026",
-  "TheNextWeb=8cdafdef7b9b5675e19adcaa79f58d04",
   "https://techcrunch.com/?p=3182652",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3myzuoyjew32i",
   "https://www.theverge.com/?p=1022440",
@@ -2999,18 +2997,20 @@
   "https://www.theregister.com/a/5316723",
   "CbboDh45huRSbxDFWsy8eV",
   "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-  "gh:Zaneris/passenger"
+  "gh:Zaneris/passenger",
+  "tg:hacker_news_feed/134849",
+  "hn:50917761"
  ],
  "posted": {
-  "viral": 1132,
+  "viral": 1133,
   "editorial": 1135
  },
  "recent_labels": [
-  "Engadget",
   "Hacker News Feed",
   "Phoronix",
   "The Register",
-  "The Hacker News"
+  "The Hacker News",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5616,20 +5616,22 @@
     "PYTHON"
    ],
    "at": "2026-12-16T12:05:21.692260+00:00"
+  },
+  {
+   "title": "عملکرد ضعیف مدل‌های هوش مصنوعی در گزارش‌نویسی دقیق رادیولوژی",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "source": "radaibench.org",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 1.22665,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-16T13:05:02.414122+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "again",
-    "buy",
-    "framework",
-    "hardware",
-    "never"
-   ],
-   "at": "2026-11-20T17:54:20.300665+00:00",
-   "url": "poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again"
-  },
   {
    "sig": [
     "cathrynlavery",
@@ -10536,21 +10538,23 @@
    ],
    "at": "2026-12-16T12:05:21.692260+00:00",
    "url": "thehackernews.com/2026/12/official-zotero-mcp-server-release"
+  },
+  {
+   "sig": [
+    "81-93",
+    "fails",
+    "full",
+    "radiologists",
+    "reports",
+    "stop",
+    "training",
+    "years"
+   ],
+   "at": "2026-12-16T13:05:02.414122+00:00",
+   "url": "radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports"
   }
  ],
  "snapshots": {
-  "hn:50818663": [
-   197,
-   "2026-12-09T09:54:13.939430+00:00"
-  ],
-  "lobsters:xtgdzi": [
-   54,
-   "2026-12-09T10:53:56.264659+00:00"
-  ],
-  "gh:PurpleDoubleD/locally-uncensored": [
-   463,
-   "2026-12-09T10:53:56.264659+00:00"
-  ],
   "hn:50816582": [
    162,
    "2026-12-09T11:54:04.111449+00:00"
@@ -12855,89 +12859,101 @@
    159,
    "2026-12-16T10:53:52.150638+00:00"
   ],
-  "gh:BitterSecurity/Decepticon": [
-   2615,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
   "hn:50913048": [
    1458,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "tg:hacker_news_feed/134839": [
-   164,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "tg:hacker_news_feed/134841": [
-   157,
    "2026-12-16T11:54:17.179979+00:00"
   ],
   "hn:50912733": [
    314,
    "2026-12-16T11:54:17.179979+00:00"
   ],
-  "tg:hacker_news_feed/134842": [
-   152,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "hn:50913660": [
-   293,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "tg:hacker_news_feed/134844": [
-   164,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "hn:50914594": [
-   211,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "hn:50913292": [
-   248,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "tg:hacker_news_feed/134845": [
-   189,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "tg:hacker_news_feed/134847": [
-   173,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4qw6gbmgk2j": [
-   36,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "hn:50914988": [
-   98,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "tg:hacker_news_feed/134848": [
-   151,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "hn:50916849": [
-   176,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "hn:50917761": [
-   229,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "hn:50917360": [
-   85,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "hn:50914832": [
-   145,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   160,
-   "2026-12-16T11:54:17.179979+00:00"
-  ],
   "gh:Zaneris/passenger": [
    521,
    "2026-12-16T11:54:17.179979+00:00"
+  ],
+  "gh:BitterSecurity/Decepticon": [
+   2615,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "tg:hacker_news_feed/134839": [
+   164,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "tg:hacker_news_feed/134841": [
+   157,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "tg:hacker_news_feed/134842": [
+   152,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "hn:50913660": [
+   306,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "tg:hacker_news_feed/134844": [
+   166,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "hn:50914594": [
+   235,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "hn:50913292": [
+   259,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "tg:hacker_news_feed/134845": [
+   190,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "tg:hacker_news_feed/134847": [
+   179,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4qw6gbmgk2j": [
+   43,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "hn:50914988": [
+   107,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "tg:hacker_news_feed/134848": [
+   152,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "hn:50916849": [
+   250,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "hn:50917761": [
+   563,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "hn:50917360": [
+   157,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "hn:50914832": [
+   168,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   160,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "hn:50916885": [
+   117,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "tg:hacker_news_feed/134849": [
+   156,
+   "2026-12-16T12:53:55.150569+00:00"
+  ],
+  "tg:hacker_news_feed/134850": [
+   150,
+   "2026-12-16T12:53:55.150569+00:00"
   ]
  },
  "skips": {
@@ -13012,7 +13028,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 41,
-  "Hacker News Feed": 111
+  "Hacker News Feed": 112
  },
  "last_post": {
   "Engadget": "2026-12-16T08:05:12.038708+00:00",
@@ -13058,7 +13074,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-16T07:05:20.781645+00:00",
-  "Hacker News Feed": "2026-12-16T09:06:01.401985+00:00"
+  "Hacker News Feed": "2026-12-16T13:05:02.414276+00:00"
  },
  "posts": {
   "1": {
@@ -18540,8 +18556,22 @@
    "votes": {},
    "message_id": 1998,
    "chat_id": -1004399820759
+  },
+  "391": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "عملکرد ضعیف مدل‌های هوش مصنوعی در گزارش‌نویسی دقیق رادیولوژی",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "at": "2026-12-16T12:53:59.767196+00:00",
+   "votes": {},
+   "message_id": 1999,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 391,
+ "next_post_id": 392,
  "last_update_id": 276814760
 }
