@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50294506",
-  "hn:50294507",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3myzzn7ncdc2c",
   "hn:50296470",
   "hn:50296486",
@@ -2999,18 +2997,20 @@
   "hn:50919111",
   "tg:hacker_news_feed/134856",
   "ZA3bhsg3zWBicB3AAhyGdc",
-  "tg:hacker_news_feed/134847"
+  "tg:hacker_news_feed/134847",
+  "tg:hacker_news_feed/134855",
+  "hn:50916849"
  ],
  "posted": {
-  "viral": 1134,
+  "viral": 1135,
   "editorial": 1136
  },
  "recent_labels": [
-  "The Register",
   "The Hacker News",
   "Hacker News Feed",
   "Hacker News",
-  "TechRadar"
+  "TechRadar",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5654,39 +5654,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-16T15:05:06.554611+00:00"
+  },
+  {
+   "title": "نقش کره شمالی در ۸۳ درصد از سرقت‌های رمزارز جهان در سال ۲۰۲۶",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+   "source": "upi.com",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.37957,
+   "topics": [
+    "SECURITY",
+    "CRYPTO"
+   ],
+   "at": "2026-12-16T15:54:18.822722+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "affine",
-    "base",
-    "brings",
-    "creating",
-    "customizable",
-    "fain",
-    "first",
-    "knowledge",
-    "miro",
-    "next-gen",
-    "notion",
-    "open-source",
-    "planning",
-    "privacy",
-    "pronounced",
-    "ready",
-    "sorting",
-    "stars",
-    "there",
-    "today",
-    "toeverything",
-    "together",
-    "total",
-    "typescript"
-   ],
-   "at": "2026-11-21T03:54:19.884704+00:00",
-   "url": "github.com/toeverything/affine"
-  },
   {
    "sig": [
     "apparently",
@@ -10560,25 +10543,22 @@
    ],
    "at": "2026-12-16T15:05:06.554611+00:00",
    "url": "techradar.com/ai-platforms-assistants/theyve-ruined-the-very-thing-that-made-me-use-and-pay-for-chatgpt-for-years-chatgpts-new-usage-limits-have-left-some-paying-subscribers-feeling-shortchanged"
+  },
+  {
+   "sig": [
+    "behind",
+    "crypto",
+    "global",
+    "korea",
+    "north",
+    "report",
+    "theft"
+   ],
+   "at": "2026-12-16T15:54:18.822722+00:00",
+   "url": "upi.com/top_news/world-news/2026/12/16/north-korea-crypto-theft-2026-83-percent-hacking-binance/8841797409775"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134614": [
-   170,
-   "2026-12-09T17:54:10.083112+00:00"
-  ],
-  "tg:hacker_news_feed/134618": [
-   172,
-   "2026-12-09T17:54:10.083112+00:00"
-  ],
-  "tg:hacker_news_feed/134620": [
-   158,
-   "2026-12-09T17:54:10.083112+00:00"
-  ],
-  "hn:50819142": [
-   205,
-   "2026-12-09T17:54:10.083112+00:00"
-  ],
   "tg:hacker_news_feed/134621": [
    180,
    "2026-12-09T17:54:10.083112+00:00"
@@ -12867,101 +12847,117 @@
    354,
    "2026-12-16T13:54:08.702535+00:00"
   ],
-  "gh:BitterSecurity/Decepticon": [
-   2615,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
   "tg:hacker_news_feed/134842": [
    152,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "tg:hacker_news_feed/134844": [
-   167,
    "2026-12-16T14:54:05.211152+00:00"
   ],
   "hn:50914594": [
    303,
    "2026-12-16T14:54:05.211152+00:00"
   ],
-  "tg:hacker_news_feed/134845": [
-   191,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
   "tg:hacker_news_feed/134847": [
    180,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "hn:50914988": [
-   129,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "tg:hacker_news_feed/134848": [
-   152,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "hn:50916849": [
-   417,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "hn:50917360": [
-   356,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "hn:50914832": [
-   236,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   160,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "hn:50916885": [
-   185,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "tg:hacker_news_feed/134850": [
-   150,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "lobsters:bxzaiy": [
-   41,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "tg:hacker_news_feed/134851": [
-   152,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "tg:hacker_news_feed/134852": [
-   156,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "tg:hacker_news_feed/134853": [
-   156,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "hn:50918356": [
-   152,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "hn:50917420": [
-   92,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "tg:hacker_news_feed/134854": [
-   160,
-   "2026-12-16T14:54:05.211152+00:00"
-  ],
-  "tg:hacker_news_feed/134855": [
-   157,
    "2026-12-16T14:54:05.211152+00:00"
   ],
   "tg:hacker_news_feed/134856": [
    153,
    "2026-12-16T14:54:05.211152+00:00"
   ],
+  "gh:BitterSecurity/Decepticon": [
+   2615,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "tg:hacker_news_feed/134844": [
+   167,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "tg:hacker_news_feed/134845": [
+   192,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "hn:50914988": [
+   148,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "tg:hacker_news_feed/134848": [
+   152,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "hn:50916849": [
+   525,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "hn:50917360": [
+   429,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "hn:50914832": [
+   260,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   160,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "hn:50916885": [
+   205,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "tg:hacker_news_feed/134850": [
+   150,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "lobsters:bxzaiy": [
+   56,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "tg:hacker_news_feed/134851": [
+   154,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "tg:hacker_news_feed/134852": [
+   156,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "tg:hacker_news_feed/134853": [
+   158,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "hn:50918356": [
+   247,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "hn:50917420": [
+   119,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "tg:hacker_news_feed/134854": [
+   162,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "tg:hacker_news_feed/134855": [
+   164,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4s7iglidy2h": [
-   75,
-   "2026-12-16T14:54:05.211152+00:00"
+   192,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "hn:50920167": [
+   119,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "hn:50919789": [
+   135,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4scfvfz522y": [
+   161,
+   "2026-12-16T15:54:14.844211+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4s7ye27b22y": [
+   1144,
+   "2026-12-16T15:54:14.844211+00:00"
   ]
  },
  "skips": {
@@ -13036,7 +13032,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 41,
-  "Hacker News Feed": 112
+  "Hacker News Feed": 113
  },
  "last_post": {
   "Engadget": "2026-12-16T08:05:12.038708+00:00",
@@ -13082,7 +13078,7 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-16T07:05:20.781645+00:00",
-  "Hacker News Feed": "2026-12-16T13:05:02.414276+00:00"
+  "Hacker News Feed": "2026-12-16T15:54:18.822848+00:00"
  },
  "posts": {
   "1": {
@@ -18605,8 +18601,22 @@
    "votes": {},
    "message_id": 2001,
    "chat_id": -1004399820759
+  },
+  "394": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "CRYPTO"
+   ],
+   "title": "نقش کره شمالی در ۸۳ درصد از سرقت‌های رمزارز جهان در سال ۲۰۲۶",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+   "at": "2026-12-16T15:54:18.417574+00:00",
+   "votes": {},
+   "message_id": 2002,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 394,
+ "next_post_id": 395,
  "last_update_id": 276814760
 }
