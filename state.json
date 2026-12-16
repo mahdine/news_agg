@@ -1,7 +1,5 @@
 {
  "seen": [
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3myzzn7ncdc2c",
-  "hn:50296470",
   "hn:50296486",
   "hn:50291421",
   "hn:50292727",
@@ -2999,18 +2997,20 @@
   "ZA3bhsg3zWBicB3AAhyGdc",
   "tg:hacker_news_feed/134847",
   "tg:hacker_news_feed/134855",
-  "hn:50916849"
+  "hn:50916849",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4s7ye27b22y",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4s7iglidy2h"
  ],
  "posted": {
-  "viral": 1135,
+  "viral": 1136,
   "editorial": 1136
  },
  "recent_labels": [
-  "The Hacker News",
   "Hacker News Feed",
   "Hacker News",
   "TechRadar",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "404 Media"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5667,21 +5667,21 @@
     "CRYPTO"
    ],
    "at": "2026-12-16T15:54:18.822722+00:00"
+  },
+  {
+   "title": "بازگشت Kodak به تولید میکروفیلم برای مقابله با حملات سایبری",
+   "url": "https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/",
+   "source": "404media.co",
+   "label": "404 Media",
+   "pool": "viral",
+   "score": 0.79049,
+   "topics": [
+    "SECURITY"
+   ],
+   "at": "2026-12-16T17:05:54.384300+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "apparently",
-    "hypothesis",
-    "parrots",
-    "proved",
-    "riemann",
-    "stochastic"
-   ],
-   "at": "2026-11-21T04:54:02.466217+00:00",
-   "url": "scottaaronson.blog"
-  },
   {
    "sig": [
     "advertisement",
@@ -10556,33 +10556,43 @@
    ],
    "at": "2026-12-16T15:54:18.822722+00:00",
    "url": "upi.com/top_news/world-news/2026/12/16/north-korea-crypto-theft-2026-83-percent-hacking-binance/8841797409775"
+  },
+  {
+   "sig": [
+    "again",
+    "ai-powered",
+    "analog",
+    "announced",
+    "archival",
+    "archives",
+    "attempt",
+    "begin",
+    "digital",
+    "durable",
+    "explicit",
+    "hacks",
+    "kodak",
+    "last",
+    "making",
+    "many",
+    "microfilm",
+    "prices",
+    "really",
+    "showing",
+    "soaring",
+    "storage",
+    "unhackable",
+    "vulnerable",
+    "week",
+    "where",
+    "world",
+    "would"
+   ],
+   "at": "2026-12-16T17:05:54.384300+00:00",
+   "url": "404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134621": [
-   180,
-   "2026-12-09T17:54:10.083112+00:00"
-  ],
-  "hn:50819079": [
-   63,
-   "2026-12-09T17:54:10.083112+00:00"
-  ],
-  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n47wc3lbuk2g": [
-   17,
-   "2026-12-09T17:54:10.083112+00:00"
-  ],
-  "hn:50820041": [
-   161,
-   "2026-12-09T17:54:10.083112+00:00"
-  ],
-  "hn:50821821": [
-   175,
-   "2026-12-09T17:54:10.083112+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4arxcismd2l": [
-   82,
-   "2026-12-09T17:54:10.083112+00:00"
-  ],
   "hn:50831338": [
    85,
    "2026-12-10T01:53:59.463229+00:00"
@@ -12863,101 +12873,125 @@
    153,
    "2026-12-16T14:54:05.211152+00:00"
   ],
-  "gh:BitterSecurity/Decepticon": [
-   2615,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
-  "tg:hacker_news_feed/134844": [
-   167,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
-  "tg:hacker_news_feed/134845": [
-   192,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
   "hn:50914988": [
    148,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
-  "tg:hacker_news_feed/134848": [
-   152,
    "2026-12-16T15:54:14.844211+00:00"
   ],
   "hn:50916849": [
    525,
    "2026-12-16T15:54:14.844211+00:00"
   ],
-  "hn:50917360": [
-   429,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
   "hn:50914832": [
    260,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   160,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
-  "hn:50916885": [
-   205,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
-  "tg:hacker_news_feed/134850": [
-   150,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
-  "lobsters:bxzaiy": [
-   56,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
-  "tg:hacker_news_feed/134851": [
-   154,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
-  "tg:hacker_news_feed/134852": [
-   156,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
-  "tg:hacker_news_feed/134853": [
-   158,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
-  "hn:50918356": [
-   247,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
-  "hn:50917420": [
-   119,
-   "2026-12-16T15:54:14.844211+00:00"
-  ],
-  "tg:hacker_news_feed/134854": [
-   162,
    "2026-12-16T15:54:14.844211+00:00"
   ],
   "tg:hacker_news_feed/134855": [
    164,
    "2026-12-16T15:54:14.844211+00:00"
   ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4s7iglidy2h": [
+  "gh:BitterSecurity/Decepticon": [
+   2615,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "tg:hacker_news_feed/134844": [
+   168,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "tg:hacker_news_feed/134845": [
    192,
-   "2026-12-16T15:54:14.844211+00:00"
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "tg:hacker_news_feed/134848": [
+   152,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "hn:50917360": [
+   475,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   899,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "hn:50916885": [
+   214,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "tg:hacker_news_feed/134850": [
+   150,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "lobsters:bxzaiy": [
+   62,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "tg:hacker_news_feed/134851": [
+   154,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "tg:hacker_news_feed/134852": [
+   158,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "tg:hacker_news_feed/134853": [
+   159,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "hn:50918356": [
+   319,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "hn:50917420": [
+   135,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "tg:hacker_news_feed/134854": [
+   165,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4s7iglidy2h": [
+   210,
+   "2026-12-16T16:53:58.723495+00:00"
   ],
   "hn:50920167": [
-   119,
-   "2026-12-16T15:54:14.844211+00:00"
+   271,
+   "2026-12-16T16:53:58.723495+00:00"
   ],
   "hn:50919789": [
-   135,
-   "2026-12-16T15:54:14.844211+00:00"
+   199,
+   "2026-12-16T16:53:58.723495+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4scfvfz522y": [
-   161,
-   "2026-12-16T15:54:14.844211+00:00"
+   382,
+   "2026-12-16T16:53:58.723495+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4s7ye27b22y": [
-   1144,
-   "2026-12-16T15:54:14.844211+00:00"
+   2229,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "hn:50921426": [
+   194,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "hn:50920909": [
+   181,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "tg:hacker_news_feed/134857": [
+   155,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "tg:hacker_news_feed/134858": [
+   156,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "tg:hacker_news_feed/134859": [
+   157,
+   "2026-12-16T16:53:58.723495+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4sf7kuhdh2g": [
+   93,
+   "2026-12-16T16:53:58.723495+00:00"
   ]
  },
  "skips": {
@@ -12994,7 +13028,7 @@
   "Wired": 28,
   "TechRadar": 39,
   "Slashdot": 38,
-  "404 Media": 78,
+  "404 Media": 79,
   "Xe Iaso": 6,
   "The Verge": 23,
   "Cloudflare": 3,
@@ -13040,7 +13074,7 @@
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-12-16T15:05:06.554734+00:00",
   "Slashdot": "2026-12-15T03:54:10.245181+00:00",
-  "404 Media": "2026-12-14T16:05:57.521338+00:00",
+  "404 Media": "2026-12-16T17:05:54.384437+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
@@ -18615,8 +18649,21 @@
    "votes": {},
    "message_id": 2002,
    "chat_id": -1004399820759
+  },
+  "395": {
+   "label": "404 Media",
+   "pool": "viral",
+   "topics": [
+    "SECURITY"
+   ],
+   "title": "بازگشت Kodak به تولید میکروفیلم برای مقابله با حملات سایبری",
+   "url": "https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/",
+   "at": "2026-12-16T16:54:34.989842+00:00",
+   "votes": {},
+   "message_id": 2003,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 395,
+ "next_post_id": 396,
  "last_update_id": 276814760
 }
