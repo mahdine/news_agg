@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50292233",
-  "https://www.theregister.com/a/5306426",
   "https://www.phoronix.com/news/Ubuntu-Core-Desktop-2026",
   "TheNextWeb=8cdafdef7b9b5675e19adcaa79f58d04",
   "https://techcrunch.com/?p=3182652",
@@ -2999,18 +2997,20 @@
   "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
   "https://www.cnews.ru/news/top/2026-12-16_mir_vot-vot_lishitsya_supernuzhnoj",
   "https://www.theregister.com/a/5316723",
-  "CbboDh45huRSbxDFWsy8eV"
+  "CbboDh45huRSbxDFWsy8eV",
+  "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+  "gh:Zaneris/passenger"
  ],
  "posted": {
   "viral": 1132,
-  "editorial": 1134
+  "editorial": 1135
  },
  "recent_labels": [
-  "GitHub Trending",
   "Engadget",
   "Hacker News Feed",
   "Phoronix",
-  "The Register"
+  "The Register",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5602,20 +5602,23 @@
     "BREACH"
    ],
    "at": "2026-12-16T11:04:47.027665+00:00"
+  },
+  {
+   "title": "آلودگی بدافزاری در پکیج پایتونی zotero-mcp-server برای ویندوز و مک",
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 1.37491,
+   "topics": [
+    "SECURITY",
+    "MALWARE",
+    "PYTHON"
+   ],
+   "at": "2026-12-16T12:05:21.692260+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "browsers",
-    "ios",
-    "non-webkit",
-    "still",
-    "there"
-   ],
-   "at": "2026-11-20T16:53:57.704614+00:00",
-   "url": "blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules"
-  },
   {
    "sig": [
     "again",
@@ -10493,29 +10496,49 @@
    ],
    "at": "2026-12-16T11:04:47.027665+00:00",
    "url": "theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723"
+  },
+  {
+   "sig": [
+    "agents",
+    "avalonia",
+    "built",
+    "coding",
+    "cpu",
+    "debugger",
+    "deliver",
+    "editor",
+    "hijacked",
+    "hot",
+    "ide",
+    "linux",
+    "macos",
+    "malware",
+    "mcp",
+    "memory",
+    "net",
+    "open-source",
+    "own",
+    "passenger",
+    "profiler",
+    "release",
+    "reload",
+    "roslyn-powered",
+    "server",
+    "stars",
+    "today",
+    "tooling",
+    "total",
+    "windows",
+    "wpf",
+    "xaml",
+    "zaneris",
+    "zotero"
+   ],
+   "at": "2026-12-16T12:05:21.692260+00:00",
+   "url": "thehackernews.com/2026/12/official-zotero-mcp-server-release"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134602": [
-   151,
-   "2026-12-09T09:34:20.074212+00:00"
-  ],
-  "hn:50818260": [
-   60,
-   "2026-12-09T09:34:20.074212+00:00"
-  ],
-  "gh:rohitg00/ai-engineering-from-scratch": [
-   219,
-   "2026-12-09T09:54:13.939430+00:00"
-  ],
-  "tg:hacker_news_feed/134603": [
-   163,
-   "2026-12-09T09:54:13.939430+00:00"
-  ],
-  "tg:hacker_news_feed/134605": [
-   153,
-   "2026-12-09T09:54:13.939430+00:00"
-  ],
   "hn:50818663": [
    197,
    "2026-12-09T09:54:13.939430+00:00"
@@ -10842,10 +10865,6 @@
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4bfciatoc2w": [
    57,
-   "2026-12-10T09:54:09.652171+00:00"
-  ],
-  "gh:BitterSecurity/Decepticon": [
-   601,
    "2026-12-10T09:54:09.652171+00:00"
   ],
   "gh:langbot-app/LangBot": [
@@ -12832,69 +12851,93 @@
    165,
    "2026-12-16T09:54:25.649544+00:00"
   ],
-  "hn:50913048": [
-   1389,
-   "2026-12-16T10:53:52.150638+00:00"
-  ],
   "tg:hacker_news_feed/134836": [
    159,
    "2026-12-16T10:53:52.150638+00:00"
   ],
+  "gh:BitterSecurity/Decepticon": [
+   2615,
+   "2026-12-16T11:54:17.179979+00:00"
+  ],
+  "hn:50913048": [
+   1458,
+   "2026-12-16T11:54:17.179979+00:00"
+  ],
   "tg:hacker_news_feed/134839": [
    164,
-   "2026-12-16T10:53:52.150638+00:00"
+   "2026-12-16T11:54:17.179979+00:00"
   ],
   "tg:hacker_news_feed/134841": [
    157,
-   "2026-12-16T10:53:52.150638+00:00"
+   "2026-12-16T11:54:17.179979+00:00"
   ],
   "hn:50912733": [
-   296,
-   "2026-12-16T10:53:52.150638+00:00"
+   314,
+   "2026-12-16T11:54:17.179979+00:00"
   ],
   "tg:hacker_news_feed/134842": [
    152,
-   "2026-12-16T10:53:52.150638+00:00"
+   "2026-12-16T11:54:17.179979+00:00"
   ],
   "hn:50913660": [
-   274,
-   "2026-12-16T10:53:52.150638+00:00"
+   293,
+   "2026-12-16T11:54:17.179979+00:00"
   ],
   "tg:hacker_news_feed/134844": [
    164,
-   "2026-12-16T10:53:52.150638+00:00"
+   "2026-12-16T11:54:17.179979+00:00"
   ],
   "hn:50914594": [
-   190,
-   "2026-12-16T10:53:52.150638+00:00"
+   211,
+   "2026-12-16T11:54:17.179979+00:00"
   ],
   "hn:50913292": [
-   231,
-   "2026-12-16T10:53:52.150638+00:00"
+   248,
+   "2026-12-16T11:54:17.179979+00:00"
   ],
   "tg:hacker_news_feed/134845": [
-   188,
-   "2026-12-16T10:53:52.150638+00:00"
+   189,
+   "2026-12-16T11:54:17.179979+00:00"
   ],
   "tg:hacker_news_feed/134847": [
    173,
-   "2026-12-16T10:53:52.150638+00:00"
+   "2026-12-16T11:54:17.179979+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4qw6gbmgk2j": [
-   34,
-   "2026-12-16T10:53:52.150638+00:00"
+   36,
+   "2026-12-16T11:54:17.179979+00:00"
   ],
   "hn:50914988": [
-   88,
-   "2026-12-16T10:53:52.150638+00:00"
+   98,
+   "2026-12-16T11:54:17.179979+00:00"
   ],
   "tg:hacker_news_feed/134848": [
    151,
-   "2026-12-16T10:53:52.150638+00:00"
+   "2026-12-16T11:54:17.179979+00:00"
   ],
   "hn:50916849": [
-   99,
-   "2026-12-16T10:53:52.150638+00:00"
+   176,
+   "2026-12-16T11:54:17.179979+00:00"
+  ],
+  "hn:50917761": [
+   229,
+   "2026-12-16T11:54:17.179979+00:00"
+  ],
+  "hn:50917360": [
+   85,
+   "2026-12-16T11:54:17.179979+00:00"
+  ],
+  "hn:50914832": [
+   145,
+   "2026-12-16T11:54:17.179979+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   160,
+   "2026-12-16T11:54:17.179979+00:00"
+  ],
+  "gh:Zaneris/passenger": [
+   521,
+   "2026-12-16T11:54:17.179979+00:00"
   ]
  },
  "skips": {
@@ -12943,7 +12986,7 @@
   "EFF": 3,
   "Hacker News": 248,
   "TechSpot": 26,
-  "The Hacker News": 44,
+  "The Hacker News": 45,
   "Latent Space": 8,
   "InfoQ": 19,
   "The Register": 32,
@@ -12989,7 +13032,7 @@
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-16T05:05:01.934471+00:00",
   "TechSpot": "2026-12-15T10:04:49.066121+00:00",
-  "The Hacker News": "2026-12-15T15:04:55.466903+00:00",
+  "The Hacker News": "2026-12-16T12:05:21.692422+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-16T11:04:47.027796+00:00",
@@ -18482,8 +18525,23 @@
    "votes": {},
    "message_id": 1997,
    "chat_id": -1004399820759
+  },
+  "390": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "MALWARE",
+    "PYTHON"
+   ],
+   "title": "آلودگی بدافزاری در پکیج پایتونی zotero-mcp-server برای ویندوز و مک",
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "at": "2026-12-16T11:54:19.143252+00:00",
+   "votes": {},
+   "message_id": 1998,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 390,
+ "next_post_id": 391,
  "last_update_id": 276814760
 }
