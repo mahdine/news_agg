@@ -3,6 +3,7 @@
 import html
 import logging
 import os
+import time
 
 import httpx
 from urllib.parse import quote
@@ -649,8 +650,21 @@ def _call(method: str, payload: dict, token: str, client: httpx.Client):
     """یک روش Bot API. مقدار خام result را برمی‌گرداند (dict یا list).
 
     برای getUpdates result لیست updateهاست، برای بقیه معمولاً dict یا None.
+
+    خطاهای ترانسپورت (reset اتصال، timeout، خرابی گذرای شبکه) سه‌بار با
+    ۵ ثانیه فاصله تکرار می‌شوند — یک reset گذرا (2026-12-15: ConnectError
+    [Errno 104] در اولین پست) نباید کل اجرا را از پا دربیاورد.
     """
-    resp = client.post(API.format(token=token, method=method), json=payload, timeout=60)
+    for attempt in range(1, 4):
+        try:
+            resp = client.post(API.format(token=token, method=method), json=payload, timeout=60)
+        except httpx.TransportError as exc:
+            if attempt >= 3:
+                raise
+            log.warning("%s نشد (تلاش %d): %s", method, attempt, str(exc)[:150])
+            time.sleep(5)
+            continue
+        break
     if resp.status_code != 200:
         raise TelegramError(f"{method} {resp.status_code}: {resp.text[:300]}")
     return resp.json().get("result")
