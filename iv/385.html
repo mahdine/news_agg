@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معرفی کلاینت بومی و سریع برای Microsoft Teams با زبان Rust</title>
+<meta name="description" content="یک کلاینت بومی Microsoft Teams که با زبان Rust نوشته شده است. روی ویندوز، لینوکس و macOS اجرا می‌شود. فقط کافی است وارد شوید.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="معرفی کلاینت بومی و سریع برای Microsoft Teams با زبان Rust">
+<meta property="og:description" content="یک کلاینت بومی Microsoft Teams که با زبان Rust نوشته شده است. روی ویندوز، لینوکس و macOS اجرا می‌شود. فقط کافی است وارد شوید.">
+<meta property="og:url" content="https://github.com/danieldaeschle/rusty-teams">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/46d36bf47d10e3bff68660335bbd126e95d6902782408ca2bd075e3d9e88d684/danieldaeschle/rusty-teams">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="معرفی کلاینت بومی و سریع برای Microsoft Teams با زبان Rust">
+<meta name="twitter:description" content="یک کلاینت بومی Microsoft Teams که با زبان Rust نوشته شده است. روی ویندوز، لینوکس و macOS اجرا می‌شود. فقط کافی است وارد شوید.">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/46d36bf47d10e3bff68660335bbd126e95d6902782408ca2bd075e3d9e88d684/danieldaeschle/rusty-teams">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/46d36bf47d10e3bff68660335bbd126e95d6902782408ca2bd075e3d9e88d684/danieldaeschle/rusty-teams" alt="" loading="lazy">
+<h1>معرفی کلاینت بومی و سریع برای Microsoft Teams با زبان Rust</h1>
+<p class="meta">GitHub Trending  ·  2026-12-16</p>
+<p>یک کلاینت بومی Microsoft Teams که با زبان Rust نوشته شده است. روی ویندوز، لینوکس و macOS اجرا می‌شود. فقط کافی است وارد شوید.</p>
+<p>توجه</p>
+<p>این یک نسخه غیررسمی است و به Microsoft وابسته نیست. این برنامه از همان APIهای وب استفاده می‌کند که در نسخه تحت وب Teams به کار رفته است و ممکن است هر لحظه تغییر کنند.</p>
+<p>نسخه مخصوص سیستم‌عامل خود را از بخش Releases دانلود کرده و با حساب کاربری کاری خود وارد شوید.</p>
+<p>- در تننت‌های (tenants) شرکتی کار می‌کند: فقط با حساب کاری خود وارد شوید. نیازی به ثبت‌نام نیست؛ این برنامه از همان نسخه تحت وب Teams استفاده می‌کند که حساب شما احتمالاً هم‌اکنون از آن بهره می‌برد.</p>
+<p>- از یک کش محلی شروع به کار می‌کند و سپس به‌صورت زنده از طریق سوکت بلادرنگ (realtime socket) Teams همگام‌سازی می‌شود.</p>
+<p>- هرگز رمز عبور شما را نمی‌بیند. نشست (session) مایکروسافت در پروفایل مرورگر ورود باقی می‌ماند؛ توکن‌های بازنشانی Google Calendar به مدیریت کلید (keyring) سیستم‌عامل منتقل می‌شوند.</p>
+<p>نسخه‌های شبانه (Nightly builds) از شاخه اصلی، پیش‌انتشارهایی هستند که با برچسب v&lt;next version&gt;-nightly.&lt;date&gt; مشخص می‌شوند. یک نسخه شبانه به نسخه‌های شبانه جدیدتر و سپس به نسخه نهایی بعدی به‌روزرسانی می‌شود.</p>
+<p>چت‌ها و کانال‌ها</p>
+<p>- ترتیب پین‌ها، پوشه‌های چت، تیم‌های مخفی‌شده، بخش‌های چت‌های بی‌صدا (Muted) و جلسات (Meeting)</p>
+<p>- پست‌های کانال مشابه Teams: یک کارت برای هر پست، آخرین پاسخ‌ها، پاسخ درون‌خطی (inline)، پست‌های دارای موضوع</p>
+<p>- تب‌های کانال، تب اشتراک‌گذاری، اعلان‌های مخصوص هر کانال</p>
+<p>- رسید خواندن (Read receipts)، نشانگر تایپ، وضعیت حضور، وضعیت شخصی و پیام وضعیت</p>
+<p>- فید فعالیت برای پیام‌ها، @منشن‌ها و واکنش‌ها</p>
+<p>- جستجوی متن کامل آفلاین، سوییچر Ctrl+K</p>
+<p>پیام‌ها و بخش نوشتن (Composer)</p>
+<p>- ارسال، ویرایش، حذف، واکنش، پاسخ به صورت نقل‌قول، فوروارد، ذخیره، پین، @منشن</p>
+<p>- تصاویر، فایل‌ها، پیش‌نمایش لینک‌ها، GIFها، استیکرها، Adaptive Cards</p>
+<p>- متن غنی با میانبرهای Markdown، انتخابگر ایموجی، کدهای کوتاه به سبک :thumbsup:</p>
+<p>- ارسال زمان‌بندی‌شده (Ctrl+Shift+Enter)، پیش‌نویس‌ها پس از راه‌اندازی مجدد باقی می‌مانند</p>
+<p>- میانبرهای صفحه‌کلید Teams، کلید Ctrl+. لیست کامل آن‌ها را نمایش می‌دهد</p>
+<p>تماس‌ها و جلسات</p>
+<p>- تماس‌های ۱ به ۱ و گروهی، اعلان تماس ورودی، تماس‌های از دست رفته در بخش فعالیت</p>
+<p>- پیوستن به جلسات از طریق چت آن‌ها: لابی، لیست شرکت‌کنندگان، نشانگر صحبت کردن</p>
+<p>- ویدیو، اشتراک‌گذاری صفحه، محو کردن پس‌زمینه، زیرنویس زنده</p>
+<p>- کنترل‌های سازمان‌دهنده: پذیرش، بی‌صدا کردن، پین، اسپات‌لایت، حذف</p>
+<p>- پنجره کوچک (Mini window) هنگام مطالعه سایر چت‌ها</p>
+<p>تقویم</p>
+<p>- تقویم Outlook، با قابلیت ادغام اختیاری با حساب‌های Google Calendar</p>
+<p>عامل‌ها (MCP)</p>
+<p>- سرور محلی MCP، به‌صورت پیش‌فرض غیرفعال است (Settings &gt; MCP)</p>
+<p>- عامل‌ها چت‌هایی را که اجازه می‌دهید می‌خوانند و پاسخ‌ها یا واکنش‌هایی را پیشنهاد می‌دهند. شما آن‌ها را ارسال می‌کنید، عامل‌ها هرگز این کار را انجام نمی‌دهند.</p>
+<p>- راه‌اندازی با یک کلیک برای Claude Code، Codex CLI، Copilot CLI، VS Code و Cursor</p>
+<p>- ارسال پیام به یک CLI عامل کدنویسی از طریق نوار ابزار پیام</p>
+<p>برنامه</p>
+<p>- به‌روزرسانی خودکار در ویندوز، انتخابی در لینوکس</p>
+<p>- سازمان‌های مهمان: جابه‌جایی بین تننت‌های اصلی و مهمان، همراه با نمایش تعداد پیام‌های خوانده‌نشده</p>
+<p>- تک‌نمونه (Single instance)، آیکون در سینی سیستم (tray icon)</p>
+<p>پس از هر تماس، یک گزارش تماس با نام مستعار در پوشه داده‌های برنامه در مسیر call-reports ذخیره می‌شود (۳۰ مورد آخر). Settings &gt; Devices این قابلیت را غیرفعال می‌کند.</p>
+<p>ورود به سیستم در لینوکس و macOS</p>
+<p>- از مرورگر پیش‌فرض شما استفاده می‌کند اگر بر پایه Chromium یا Firefox باشد، در غیر این صورت از اولین مرورگر نصب‌شده استفاده می‌کند: Chrome، Chromium، Edge، Brave، Helium، Vivaldi، Firefox، Zen، LibreWolf، Floorp.</p>
+<p>- Settings &gt; General &gt; Teams session browser امکان انتخاب مرورگر دیگری را می‌دهد.</p>
+<p>- مرورگر به‌صورت هدلس (بدون رابط کاربری) با پروفایل مخصوص خود اجرا می‌شود و تنها زمانی پنجره‌ای را نشان می‌دهد که Teams از شما بخواهد وارد شوید.</p>
+<p>- --endpoint به کرومی که خودتان اجرا کرده‌اید متصل می‌شود.</p>
+<p>جزئیات لینوکس</p>
+<p>- نصب: در اولین اجرا، برنامه پیشنهاد می‌دهد که خود را در ~/.local/share/rusty-teams/teams نصب کرده و یک ورودی منو اضافه کند. Settings &gt; General می‌تواند آن را نصب، جایگزین یا حذف کند. نصب از طریق deb، rpm، Flatpak، Nix یا AppImage ورودی منوی مخصوص خود را دارد، بنابراین برنامه در آنجا نه پیشنهادی می‌دهد و نه چیزی نمایش می‌دهد؛ نسخه‌ای که قبلاً نصب شده همچنان قابل حذف است.</p>
+<p>- سینی سیستم (Tray): هر میزبان StatusNotifierItem، همچنین از طریق Flatpak: در KDE Plasma به‌صورت بومی، در GNOME با افزونه AppIndicator، و نوار Quickshell در Hyprland.</p>
+<p>- شناسه پنجره: rusty-teams، برای قوانین مدیریت پنجره.</p>
+<p>- اشتراک‌گذاری صفحه در Wayland: از پورتال ScreenCast دسکتاپ استفاده می‌کند (KDE، GNOME، Hyprland).</p>
+<p>- زمان اجرا (Runtime): تماس‌ها به glib نیاز دارند.</p>
+<p>Google Calendar</p>
+<p>- Settings &gt; Calendar accounts &gt; Connect Google.</p>
+<p>- ورود را در مرورگر تکمیل کنید. اگر گوگل اعلام کرد که برنامه تأیید نشده است، گزینه Advanced و سپس ادامه را انتخاب کنید.</p>
+<p>- تقویم اصلی و تقویم‌های اضافی اختیاری را برای نوشتن جلسات جدید انتخاب کنید.</p>
+<p>نسخه‌های Release شامل یک کلاینت OAuth هستند. برای استفاده از کلاینت خود، Client ID و Secret آن را در همان صفحه وارد کنید. نسخه‌های محلی بدون کلاینت داخلی، متغیرهای TEAMS_GOOGLE_CLIENT_ID و TEAMS_GOOGLE_CLIENT_SECRET را می‌خوانند.</p>
+<p>Rusty Teams شما را از طریق یک صفحه وب مخفی Teams وارد می‌کند و توکن‌های آن صفحه را برای فراخوانی‌های API خود قرض می‌گیرد.</p>
+<p>+--------------------------- Rusty Teams (Rust) ---------------------------+</p>
+<p>|  app        پنجره: نوار کناری، گفتگو، بخش نوشتن، تماس‌ها                 |</p>
+<p>|  app-state  نشستی که پنجره می‌خواند و می‌نویسد                          |</p>
+<p>|  core       موتور همگام‌سازی و مدل پیش‌نویس                             |</p>
+<p>|  store      کش SQLite و جستجو                                           |</p>
+<p>|  calling    سیگنال‌دهی و libwebrtc                                      |</p>
+<p>|  graph      Microsoft Graph                                            |</p>
+<p>|  chatsvc    بلادرنگ، پین‌ها، پوشه‌ها، رسیدها                            |</p>
+<p>|  session    درخواست‌های داخل صفحه Teams                                |</p>
+<p>|  mcp        سرور محلی MCP                                               |</p>
+<p>+------------------------------------|-------------------------------------+</p>
+<p>| پروتکل DevTools (CDP)</p>
+<p>+------------------------------------v-------------------------------------+</p>
+<p>|  صفحه مرورگر مخفی در teams.cloud.microsoft، پروفایل اختصاصی              |</p>
+<p>|  webview: WebView2 (ویندوز)   یا   مرورگر: Chrome با پورت دیباگ          |</p>
+<p>+------------------------------------|-------------------------------------+</p>
+<p>| HTTPS با توکن‌های MSAL خودِ صفحه</p>
+<p>ورود و توکن‌ها</p>
+<p>- یک صفحه مرورگر مخفی، نسخه وب Teams را با پروفایل مخصوص خود بارگذاری می‌کند. در ویندوز این WebView2 است، بنابراین ورود یکپارچه (SSO) با حساب ویندوز معمولاً به‌خوبی کار می‌کند. در لینوکس، یک کارگزار هویت روی باس نشست (کارگزار Intune یا Himmelblau) قابلیت SSO را فراهم می‌کند، بنابراین دسترسی شرطی مبتنی بر دستگاه تأیید می‌شود.</p>
+<p>- اگر Teams درخواست ورود کند، پنجره ورود نمایش داده می‌شود. پس از آن، صفحه در پس‌زمینه باقی می‌ماند.</p>
+<p>- یک اسکریپت کوچک (crates/session/assets/fetch.js) توکن منطبق را از کش MSAL صفحه برمی‌دارد و در صورت نیاز آن را تازه می‌کند.</p>
+<p>- Rust درخواست‌ها را خودش ارسال می‌کند و توکن‌های دسترسی را فقط در حافظه نگه می‌دارد و هرگز ثبت (log) نمی‌کند. نشست مایکروسافت در پروفایل مرورگر ورود باقی می‌ماند: کش MSAL آن روی دیسک است و کوکی کلید کش آن به مدت ۹۰ روز حفظ می‌شود (crates/session/src/msal_key.rs). تنظیم TEAMS_PAGE_FETCH=1 همه چیز را از طریق صفحه ارسال می‌کند.</p>
+<p>- سوکت Trouter نیز از طریق Rust باز می‌شود تا صفحه بتواند در طول تماس در پس‌زمینه باقی بماند.</p>
+<p>توکن‌های بازنشانی Google Calendar از مدیریت کلید سیستم‌عامل استفاده می‌کنند که با شناسه حساب کلیدگذاری شده است؛ توکن‌های دسترسی در حافظه باقی می‌مانند. توکن‌های متنی ساده (plaintext) موجود گوگل تنها پس از موفقیت‌آمیز بودن نوشتن در مدیریت کلید، از متادیتای تقویم حذف می‌شوند. اگر مدیریت کلید در دسترس نباشد، توکن‌های موجود در پایگاه داده خصوصی باقی می‌مانند و مهاجرت پس از راه‌اندازی مجدد دوباره تلاش می‌شود. سازمان‌های غیرفعال، توکن‌های متنی ساده قدیمی خود را تا زمانی که حساب‌های تقویم آن سازمان بارگذاری نشوند، حفظ می‌کنند. اتصال یک حساب گوگل نیازمند یک مدیریت کلید در دسترس است.</p>
+<p>جریان داده</p>
+<p>Crates</p>
+<p>cargo run --release -p app</p>
+<p>cargo run -p app -- --demo با داده‌های نمایشی و بدون حساب کاربری شروع می‌شود.</p>
+<p>وابستگی‌های ساخت و اسکریپت‌ها</p>
+<p>لینوکس به clang 21+ (از apt.llvm.org اگر توزیع شما نسخه قدیمی‌تری دارد)، mold و این کتابخانه‌ها نیاز دارد:</p>
+<p>sudo apt install clang mold sccache pkg-config libclang-dev libglib2.0-dev libfontconfig-dev \</p>
+<p>libasound2-dev libpulse-dev libva-dev libxkbcommon-dev libxkbcommon-x11-dev libx11-dev \</p>
+<p>libxcb1-dev libxext-dev libxfixes-dev libxdamage-dev libxrandr-dev libxcomposite-dev \</p>
+<p>libwayland-dev libpipewire-0.3-dev</p>
+<p>مشارکت: به CONTRIBUTING.md مراجعه کنید. AGENTS.md هر حوزه را به فایل‌های مربوطه نگاشت می‌کند.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/danieldaeschle/rusty-teams">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
