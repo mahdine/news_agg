@@ -15,7 +15,7 @@
 - Logs: **run-level endpoint only** (`/actions/runs/<id>/logs` → zip, `curl -sL`). The job-level endpoint (`/actions/jobs/<id>/logs`) 403s "Must have admin rights" even with a push-capable token.
 - Classify each failure BEFORE touching code: **(a) transient** (network reset, timeout, one-off third-party feed 403, runner flake — note it, no code change; the `telegram._call` retry already covers transport flakes) / **(b) recurring code bug** → implement the fix / **(c) data-source** (dead feed, broken dep, expired URL) → propose in the report; fix only if it is a one-line config change.
 - Fixes go on a FRESH branch `fix/ci-<YYYY-MM-DD>-<slug>` off `origin/main` (fetch first; the user works parallel sessions in this repo); `git add` only the changed files (untracked parallel-session files stay alone); commit on the branch. **Never push or merge** — the user approves the report first («کامیت و پوش شود»).
-- A weekly Hermes cron job does exactly this (Mondays 09:00 Asia/Tehran, continuity on, report delivered to the user); its full instructions live in the Hermes home dir as `ci-weekly-instructions.md`, referenced from the cron prompt (not in this repo).
+- A weekly Hermes cron job does exactly this (Fridays 09:00 Asia/Tehran, continuity on, report delivered to the user); its full instructions live in the Hermes home dir as `ci-weekly-instructions.md`, referenced from the cron prompt (not in this repo).
 - Example (2026-12-15, run 49607962170): first post died on `httpx.ConnectError: [Errno 104] Connection reset by peer` in `telegram._call` → transient at the time; fixed structurally with the 3-attempt TransportError retry (commit 6384236). A feed `403` like Import AI's is a WARNING only — it does not fail the run.
 
 ## Cron schedule (cron-job.org)
