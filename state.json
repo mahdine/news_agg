@@ -1,7 +1,5 @@
 {
  "seen": [
-  "6ae2399b91edfe18440519c0",
-  "https://www.techspot.com/news/114378-gtx-750-ti-back-8gb-memory-can-barely.html",
   "https://www.neowin.net/news/the-elder-scrolls-vi-is-reportedly-titled-sentinel-reveal-coming-soon/",
   "hn:50289590",
   "hn:50292233",
@@ -2999,18 +2997,20 @@
   "389896fe8174c9c7a789e83e738faebc",
   "https://www.theverge.com/?p=1056950",
   "tg:hacker_news_feed/134843",
-  "hn:50911359"
+  "hn:50911359",
+  "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+  "https://www.cnews.ru/news/top/2026-12-16_mir_vot-vot_lishitsya_supernuzhnoj"
  ],
  "posted": {
   "viral": 1132,
-  "editorial": 1132
+  "editorial": 1133
  },
  "recent_labels": [
-  "Hacker News",
   "Latent Space",
   "GitHub Trending",
   "Engadget",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Phoronix"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5576,30 +5576,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-16T09:06:01.401863+00:00"
+  },
+  {
+   "title": "احتمال توقف توسعه و پایان کار نرم‌افزار VirtualBox توسط Oracle",
+   "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+   "source": "Phoronix",
+   "label": "Phoronix",
+   "pool": "editorial",
+   "score": 0.42235,
+   "topics": [
+    "TECH",
+    "OPENSOURCE"
+   ],
+   "at": "2026-12-16T10:05:28.669467+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "autoclip",
-    "clipping",
-    "content",
-    "open-source",
-    "python",
-    "reels",
-    "repurposing",
-    "shorts",
-    "stars",
-    "tiktok",
-    "today",
-    "total",
-    "video",
-    "youtube",
-    "zhouxiaoka"
-   ],
-   "at": "2026-11-20T14:54:28.891412+00:00",
-   "url": "github.com/zhouxiaoka/autoclip"
-  },
   {
    "sig": [
     "privacy",
@@ -10463,17 +10455,21 @@
    ],
    "at": "2026-12-16T09:06:01.401863+00:00",
    "url": "thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it"
+  },
+  {
+   "sig": [
+    "apparent",
+    "end",
+    "oracle",
+    "road",
+    "virtualbox",
+    "windows"
+   ],
+   "at": "2026-12-16T10:05:28.669467+00:00",
+   "url": "phoronix.com/news/oracle-virtualbox-apparent-end"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134600": [
-   161,
-   "2026-12-09T08:53:57.686267+00:00"
-  ],
-  "tg:hacker_news_feed/134617": [
-   153,
-   "2026-12-09T08:53:57.686267+00:00"
-  ],
   "tg:hacker_news_feed/134601": [
    151,
    "2026-12-09T09:34:20.074212+00:00"
@@ -12786,10 +12782,6 @@
    90,
    "2026-12-16T07:54:16.781601+00:00"
   ],
-  "hn:50913048": [
-   1278,
-   "2026-12-16T08:55:02.184223+00:00"
-  ],
   "hn:50911359": [
    752,
    "2026-12-16T08:55:02.184223+00:00"
@@ -12810,61 +12802,73 @@
    160,
    "2026-12-16T08:55:02.184223+00:00"
   ],
-  "tg:hacker_news_feed/134835": [
-   165,
-   "2026-12-16T08:55:02.184223+00:00"
-  ],
-  "tg:hacker_news_feed/134836": [
-   157,
-   "2026-12-16T08:55:02.184223+00:00"
-  ],
-  "tg:hacker_news_feed/134839": [
-   164,
-   "2026-12-16T08:55:02.184223+00:00"
-  ],
-  "tg:hacker_news_feed/134841": [
-   155,
-   "2026-12-16T08:55:02.184223+00:00"
-  ],
-  "hn:50912733": [
-   265,
-   "2026-12-16T08:55:02.184223+00:00"
-  ],
-  "tg:hacker_news_feed/134842": [
-   152,
-   "2026-12-16T08:55:02.184223+00:00"
-  ],
-  "hn:50913660": [
-   228,
-   "2026-12-16T08:55:02.184223+00:00"
-  ],
   "tg:hacker_news_feed/134843": [
    160,
    "2026-12-16T08:55:02.184223+00:00"
   ],
+  "hn:50913048": [
+   1338,
+   "2026-12-16T09:54:25.649544+00:00"
+  ],
+  "tg:hacker_news_feed/134835": [
+   165,
+   "2026-12-16T09:54:25.649544+00:00"
+  ],
+  "tg:hacker_news_feed/134836": [
+   159,
+   "2026-12-16T09:54:25.649544+00:00"
+  ],
+  "tg:hacker_news_feed/134839": [
+   164,
+   "2026-12-16T09:54:25.649544+00:00"
+  ],
+  "tg:hacker_news_feed/134841": [
+   157,
+   "2026-12-16T09:54:25.649544+00:00"
+  ],
+  "hn:50912733": [
+   278,
+   "2026-12-16T09:54:25.649544+00:00"
+  ],
+  "tg:hacker_news_feed/134842": [
+   152,
+   "2026-12-16T09:54:25.649544+00:00"
+  ],
+  "hn:50913660": [
+   262,
+   "2026-12-16T09:54:25.649544+00:00"
+  ],
   "tg:hacker_news_feed/134844": [
-   160,
-   "2026-12-16T08:55:02.184223+00:00"
+   162,
+   "2026-12-16T09:54:25.649544+00:00"
   ],
   "hn:50914594": [
-   129,
-   "2026-12-16T08:55:02.184223+00:00"
+   161,
+   "2026-12-16T09:54:25.649544+00:00"
   ],
   "hn:50913292": [
-   175,
-   "2026-12-16T08:55:02.184223+00:00"
+   200,
+   "2026-12-16T09:54:25.649544+00:00"
   ],
   "tg:hacker_news_feed/134845": [
-   178,
-   "2026-12-16T08:55:02.184223+00:00"
+   182,
+   "2026-12-16T09:54:25.649544+00:00"
   ],
   "tg:hacker_news_feed/134847": [
-   161,
-   "2026-12-16T08:55:02.184223+00:00"
+   170,
+   "2026-12-16T09:54:25.649544+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4qw6gbmgk2j": [
-   32,
-   "2026-12-16T08:55:02.184223+00:00"
+   33,
+   "2026-12-16T09:54:25.649544+00:00"
+  ],
+  "hn:50914988": [
+   78,
+   "2026-12-16T09:54:25.649544+00:00"
+  ],
+  "tg:hacker_news_feed/134848": [
+   150,
+   "2026-12-16T09:54:25.649544+00:00"
   ]
  },
  "skips": {
@@ -12917,7 +12921,7 @@
   "Latent Space": 8,
   "InfoQ": 19,
   "The Register": 31,
-  "Phoronix": 28,
+  "Phoronix": 29,
   "The Next Web": 32,
   "Android Police": 20,
   "Ars Technica": 2,
@@ -12963,7 +12967,7 @@
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-14T03:05:08.386106+00:00",
-  "Phoronix": "2026-12-12T11:04:55.864031+00:00",
+  "Phoronix": "2026-12-16T10:05:28.669612+00:00",
   "The Next Web": "2026-12-14T10:05:19.992226+00:00",
   "Android Police": "2026-11-11T05:54:23.447205+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
@@ -18424,8 +18428,22 @@
    "votes": {},
    "message_id": 1995,
    "chat_id": -1004399820759
+  },
+  "388": {
+   "label": "Phoronix",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "OPENSOURCE"
+   ],
+   "title": "احتمال توقف توسعه و پایان کار نرم‌افزار VirtualBox توسط Oracle",
+   "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+   "at": "2026-12-16T09:54:31.294399+00:00",
+   "votes": {},
+   "message_id": 1996,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 388,
+ "next_post_id": 389,
  "last_update_id": 276814760
 }
