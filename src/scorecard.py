@@ -1,4 +1,4 @@
-"""ساخت scorecard: یک صفحه‌ی HTML استاتیک دو-تب.
+"""ساخت scorecard: یک صفحه‌ی HTML استاتیک چهار-تب.
 
 هر اجرا (غیر از dry-run) این فایل را روی disk می‌نویسد و workflow کنار
 state.json همان را commit می‌کند؛ GitHub Pages آن را رایگان سرو می‌کند.
@@ -11,6 +11,9 @@ state.json همان را commit می‌کند؛ GitHub Pages آن را رایگ�
 فایل حفظ بمانند. خروجی، YAML کامل یا فهرست تغییرات است که کاربر کپی می‌کند
 و یا در GitHub commit می‌کند یا برای bot می‌فرستد — خودِ صفحه هیچ‌جا نمی‌نویسد
 (GitHub Pages فقط خواندنی است و token در مرورگر با فلسفه‌ی $0 پروژه نمی‌آید).
+تب ۳ «کشف منبع» — رادار دامنه‌های نو (src/discovery.py) با کاوش فید +
+فرم افزودن دستی (از تب Config به اینجا منتقل شده).
+تب ۴ «Feedback» — بازخورد مخاطب.
 """
 
 from __future__ import annotations
@@ -22,7 +25,7 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import configedit, translate
+from . import configedit, discovery, translate
 
 # وقت نمایشی صفحه (محاسبات داخلی روی UTC می‌مانند).
 TEHRAN = timezone(timedelta(hours=3, minutes=30), "Iran")
@@ -406,6 +409,7 @@ _TEMPLATE = """<!doctype html>
   <div class="tabs">
     <button class="tab active" data-view="score">Scorecard</button>
     <button class="tab" data-view="config">Config</button>
+    <button class="tab" data-view="discover">🔎 کشف منبع</button>
     <button class="tab" data-view="feedback">Feedback</button>
   </div>
 
@@ -445,7 +449,7 @@ _TEMPLATE = """<!doctype html>
 
   <!-- ═══════════════ تب ۲: Config (ویرایش) ═══════════════ -->
   <div class="view" id="view-config">
-  <div class="note">تغییرات اینجا فقط <b>متن YAML</b> می‌سازند؛ خودِ صفحه‌ی استاتیک به هیچ‌جا نمی‌نویسد.
+  <div class="note">تغییرات (از این تب یا تب «کشف منبع») فقط <b>متن YAML</b> می‌سازند؛ خودِ صفحه‌ی استاتیک به هیچ‌جا نمی‌نویسد.
   بعد از زدن «تولید»، YAML را کپی کن و یا در GitHub روی <code>config.yaml</code> paste و commit کن،
   یا فهرست تغییرات را برای bot بفرست. هر تغییر، یک commit با diff در گیت باقی می‌ماند — کامنت‌های فارسی فایل حفظ می‌شوند.</div>
 
@@ -465,7 +469,29 @@ _TEMPLATE = """<!doctype html>
   </table>
   </div>
 
-  <h2>افزودن منبع جدید</h2>
+  <div class="hint">نکته: برای حذف یک منبع، تیک «فعال» را بردار — بلوکش کامنت می‌شود (نه حذف) و بعدا‌ با زدن دوباره‌ی تیک برمی‌گردد.
+  ردیف‌های آبی‌رنگ یعنی تغییری نسبت به مقدار فعلی دارند. برای افزودن منبع جدید، تب «کشف منبع» را ببین.</div>
+  </div>
+
+  <!-- ═══════════════ تب ۳: کشف منبع (رادار + افزودن دستی) ═══════════════ -->
+  <div class="view" id="view-discover">
+  <div class="note">رادار: ۱۰۰۰ خبر برتر Hacker News در ۹۰ روز اخیر (بالای ۱۰۰ امتیاز) بررسی می‌شود؛
+  دامنه‌هایی که در config فعال نیستند کاندیدا می‌شوند و فید RSS هرکدام جداگانه کاوش می‌شود
+  (اعلام خودِ سایت در صفحه‌ی اصلی، بعد مسیرهای متداول). «افزودن» منبع را فقط به <b>صف تغییرات</b> می‌برد —
+  صفحه به هیچ‌جا نمی‌نویسد؛ برای نهایی‌سازی، YAML را تولید و commit یا برای bot بفرست.</div>
+  <div class="note" id="discNote" style="display:none"></div>
+  <h2>کاندیداهای پیشنهادی <span class="mut" id="discMeta" style="font-size:12px;font-weight:400"></span></h2>
+  <div class="tbl-scroll">
+  <table id="discTable">
+    <thead><tr>
+      <th>دامنه</th><th>خبر در پنجره</th><th>بیشترین امتیاز</th><th>تازه‌ترین</th>
+      <th>عنوان‌های نمونه</th><th>فید RSS</th><th></th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+  </div>
+
+  <h2>افزودن منبع جدید (دستی)</h2>
   <div class="addsrc">
     <span class="mut">نوع:</span>
     <select id="newType">
@@ -479,7 +505,11 @@ _TEMPLATE = """<!doctype html>
     <input type="number" id="newMinEng" placeholder="min_engagement" step="1" style="display:none;width:120px">
     <button class="btn" id="addBtn">افزودن</button>
   </div>
+  <div class="hint">اگر رادار فیدی برای دامنه‌ای پیدا نکرد ولی می‌دانی فید دارد (یا منبع از جنس bluesky است)، آدرسش را همین‌جا بده.</div>
+  </div>
 
+  <!-- نوار ویرایش مشترک — در تب‌های Config و کشف منبع نشان داده می‌شود -->
+  <div id="editBar" style="display:none">
   <div class="actions">
     <button class="btn primary" id="genBtn" disabled>📋 تولید config.yaml</button>
     <button class="btn" id="copyYamlBtn" style="display:none">کپی YAML کامل</button>
@@ -488,8 +518,6 @@ _TEMPLATE = """<!doctype html>
   </div>
   <div class="changelist" id="changes"></div>
   <pre id="yamlOut" style="display:none"></pre>
-  <div class="hint">نکته: برای حذف یک منبع، تیک «فعال» را بردار — بلوکش کامنت می‌شود (نه حذف) و بعدا‌ با زدن دوباره‌ی تیک برمی‌گردد.
-  ردیف‌های آبی‌رنگ یعنی تغییری نسبت به مقدار فعلی دارند.</div>
   </div>
 
   <div class="footer">تولید خودکار توسط bot · scorecard.html کنار state.json commit می‌شود</div>
@@ -498,6 +526,7 @@ _TEMPLATE = """<!doctype html>
 <script>
 const CONFIG = __CONFIG_JSON__;
 const CONFIG_TEXT = __CONFIG_TEXT_JSON__;
+const DISCOVERY = __DISCOVERY_JSON__;
 let TEXT = CONFIG_TEXT;
 
 // ── کمک‌های line-oriented (همان الگوریتم configedit.py) ──
@@ -659,6 +688,9 @@ document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () =>
   document.querySelectorAll(".view").forEach(x => x.classList.remove("active"));
   t.classList.add("active");
   document.getElementById("view-" + t.dataset.view).classList.add("active");
+  // نوار ویرایش مشترک فقط در تب‌های Config و کشف منبع معنا دارد.
+  document.getElementById("editBar").style.display =
+    (t.dataset.view === "config" || t.dataset.view === "discover") ? "" : "none";
 }));
 
 // ── جدول settings ──
@@ -760,6 +792,59 @@ document.getElementById("addBtn").addEventListener("click", () => {
   ["newUrl","newHandle","newLabel","newAuthority","newMinEng"].forEach(id => document.getElementById(id).value = "");
   showChanges();
 });
+
+// ── تب کشف منبع ──
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g,
+    c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function renderDiscovery() {
+  const note = document.getElementById("discNote");
+  const meta = document.getElementById("discMeta");
+  const tb = document.querySelector("#discTable tbody");
+  if (!tb) return;
+  if (!DISCOVERY || DISCOVERY.ok !== true) {
+    note.style.display = "";
+    note.innerHTML = "⚠️ رادار در این اجرا کامل نشد" +
+      (DISCOVERY && DISCOVERY.error ? " — " + esc(DISCOVERY.error) : "") +
+      ". فرم افزودن دستی پایین همچنان کار می‌کند.";
+    return;
+  }
+  meta.textContent = `${DISCOVERY.radar_stories} خبر برتر ${DISCOVERY.window_days} روز اخیر بررسی شد`;
+  const taken = () => new Set([
+    ...CONFIG.sources.map(s => s.label), ...edits.added.map(a => a.label),
+  ]);
+  tb.innerHTML = DISCOVERY.suggestions.map((s, i) => {
+    const inQueue = edits.added.some(a => a.label === s.label);
+    const feed = s.feed_url
+      ? `<a href="${esc(s.feed_url)}" target="_blank" rel="noopener" dir="ltr" style="font-size:12px">${esc(s.feed_url)}</a>`
+      : `<span class="mut" title="کاوش فید به نتیجه نرسید — اگر فید را می‌شناسی دستی اضافه کن">فید پیدا نشد</span>`;
+    const samples = (s.samples || []).map(t =>
+      `<div dir="ltr" style="font-size:12px;color:var(--mut);max-width:270px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${esc(t)}">${esc(t)}</div>`).join("");
+    return `<tr${inQueue ? ` class="row-changed"` : ""}>
+      <td class="lbl" dir="ltr" title="${esc(s.domain)}"><a href="https://${esc(s.domain)}" target="_blank" rel="noopener">${esc(s.domain)}</a></td>
+      <td class="num" title="تعداد خبرهای این دامنه در رادار">${s.stories}</td>
+      <td class="num">${s.max_points}</td>
+      <td class="mut">${esc(s.age_text)}</td>
+      <td>${samples || `<span class="mut">—</span>`}</td>
+      <td style="max-width:230px;overflow:hidden">${feed}</td>
+      <td><button class="btn disc-add" data-i="${i}" ${(inQueue || !s.feed_url) ? "disabled" : ""} title="${inQueue ? "" : (s.feed_url ? "" : "فید پیدا نشد — از فرم دستی استفاده کن")}">${inQueue ? "✓ در صف" : "افزودن"}</button></td>
+    </tr>`;
+  }).join("");
+  tb.querySelectorAll(".disc-add").forEach(b => b.addEventListener("click", () => {
+    const s = DISCOVERY.suggestions[+b.dataset.i];
+    if (!s || !s.feed_url) return;
+    if (taken().has(s.label)) { alert("label «" + s.label + "» قبلاً استفاده شده — در فرم دستی نام دیگری بده."); return; }
+    edits.added.push({ kind: "rss", url: s.feed_url, label: s.label, authority: s.authority });
+    showChanges();
+    renderDiscovery();
+  }));
+  if (!DISCOVERY.suggestions.length && note.style.display === "none") {
+    note.style.display = "";
+    note.textContent = "دامنه‌ی پوشش‌داده‌نشده‌ای در رادار پیدا نشد — config فعلی همه‌ی دامنه‌های پرتکرار HN را پوشش می‌دهد.";
+  }
+}
+renderDiscovery();
 
 // ── نمایش تغییرات ──
 function changesText() {
@@ -943,7 +1028,7 @@ def build_feedback_html(
 
 def render(rows: list[SourceRow], viral: int, editorial: int, target_share: float,
            checks: list[str], now: datetime, config: dict, config_text: str,
-           feedback_html: str = "") -> str:
+           feedback_html: str = "", discovery: dict | None = None) -> str:
     total = viral + editorial
     viral_pct = (viral / total * 100) if total else 0
 
@@ -1007,6 +1092,11 @@ def render(rows: list[SourceRow], viral: int, editorial: int, target_share: floa
         "__FEEDBACK_HTML__": feedback_html,
         "__CONFIG_JSON__": _payload(config, config_text),
         "__CONFIG_TEXT_JSON__": json.dumps(config_text, ensure_ascii=False),
+        # داخل <script> است؛ «</» را فرار کن تا هیچ عنوانی صفحه را نشکند.
+        "__DISCOVERY_JSON__": json.dumps(
+            discovery or {"ok": False, "error": "رادار در این اجرا اجرا نشد"},
+            ensure_ascii=False,
+        ).replace("</", "<\\/"),
     }
     out = _TEMPLATE
     for token, value in replacements.items():
@@ -1030,9 +1120,13 @@ def generate(state, config: dict, config_text: str, output: Path) -> Path:
     feedback_html = build_feedback_html(
         state.posts, label_stats, topic_stats, label_mults, topic_mults
     )
+    # رادار کشف منبع — fail-open: خطایش فقط تب کشف را با پیام خطا پر
+    # می‌کند و بقیه‌ی scorecard را نمی‌شکند (خودش هم throw نمی‌کند).
+    disc = discovery.discover(config_text)
     html_out = render(
         rows, viral, editorial, target, checks, now, config, config_text,
         feedback_html=feedback_html,
+        discovery=disc,
     )
     output.write_text(html_out, encoding="utf-8")
     return output
