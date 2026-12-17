@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50295868",
-  "hn:50296947",
   "https://simonwillison.net/2026/Oct/29/api-credits/",
   "https://www.androidpolice.com/pixel-9-pro-fold-nice-replacement-upgrade/",
   "https://9to5mac.com/?p=1076562",
@@ -2999,18 +2997,20 @@
   "https://9to5mac.com/?p=1089608",
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4trwzftv22e",
   "tg:hacker_news_feed/134889",
-  "hn:50928992"
+  "hn:50928992",
+  "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+  "https://www.securityweek.com/?p=51558"
  ],
  "posted": {
   "viral": 1140,
-  "editorial": 1142
+  "editorial": 1143
  },
  "recent_labels": [
-  "TechRadar",
   "Slashdot",
   "Hacker News Feed",
   "Tom's Hardware",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5810,21 +5810,22 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-17T10:05:11.693436+00:00"
+  },
+  {
+   "title": "شناسایی بهره‌برداری فعال از آسیب‌پذیری بحرانی در فایروال‌های Cisco",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 0.4969,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "at": "2026-12-17T11:20:01.959277+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "6.2",
-    "astra",
-    "bench",
-    "flop",
-    "simple",
-    "sol"
-   ],
-   "at": "2026-11-21T16:55:50.502358+00:00",
-   "url": "simple-bench.com"
-  },
   {
    "sig": [
     "agent",
@@ -10779,17 +10780,30 @@
    ],
    "at": "2026-12-17T10:05:11.693436+00:00",
    "url": "pgbouncer.org/changelog"
+  },
+  {
+   "sig": [
+    "10.0",
+    "actively",
+    "asa",
+    "attacks",
+    "cisco",
+    "code",
+    "cvss",
+    "discloses",
+    "execution",
+    "exploited",
+    "firewalls",
+    "flaw",
+    "ftd",
+    "rce",
+    "vpn"
+   ],
+   "at": "2026-12-17T11:20:01.959277+00:00",
+   "url": "thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134644": [
-   166,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
-  "hn:50831882": [
-   271,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
   "hn:50831621": [
    244,
    "2026-12-10T11:53:48.608445+00:00"
@@ -13110,18 +13124,6 @@
    162,
    "2026-12-17T08:54:14.829335+00:00"
   ],
-  "gh:BitterSecurity/Decepticon": [
-   2614,
-   "2026-12-17T09:54:11.252726+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   753,
-   "2026-12-17T09:54:11.252726+00:00"
-  ],
-  "hn:50928210": [
-   722,
-   "2026-12-17T09:54:11.252726+00:00"
-  ],
   "tg:hacker_news_feed/134872": [
    158,
    "2026-12-17T09:54:11.252726+00:00"
@@ -13134,44 +13136,8 @@
    258,
    "2026-12-17T09:54:11.252726+00:00"
   ],
-  "hn:50927987": [
-   87,
-   "2026-12-17T09:54:11.252726+00:00"
-  ],
-  "tg:hacker_news_feed/134878": [
-   166,
-   "2026-12-17T09:54:11.252726+00:00"
-  ],
-  "tg:hacker_news_feed/134879": [
-   169,
-   "2026-12-17T09:54:11.252726+00:00"
-  ],
-  "tg:hacker_news_feed/134881": [
-   151,
-   "2026-12-17T09:54:11.252726+00:00"
-  ],
-  "tg:hacker_news_feed/134886": [
-   152,
-   "2026-12-17T09:54:11.252726+00:00"
-  ],
-  "hn:50929378": [
-   148,
-   "2026-12-17T09:54:11.252726+00:00"
-  ],
-  "lobsters:mpr6jg": [
-   81,
-   "2026-12-17T09:54:11.252726+00:00"
-  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4trwzftv22e": [
    84,
-   "2026-12-17T09:54:11.252726+00:00"
-  ],
-  "tg:hacker_news_feed/134888": [
-   151,
-   "2026-12-17T09:54:11.252726+00:00"
-  ],
-  "hn:50931374": [
-   292,
    "2026-12-17T09:54:11.252726+00:00"
   ],
   "tg:hacker_news_feed/134889": [
@@ -13181,6 +13147,62 @@
   "lobsters:vimp76": [
    31,
    "2026-12-17T09:54:11.252726+00:00"
+  ],
+  "gh:BitterSecurity/Decepticon": [
+   2614,
+   "2026-12-17T10:54:46.023882+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   753,
+   "2026-12-17T10:54:46.023882+00:00"
+  ],
+  "hn:50928210": [
+   776,
+   "2026-12-17T10:54:46.023882+00:00"
+  ],
+  "hn:50927987": [
+   87,
+   "2026-12-17T10:54:46.023882+00:00"
+  ],
+  "tg:hacker_news_feed/134878": [
+   166,
+   "2026-12-17T10:54:46.023882+00:00"
+  ],
+  "tg:hacker_news_feed/134879": [
+   171,
+   "2026-12-17T10:54:46.023882+00:00"
+  ],
+  "tg:hacker_news_feed/134881": [
+   151,
+   "2026-12-17T10:54:46.023882+00:00"
+  ],
+  "tg:hacker_news_feed/134886": [
+   152,
+   "2026-12-17T10:54:46.023882+00:00"
+  ],
+  "hn:50929378": [
+   156,
+   "2026-12-17T10:54:46.023882+00:00"
+  ],
+  "lobsters:mpr6jg": [
+   102,
+   "2026-12-17T10:54:46.023882+00:00"
+  ],
+  "tg:hacker_news_feed/134888": [
+   151,
+   "2026-12-17T10:54:46.023882+00:00"
+  ],
+  "hn:50931374": [
+   373,
+   "2026-12-17T10:54:46.023882+00:00"
+  ],
+  "hn:50932572": [
+   176,
+   "2026-12-17T10:54:46.023882+00:00"
+  ],
+  "tg:hacker_news_feed/134891": [
+   155,
+   "2026-12-17T10:54:46.023882+00:00"
   ]
  },
  "skips": {
@@ -13229,7 +13251,7 @@
   "EFF": 3,
   "Hacker News": 250,
   "TechSpot": 26,
-  "The Hacker News": 45,
+  "The Hacker News": 46,
   "Latent Space": 8,
   "InfoQ": 19,
   "The Register": 32,
@@ -13275,7 +13297,7 @@
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-17T03:05:16.730695+00:00",
   "TechSpot": "2026-12-15T10:04:49.066121+00:00",
-  "The Hacker News": "2026-12-16T12:05:21.692422+00:00",
+  "The Hacker News": "2026-12-17T11:20:01.959392+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-16T11:04:47.027796+00:00",
@@ -13304,23 +13326,6 @@
   "Hacker News Feed": "2026-12-17T10:05:11.693566+00:00"
  },
  "posts": {
-  "6": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "رکود بازار استخدام برنامه‌نویسان و سلطه‌ی هوش مصنوعی بر فرصت‌های شغلی",
-   "url": "https://www.hntrends.com/2026/november.html",
-   "at": "2026-11-16T02:53:51.804507+00:00",
-   "votes": {},
-   "message_id": 1571,
-   "chat_id": -1004399820759,
-   "reaction_counts": {
-    "👍": 1
-   }
-  },
   "7": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18947,8 +18952,22 @@
    "votes": {},
    "message_id": 2013,
    "chat_id": -1004399820759
+  },
+  "406": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "title": "شناسایی بهره‌برداری فعال از آسیب‌پذیری بحرانی در فایروال‌های Cisco",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "at": "2026-12-17T10:54:47.661756+00:00",
+   "votes": {},
+   "message_id": 2014,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 406,
+ "next_post_id": 407,
  "last_update_id": 276814760
 }
