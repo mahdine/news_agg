@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://thehackernews.com/2026/10/binance-suffers-security-breach.html",
-  "3224844",
-  "https://www.androidpolice.com/android-17-qpr3-beta-3-puts-useful-pixel-features-back-menu/",
-  "hn:50297037",
-  "https://www.theregister.com/a/5306547",
   "3224888",
   "f5818c671101ea9957d7ccbfd48aa311",
   "https://www.neowin.net/news/ex-intel-ceo-pat-gelsinger-bets-on-breakthrough-ram-tech-to-fix-crisis-and-shortage-issues/",
@@ -2999,18 +2994,23 @@
   "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
   "https://www.neowin.net/news/shadow-library-annas-archive-might-shut-down-for-good-after-suspected-enforcement-action/",
   "https://9to5mac.com/?p=1089542",
-  "https://www.theverge.com/?p=1058134"
+  "https://www.theverge.com/?p=1058134",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4urie5ws62j",
+  "hn:50937717",
+  "tg:hacker_news_feed/134899",
+  "tg:hacker_news_feed/134900",
+  "hn:50936753"
  ],
  "posted": {
-  "viral": 1142,
+  "viral": 1143,
   "editorial": 1145
  },
  "recent_labels": [
-  "The Hacker News",
   "GitHub Trending",
   "Slashdot",
   "GitHub Trending",
-  "9to5Mac"
+  "9to5Mac",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5874,21 +5874,21 @@
     "APPLE"
    ],
    "at": "2026-12-17T16:05:45.546737+00:00"
+  },
+  {
+   "title": "مهاجرت OpenCode از Electron به Rust برای افزایش کارایی و سرعت",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "source": "OpenCode",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 1.71205,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-17T17:19:41.828931+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "architecture",
-    "art",
-    "pleased",
-    "quite",
-    "tech",
-    "website"
-   ],
-   "at": "2026-11-22T02:58:20.418418+00:00",
-   "url": "klauria.tech/klauria-art"
-  },
   {
    "sig": [
     "analyzer",
@@ -10850,33 +10850,23 @@
    ],
    "at": "2026-12-17T16:05:45.546737+00:00",
    "url": "9to5mac.com/2026/12/16/halide-3-5-iphone-camera-star-ratings"
+  },
+  {
+   "sig": [
+    "100x",
+    "ditches",
+    "electron",
+    "faster",
+    "native",
+    "opencode",
+    "ram",
+    "rust"
+   ],
+   "at": "2026-12-17T17:19:41.828931+00:00",
+   "url": "opencode.ai/changelog/v2.6.0"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4dcgmefnc2s": [
-   60,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4dbl6lew62g": [
-   104,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "tg:hacker_news_feed/134652": [
-   173,
-   "2026-12-10T17:54:22.789526+00:00"
-  ],
-  "tg:hacker_news_feed/134656": [
-   159,
-   "2026-12-10T17:54:22.789526+00:00"
-  ],
-  "hn:50834526": [
-   152,
-   "2026-12-10T17:54:22.789526+00:00"
-  ],
-  "tg:hacker_news_feed/134658": [
-   160,
-   "2026-12-10T17:54:22.789526+00:00"
-  ],
   "hn:50836606": [
    1238,
    "2026-12-10T17:54:22.789526+00:00"
@@ -13173,85 +13163,109 @@
    110,
    "2026-12-17T14:54:12.188875+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1270,
-   "2026-12-17T15:54:47.867797+00:00"
-  ],
   "tg:hacker_news_feed/134881": [
    151,
    "2026-12-17T15:54:47.867797+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1270,
+   "2026-12-17T16:54:15.433379+00:00"
+  ],
   "tg:hacker_news_feed/134886": [
    152,
-   "2026-12-17T15:54:47.867797+00:00"
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "tg:hacker_news_feed/134888": [
    151,
-   "2026-12-17T15:54:47.867797+00:00"
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "hn:50931374": [
-   483,
-   "2026-12-17T15:54:47.867797+00:00"
+   508,
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "hn:50932572": [
-   334,
-   "2026-12-17T15:54:47.867797+00:00"
+   341,
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "tg:hacker_news_feed/134891": [
    165,
-   "2026-12-17T15:54:47.867797+00:00"
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "gh:gofiber/fiber": [
    388,
-   "2026-12-17T15:54:47.867797+00:00"
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "gh:commaai/openpilot": [
    264,
-   "2026-12-17T15:54:47.867797+00:00"
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "hn:50934184": [
-   379,
-   "2026-12-17T15:54:47.867797+00:00"
+   442,
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "hn:50936183": [
-   467,
-   "2026-12-17T15:54:47.867797+00:00"
+   773,
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4umimzzocgj": [
-   83,
-   "2026-12-17T15:54:47.867797+00:00"
+   88,
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "hn:50936753": [
-   235,
-   "2026-12-17T15:54:47.867797+00:00"
+   577,
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "hn:50936130": [
-   136,
-   "2026-12-17T15:54:47.867797+00:00"
+   220,
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "hn:50935726": [
-   257,
-   "2026-12-17T15:54:47.867797+00:00"
+   282,
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "hn:50932698": [
-   106,
-   "2026-12-17T15:54:47.867797+00:00"
+   138,
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "tg:hacker_news_feed/134896": [
-   180,
-   "2026-12-17T15:54:47.867797+00:00"
+   183,
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4urie5ws62j": [
-   148,
-   "2026-12-17T15:54:47.867797+00:00"
+   236,
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4upxdpjyu22": [
-   63,
-   "2026-12-17T15:54:47.867797+00:00"
+   78,
+   "2026-12-17T16:54:15.433379+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4upppj3jr2r": [
-   141,
-   "2026-12-17T15:54:47.867797+00:00"
+   177,
+   "2026-12-17T16:54:15.433379+00:00"
+  ],
+  "hn:50937717": [
+   97,
+   "2026-12-17T16:54:15.433379+00:00"
+  ],
+  "hn:50936494": [
+   122,
+   "2026-12-17T16:54:15.433379+00:00"
+  ],
+  "lobsters:epyska": [
+   25,
+   "2026-12-17T16:54:15.433379+00:00"
+  ],
+  "tg:hacker_news_feed/134899": [
+   150,
+   "2026-12-17T16:54:15.433379+00:00"
+  ],
+  "tg:hacker_news_feed/134900": [
+   173,
+   "2026-12-17T16:54:15.433379+00:00"
+  ],
+  "tg:hacker_news_feed/134901": [
+   169,
+   "2026-12-17T16:54:15.433379+00:00"
   ]
  },
  "skips": {
@@ -13260,9 +13274,9 @@
   "Wired": 34,
   "TechRadar": 10,
   "Lobsters": 11,
-  "Hacker News": 95,
+  "Hacker News": 96,
   "The Next Web": 1,
-  "404 Media": 36,
+  "404 Media": 37,
   "Emily M. Bender": 13,
   "Simon Willison": 4,
   "Xe Iaso": 10,
@@ -13279,7 +13293,7 @@
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 55,
+  "Hacker News Feed": 56,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -13326,7 +13340,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 43,
-  "Hacker News Feed": 116
+  "Hacker News Feed": 117
  },
  "last_post": {
   "Engadget": "2026-12-17T02:05:00.945808+00:00",
@@ -13372,22 +13386,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-17T14:05:37.505724+00:00",
-  "Hacker News Feed": "2026-12-17T10:05:11.693566+00:00"
+  "Hacker News Feed": "2026-12-17T17:19:41.829079+00:00"
  },
  "posts": {
-  "11": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY"
-   ],
-   "title": "گروه Coles در پی یک حادثه امنیتی در حال بررسی سیستم‌های خود است",
-   "url": "https://www.colesgroup.com.au/updates/",
-   "at": "2026-11-16T07:53:49.643386+00:00",
-   "votes": {},
-   "message_id": 1576,
-   "chat_id": -1004399820759
-  },
   "12": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19011,8 +19012,21 @@
    "votes": {},
    "message_id": 2018,
    "chat_id": -1004399820759
+  },
+  "411": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "مهاجرت OpenCode از Electron به Rust برای افزایش کارایی و سرعت",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "at": "2026-12-17T16:54:27.068836+00:00",
+   "votes": {},
+   "message_id": 2019,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 411,
+ "next_post_id": 412,
  "last_update_id": 276814760
 }
