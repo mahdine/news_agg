@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.neowin.net/news/fromsoftware-delays-the-duskbloods-for-making-final-adjustments/",
-  "https://www.techspot.com/news/114383-us-company-wants-build-two-undersea-data-centers.html",
-  "D4V3vXTGXitHSFF3zaVCkL",
   "hn:50295868",
   "hn:50296947",
   "https://simonwillison.net/2026/Oct/29/api-credits/",
@@ -2999,18 +2996,21 @@
   "su5dV28o6rUbu5mUbiYhtN",
   "https://hardware.slashdot.org/story/26/12/16/1824239/apple-announces-85-billion-deal-with-micron-for-memory?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.neowin.net/news/apple-signs-an-85-billion-deal-with-micron-for-american-made-memory/",
-  "https://9to5mac.com/?p=1089608"
+  "https://9to5mac.com/?p=1089608",
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4trwzftv22e",
+  "tg:hacker_news_feed/134889",
+  "hn:50928992"
  ],
  "posted": {
-  "viral": 1139,
+  "viral": 1140,
   "editorial": 1142
  },
  "recent_labels": [
-  "Hacker News Feed",
   "TechRadar",
   "Slashdot",
   "Hacker News Feed",
-  "Tom's Hardware"
+  "Tom's Hardware",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5797,19 +5797,22 @@
     "CHIP"
    ],
    "at": "2026-12-17T09:05:07.617007+00:00"
+  },
+  {
+   "title": "رفع ده آسیب‌پذیری امنیتی در نسخه جدید PgBouncer",
+   "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+   "source": "pgbouncer.org",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.14471,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "at": "2026-12-17T10:05:11.693436+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "cutting",
-    "download",
-    "monitor",
-    "speed"
-   ],
-   "at": "2026-11-21T15:54:08.281836+00:00",
-   "url": "blog.tymscar.com/posts/studiodisplayethernet"
-  },
   {
    "sig": [
     "6.2",
@@ -10762,13 +10765,23 @@
    ],
    "at": "2026-12-17T09:05:07.617007+00:00",
    "url": "tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
+  },
+  {
+   "sig": [
+    "1.26.2",
+    "cves",
+    "fixes",
+    "including",
+    "login",
+    "md5",
+    "password",
+    "pgbouncer"
+   ],
+   "at": "2026-12-17T10:05:11.693436+00:00",
+   "url": "pgbouncer.org/changelog"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134643": [
-   156,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
   "tg:hacker_news_feed/134644": [
    166,
    "2026-12-10T11:53:48.608445+00:00"
@@ -13081,18 +13094,6 @@
    176,
    "2026-12-17T07:54:51.104165+00:00"
   ],
-  "gh:BitterSecurity/Decepticon": [
-   2614,
-   "2026-12-17T08:54:14.829335+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   753,
-   "2026-12-17T08:54:14.829335+00:00"
-  ],
-  "hn:50928210": [
-   662,
-   "2026-12-17T08:54:14.829335+00:00"
-  ],
   "hn:50926329": [
    82,
    "2026-12-17T08:54:14.829335+00:00"
@@ -13109,61 +13110,77 @@
    162,
    "2026-12-17T08:54:14.829335+00:00"
   ],
+  "gh:BitterSecurity/Decepticon": [
+   2614,
+   "2026-12-17T09:54:11.252726+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   753,
+   "2026-12-17T09:54:11.252726+00:00"
+  ],
+  "hn:50928210": [
+   722,
+   "2026-12-17T09:54:11.252726+00:00"
+  ],
   "tg:hacker_news_feed/134872": [
    158,
-   "2026-12-17T08:54:14.829335+00:00"
+   "2026-12-17T09:54:11.252726+00:00"
   ],
   "tg:hacker_news_feed/134873": [
-   161,
-   "2026-12-17T08:54:14.829335+00:00"
+   162,
+   "2026-12-17T09:54:11.252726+00:00"
   ],
   "hn:50928992": [
-   229,
-   "2026-12-17T08:54:14.829335+00:00"
+   258,
+   "2026-12-17T09:54:11.252726+00:00"
   ],
   "hn:50927987": [
    87,
-   "2026-12-17T08:54:14.829335+00:00"
+   "2026-12-17T09:54:11.252726+00:00"
   ],
   "tg:hacker_news_feed/134878": [
-   165,
-   "2026-12-17T08:54:14.829335+00:00"
+   166,
+   "2026-12-17T09:54:11.252726+00:00"
   ],
   "tg:hacker_news_feed/134879": [
-   168,
-   "2026-12-17T08:54:14.829335+00:00"
+   169,
+   "2026-12-17T09:54:11.252726+00:00"
   ],
   "tg:hacker_news_feed/134881": [
    151,
-   "2026-12-17T08:54:14.829335+00:00"
+   "2026-12-17T09:54:11.252726+00:00"
   ],
   "tg:hacker_news_feed/134886": [
    152,
-   "2026-12-17T08:54:14.829335+00:00"
+   "2026-12-17T09:54:11.252726+00:00"
   ],
   "hn:50929378": [
-   128,
-   "2026-12-17T08:54:14.829335+00:00"
+   148,
+   "2026-12-17T09:54:11.252726+00:00"
   ],
   "lobsters:mpr6jg": [
-   66,
-   "2026-12-17T08:54:14.829335+00:00"
+   81,
+   "2026-12-17T09:54:11.252726+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4trwzftv22e": [
-   81,
-   "2026-12-17T08:54:14.829335+00:00"
+   84,
+   "2026-12-17T09:54:11.252726+00:00"
   ],
   "tg:hacker_news_feed/134888": [
    151,
-   "2026-12-17T08:54:14.829335+00:00"
+   "2026-12-17T09:54:11.252726+00:00"
   ],
   "hn:50931374": [
-   170,
-   "2026-12-17T08:54:14.829335+00:00"
+   292,
+   "2026-12-17T09:54:11.252726+00:00"
   ],
   "tg:hacker_news_feed/134889": [
-   152,
-   "2026-12-17T08:54:14.829335+00:00"
+   153,
+   "2026-12-17T09:54:11.252726+00:00"
+  ],
+  "lobsters:vimp76": [
+   31,
+   "2026-12-17T09:54:11.252726+00:00"
   ]
  },
  "skips": {
@@ -13175,7 +13192,7 @@
   "Hacker News": 94,
   "The Next Web": 1,
   "404 Media": 35,
-  "Emily M. Bender": 12,
+  "Emily M. Bender": 13,
   "Simon Willison": 4,
   "Xe Iaso": 10,
   "Simon Willison RSS": 1,
@@ -13238,7 +13255,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 41,
-  "Hacker News Feed": 115
+  "Hacker News Feed": 116
  },
  "last_post": {
   "Engadget": "2026-12-17T02:05:00.945808+00:00",
@@ -13284,23 +13301,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-16T07:05:20.781645+00:00",
-  "Hacker News Feed": "2026-12-17T08:05:48.681756+00:00"
+  "Hacker News Feed": "2026-12-17T10:05:11.693566+00:00"
  },
  "posts": {
-  "5": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "PRIVACY"
-   ],
-   "title": "فشار مدیرعامل Proton برای استفاده اجباری از هوش مصنوعی در توسعه محصولات",
-   "url": "https://www.404media.co/manifestos-fear-and-loser-thinking-inside-protons-ai-reckoning/",
-   "at": "2026-11-16T01:53:49.098908+00:00",
-   "votes": {},
-   "message_id": 1570,
-   "chat_id": -1004399820759
-  },
   "6": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18930,8 +18933,22 @@
    "votes": {},
    "message_id": 2012,
    "chat_id": -1004399820759
+  },
+  "405": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "title": "رفع ده آسیب‌پذیری امنیتی در نسخه جدید PgBouncer",
+   "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+   "at": "2026-12-17T09:54:15.451586+00:00",
+   "votes": {},
+   "message_id": 2013,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 405,
+ "next_post_id": 406,
  "last_update_id": 276814760
 }
