@@ -1,9 +1,5 @@
 {
  "seen": [
-  "vNDGHu9pXBfW8MsuWgyZRW",
-  "tTHsyPHVxMnPF3XuSpN7h7",
-  "hn:50298964",
-  "https://www.engadget.com/2300955/fromsoftware-delays-the-duskbloods-until-2027/",
   "https://www.neowin.net/news/fromsoftware-delays-the-duskbloods-for-making-final-adjustments/",
   "https://www.techspot.com/news/114383-us-company-wants-build-two-undersea-data-centers.html",
   "D4V3vXTGXitHSFF3zaVCkL",
@@ -2999,18 +2995,22 @@
   "2089af35c011b428e2a9d341c2d3274a",
   "https://www.theverge.com/?p=1057759",
   "tg:hacker_news_feed/134887",
-  "hn:50930674"
+  "hn:50930674",
+  "su5dV28o6rUbu5mUbiYhtN",
+  "https://hardware.slashdot.org/story/26/12/16/1824239/apple-announces-85-billion-deal-with-micron-for-memory?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.neowin.net/news/apple-signs-an-85-billion-deal-with-micron-for-american-made-memory/",
+  "https://9to5mac.com/?p=1089608"
  ],
  "posted": {
   "viral": 1139,
-  "editorial": 1141
+  "editorial": 1142
  },
  "recent_labels": [
-  "Slashdot",
   "Hacker News Feed",
   "TechRadar",
   "Slashdot",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5783,23 +5783,23 @@
     "AI"
    ],
    "at": "2026-12-17T08:05:48.681601+00:00"
+  },
+  {
+   "title": "قرارداد ۸.۵ میلیارد دلاری اپل و میکرون برای تولید حافظه در آمریکا",
+   "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.41425,
+   "topics": [
+    "TECH",
+    "APPLE",
+    "CHIP"
+   ],
+   "at": "2026-12-17T09:05:07.617007+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "authority",
-    "brazil",
-    "calculator",
-    "github",
-    "mit",
-    "open-sources",
-    "tax",
-    "under"
-   ],
-   "at": "2026-11-21T14:54:32.734128+00:00",
-   "url": "gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria"
-  },
   {
    "sig": [
     "cutting",
@@ -10740,17 +10740,31 @@
    ],
    "at": "2026-12-17T08:05:48.681601+00:00",
    "url": "proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior"
+  },
+  {
+   "sig": [
+    "8.5",
+    "american-made",
+    "announces",
+    "apple",
+    "beyond",
+    "billion",
+    "bring",
+    "chip",
+    "deal",
+    "first",
+    "manufacturing",
+    "memory",
+    "micron",
+    "procure",
+    "signs",
+    "starting"
+   ],
+   "at": "2026-12-17T09:05:07.617007+00:00",
+   "url": "tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
   }
  ],
  "snapshots": {
-  "hn:50831834": [
-   332,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
-  "tg:hacker_news_feed/134657": [
-   158,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
   "tg:hacker_news_feed/134643": [
    156,
    "2026-12-10T11:53:48.608445+00:00"
@@ -13043,32 +13057,12 @@
    166,
    "2026-12-17T06:54:01.326047+00:00"
   ],
-  "gh:BitterSecurity/Decepticon": [
-   2614,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   753,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "hn:50928210": [
-   581,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "hn:50926329": [
-   82,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
   "hn:50925298": [
    525,
    "2026-12-17T07:54:51.104165+00:00"
   ],
   "hn:50925121": [
    510,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "lobsters:0tev1o": [
-   58,
    "2026-12-17T07:54:51.104165+00:00"
   ],
   "tg:hacker_news_feed/134868": [
@@ -13079,69 +13073,97 @@
    205,
    "2026-12-17T07:54:51.104165+00:00"
   ],
-  "tg:hacker_news_feed/134870": [
-   197,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "tg:hacker_news_feed/134871": [
-   162,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "tg:hacker_news_feed/134872": [
-   158,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "tg:hacker_news_feed/134873": [
-   161,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "hn:50928992": [
-   201,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "hn:50927987": [
-   84,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "tg:hacker_news_feed/134878": [
-   163,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "tg:hacker_news_feed/134879": [
-   167,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "tg:hacker_news_feed/134881": [
-   151,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
   "hn:50930674": [
    666,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "tg:hacker_news_feed/134886": [
-   152,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "hn:50929378": [
-   113,
-   "2026-12-17T07:54:51.104165+00:00"
-  ],
-  "lobsters:mpr6jg": [
-   46,
    "2026-12-17T07:54:51.104165+00:00"
   ],
   "tg:hacker_news_feed/134887": [
    176,
    "2026-12-17T07:54:51.104165+00:00"
   ],
+  "gh:BitterSecurity/Decepticon": [
+   2614,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   753,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "hn:50928210": [
+   662,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "hn:50926329": [
+   82,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "lobsters:0tev1o": [
+   66,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "tg:hacker_news_feed/134870": [
+   197,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "tg:hacker_news_feed/134871": [
+   162,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "tg:hacker_news_feed/134872": [
+   158,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "tg:hacker_news_feed/134873": [
+   161,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "hn:50928992": [
+   229,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "hn:50927987": [
+   87,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "tg:hacker_news_feed/134878": [
+   165,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "tg:hacker_news_feed/134879": [
+   168,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "tg:hacker_news_feed/134881": [
+   151,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "tg:hacker_news_feed/134886": [
+   152,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "hn:50929378": [
+   128,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "lobsters:mpr6jg": [
+   66,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4trwzftv22e": [
-   76,
-   "2026-12-17T07:54:51.104165+00:00"
+   81,
+   "2026-12-17T08:54:14.829335+00:00"
   ],
   "tg:hacker_news_feed/134888": [
    151,
-   "2026-12-17T07:54:51.104165+00:00"
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "hn:50931374": [
+   170,
+   "2026-12-17T08:54:14.829335+00:00"
+  ],
+  "tg:hacker_news_feed/134889": [
+   152,
+   "2026-12-17T08:54:14.829335+00:00"
   ]
  },
  "skips": {
@@ -13184,7 +13206,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 20,
   "Lobsters": 37,
-  "Tom's Hardware": 44,
+  "Tom's Hardware": 45,
   "ZDNet": 7,
   "9to5Mac": 22,
   "EFF": 3,
@@ -13230,7 +13252,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-13T02:04:41.473262+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-15T16:05:05.087058+00:00",
+  "Tom's Hardware": "2026-12-17T09:05:07.617132+00:00",
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-12-15T12:05:39.474077+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
@@ -13265,23 +13287,6 @@
   "Hacker News Feed": "2026-12-17T08:05:48.681756+00:00"
  },
  "posts": {
-  "2": {
-   "label": "Lobsters",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "title": "بررسی روش‌های مدیریت حافظه در ۴۰ پروژه بزرگ زبان C",
-   "url": "https://theconsensus.dev/p/2026/11/08/c-memory-management-survey.html",
-   "at": "2026-11-15T18:48:28.504278+00:00",
-   "votes": {},
-   "message_id": 1566,
-   "chat_id": -1004399820759,
-   "poll_id": "6039347587297839359",
-   "reaction_counts": {
-    "👎": 1
-   }
-  },
   "5": {
    "label": "404 Media",
    "pool": "viral",
@@ -18910,8 +18915,23 @@
    "votes": {},
    "message_id": 2011,
    "chat_id": -1004399820759
+  },
+  "404": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "APPLE",
+    "CHIP"
+   ],
+   "title": "قرارداد ۸.۵ میلیارد دلاری اپل و میکرون برای تولید حافظه در آمریکا",
+   "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+   "at": "2026-12-17T08:54:16.412664+00:00",
+   "votes": {},
+   "message_id": 2012,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 404,
+ "next_post_id": 405,
  "last_update_id": 276814760
 }
