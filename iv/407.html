@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ابزار متن‌باز Trivy برای اسکن جامع امنیتی در محیط‌های ابری و کانتینرها</title>
+<meta name="description" content="Trivy یک اسکنر امنیتی جامع و چندمنظوره است. Trivy دارای اسکنرهایی است که به دنبال مسائل امنیتی می‌گردند و اهدافی که می‌تواند این مسائل را در آن‌ها بیا…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ابزار متن‌باز Trivy برای اسکن جامع امنیتی در محیط‌های ابری و کانتینرها">
+<meta property="og:description" content="Trivy یک اسکنر امنیتی جامع و چندمنظوره است. Trivy دارای اسکنرهایی است که به دنبال مسائل امنیتی می‌گردند و اهدافی که می‌تواند این مسائل را در آن‌ها بیا…">
+<meta property="og:url" content="https://github.com/aquasecurity/trivy">
+<meta property="og:site_name" content="PersianTech">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ابزار متن‌باز Trivy برای اسکن جامع امنیتی در محیط‌های ابری و کانتینرها">
+<meta name="twitter:description" content="Trivy یک اسکنر امنیتی جامع و چندمنظوره است. Trivy دارای اسکنرهایی است که به دنبال مسائل امنیتی می‌گردند و اهدافی که می‌تواند این مسائل را در آن‌ها بیا…">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<h1>ابزار متن‌باز Trivy برای اسکن جامع امنیتی در محیط‌های ابری و کانتینرها</h1>
+<p class="meta">GitHub Trending  ·  2026-12-17</p>
+<p>Trivy یک اسکنر امنیتی جامع و چندمنظوره است. Trivy دارای اسکنرهایی است که به دنبال مسائل امنیتی می‌گردند و اهدافی که می‌تواند این مسائل را در آن‌ها بیابد.</p>
+<p>اهداف (آنچه Trivy می‌تواند اسکن کند):</p>
+<p>- Container Image</p>
+<p>- Filesystem</p>
+<p>- Git Repository (راه دور)</p>
+<p>- Virtual Machine Image</p>
+<p>- Kubernetes</p>
+<p>اسکنرها (آنچه Trivy می‌تواند در آنجا بیابد):</p>
+<p>- بسته‌های سیستم‌عامل و وابستگی‌های نرم‌افزاری در حال استفاده (SBOM)</p>
+<p>- آسیب‌پذیری‌های شناخته‌شده (CVEs)</p>
+<p>- مسائل IaC و پیکربندی‌های نادرست</p>
+<p>- اطلاعات حساس و رمزها (Secrets)</p>
+<p>- مجوزهای نرم‌افزاری</p>
+<p>Trivy از محبوب‌ترین زبان‌های برنامه‌نویسی، سیستم‌عامل‌ها و پلتفرم‌ها پشتیبانی می‌کند. برای مشاهده لیست کامل، به صفحه Scanning Coverage مراجعه کنید.</p>
+<p>برای کسب اطلاعات بیشتر، جهت مشاهده ویژگی‌های برجسته به صفحه اصلی Trivy و برای اطلاعات دقیق‌تر به سایت Documentation مراجعه کنید.</p>
+<p>Trivy در اکثر کانال‌های توزیع رایج در دسترس است. لیست کامل گزینه‌های نصب در صفحه Installation موجود است. در اینجا چند نمونه محبوب آورده شده است:</p>
+<p>- brew install trivy</p>
+<p>- docker run aquasec/trivy</p>
+<p>- دانلود فایل باینری از https://github.com/aquasecurity/trivy/releases/latest/</p>
+<p>- برای موارد بیشتر، Installation را ببینید</p>
+<p>Trivy با بسیاری از پلتفرم‌ها و برنامه‌های محبوب یکپارچه شده است. لیست کامل یکپارچه‌سازی‌ها در صفحه Ecosystem موجود است. در اینجا چند نمونه محبوب آورده شده است:</p>
+<p>- GitHub Actions</p>
+<p>- Kubernetes operator</p>
+<p>- VS Code plugin</p>
+<p>- برای موارد بیشتر، Ecosystem را ببینید</p>
+<p>نسخه‌های canary (ایمیج‌های Docker Hub، GitHub، ECR و فایل‌های باینری) با هر بار push به شاخه اصلی (main branch) تولید می‌شوند.</p>
+<p>لطفاً توجه داشته باشید: نسخه‌های canary ممکن است دارای باگ‌های حیاتی باشند، بنابراین استفاده از آن‌ها در محیط عملیاتی (production) توصیه نمی‌شود.</p>
+<p>trivy &lt;target&gt; [--scanners &lt;scanner1,scanner2&gt;] &lt;subject&gt;</p>
+<p>مثال‌ها:</p>
+<p>trivy image python:3.4-alpine</p>
+<p>نتیجه</p>
+<p>image.mp4</p>
+<p>trivy fs --scanners vuln,secret,misconfig myproject/</p>
+<p>نتیجه</p>
+<p>fs.mp4</p>
+<p>trivy k8s --report summary cluster</p>
+<p>تلفظ tri مانند trigger و vy مانند envy است.</p>
+<p>اگر Trivy را دوست داشتید، عاشق Aqua خواهید شد که بر پایه Trivy ساخته شده است تا قابلیت‌های پیشرفته‌تری را برای ارائه یک مدیریت امنیتی کامل فراهم کند.</p>
+<p>شما می‌توانید یک جدول مقایسه‌ای سطح بالا که مخصوص کاربران Trivy است را در اینجا بیابید.</p>
+<p>علاوه بر این، برای کسب اطلاعات بیشتر در مورد محصولات و خدمات ما، وب‌سایت https://aquasec.com را بررسی کنید.</p>
+<p>اگر مایل به تماس با Aqua یا درخواست دمو هستید، لطفاً از این فرم استفاده کنید: https://www.aquasec.com/demo</p>
+<p>Trivy یک پروژه متن‌باز از Aqua Security است.</p>
+<p>درباره فعالیت‌ها و پورتفولیوی متن‌باز ما در اینجا بیاموزید.</p>
+<p>برای هرگونه موضوعی از طریق باز کردن یک GitHub Discussion در اینجا با ما تماس بگیرید.</p>
+<p>لطفاً اطمینان حاصل کنید که در تمام تعاملات، از Code of Conduct ما پیروی می‌کنید.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/aquasecurity/trivy">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
