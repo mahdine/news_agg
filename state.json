@@ -1,8 +1,5 @@
 {
  "seen": [
-  "hn:50291902",
-  "6ae393f0875c73a2d298ad9b",
-  "https://it.slashdot.org/story/26/10/29/2347249/polymarket-halted-international-trading-after-hackers-drained-accounts?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.theverge.com/?p=1022934",
   "https://www.techspot.com/news/114385-ai-buildout-carbon-bill-could-undo-15-years.html",
   "vNDGHu9pXBfW8MsuWgyZRW",
@@ -2999,18 +2996,21 @@
   "tg:hacker_news_feed/134880",
   "hn:50927560",
   "8m7pXgqDyFBB6CAPNqn6z9",
-  "tg:hacker_news_feed/134885"
+  "tg:hacker_news_feed/134885",
+  "https://hardware.slashdot.org/story/26/12/16/2331221/apple-scales-back-vision-pro-availability-as-employees-say-it-feels-like-a-dead-product?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "2089af35c011b428e2a9d341c2d3274a",
+  "https://www.theverge.com/?p=1057759"
  ],
  "posted": {
   "viral": 1138,
-  "editorial": 1140
+  "editorial": 1141
  },
  "recent_labels": [
-  "Engadget",
   "Hacker News",
   "Slashdot",
   "Hacker News Feed",
-  "TechRadar"
+  "TechRadar",
+  "Slashdot"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5758,18 +5758,22 @@
     "TECH"
    ],
    "at": "2026-12-17T06:05:02.193439+00:00"
+  },
+  {
+   "title": "کاهش عرضه و افت تقاضا برای هدست Vision Pro اپل",
+   "url": "https://hardware.slashdot.org/story/26/12/16/2331221/apple-scales-back-vision-pro-availability-as-employees-say-it-feels-like-a-dead-product?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "label": "Slashdot",
+   "pool": "editorial",
+   "score": 0.38297,
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "at": "2026-12-17T06:54:03.553238+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "chip",
-    "inference",
-    "vibecoding"
-   ],
-   "at": "2026-11-21T11:54:29.569107+00:00",
-   "url": "ankitg.me/blog/vibecoding-inference-chip"
-  },
   {
    "sig": [
     "apparent",
@@ -10705,25 +10709,30 @@
    ],
    "at": "2026-12-17T06:05:02.193439+00:00",
    "url": "techradar.com/pro/spacex-is-backing-a-new-startup-launching-new-heat-pumps-to-cool-ai-data-centers-using-much-less-power"
+  },
+  {
+   "sig": [
+    "apple",
+    "availability",
+    "back",
+    "dead",
+    "dried",
+    "employees",
+    "feels",
+    "like",
+    "pro",
+    "product",
+    "reportedly",
+    "scales",
+    "store",
+    "stores",
+    "vision"
+   ],
+   "at": "2026-12-17T06:54:03.553238+00:00",
+   "url": "hardware.slashdot.org/story/26/12/16/2331221/apple-scales-back-vision-pro-availability-as-employees-say-it-feels-like-a-dead-product"
   }
  ],
  "snapshots": {
-  "gh:unslothai/unsloth": [
-   344,
-   "2026-12-10T09:54:09.652171+00:00"
-  ],
-  "hn:50830140": [
-   274,
-   "2026-12-10T09:54:09.652171+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4bfciatoc2w": [
-   57,
-   "2026-12-10T09:54:09.652171+00:00"
-  ],
-  "gh:langbot-app/LangBot": [
-   265,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
   "tg:hacker_news_feed/134642": [
    186,
    "2026-12-10T10:54:07.214366+00:00"
@@ -12972,46 +12981,6 @@
    159,
    "2026-12-17T04:54:01.115112+00:00"
   ],
-  "gh:BitterSecurity/Decepticon": [
-   2614,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   753,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "hn:50928210": [
-   437,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "hn:50926329": [
-   82,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "hn:50925298": [
-   496,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "hn:50925121": [
-   424,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "hn:50924605": [
-   300,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "hn:50924548": [
-   625,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "hn:50924467": [
-   347,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "hn:50924255": [
-   102,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
   "hn:50923985": [
    483,
    "2026-12-17T05:54:03.254121+00:00"
@@ -13028,14 +12997,6 @@
    239,
    "2026-12-17T05:54:03.254121+00:00"
   ],
-  "lobsters:0tev1o": [
-   54,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "lobsters:m1joiz": [
-   50,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
   "tg:hacker_news_feed/134863": [
    156,
    "2026-12-17T05:54:03.254121+00:00"
@@ -13044,69 +13005,133 @@
    164,
    "2026-12-17T05:54:03.254121+00:00"
   ],
-  "tg:hacker_news_feed/134865": [
-   198,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "tg:hacker_news_feed/134866": [
-   166,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "tg:hacker_news_feed/134868": [
-   202,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "tg:hacker_news_feed/134869": [
-   204,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "tg:hacker_news_feed/134870": [
-   195,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "tg:hacker_news_feed/134871": [
-   159,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "tg:hacker_news_feed/134872": [
-   158,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "tg:hacker_news_feed/134873": [
-   161,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "hn:50928992": [
-   138,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "hn:50927987": [
-   75,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "tg:hacker_news_feed/134878": [
-   156,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "tg:hacker_news_feed/134879": [
-   165,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "tg:hacker_news_feed/134881": [
-   151,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
-  "hn:50930674": [
-   130,
-   "2026-12-17T05:54:03.254121+00:00"
-  ],
   "tg:hacker_news_feed/134885": [
    151,
    "2026-12-17T05:54:03.254121+00:00"
   ],
+  "gh:BitterSecurity/Decepticon": [
+   2614,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   753,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "hn:50928210": [
+   521,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "hn:50926329": [
+   82,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "hn:50925298": [
+   506,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "hn:50925121": [
+   464,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "hn:50924605": [
+   302,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "hn:50924548": [
+   648,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "hn:50924467": [
+   358,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "hn:50924255": [
+   102,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "lobsters:0tev1o": [
+   58,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "lobsters:m1joiz": [
+   60,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "tg:hacker_news_feed/134865": [
+   198,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "tg:hacker_news_feed/134866": [
+   166,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "tg:hacker_news_feed/134868": [
+   202,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "tg:hacker_news_feed/134869": [
+   204,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "tg:hacker_news_feed/134870": [
+   197,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "tg:hacker_news_feed/134871": [
+   161,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "tg:hacker_news_feed/134872": [
+   158,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "tg:hacker_news_feed/134873": [
+   161,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "hn:50928992": [
+   172,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "hn:50927987": [
+   79,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "tg:hacker_news_feed/134878": [
+   157,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "tg:hacker_news_feed/134879": [
+   166,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "tg:hacker_news_feed/134881": [
+   151,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "hn:50930674": [
+   438,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
   "tg:hacker_news_feed/134886": [
    152,
-   "2026-12-17T05:54:03.254121+00:00"
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "hn:50929378": [
+   87,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "lobsters:mpr6jg": [
+   29,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "tg:hacker_news_feed/134887": [
+   162,
+   "2026-12-17T06:54:01.326047+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4trwzftv22e": [
+   69,
+   "2026-12-17T06:54:01.326047+00:00"
   ]
  },
  "skips": {
@@ -13142,7 +13167,7 @@
   "Neowin": 28,
   "Wired": 28,
   "TechRadar": 40,
-  "Slashdot": 39,
+  "Slashdot": 40,
   "404 Media": 79,
   "Xe Iaso": 6,
   "The Verge": 23,
@@ -13188,7 +13213,7 @@
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
-  "Slashdot": "2026-12-17T03:54:06.948127+00:00",
+  "Slashdot": "2026-12-17T06:54:03.553368+00:00",
   "404 Media": "2026-12-16T17:05:54.384437+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
@@ -18862,8 +18887,22 @@
    "votes": {},
    "message_id": 2009,
    "chat_id": -1004399820759
+  },
+  "402": {
+   "label": "Slashdot",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "title": "کاهش عرضه و افت تقاضا برای هدست Vision Pro اپل",
+   "url": "https://hardware.slashdot.org/story/26/12/16/2331221/apple-scales-back-vision-pro-availability-as-employees-say-it-feels-like-a-dead-product?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "at": "2026-12-17T06:54:03.013866+00:00",
+   "votes": {},
+   "message_id": 2010,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 402,
+ "next_post_id": 403,
  "last_update_id": 276814760
 }
