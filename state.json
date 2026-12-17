@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.androidpolice.com/pixel-9-pro-fold-nice-replacement-upgrade/",
-  "https://9to5mac.com/?p=1076562",
-  "https://9to5mac.com/?p=1076512",
   "https://www.neowin.net/news/amazons-aws-revenue-surges-39-to-46-billion-but-massive-ai-spending-drains-cash-flow/",
   "https://www.engadget.com/2301826/sony-is-working-on-a-film-adaptation-of-viral-indie-horror-game-mouthwashing/",
   "https://yro.slashdot.org/story/26/10/29/193242/trumps-ctfc-steps-in-to-defend-kalshi-as-utah-brings-criminal-charges-against-execs?utm_source=rss1.0mainlinkanon&utm_medium=feed",
@@ -2999,18 +2996,21 @@
   "hn:50928992",
   "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
   "https://www.securityweek.com/?p=51558",
-  "gh:aquasecurity/trivy"
+  "gh:aquasecurity/trivy",
+  "https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "lobsters:mpr6jg",
+  "ae2f3bb385fbc56540c0d9841fc06e0e"
  ],
  "posted": {
   "viral": 1141,
-  "editorial": 1143
+  "editorial": 1144
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Tom's Hardware",
   "Hacker News Feed",
   "The Hacker News",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Slashdot"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5836,22 +5836,22 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-17T12:04:56.595138+00:00"
+  },
+  {
+   "title": "تعطیلی کتابخانه‌ی دیجیتال Anna's Archive به دلیل از دست دادن دسترسی به سرورها",
+   "url": "https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "label": "Slashdot",
+   "pool": "editorial",
+   "score": 0.76622,
+   "topics": [
+    "TECH",
+    "CENSORSHIP"
+   ],
+   "at": "2026-12-17T12:54:04.776097+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "cuts",
-    "kills",
-    "overhead",
-    "set",
-    "skiplist",
-    "sorted",
-    "valkey"
-   ],
-   "at": "2026-11-21T18:43:14.256016+00:00",
-   "url": "valkey.io/blog/from-skiplist-to-b+tree"
-  },
   {
    "sig": [
     "difference",
@@ -10801,13 +10801,28 @@
    ],
    "at": "2026-12-17T12:04:56.595138+00:00",
    "url": "github.com/aquasecurity/trivy"
+  },
+  {
+   "sig": [
+    "anna",
+    "archive",
+    "down",
+    "end",
+    "engadget",
+    "harpercollins",
+    "house",
+    "penguin",
+    "pgp",
+    "random",
+    "shuts",
+    "spotify",
+    "z-library"
+   ],
+   "at": "2026-12-17T12:54:04.776097+00:00",
+   "url": "yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134645": [
-   169,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
   "tg:hacker_news_feed/134646": [
    169,
    "2026-12-10T12:54:03.871598+00:00"
@@ -13136,73 +13151,77 @@
    87,
    "2026-12-17T10:54:46.023882+00:00"
   ],
-  "gh:BitterSecurity/Decepticon": [
-   1432,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1270,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
   "hn:50928210": [
    808,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
-  "tg:hacker_news_feed/134878": [
-   167,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
-  "tg:hacker_news_feed/134879": [
-   171,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
-  "tg:hacker_news_feed/134881": [
-   151,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
-  "tg:hacker_news_feed/134886": [
-   152,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
-  "hn:50929378": [
-   166,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
-  "lobsters:mpr6jg": [
-   114,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
-  "tg:hacker_news_feed/134888": [
-   151,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
-  "hn:50931374": [
-   408,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
-  "hn:50932572": [
-   229,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
-  "tg:hacker_news_feed/134891": [
-   161,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
-  "gh:google-gemini/gemini-skills": [
-   242,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
-  "gh:gofiber/fiber": [
-   388,
-   "2026-12-17T11:54:02.600055+00:00"
-  ],
-  "gh:commaai/openpilot": [
-   359,
    "2026-12-17T11:54:02.600055+00:00"
   ],
   "gh:aquasecurity/trivy": [
    366,
    "2026-12-17T11:54:02.600055+00:00"
+  ],
+  "gh:BitterSecurity/Decepticon": [
+   1432,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1270,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "tg:hacker_news_feed/134878": [
+   168,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "tg:hacker_news_feed/134879": [
+   171,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "tg:hacker_news_feed/134881": [
+   151,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "tg:hacker_news_feed/134886": [
+   152,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "hn:50929378": [
+   171,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "lobsters:mpr6jg": [
+   126,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "tg:hacker_news_feed/134888": [
+   151,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "hn:50931374": [
+   424,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "hn:50932572": [
+   283,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "tg:hacker_news_feed/134891": [
+   162,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "gh:google-gemini/gemini-skills": [
+   242,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "gh:gofiber/fiber": [
+   388,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "gh:commaai/openpilot": [
+   359,
+   "2026-12-17T12:54:02.371256+00:00"
+  ],
+  "tg:hacker_news_feed/134893": [
+   159,
+   "2026-12-17T12:54:02.371256+00:00"
   ]
  },
  "skips": {
@@ -13238,7 +13257,7 @@
   "Neowin": 28,
   "Wired": 28,
   "TechRadar": 40,
-  "Slashdot": 40,
+  "Slashdot": 41,
   "404 Media": 79,
   "Xe Iaso": 6,
   "The Verge": 23,
@@ -13284,7 +13303,7 @@
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
   "Wired": "2026-12-10T06:05:01.060869+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
-  "Slashdot": "2026-12-17T06:54:03.553368+00:00",
+  "Slashdot": "2026-12-17T12:54:04.776230+00:00",
   "404 Media": "2026-12-16T17:05:54.384437+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
@@ -13326,19 +13345,6 @@
   "Hacker News Feed": "2026-12-17T10:05:11.693566+00:00"
  },
  "posts": {
-  "8": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY"
-   ],
-   "title": "ربوده شدن لینک‌های قدیمی Bitly و تغییر مسیر آن‌ها به محتوای نامرتبط",
-   "url": "https://ransomnews.com/burger-king-tweet-bitly-link-hijack-2026/",
-   "at": "2026-11-16T04:53:46.210644+00:00",
-   "votes": {},
-   "message_id": 1573,
-   "chat_id": -1004399820759
-  },
   "9": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18967,8 +18973,22 @@
    "votes": {},
    "message_id": 2015,
    "chat_id": -1004399820759
+  },
+  "408": {
+   "label": "Slashdot",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "CENSORSHIP"
+   ],
+   "title": "تعطیلی کتابخانه‌ی دیجیتال Anna's Archive به دلیل از دست دادن دسترسی به سرورها",
+   "url": "https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "at": "2026-12-17T12:54:04.003303+00:00",
+   "votes": {},
+   "message_id": 2016,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 408,
+ "next_post_id": 409,
  "last_update_id": 276814760
 }
