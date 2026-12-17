@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.theregister.com/a/5306508",
-  "VB8cqMArqiWGSuFLhMgk2H",
-  "z3RYkZEfPdYLocDEaYPyPD",
-  "Pfysf9RKkpE5m5M45CgmJF",
-  "7iMprsdcHodyr4GFHDezLg",
-  "DEaCPAduW7Q3vcam82dfGK",
   "GYmxgiA5fRgvA4WPCBC9qZ",
   "sLULQSzgCvxYC8NoGHqXJK",
   "https://thehackernews.com/2026/10/binance-suffers-security-breach.html",
@@ -2999,7 +2993,13 @@
   "ae2f3bb385fbc56540c0d9841fc06e0e",
   "tg:hacker_news_feed/134893",
   "gh:BitterSecurity/Decepticon",
-  "gh:google-gemini/gemini-skills"
+  "gh:google-gemini/gemini-skills",
+  "hn:50935665",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4uouxhdu22o",
+  "tg:hacker_news_feed/134895",
+  "u8iRdwA9CkLPnpikNQVh5Z",
+  "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
+  "https://www.neowin.net/news/shadow-library-annas-archive-might-shut-down-for-good-after-suspected-enforcement-action/"
  ],
  "posted": {
   "viral": 1142,
@@ -10842,26 +10842,6 @@
   }
  ],
  "snapshots": {
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4bolfv4jk24": [
-   69,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "hn:50836021": [
-   896,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "tg:hacker_news_feed/134659": [
-   184,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "hn:50835779": [
-   151,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4buqacdps2y": [
-   378,
-   "2026-12-10T13:54:04.999141+00:00"
-  ],
   "tg:hacker_news_feed/134648": [
    165,
    "2026-12-10T14:54:16.554422+00:00"
@@ -13186,61 +13166,81 @@
    1432,
    "2026-12-17T13:54:03.544435+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1270,
-   "2026-12-17T13:54:03.544435+00:00"
-  ],
-  "tg:hacker_news_feed/134878": [
-   168,
-   "2026-12-17T13:54:03.544435+00:00"
-  ],
-  "tg:hacker_news_feed/134879": [
-   171,
-   "2026-12-17T13:54:03.544435+00:00"
-  ],
-  "tg:hacker_news_feed/134881": [
-   151,
-   "2026-12-17T13:54:03.544435+00:00"
-  ],
-  "tg:hacker_news_feed/134886": [
-   152,
-   "2026-12-17T13:54:03.544435+00:00"
-  ],
-  "tg:hacker_news_feed/134888": [
-   151,
-   "2026-12-17T13:54:03.544435+00:00"
-  ],
-  "hn:50931374": [
-   440,
-   "2026-12-17T13:54:03.544435+00:00"
-  ],
-  "hn:50932572": [
-   305,
-   "2026-12-17T13:54:03.544435+00:00"
-  ],
-  "tg:hacker_news_feed/134891": [
-   162,
-   "2026-12-17T13:54:03.544435+00:00"
-  ],
   "gh:google-gemini/gemini-skills": [
    242,
-   "2026-12-17T13:54:03.544435+00:00"
-  ],
-  "gh:gofiber/fiber": [
-   388,
-   "2026-12-17T13:54:03.544435+00:00"
-  ],
-  "gh:commaai/openpilot": [
-   359,
    "2026-12-17T13:54:03.544435+00:00"
   ],
   "tg:hacker_news_feed/134893": [
    161,
    "2026-12-17T13:54:03.544435+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1270,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "tg:hacker_news_feed/134878": [
+   171,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "tg:hacker_news_feed/134879": [
+   173,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "tg:hacker_news_feed/134881": [
+   151,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "tg:hacker_news_feed/134886": [
+   152,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "tg:hacker_news_feed/134888": [
+   151,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "hn:50931374": [
+   457,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "hn:50932572": [
+   321,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "tg:hacker_news_feed/134891": [
+   163,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "gh:gofiber/fiber": [
+   388,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "gh:commaai/openpilot": [
+   264,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
   "hn:50934184": [
-   116,
-   "2026-12-17T13:54:03.544435+00:00"
+   207,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "hn:50936183": [
+   98,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "hn:50935665": [
+   211,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "tg:hacker_news_feed/134895": [
+   153,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4uouxhdu22o": [
+   110,
+   "2026-12-17T14:54:12.188875+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4umimzzocgj": [
+   80,
+   "2026-12-17T14:54:12.188875+00:00"
   ]
  },
  "skips": {
@@ -13249,9 +13249,9 @@
   "Wired": 34,
   "TechRadar": 10,
   "Lobsters": 11,
-  "Hacker News": 94,
+  "Hacker News": 95,
   "The Next Web": 1,
-  "404 Media": 35,
+  "404 Media": 36,
   "Emily M. Bender": 13,
   "Simon Willison": 4,
   "Xe Iaso": 10,
@@ -13268,7 +13268,7 @@
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 54,
+  "Hacker News Feed": 55,
   "GitHub Trending": 4
  },
  "posts_by_label": {
