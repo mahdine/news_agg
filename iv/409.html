@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ابزار متن‌باز Decepticon برای تست نفوذ خودکار و عملیات Red Team</title>
+<meta name="description" content="آنچه می‌توانید نصب کنید: آخرین نسخه نهایی OSS، رابط خط فرمان (CLI) و پشته Docker Compose آن را ارائه می‌دهد. زمان‌اجرای Rust به صورت منبع پیش‌نمایش اخ…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ابزار متن‌باز Decepticon برای تست نفوذ خودکار و عملیات Red Team">
+<meta property="og:description" content="آنچه می‌توانید نصب کنید: آخرین نسخه نهایی OSS، رابط خط فرمان (CLI) و پشته Docker Compose آن را ارائه می‌دهد. زمان‌اجرای Rust به صورت منبع پیش‌نمایش اخ…">
+<meta property="og:url" content="https://github.com/BitterSecurity/Decepticon">
+<meta property="og:site_name" content="PersianTech">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ابزار متن‌باز Decepticon برای تست نفوذ خودکار و عملیات Red Team">
+<meta name="twitter:description" content="آنچه می‌توانید نصب کنید: آخرین نسخه نهایی OSS، رابط خط فرمان (CLI) و پشته Docker Compose آن را ارائه می‌دهد. زمان‌اجرای Rust به صورت منبع پیش‌نمایش اخ…">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<h1>ابزار متن‌باز Decepticon برای تست نفوذ خودکار و عملیات Red Team</h1>
+<p class="meta">GitHub Trending  ·  2026-12-17</p>
+<p>آنچه می‌توانید نصب کنید: آخرین نسخه نهایی OSS، رابط خط فرمان (CLI) و پشته Docker Compose آن را ارائه می‌دهد. زمان‌اجرای Rust به صورت منبع پیش‌نمایش اختیاری (opt-in) در دسترس است. اپلیکیشن دسکتاپ بومی جدید و فضای کاری وبِ خودمیزبان (self-hosted) که به‌زودی عرضه می‌شود، بخشی از نصب‌کننده فعلی OSS نیستند.</p>
+<p>«یک هکر هوش مصنوعی دیگر؟ بگذارید حدس بزنیم — nmap اجرا می‌کند و یک گزارش می‌نویسد.»</p>
+<p>دموی CLI متن‌باز</p>
+<p>v1demo.mp4</p>
+<p>توسعه اپلیکیشن دسکتاپ بیش از آنچه فکر می‌کردم زمان برده است. در این فاصله، تصمیم گرفتم اپلیکیشن وبی که قبلاً برای آن هزینه دریافت می‌کردیم را به عنوان یک ایمیج Docker رایگان و خودمیزبان منتشر کنم.</p>
+<p>فضای کاری وب، ترمینال، مرورگر، Ghidra و BloodHound را در یک مکان گرد هم می‌آورد. شما می‌توانید به صورت زنده و مستقیماً از طریق مرورگر خود، مشاهده کنید که عامل‌ها (agents) چگونه از آن‌ها استفاده می‌کنند.</p>
+<p>decepticon-saas-demo-720p-light.mp4</p>
+<p>این دستورات، نسخه فعلی OSS را نصب می‌کنند. لانچر، سرویس‌ها را با استفاده از Docker Compose روی دستگاه شما اجرا کرده و CLI ترمینال را باز می‌کند.</p>
+<p>پیش‌نیازها: Docker و Docker Compose نسخه ۲. پشتیبانی‌شده در macOS (Apple Silicon + Intel)، لینوکس (amd64 + arm64) و ویندوز (amd64 + arm64) — به صورت بومی از طریق PowerShell یا از طریق WSL2 (Ubuntu / Kali).</p>
+<p>macOS / Linux / WSL2</p>
+<p>curl -fsSL https://decepticon.red/install | bash</p>
+<p>decepticon onboard   # ویزارد تنظیمات تعاملی (ارائه‌دهنده، کلید API، پروفایل مدل)</p>
+<p>decepticon           # شروع پشته اصلی و ورود به CLI ترمینال</p>
+<p>اجرای پیش‌فرض، سرویس‌های اصلی محلی (LiteLLM، PostgreSQL، Neo4j، Skillogy، LangGraph و sandbox) را بالا آورده و CLI ترمینال را راه‌اندازی می‌کند. بارهای کاری تخصصی (BloodHound CE، Sliver C2، REA/Ghidra) در صورت نیاز اجرا می‌شوند.</p>
+<p>Windows (PowerShell, native)</p>
+<p>irm https://decepticon.red/install.ps1 | iex</p>
+<p>decepticon onboard</p>
+<p>decepticon</p>
+<p>→ شروع سریع · راهنمای کامل راه‌اندازی</p>
+<p>برای مرور دستورات از / استفاده کنید، با کلیدهای بالا/پایین انتخاب کرده و سپس Enter را بزنید. کلید Tab دستور انتخاب‌شده را تکمیل می‌کند؛ نام‌های مستعار (aliases) نیز در راهنما و تکمیل خودکار ظاهر می‌شوند.</p>
+<p>Enter دستور را ارسال می‌کند؛ Shift+Enter، Alt+Enter یا Ctrl+J یک خط جدید اضافه می‌کند. کلیدهای بالا/پایین تاریخچه ورودی را در اولین/آخرین ردیف ورودی فراخوانی می‌کنند؛ Ctrl+R آن را جستجو می‌کند. Esc ابتدا رابط کاربری متمرکز را می‌بندد و سپس کار فعال را متوقف می‌کند؛ /resume آن را ادامه می‌دهد. Ctrl+A به ابتدای خط فعلی می‌رود. از /queue برای بررسی پیام‌های در انتظار قبل از /new استفاده کنید.</p>
+<p>/new مکالمات ذخیره‌شده و اسکرول‌بک ترمینال را حفظ می‌کند؛ این دستور تعامل دیگری ایجاد نمی‌کند یا مجوز هدف را تغییر نمی‌دهد. /plan و /new هیچ آرگومانی نمی‌گیرند.</p>
+<p>میانبرهای جدید و دستورات اسلش (slash) در بالا، وضعیت فعلی main را توصیف می‌کنند، از جمله تغییراتی که هنوز منتشر نشده‌اند. ادغام منبع (source merge)، ایمیج‌های نصب‌شده را به‌روزرسانی نمی‌کند. تاریخچه نسخه، مرجع کامل CLI و رفتار ارتقا را ببینید.</p>
+<p>پس از شروع Decepticon، سرور MCP آن را در عامل کدنویسی خود ثبت کنید:</p>
+<p>claude mcp add --scope user decepticon -- decepticon mcp serve</p>
+<p>codex mcp add decepticon -- decepticon mcp serve</p>
+<p>از دستور مربوط به عامل کدنویسی که نصب کرده‌اید استفاده کنید، سپس دستور decepticon skill install را اجرا کنید تا راهنمای اپراتور به هر دو عامل اضافه شود. برای مهارت عامل (Agent Skill)، گردش کار ابزار و مسیر نصب منبع، راهنمای عامل خارجی را ببینید.</p>
+<p>آیا بر پایه این عامل‌ها محصولی می‌سازید، یکپارچه‌سازی تحقیقاتی انجام می‌دهید یا یک ارکستراتور سفارشی طراحی می‌کنید؟ SDK را از PyPI نصب کنید:</p>
+<p>pip install decepticon              # SDK اصلی</p>
+<p>pip install &quot;decepticon[neo4j]&quot;     # + ابزارهای زنجیره حمله گراف دانش</p>
+<p>Decepticon یک SDK کلاینت است: این ابزار کارخانه‌های عامل، میان‌افزار، ابزارها و مهارت‌ها را ارائه می‌دهد و فراخوانی‌های LLM و اجرای sandbox را از طریق HTTP به سرویس‌های زمان‌اجرا هدایت می‌کند (DECEPTICON_LLM__PROXY_URL, SANDBOX_URL). اجرای عامل‌ها همچنان به آن سرویس‌ها نیاز دارد — از پشته Docker بالا استفاده کنید یا URLها را به معادل‌های خودتان اشاره دهید. برای سطح بازنویسی کارخانه، پلاگین‌های اعلانی PluginBundle و گیت امنیتی، Decepticon را به عنوان یک کتابخانه ببینید.</p>
+<p>- شاخص کامل برای هر چالش، ماتریس کلاس حمله و ردپاهای LangSmith</p>
+<p>- مقایسه با سایر عامل‌های تست نفوذ هوش مصنوعی (Strix, PentestGPT, MAPTA, Cyber-AutoAgent, XBOW commercial, …)</p>
+<p>فضای «هوش مصنوعی + هک» پر از دموهایی است که nmap اجرا می‌کنند و یک گزارش چاپ می‌کنند. این پروژه چنین چیزی نیست.</p>
+<p>Decepticon یک عامل حرفه‌ای و خودمختار Red Team است. این عامل زنجیره‌های حمله واقع‌گرایانه را اجرا می‌کند — شناسایی، بهره‌برداری، افزایش سطح دسترسی، حرکت جانبی، C2 — به همان شیوه‌ای که یک دشمن واقعی عمل می‌کند، نه آن‌طور که یک اسکنر انجام می‌دهد.</p>
+<p>هر تعامل Red با یک هدف تأییدشده توسط اپراتور و RoE آغاز می‌شود. حالت Plan اختیاری، بحث‌های Soundwave و هفت سند برنامه‌ریزی را در کنار RoE فقط‌خواندنی اضافه می‌کند. ارکستراتور اجرا مالک OPPLAN است؛ Plan برای Red الزامی نیست.</p>
+<p>→ بررسی عمیق گردش کار تعامل</p>
+<p>زنجیره‌های کشتار (kill chains) واقعی، نه اسکن‌های چک‌باکسی. Decepticon یک OPPLAN را می‌خواند و اهداف را از طریق هر مسیری که باز شود دنبال می‌کند — چرخش (pivoting)، انطباق، زنجیره‌سازی تکنیک‌ها.</p>
+<p>شل‌های تعاملی، واقعاً. ابزارهای تهاجمی واقعی تعاملی هستند (msfconsole, sliver-client, evil-winrm). Decepticon هر دستور را داخل نشست‌های tmux پایدار با تشخیص خودکار پرامپت اجرا می‌کند — بنابراین وقتی یک ابزار وارد یک پرامپت تعاملی می‌شود، عامل بدون نیاز به راه‌حل‌های جانبی، دستورات بعدی را ارسال می‌کند.</p>
+<p>ایزولاسیون sandbox سخت‌گیرانه. تمام دستورات داخل یک sandbox کالی لینوکس در یک شبکه عملیاتی اختصاصی (sandbox-net) اجرا می‌شوند که از صفحه مدیریت (decepticon-net) جدا است. LangGraph از طریق سوکت Docker، sandbox را هدایت می‌کند. → معماری</p>
+<p>تهاجم در خدمت دفاع است. حلقه «واکسن تهاجمی» (Offensive Vaccine) برنامه‌ریزی‌شده، یافته‌ها را از طریق چرخه حمله → دفاع → تأیید، به بهبودهای دفاعی تبدیل خواهد کرد.</p>
+<p>طراحی دو شبکه‌ای. صفحه مدیریت همیشه فعال (LiteLLM, PostgreSQL, Skillogy, LangGraph) و صفحه sandbox همیشه فعال در طول کل تعامل روشن می‌مانند؛ بقیه موارد به صورت پویا ایجاد می‌شوند — بارهای کاری تخصصی (BloodHound CE, Sliver C2, REA/Ghidra, …) فقط زمانی بالا می‌آیند که ارکستراتور ops_start(...) را فراخوانی کند (نگاه کنید به ADR-0006). شبکه‌ها: مدیریت روی decepticon-net؛ sandbox + سرور C2 + اهداف روی sandbox-net. Neo4j دو-اتصاله (dual-homed) است تا عامل (روی مدیریت) بتواند یافته‌های نوشته‌شده از داخل sandbox را حفظ کند.</p>
+<p>→ بررسی عمیق معماری · گراف دانش</p>
+<p>۱۶ عامل تخصصی که بر اساس فاز زنجیره کشتار سازماندهی شده‌اند، با یک پنجره متنی تازه برای هر هدف — بدون نویز انباشته‌شده.</p>
+<p>ارکستراسیون · شناسایی · بهره‌برداری · پس از بهره‌برداری · تحقیقات آسیب‌پذیری · متخصصان دامنه (AD, Cloud, Smart Contracts, Reversing, Analyst).</p>
+<p>→ لیست کامل عامل‌ها و پشته میان‌افزار</p>
+<p>زنجیره بازگشتی (fallback) مبتنی بر سطح و آگاه از اعتبارنامه‌ها. شما مشخص می‌کنید که چه اعتبارنامه‌هایی را با چه اولویتی دارید؛ Decepticon زنجیره اصلی→بازگشتی را در هر سطح از آنجا می‌سازد.</p>
+<p>ارائه‌دهندگان نگاشت‌شده بر اساس سطح: Anthropic, OpenAI, Google Gemini, MiniMax, DeepSeek, xAI, Mistral, OpenRouter, Nvidia NIM, Ollama (local). اشتراک OAuth: Claude Max/Pro/Team, ChatGPT Pro/Plus/Team, Gemini Advanced, Copilot Pro, SuperGrok, Perplexity Pro.</p>
+<p>پیکربندی از طریق decepticon onboard. → مرجع کامل مدل و مثال‌های بازگشتی</p>
+<p>اولین PR؟ قبل از صرف وقت، با کلمات خود درخواست تأیید (vouch) کنید. قبل از باز کردن یک PR، از جمله پیش‌نویس، منتظر تأیید بمانید.</p>
+<p>git clone https://github.com/BitterSecurity/Decepticon.git</p>
+<p>cd Decepticon</p>
+<p>make dogfood  # تجربه کامل OSS (لانچر → آنبورد → CLI) روی کد محلی</p>
+<p>make dev      # بارگذاری مجدد داغ بک‌اند (compose watch) — حلقه توسعه روزانه</p>
+<p>به Discord بپیوندید — سوال بپرسید، لاگ‌های تعامل را به اشتراک بگذارید، درباره تکنیک‌ها بحث کنید.</p>
+<p>از این پروژه در هیچ سیستم یا شبکه‌ای بدون مجوز کتبی صریح از مالک سیستم استفاده نکنید. دسترسی غیرمجاز به سیستم‌های کامپیوتری غیرقانونی است. شما مسئول مستقیم اقدامات خود هستید. نویسندگان و مشارکت‌کنندگان هیچ مسئولیتی در قبال سوءاستفاده نمی‌پذیرند.</p>
+<p>با تشکر از نگهدارندگان و مشارکت‌کنندگان پروژه‌هایی که Decepticon بر پایه آن‌ها ساخته شده، با آن‌ها یکپارچه شده و از آن‌ها می‌آموزد.</p>
+<p>برای طراحی تعامل CLI، ما همچنین Claude Code، Codex CLI و Gemini CLI را مطالعه کردیم. بررسی مرجع CLI، انتخاب‌های حاصل را ثبت می‌کند.</p>
+<p>مجوزهای بالادستی و اطلاعیه‌های انتساب همچنان معتبر هستند؛ مجوزهای شخص ثالث و اطلاعیه‌های همراه کد اقتباس‌شده را ببینید.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/BitterSecurity/Decepticon">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
