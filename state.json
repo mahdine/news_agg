@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://simonwillison.net/2026/Oct/29/api-credits/",
   "https://www.androidpolice.com/pixel-9-pro-fold-nice-replacement-upgrade/",
   "https://9to5mac.com/?p=1076562",
   "https://9to5mac.com/?p=1076512",
@@ -2999,18 +2998,19 @@
   "tg:hacker_news_feed/134889",
   "hn:50928992",
   "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-  "https://www.securityweek.com/?p=51558"
+  "https://www.securityweek.com/?p=51558",
+  "gh:aquasecurity/trivy"
  ],
  "posted": {
-  "viral": 1140,
+  "viral": 1141,
   "editorial": 1143
  },
  "recent_labels": [
-  "Slashdot",
   "Hacker News Feed",
   "Tom's Hardware",
   "Hacker News Feed",
-  "The Hacker News"
+  "The Hacker News",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5823,43 +5823,22 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-17T11:20:01.959277+00:00"
+  },
+  {
+   "title": "ابزار متن‌باز Trivy برای اسکن جامع امنیتی در محیط‌های ابری و کانتینرها",
+   "url": "https://github.com/aquasecurity/trivy",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 1.55967,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "at": "2026-12-17T12:04:56.595138+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agent",
-    "agents",
-    "antigravity",
-    "claude",
-    "cli",
-    "code",
-    "coding",
-    "compatibility",
-    "cursor",
-    "designed",
-    "each",
-    "follows",
-    "gemini",
-    "google-labs-code",
-    "library",
-    "mcp",
-    "open",
-    "server",
-    "skill",
-    "skills",
-    "standard",
-    "stars",
-    "stitch",
-    "stitch-skills",
-    "today",
-    "total",
-    "typescript",
-    "work"
-   ],
-   "at": "2026-11-21T17:54:19.504595+00:00",
-   "url": "github.com/google-labs-code/stitch-skills"
-  },
   {
    "sig": [
     "cuts",
@@ -10801,25 +10780,30 @@
    ],
    "at": "2026-12-17T11:20:01.959277+00:00",
    "url": "thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss"
+  },
+  {
+   "sig": [
+    "aquasecurity",
+    "clouds",
+    "code",
+    "containers",
+    "find",
+    "kubernetes",
+    "misconfigurations",
+    "repositories",
+    "sbom",
+    "secrets",
+    "stars",
+    "today",
+    "total",
+    "trivy",
+    "vulnerabilities"
+   ],
+   "at": "2026-12-17T12:04:56.595138+00:00",
+   "url": "github.com/aquasecurity/trivy"
   }
  ],
  "snapshots": {
-  "hn:50831621": [
-   244,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
-  "hn:50831638": [
-   80,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
-  "hn:50831582": [
-   166,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
-  "tg:hacker_news_feed/134655": [
-   159,
-   "2026-12-10T11:53:48.608445+00:00"
-  ],
   "tg:hacker_news_feed/134645": [
    169,
    "2026-12-10T12:54:03.871598+00:00"
@@ -13148,61 +13132,77 @@
    31,
    "2026-12-17T09:54:11.252726+00:00"
   ],
-  "gh:BitterSecurity/Decepticon": [
-   2614,
-   "2026-12-17T10:54:46.023882+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   753,
-   "2026-12-17T10:54:46.023882+00:00"
-  ],
-  "hn:50928210": [
-   776,
-   "2026-12-17T10:54:46.023882+00:00"
-  ],
   "hn:50927987": [
    87,
    "2026-12-17T10:54:46.023882+00:00"
   ],
+  "gh:BitterSecurity/Decepticon": [
+   1432,
+   "2026-12-17T11:54:02.600055+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1270,
+   "2026-12-17T11:54:02.600055+00:00"
+  ],
+  "hn:50928210": [
+   808,
+   "2026-12-17T11:54:02.600055+00:00"
+  ],
   "tg:hacker_news_feed/134878": [
-   166,
-   "2026-12-17T10:54:46.023882+00:00"
+   167,
+   "2026-12-17T11:54:02.600055+00:00"
   ],
   "tg:hacker_news_feed/134879": [
    171,
-   "2026-12-17T10:54:46.023882+00:00"
+   "2026-12-17T11:54:02.600055+00:00"
   ],
   "tg:hacker_news_feed/134881": [
    151,
-   "2026-12-17T10:54:46.023882+00:00"
+   "2026-12-17T11:54:02.600055+00:00"
   ],
   "tg:hacker_news_feed/134886": [
    152,
-   "2026-12-17T10:54:46.023882+00:00"
+   "2026-12-17T11:54:02.600055+00:00"
   ],
   "hn:50929378": [
-   156,
-   "2026-12-17T10:54:46.023882+00:00"
+   166,
+   "2026-12-17T11:54:02.600055+00:00"
   ],
   "lobsters:mpr6jg": [
-   102,
-   "2026-12-17T10:54:46.023882+00:00"
+   114,
+   "2026-12-17T11:54:02.600055+00:00"
   ],
   "tg:hacker_news_feed/134888": [
    151,
-   "2026-12-17T10:54:46.023882+00:00"
+   "2026-12-17T11:54:02.600055+00:00"
   ],
   "hn:50931374": [
-   373,
-   "2026-12-17T10:54:46.023882+00:00"
+   408,
+   "2026-12-17T11:54:02.600055+00:00"
   ],
   "hn:50932572": [
-   176,
-   "2026-12-17T10:54:46.023882+00:00"
+   229,
+   "2026-12-17T11:54:02.600055+00:00"
   ],
   "tg:hacker_news_feed/134891": [
-   155,
-   "2026-12-17T10:54:46.023882+00:00"
+   161,
+   "2026-12-17T11:54:02.600055+00:00"
+  ],
+  "gh:google-gemini/gemini-skills": [
+   242,
+   "2026-12-17T11:54:02.600055+00:00"
+  ],
+  "gh:gofiber/fiber": [
+   388,
+   "2026-12-17T11:54:02.600055+00:00"
+  ],
+  "gh:commaai/openpilot": [
+   359,
+   "2026-12-17T11:54:02.600055+00:00"
+  ],
+  "gh:aquasecurity/trivy": [
+   366,
+   "2026-12-17T11:54:02.600055+00:00"
   ]
  },
  "skips": {
@@ -13276,7 +13276,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 2,
-  "GitHub Trending": 41,
+  "GitHub Trending": 42,
   "Hacker News Feed": 116
  },
  "last_post": {
@@ -13322,23 +13322,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
-  "GitHub Trending": "2026-12-16T07:05:20.781645+00:00",
+  "GitHub Trending": "2026-12-17T12:04:56.595310+00:00",
   "Hacker News Feed": "2026-12-17T10:05:11.693566+00:00"
  },
  "posts": {
-  "7": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY"
-   ],
-   "title": "انتشار وصله امنیتی Tor برای مقابله با حملات گسترده DDoS",
-   "url": "https://forum.torproject.org/t/security-release-0-4-9-17/22454",
-   "at": "2026-11-16T03:53:48.712753+00:00",
-   "votes": {},
-   "message_id": 1572,
-   "chat_id": -1004399820759
-  },
   "8": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18966,8 +18953,22 @@
    "votes": {},
    "message_id": 2014,
    "chat_id": -1004399820759
+  },
+  "407": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "title": "ابزار متن‌باز Trivy برای اسکن جامع امنیتی در محیط‌های ابری و کانتینرها",
+   "url": "https://github.com/aquasecurity/trivy",
+   "at": "2026-12-17T11:54:05.038003+00:00",
+   "votes": {},
+   "message_id": 2015,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 407,
+ "next_post_id": 408,
  "last_update_id": 276814760
 }
