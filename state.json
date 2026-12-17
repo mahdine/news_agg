@@ -1,10 +1,5 @@
 {
  "seen": [
-  "3224888",
-  "f5818c671101ea9957d7ccbfd48aa311",
-  "https://www.neowin.net/news/ex-intel-ceo-pat-gelsinger-bets-on-breakthrough-ram-tech-to-fix-crisis-and-shortage-issues/",
-  "d0c89f3330f7d36558a57e6de5aff7f4",
-  "https://www.theregister.com/a/5306217",
   "dbb69f400d42f62ab032b193311f9c36",
   "hn:50299182",
   "597570a567fd32982ac2e7762e40f9f4",
@@ -2999,18 +2994,23 @@
   "hn:50937717",
   "tg:hacker_news_feed/134899",
   "tg:hacker_news_feed/134900",
-  "hn:50936753"
+  "hn:50936753",
+  "6b23ccb22eb4d25a9313e5ad",
+  "hn:50934184",
+  "tg:hacker_news_feed/134901",
+  "https://www.theverge.com/?p=1058002",
+  "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
  ],
  "posted": {
   "viral": 1143,
-  "editorial": 1145
+  "editorial": 1146
  },
  "recent_labels": [
-  "GitHub Trending",
   "Slashdot",
   "GitHub Trending",
   "9to5Mac",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Wired"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5886,21 +5886,22 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-17T17:19:41.828931+00:00"
+  },
+  {
+   "title": "جریمه سنگین ۲ میلیارد دلاری تیک‌تاک توسط اتحادیه اروپا به دلیل طراحی اعتیادآور",
+   "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+   "source": "Wired",
+   "label": "Wired",
+   "pool": "editorial",
+   "score": 0.94937,
+   "topics": [
+    "TECH",
+    "PRIVACY"
+   ],
+   "at": "2026-12-17T18:05:06.037751+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "analyzer",
-    "detectors",
-    "pcap",
-    "pcapanalyzer",
-    "problem",
-    "self-hosted"
-   ],
-   "at": "2026-11-22T03:58:13.794629+00:00",
-   "url": "github.com/sebaandrada-cell/pcapanalyzer"
-  },
   {
    "sig": [
     "gta",
@@ -10864,33 +10865,25 @@
    ],
    "at": "2026-12-17T17:19:41.828931+00:00",
    "url": "opencode.ai/changelog/v2.6.0"
+  },
+  {
+   "sig": [
+    "1.6",
+    "addictive",
+    "billion",
+    "design",
+    "europe",
+    "fine",
+    "fined",
+    "hit",
+    "record",
+    "tiktok"
+   ],
+   "at": "2026-12-17T18:05:06.037751+00:00",
+   "url": "wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design"
   }
  ],
  "snapshots": {
-  "hn:50836606": [
-   1238,
-   "2026-12-10T17:54:22.789526+00:00"
-  ],
-  "hn:50835942": [
-   595,
-   "2026-12-10T17:54:22.789526+00:00"
-  ],
-  "hn:50835309": [
-   275,
-   "2026-12-10T17:54:22.789526+00:00"
-  ],
-  "tg:hacker_news_feed/134660": [
-   198,
-   "2026-12-10T17:54:22.789526+00:00"
-  ],
-  "hn:50834275": [
-   66,
-   "2026-12-10T17:54:22.789526+00:00"
-  ],
-  "tg:hacker_news_feed/134662": [
-   158,
-   "2026-12-10T17:54:22.789526+00:00"
-  ],
   "hn:50835970": [
    118,
    "2026-12-10T17:54:22.789526+00:00"
@@ -13167,92 +13160,20 @@
    151,
    "2026-12-17T15:54:47.867797+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1270,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
   "tg:hacker_news_feed/134886": [
    152,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "tg:hacker_news_feed/134888": [
-   151,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "hn:50931374": [
-   508,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "hn:50932572": [
-   341,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "tg:hacker_news_feed/134891": [
-   165,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "gh:gofiber/fiber": [
-   388,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "gh:commaai/openpilot": [
-   264,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "hn:50934184": [
-   442,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "hn:50936183": [
-   773,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4umimzzocgj": [
-   88,
    "2026-12-17T16:54:15.433379+00:00"
   ],
   "hn:50936753": [
    577,
    "2026-12-17T16:54:15.433379+00:00"
   ],
-  "hn:50936130": [
-   220,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "hn:50935726": [
-   282,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "hn:50932698": [
-   138,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "tg:hacker_news_feed/134896": [
-   183,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4urie5ws62j": [
    236,
    "2026-12-17T16:54:15.433379+00:00"
   ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4upxdpjyu22": [
-   78,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4upppj3jr2r": [
-   177,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
   "hn:50937717": [
    97,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "hn:50936494": [
-   122,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "lobsters:epyska": [
-   25,
    "2026-12-17T16:54:15.433379+00:00"
   ],
   "tg:hacker_news_feed/134899": [
@@ -13263,9 +13184,105 @@
    173,
    "2026-12-17T16:54:15.433379+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1270,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "tg:hacker_news_feed/134888": [
+   151,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "hn:50931374": [
+   522,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "hn:50932572": [
+   342,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "tg:hacker_news_feed/134891": [
+   165,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "gh:gofiber/fiber": [
+   388,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "gh:commaai/openpilot": [
+   264,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "hn:50934184": [
+   471,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "hn:50936183": [
+   1032,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4umimzzocgj": [
+   99,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "hn:50936130": [
+   259,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "hn:50935726": [
+   300,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "hn:50932698": [
+   170,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "tg:hacker_news_feed/134896": [
+   184,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4upxdpjyu22": [
+   82,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4upppj3jr2r": [
+   190,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "hn:50936494": [
+   173,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "lobsters:epyska": [
+   28,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
   "tg:hacker_news_feed/134901": [
-   169,
-   "2026-12-17T16:54:15.433379+00:00"
+   185,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "hn:50938539": [
+   101,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "hn:50938286": [
+   102,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "tg:hacker_news_feed/134902": [
+   166,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "tg:hacker_news_feed/134903": [
+   168,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "tg:hacker_news_feed/134904": [
+   154,
+   "2026-12-17T17:54:10.108419+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4uy5qd2uk2m": [
+   131,
+   "2026-12-17T17:54:10.108419+00:00"
   ]
  },
  "skips": {
@@ -13299,7 +13316,7 @@
  "posts_by_label": {
   "Engadget": 53,
   "Neowin": 28,
-  "Wired": 28,
+  "Wired": 29,
   "TechRadar": 40,
   "Slashdot": 41,
   "404 Media": 79,
@@ -13345,7 +13362,7 @@
  "last_post": {
   "Engadget": "2026-12-17T02:05:00.945808+00:00",
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
-  "Wired": "2026-12-10T06:05:01.060869+00:00",
+  "Wired": "2026-12-17T18:05:06.037870+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
   "Slashdot": "2026-12-17T12:54:04.776230+00:00",
   "404 Media": "2026-12-16T17:05:54.384437+00:00",
@@ -13389,23 +13406,6 @@
   "Hacker News Feed": "2026-12-17T17:19:41.829079+00:00"
  },
  "posts": {
-  "12": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "title": "کشف آسیب‌پذیری خطرناک در افزونه uBlock Origin",
-   "url": "https://iter.ca/post/ubo-uxss/",
-   "at": "2026-11-16T08:53:44.877406+00:00",
-   "votes": {},
-   "message_id": 1577,
-   "chat_id": -1004399820759,
-   "reaction_counts": {
-    "👍": 1
-   }
-  },
   "13": {
    "label": "404 Media",
    "pool": "viral",
@@ -19025,8 +19025,22 @@
    "votes": {},
    "message_id": 2019,
    "chat_id": -1004399820759
+  },
+  "412": {
+   "label": "Wired",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "PRIVACY"
+   ],
+   "title": "جریمه سنگین ۲ میلیارد دلاری تیک‌تاک توسط اتحادیه اروپا به دلیل طراحی اعتیادآور",
+   "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+   "at": "2026-12-17T17:54:13.203508+00:00",
+   "votes": {},
+   "message_id": 2020,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 412,
+ "next_post_id": 413,
  "last_update_id": 276814760
 }
