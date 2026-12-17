@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.neowin.net/news/amazons-aws-revenue-surges-39-to-46-billion-but-massive-ai-spending-drains-cash-flow/",
-  "https://www.engadget.com/2301826/sony-is-working-on-a-film-adaptation-of-viral-indie-horror-game-mouthwashing/",
-  "https://yro.slashdot.org/story/26/10/29/193242/trumps-ctfc-steps-in-to-defend-kalshi-as-utah-brings-criminal-charges-against-execs?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.theregister.com/a/5306508",
   "VB8cqMArqiWGSuFLhMgk2H",
   "z3RYkZEfPdYLocDEaYPyPD",
@@ -2999,18 +2996,21 @@
   "gh:aquasecurity/trivy",
   "https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "lobsters:mpr6jg",
-  "ae2f3bb385fbc56540c0d9841fc06e0e"
+  "ae2f3bb385fbc56540c0d9841fc06e0e",
+  "tg:hacker_news_feed/134893",
+  "gh:BitterSecurity/Decepticon",
+  "gh:google-gemini/gemini-skills"
  ],
  "posted": {
-  "viral": 1141,
+  "viral": 1142,
   "editorial": 1144
  },
  "recent_labels": [
-  "Tom's Hardware",
   "Hacker News Feed",
   "The Hacker News",
   "GitHub Trending",
-  "Slashdot"
+  "Slashdot",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5849,27 +5849,21 @@
     "CENSORSHIP"
    ],
    "at": "2026-12-17T12:54:04.776097+00:00"
+  },
+  {
+   "title": "ابزار متن‌باز Decepticon برای تست نفوذ خودکار و عملیات Red Team",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.78746,
+   "topics": [
+    "SECURITY"
+   ],
+   "at": "2026-12-17T14:05:37.505606+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "difference",
-    "effort",
-    "gemini",
-    "high",
-    "hydrogen",
-    "model",
-    "same",
-    "significant",
-    "thinking",
-    "tip",
-    "very",
-    "xhigh"
-   ],
-   "at": "2026-11-21T21:11:24.894607+00:00",
-   "url": "bsky.app/profile/simonwillison.net/post/3n2tsb6pguk27"
-  },
   {
    "sig": [
     "anthropic",
@@ -10820,13 +10814,34 @@
    ],
    "at": "2026-12-17T12:54:04.776097+00:00",
    "url": "yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down"
+  },
+  {
+   "sig": [
+    "agent",
+    "api",
+    "autonomous",
+    "bittersecurity",
+    "decepticon",
+    "gemini",
+    "gemini-skills",
+    "google-gemini",
+    "hacking",
+    "interactions",
+    "model",
+    "python",
+    "red",
+    "sdk",
+    "skills",
+    "stars",
+    "team",
+    "today",
+    "total"
+   ],
+   "at": "2026-12-17T14:05:37.505606+00:00",
+   "url": "github.com/bittersecurity/decepticon"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134646": [
-   169,
-   "2026-12-10T12:54:03.871598+00:00"
-  ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4bolfv4jk24": [
    69,
    "2026-12-10T12:54:03.871598+00:00"
@@ -13159,30 +13174,6 @@
    366,
    "2026-12-17T11:54:02.600055+00:00"
   ],
-  "gh:BitterSecurity/Decepticon": [
-   1432,
-   "2026-12-17T12:54:02.371256+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1270,
-   "2026-12-17T12:54:02.371256+00:00"
-  ],
-  "tg:hacker_news_feed/134878": [
-   168,
-   "2026-12-17T12:54:02.371256+00:00"
-  ],
-  "tg:hacker_news_feed/134879": [
-   171,
-   "2026-12-17T12:54:02.371256+00:00"
-  ],
-  "tg:hacker_news_feed/134881": [
-   151,
-   "2026-12-17T12:54:02.371256+00:00"
-  ],
-  "tg:hacker_news_feed/134886": [
-   152,
-   "2026-12-17T12:54:02.371256+00:00"
-  ],
   "hn:50929378": [
    171,
    "2026-12-17T12:54:02.371256+00:00"
@@ -13191,37 +13182,65 @@
    126,
    "2026-12-17T12:54:02.371256+00:00"
   ],
+  "gh:BitterSecurity/Decepticon": [
+   1432,
+   "2026-12-17T13:54:03.544435+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1270,
+   "2026-12-17T13:54:03.544435+00:00"
+  ],
+  "tg:hacker_news_feed/134878": [
+   168,
+   "2026-12-17T13:54:03.544435+00:00"
+  ],
+  "tg:hacker_news_feed/134879": [
+   171,
+   "2026-12-17T13:54:03.544435+00:00"
+  ],
+  "tg:hacker_news_feed/134881": [
+   151,
+   "2026-12-17T13:54:03.544435+00:00"
+  ],
+  "tg:hacker_news_feed/134886": [
+   152,
+   "2026-12-17T13:54:03.544435+00:00"
+  ],
   "tg:hacker_news_feed/134888": [
    151,
-   "2026-12-17T12:54:02.371256+00:00"
+   "2026-12-17T13:54:03.544435+00:00"
   ],
   "hn:50931374": [
-   424,
-   "2026-12-17T12:54:02.371256+00:00"
+   440,
+   "2026-12-17T13:54:03.544435+00:00"
   ],
   "hn:50932572": [
-   283,
-   "2026-12-17T12:54:02.371256+00:00"
+   305,
+   "2026-12-17T13:54:03.544435+00:00"
   ],
   "tg:hacker_news_feed/134891": [
    162,
-   "2026-12-17T12:54:02.371256+00:00"
+   "2026-12-17T13:54:03.544435+00:00"
   ],
   "gh:google-gemini/gemini-skills": [
    242,
-   "2026-12-17T12:54:02.371256+00:00"
+   "2026-12-17T13:54:03.544435+00:00"
   ],
   "gh:gofiber/fiber": [
    388,
-   "2026-12-17T12:54:02.371256+00:00"
+   "2026-12-17T13:54:03.544435+00:00"
   ],
   "gh:commaai/openpilot": [
    359,
-   "2026-12-17T12:54:02.371256+00:00"
+   "2026-12-17T13:54:03.544435+00:00"
   ],
   "tg:hacker_news_feed/134893": [
-   159,
-   "2026-12-17T12:54:02.371256+00:00"
+   161,
+   "2026-12-17T13:54:03.544435+00:00"
+  ],
+  "hn:50934184": [
+   116,
+   "2026-12-17T13:54:03.544435+00:00"
   ]
  },
  "skips": {
@@ -13249,7 +13268,7 @@
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 53,
+  "Hacker News Feed": 54,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -13295,7 +13314,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 2,
-  "GitHub Trending": 42,
+  "GitHub Trending": 43,
   "Hacker News Feed": 116
  },
  "last_post": {
@@ -13341,26 +13360,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
-  "GitHub Trending": "2026-12-17T12:04:56.595310+00:00",
+  "GitHub Trending": "2026-12-17T14:05:37.505724+00:00",
   "Hacker News Feed": "2026-12-17T10:05:11.693566+00:00"
  },
  "posts": {
-  "9": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "TECH"
-   ],
-   "title": "مسدود شدن حساب کاربری در Stripe به دلیل تراکنش مشکوک",
-   "url": "https://news.ycombinator.com/item?id=50510042",
-   "at": "2026-11-16T05:53:44.975987+00:00",
-   "votes": {},
-   "message_id": 1574,
-   "chat_id": -1004399820759,
-   "reaction_counts": {
-    "👎": 1
-   }
-  },
   "10": {
    "label": "Lobsters",
    "pool": "viral",
@@ -18987,8 +18990,21 @@
    "votes": {},
    "message_id": 2016,
    "chat_id": -1004399820759
+  },
+  "409": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "SECURITY"
+   ],
+   "title": "ابزار متن‌باز Decepticon برای تست نفوذ خودکار و عملیات Red Team",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "at": "2026-12-17T13:54:07.905501+00:00",
+   "votes": {},
+   "message_id": 2017,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 409,
+ "next_post_id": 410,
  "last_update_id": 276814760
 }
