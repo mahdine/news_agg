@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1022934",
-  "https://www.techspot.com/news/114385-ai-buildout-carbon-bill-could-undo-15-years.html",
   "vNDGHu9pXBfW8MsuWgyZRW",
   "tTHsyPHVxMnPF3XuSpN7h7",
   "hn:50298964",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/134885",
   "https://hardware.slashdot.org/story/26/12/16/2331221/apple-scales-back-vision-pro-availability-as-employees-say-it-feels-like-a-dead-product?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "2089af35c011b428e2a9d341c2d3274a",
-  "https://www.theverge.com/?p=1057759"
+  "https://www.theverge.com/?p=1057759",
+  "tg:hacker_news_feed/134887",
+  "hn:50930674"
  ],
  "posted": {
-  "viral": 1138,
+  "viral": 1139,
   "editorial": 1141
  },
  "recent_labels": [
-  "Hacker News",
   "Slashdot",
   "Hacker News Feed",
   "TechRadar",
-  "Slashdot"
+  "Slashdot",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5771,22 +5771,21 @@
     "APPLE"
    ],
    "at": "2026-12-17T06:54:03.553238+00:00"
+  },
+  {
+   "title": "انتقاد جامعه ریاضی از رفتارهای غیرعلمی کارمند Anthropic",
+   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+   "source": "Proofs and Prompts",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.64502,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-17T08:05:48.681601+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "apparent",
-    "criminal",
-    "database",
-    "fbi",
-    "hack",
-    "investigating",
-    "reportedly"
-   ],
-   "at": "2026-11-21T12:54:00.289873+00:00",
-   "url": "bbc.com/news/articles/cvze7de86pk3o"
-  },
   {
    "sig": [
     "authority",
@@ -10730,13 +10729,20 @@
    ],
    "at": "2026-12-17T06:54:03.553238+00:00",
    "url": "hardware.slashdot.org/story/26/12/16/2331221/apple-scales-back-vision-pro-availability-as-employees-say-it-feels-like-a-dead-product"
+  },
+  {
+   "sig": [
+    "alp",
+    "anthropic",
+    "anti-scientific",
+    "behavior",
+    "condemn"
+   ],
+   "at": "2026-12-17T08:05:48.681601+00:00",
+   "url": "proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134642": [
-   186,
-   "2026-12-10T10:54:07.214366+00:00"
-  ],
   "hn:50831834": [
    332,
    "2026-12-10T10:54:07.214366+00:00"
@@ -13009,30 +13015,6 @@
    151,
    "2026-12-17T05:54:03.254121+00:00"
   ],
-  "gh:BitterSecurity/Decepticon": [
-   2614,
-   "2026-12-17T06:54:01.326047+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   753,
-   "2026-12-17T06:54:01.326047+00:00"
-  ],
-  "hn:50928210": [
-   521,
-   "2026-12-17T06:54:01.326047+00:00"
-  ],
-  "hn:50926329": [
-   82,
-   "2026-12-17T06:54:01.326047+00:00"
-  ],
-  "hn:50925298": [
-   506,
-   "2026-12-17T06:54:01.326047+00:00"
-  ],
-  "hn:50925121": [
-   464,
-   "2026-12-17T06:54:01.326047+00:00"
-  ],
   "hn:50924605": [
    302,
    "2026-12-17T06:54:01.326047+00:00"
@@ -13049,10 +13031,6 @@
    102,
    "2026-12-17T06:54:01.326047+00:00"
   ],
-  "lobsters:0tev1o": [
-   58,
-   "2026-12-17T06:54:01.326047+00:00"
-  ],
   "lobsters:m1joiz": [
    60,
    "2026-12-17T06:54:01.326047+00:00"
@@ -13065,73 +13043,105 @@
    166,
    "2026-12-17T06:54:01.326047+00:00"
   ],
+  "gh:BitterSecurity/Decepticon": [
+   2614,
+   "2026-12-17T07:54:51.104165+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   753,
+   "2026-12-17T07:54:51.104165+00:00"
+  ],
+  "hn:50928210": [
+   581,
+   "2026-12-17T07:54:51.104165+00:00"
+  ],
+  "hn:50926329": [
+   82,
+   "2026-12-17T07:54:51.104165+00:00"
+  ],
+  "hn:50925298": [
+   525,
+   "2026-12-17T07:54:51.104165+00:00"
+  ],
+  "hn:50925121": [
+   510,
+   "2026-12-17T07:54:51.104165+00:00"
+  ],
+  "lobsters:0tev1o": [
+   58,
+   "2026-12-17T07:54:51.104165+00:00"
+  ],
   "tg:hacker_news_feed/134868": [
-   202,
-   "2026-12-17T06:54:01.326047+00:00"
+   205,
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "tg:hacker_news_feed/134869": [
-   204,
-   "2026-12-17T06:54:01.326047+00:00"
+   205,
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "tg:hacker_news_feed/134870": [
    197,
-   "2026-12-17T06:54:01.326047+00:00"
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "tg:hacker_news_feed/134871": [
-   161,
-   "2026-12-17T06:54:01.326047+00:00"
+   162,
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "tg:hacker_news_feed/134872": [
    158,
-   "2026-12-17T06:54:01.326047+00:00"
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "tg:hacker_news_feed/134873": [
    161,
-   "2026-12-17T06:54:01.326047+00:00"
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "hn:50928992": [
-   172,
-   "2026-12-17T06:54:01.326047+00:00"
+   201,
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "hn:50927987": [
-   79,
-   "2026-12-17T06:54:01.326047+00:00"
+   84,
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "tg:hacker_news_feed/134878": [
-   157,
-   "2026-12-17T06:54:01.326047+00:00"
+   163,
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "tg:hacker_news_feed/134879": [
-   166,
-   "2026-12-17T06:54:01.326047+00:00"
+   167,
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "tg:hacker_news_feed/134881": [
    151,
-   "2026-12-17T06:54:01.326047+00:00"
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "hn:50930674": [
-   438,
-   "2026-12-17T06:54:01.326047+00:00"
+   666,
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "tg:hacker_news_feed/134886": [
    152,
-   "2026-12-17T06:54:01.326047+00:00"
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "hn:50929378": [
-   87,
-   "2026-12-17T06:54:01.326047+00:00"
+   113,
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "lobsters:mpr6jg": [
-   29,
-   "2026-12-17T06:54:01.326047+00:00"
+   46,
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "tg:hacker_news_feed/134887": [
-   162,
-   "2026-12-17T06:54:01.326047+00:00"
+   176,
+   "2026-12-17T07:54:51.104165+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4trwzftv22e": [
-   69,
-   "2026-12-17T06:54:01.326047+00:00"
+   76,
+   "2026-12-17T07:54:51.104165+00:00"
+  ],
+  "tg:hacker_news_feed/134888": [
+   151,
+   "2026-12-17T07:54:51.104165+00:00"
   ]
  },
  "skips": {
@@ -13206,7 +13216,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 41,
-  "Hacker News Feed": 114
+  "Hacker News Feed": 115
  },
  "last_post": {
   "Engadget": "2026-12-17T02:05:00.945808+00:00",
@@ -13252,23 +13262,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-16T07:05:20.781645+00:00",
-  "Hacker News Feed": "2026-12-17T04:54:04.320071+00:00"
+  "Hacker News Feed": "2026-12-17T08:05:48.681756+00:00"
  },
  "posts": {
-  "1": {
-   "label": "E2E Test",
-   "pool": "editorial",
-   "topics": [
-    "TECH"
-   ],
-   "title": "تست بازخورد",
-   "url": "https://github.com/mahdine/news_agg",
-   "at": "2026-11-15T11:03:40.400731+00:00",
-   "votes": {},
-   "message_id": 1554,
-   "chat_id": -1004399820759,
-   "poll_id": "6039347587297839348"
-  },
   "2": {
    "label": "Lobsters",
    "pool": "viral",
@@ -13511,19 +13507,6 @@
    "message_id": 1584,
    "chat_id": -1004399820759
   },
-  "20": {
-   "label": "Lobsters",
-   "pool": "viral",
-   "topics": [
-    "TECH"
-   ],
-   "title": "ابهام در رتبه‌بندی عجیب یک دامین ناشناس در لیست Majestic Million",
-   "url": "https://jack.cab/blog/siterate.html",
-   "at": "2026-11-16T18:02:18.693691+00:00",
-   "votes": {},
-   "message_id": 1586,
-   "chat_id": -1004399820759
-  },
   "21": {
    "label": "Lobsters",
    "pool": "viral",
@@ -13535,6 +13518,19 @@
    "at": "2026-11-16T17:53:57.727908+00:00",
    "votes": {},
    "message_id": 1585,
+   "chat_id": -1004399820759
+  },
+  "20": {
+   "label": "Lobsters",
+   "pool": "viral",
+   "topics": [
+    "TECH"
+   ],
+   "title": "ابهام در رتبه‌بندی عجیب یک دامین ناشناس در لیست Majestic Million",
+   "url": "https://jack.cab/blog/siterate.html",
+   "at": "2026-11-16T18:02:18.693691+00:00",
+   "votes": {},
+   "message_id": 1586,
    "chat_id": -1004399820759
   },
   "22": {
@@ -18901,8 +18897,21 @@
    "votes": {},
    "message_id": 2010,
    "chat_id": -1004399820759
+  },
+  "403": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI"
+   ],
+   "title": "انتقاد جامعه ریاضی از رفتارهای غیرعلمی کارمند Anthropic",
+   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+   "at": "2026-12-17T07:54:52.946028+00:00",
+   "votes": {},
+   "message_id": 2011,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 403,
+ "next_post_id": 404,
  "last_update_id": 276814760
 }
