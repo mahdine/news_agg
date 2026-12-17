@@ -1,7 +1,5 @@
 {
  "seen": [
-  "GYmxgiA5fRgvA4WPCBC9qZ",
-  "sLULQSzgCvxYC8NoGHqXJK",
   "https://thehackernews.com/2026/10/binance-suffers-security-breach.html",
   "3224844",
   "https://www.androidpolice.com/android-17-qpr3-beta-3-puts-useful-pixel-features-back-menu/",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/134895",
   "u8iRdwA9CkLPnpikNQVh5Z",
   "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
-  "https://www.neowin.net/news/shadow-library-annas-archive-might-shut-down-for-good-after-suspected-enforcement-action/"
+  "https://www.neowin.net/news/shadow-library-annas-archive-might-shut-down-for-good-after-suspected-enforcement-action/",
+  "https://9to5mac.com/?p=1089542",
+  "https://www.theverge.com/?p=1058134"
  ],
  "posted": {
   "viral": 1142,
-  "editorial": 1144
+  "editorial": 1145
  },
  "recent_labels": [
-  "Hacker News Feed",
   "The Hacker News",
   "GitHub Trending",
   "Slashdot",
-  "GitHub Trending"
+  "GitHub Trending",
+  "9to5Mac"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5861,29 +5861,22 @@
     "SECURITY"
    ],
    "at": "2026-12-17T14:05:37.505606+00:00"
+  },
+  {
+   "title": "به‌روزرسانی اپلیکیشن Halide با بهبود سرعت عکاسی و قابلیت‌های جدید",
+   "url": "https://9to5mac.com/2026/12/16/halide-3-5-iphone-camera-star-ratings/",
+   "source": "9to5Mac",
+   "label": "9to5Mac",
+   "pool": "editorial",
+   "score": 0.52638,
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "at": "2026-12-17T16:05:45.546737+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "anthropic",
-    "because",
-    "believe",
-    "building",
-    "famous",
-    "folks",
-    "gods",
-    "going",
-    "machine",
-    "math",
-    "openai",
-    "problems",
-    "remember",
-    "want"
-   ],
-   "at": "2026-11-22T01:53:58.115145+00:00",
-   "url": "bsky.app/profile/emilymbender.bsky.social/post/3n2ucwmctac2c"
-  },
   {
    "sig": [
     "architecture",
@@ -10839,41 +10832,27 @@
    ],
    "at": "2026-12-17T14:05:37.505606+00:00",
    "url": "github.com/bittersecurity/decepticon"
+  },
+  {
+   "sig": [
+    "3.5",
+    "app",
+    "best",
+    "camera",
+    "capturing",
+    "easier",
+    "faster",
+    "halide",
+    "iphone",
+    "photos",
+    "pick",
+    "take"
+   ],
+   "at": "2026-12-17T16:05:45.546737+00:00",
+   "url": "9to5mac.com/2026/12/16/halide-3-5-iphone-camera-star-ratings"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134648": [
-   165,
-   "2026-12-10T14:54:16.554422+00:00"
-  ],
-  "hn:50837118": [
-   1705,
-   "2026-12-10T14:54:16.554422+00:00"
-  ],
-  "tg:hacker_news_feed/134661": [
-   296,
-   "2026-12-10T14:54:16.554422+00:00"
-  ],
-  "lobsters:ojdbod": [
-   39,
-   "2026-12-10T15:54:09.821083+00:00"
-  ],
-  "hn:50839045": [
-   217,
-   "2026-12-10T15:54:09.821083+00:00"
-  ],
-  "tg:hacker_news_feed/134649": [
-   156,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "hn:50834014": [
-   88,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
-  "hn:50833907": [
-   89,
-   "2026-12-10T16:54:06.786738+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4dcgmefnc2s": [
    60,
    "2026-12-10T16:54:06.786738+00:00"
@@ -13174,56 +13153,12 @@
    161,
    "2026-12-17T13:54:03.544435+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1270,
-   "2026-12-17T14:54:12.188875+00:00"
-  ],
   "tg:hacker_news_feed/134878": [
    171,
    "2026-12-17T14:54:12.188875+00:00"
   ],
   "tg:hacker_news_feed/134879": [
    173,
-   "2026-12-17T14:54:12.188875+00:00"
-  ],
-  "tg:hacker_news_feed/134881": [
-   151,
-   "2026-12-17T14:54:12.188875+00:00"
-  ],
-  "tg:hacker_news_feed/134886": [
-   152,
-   "2026-12-17T14:54:12.188875+00:00"
-  ],
-  "tg:hacker_news_feed/134888": [
-   151,
-   "2026-12-17T14:54:12.188875+00:00"
-  ],
-  "hn:50931374": [
-   457,
-   "2026-12-17T14:54:12.188875+00:00"
-  ],
-  "hn:50932572": [
-   321,
-   "2026-12-17T14:54:12.188875+00:00"
-  ],
-  "tg:hacker_news_feed/134891": [
-   163,
-   "2026-12-17T14:54:12.188875+00:00"
-  ],
-  "gh:gofiber/fiber": [
-   388,
-   "2026-12-17T14:54:12.188875+00:00"
-  ],
-  "gh:commaai/openpilot": [
-   264,
-   "2026-12-17T14:54:12.188875+00:00"
-  ],
-  "hn:50934184": [
-   207,
-   "2026-12-17T14:54:12.188875+00:00"
-  ],
-  "hn:50936183": [
-   98,
    "2026-12-17T14:54:12.188875+00:00"
   ],
   "hn:50935665": [
@@ -13238,9 +13173,85 @@
    110,
    "2026-12-17T14:54:12.188875+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1270,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "tg:hacker_news_feed/134881": [
+   151,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "tg:hacker_news_feed/134886": [
+   152,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "tg:hacker_news_feed/134888": [
+   151,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "hn:50931374": [
+   483,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "hn:50932572": [
+   334,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "tg:hacker_news_feed/134891": [
+   165,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "gh:gofiber/fiber": [
+   388,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "gh:commaai/openpilot": [
+   264,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "hn:50934184": [
+   379,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "hn:50936183": [
+   467,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4umimzzocgj": [
-   80,
-   "2026-12-17T14:54:12.188875+00:00"
+   83,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "hn:50936753": [
+   235,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "hn:50936130": [
+   136,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "hn:50935726": [
+   257,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "hn:50932698": [
+   106,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "tg:hacker_news_feed/134896": [
+   180,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4urie5ws62j": [
+   148,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4upxdpjyu22": [
+   63,
+   "2026-12-17T15:54:47.867797+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4upppj3jr2r": [
+   141,
+   "2026-12-17T15:54:47.867797+00:00"
   ]
  },
  "skips": {
@@ -13285,7 +13296,7 @@
   "Lobsters": 37,
   "Tom's Hardware": 45,
   "ZDNet": 7,
-  "9to5Mac": 22,
+  "9to5Mac": 23,
   "EFF": 3,
   "Hacker News": 250,
   "TechSpot": 26,
@@ -13331,7 +13342,7 @@
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
   "Tom's Hardware": "2026-12-17T09:05:07.617132+00:00",
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
-  "9to5Mac": "2026-12-15T12:05:39.474077+00:00",
+  "9to5Mac": "2026-12-17T16:05:45.546865+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-17T03:05:16.730695+00:00",
   "TechSpot": "2026-12-15T10:04:49.066121+00:00",
@@ -13364,23 +13375,6 @@
   "Hacker News Feed": "2026-12-17T10:05:11.693566+00:00"
  },
  "posts": {
-  "10": {
-   "label": "Lobsters",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "RUST"
-   ],
-   "title": "انتشار نسخه ۱.۰ کتابخانه مدیریت زمان Jiff برای زبان Rust",
-   "url": "https://burntsushi.net/jiff/",
-   "at": "2026-11-16T06:53:49.848414+00:00",
-   "votes": {},
-   "message_id": 1575,
-   "chat_id": -1004399820759,
-   "reaction_counts": {
-    "👎": 1
-   }
-  },
   "11": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19003,8 +18997,22 @@
    "votes": {},
    "message_id": 2017,
    "chat_id": -1004399820759
+  },
+  "410": {
+   "label": "9to5Mac",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "title": "به‌روزرسانی اپلیکیشن Halide با بهبود سرعت عکاسی و قابلیت‌های جدید",
+   "url": "https://9to5mac.com/2026/12/16/halide-3-5-iphone-camera-star-ratings/",
+   "at": "2026-12-17T15:54:52.092301+00:00",
+   "votes": {},
+   "message_id": 2018,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 410,
+ "next_post_id": 411,
  "last_update_id": 276814760
 }
