@@ -4,3 +4,8 @@ __pycache__/
 *.pyc
 .venv/
 ai-guide/
+# scratch files from parallel/diagnostic sessions — never canonical
+.tmp
+config_demo.yaml
+state_dbg.json
+state_demo.json
