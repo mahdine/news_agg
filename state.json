@@ -1,7 +1,5 @@
 {
  "seen": [
-  "6adf42d8f94165248bb604e5",
-  "6ad7b1c0f2f6fb121ecbf205",
   "https://www.theregister.com/a/5306460",
   "MhKgfMWDfYnjhDfEHhZN7J",
   "ce37b3d5dc775d2a9837a2612d6c7764",
@@ -2999,18 +2997,20 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xarh2sgk2y",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcfr7hms2y",
   "https://openai.com/index/introducing-gpt-live-1-2",
-  "hn:50953208"
+  "hn:50953208",
+  "tg:hacker_news_feed/134939",
+  "hn:50951711"
  ],
  "posted": {
-  "viral": 1151,
+  "viral": 1152,
   "editorial": 1154
  },
  "recent_labels": [
-  "Filippo Valsorda",
   "TechSpot",
   "The Next Web",
   "404 Media",
-  "OpenAI"
+  "OpenAI",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4565,20 +4565,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-18T17:05:17.992763+00:00"
+  },
+  {
+   "title": "نشت اطلاعات و اختلال در سرویس‌های میزبانی شرکت Contabo",
+   "url": "https://chalmovsky.com/posts/contabo",
+   "source": "chalmovsky.com",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.53209,
+   "topics": [
+    "SECURITY",
+    "BREACH"
+   ],
+   "at": "2026-12-18T18:05:20.594005+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "compiled",
-    "kernel",
-    "linux",
-    "real",
-    "webassembly"
-   ],
-   "at": "2026-11-22T15:05:06.212239+00:00",
-   "url": "github.com/pithings/unkernel"
-  },
   {
    "sig": [
     "built",
@@ -9561,17 +9563,21 @@
    ],
    "at": "2026-12-18T17:05:17.992763+00:00",
    "url": "openai.com/index/introducing-gpt-live-1-2"
+  },
+  {
+   "sig": [
+    "bad",
+    "contabo",
+    "know",
+    "like",
+    "pwned",
+    "too"
+   ],
+   "at": "2026-12-18T18:05:20.594005+00:00",
+   "url": "chalmovsky.com/posts/contabo"
   }
  ],
  "snapshots": {
-  "hn:50852885": [
-   253,
-   "2026-12-11T16:53:50.923187+00:00"
-  ],
-  "tg:hacker_news_feed/134709": [
-   152,
-   "2026-12-11T16:53:50.923187+00:00"
-  ],
   "hn:50849320": [
    510,
    "2026-12-11T17:54:06.512767+00:00"
@@ -11848,121 +11854,129 @@
    276,
    "2026-12-18T15:54:02.119809+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1179,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "tg:hacker_news_feed/134926": [
-   163,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "hn:50948647": [
-   588,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "gh:Leonxlnx/cinetic": [
-   768,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "lobsters:xqvw36": [
-   47,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n4wmrppu522i": [
-   17,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "hn:50950000": [
-   893,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "hn:50948271": [
-   169,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "tg:hacker_news_feed/134929": [
-   156,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "tg:hacker_news_feed/134930": [
-   179,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "tg:hacker_news_feed/134931": [
-   167,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "tg:hacker_news_feed/134932": [
-   160,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "tg:hacker_news_feed/134933": [
-   163,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "tg:hacker_news_feed/134934": [
-   161,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "hn:50950493": [
-   265,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "tg:hacker_news_feed/134935": [
-   151,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xaagqpjk2y": [
-   208,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "hn:50951711": [
-   252,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "lobsters:iqgmqg": [
-   66,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcgzujz42y": [
-   254,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xagczc6m22": [
-   177,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
   "hn:50953208": [
    178,
    "2026-12-18T16:54:19.115208+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1179,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "tg:hacker_news_feed/134926": [
+   163,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "hn:50948647": [
+   632,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "gh:Leonxlnx/cinetic": [
+   768,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "lobsters:xqvw36": [
+   50,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n4wmrppu522i": [
+   19,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "hn:50950000": [
+   957,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "hn:50948271": [
+   169,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "tg:hacker_news_feed/134929": [
+   156,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "tg:hacker_news_feed/134930": [
+   179,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "tg:hacker_news_feed/134931": [
+   169,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "tg:hacker_news_feed/134932": [
+   160,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "tg:hacker_news_feed/134933": [
+   163,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "tg:hacker_news_feed/134934": [
+   163,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "hn:50950493": [
+   330,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "tg:hacker_news_feed/134935": [
+   151,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xaagqpjk2y": [
+   223,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "hn:50951711": [
+   295,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "lobsters:iqgmqg": [
+   81,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcgzujz42y": [
+   320,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xagczc6m22": [
+   183,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
   "hn:50952582": [
-   165,
-   "2026-12-18T16:54:19.115208+00:00"
+   179,
+   "2026-12-18T17:54:23.120754+00:00"
   ],
   "hn:50951473": [
-   80,
-   "2026-12-18T16:54:19.115208+00:00"
+   87,
+   "2026-12-18T17:54:23.120754+00:00"
   ],
   "hn:50949205": [
-   116,
-   "2026-12-18T16:54:19.115208+00:00"
+   127,
+   "2026-12-18T17:54:23.120754+00:00"
   ],
   "tg:hacker_news_feed/134938": [
-   157,
-   "2026-12-18T16:54:19.115208+00:00"
+   165,
+   "2026-12-18T17:54:23.120754+00:00"
   ],
   "tg:hacker_news_feed/134939": [
    155,
-   "2026-12-18T16:54:19.115208+00:00"
+   "2026-12-18T17:54:23.120754+00:00"
   ],
   "tg:hacker_news_feed/134940": [
-   156,
-   "2026-12-18T16:54:19.115208+00:00"
+   159,
+   "2026-12-18T17:54:23.120754+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xe3mfngk2h": [
-   114,
-   "2026-12-18T16:54:19.115208+00:00"
+   177,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "lobsters:rdx7ps": [
+   30,
+   "2026-12-18T17:54:23.120754+00:00"
+  ],
+  "tg:hacker_news_feed/134944": [
+   150,
+   "2026-12-18T17:54:23.120754+00:00"
   ]
  },
  "skips": {
@@ -12037,7 +12051,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 44,
-  "Hacker News Feed": 119
+  "Hacker News Feed": 120
  },
  "last_post": {
   "Engadget": "2026-12-17T02:05:00.945808+00:00",
@@ -12083,26 +12097,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-18T08:05:23.214914+00:00",
-  "Hacker News Feed": "2026-12-18T12:05:17.438839+00:00"
+  "Hacker News Feed": "2026-12-18T18:05:20.594091+00:00"
  },
  "posts": {
-  "29": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "OPENSOURCE"
-   ],
-   "title": "معرفی پلتفرم متن‌باز Sutra-OS برای مدیریت داده‌ها و مدل‌سازی هستی‌شناختی",
-   "url": "https://github.com/0nelight/sutra-os",
-   "at": "2026-11-17T07:53:52.274508+00:00",
-   "votes": {},
-   "message_id": 1594,
-   "chat_id": -1004399820759,
-   "reaction_counts": {
-    "🔥": 1
-   }
-  },
   "30": {
    "label": "Lobsters",
    "pool": "viral",
@@ -17713,8 +17710,22 @@
    "votes": {},
    "message_id": 2037,
    "chat_id": -1004399820759
+  },
+  "429": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "BREACH"
+   ],
+   "title": "نشت اطلاعات و اختلال در سرویس‌های میزبانی شرکت Contabo",
+   "url": "https://chalmovsky.com/posts/contabo",
+   "at": "2026-12-18T17:54:24.828735+00:00",
+   "votes": {},
+   "message_id": 2038,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 429,
+ "next_post_id": 430,
  "last_update_id": 276814760
 }
