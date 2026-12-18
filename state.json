@@ -1,6 +1,5 @@
 {
  "seen": [
-  "qnn2oQjHQzgPKiP2SbBxcC",
   "10611cc3bb39d096644fd0a9aa5bfe29",
   "3224998",
   "a95f7f6377e61615f6b66616c5f61ef2",
@@ -2999,18 +2998,19 @@
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vcnlfths2a",
   "hn:50942178",
   "lobsters:bkiyn5",
-  "tg:hacker_news_feed/134920"
+  "tg:hacker_news_feed/134920",
+  "hn:50943084"
  ],
  "posted": {
-  "viral": 1144,
+  "viral": 1145,
   "editorial": 1146
  },
  "recent_labels": [
-  "GitHub Trending",
   "9to5Mac",
   "Hacker News Feed",
   "Wired",
-  "Filippo Valsorda"
+  "Filippo Valsorda",
+  "Hacker News"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5912,26 +5912,22 @@
     "CRYPTO"
    ],
    "at": "2026-12-18T02:05:47.107405+00:00"
+  },
+  {
+   "title": "تردید در ادعاهای اغراق‌آمیز مدیران شرکت‌های هوش مصنوعی",
+   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+   "source": "coryalthoff.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.21004,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-18T03:05:18.144936+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "deploying",
-    "inference",
-    "open",
-    "openvino",
-    "openvinotoolkit",
-    "optimizing",
-    "source",
-    "stars",
-    "today",
-    "toolkit",
-    "total"
-   ],
-   "at": "2026-11-22T05:58:13.868632+00:00",
-   "url": "github.com/openvinotoolkit/openvino"
-  },
   {
    "sig": [
     "byte",
@@ -10894,13 +10890,19 @@
    ],
    "at": "2026-12-18T02:05:47.107405+00:00",
    "url": "blog.magnolia-ca.eu/hello"
+  },
+  {
+   "sig": [
+    "companies",
+    "loud",
+    "part",
+    "quiet"
+   ],
+   "at": "2026-12-18T03:05:18.144936+00:00",
+   "url": "coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134675": [
-   153,
-   "2026-12-11T05:54:11.733724+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4dj4p5qup26": [
    372,
    "2026-12-11T05:54:11.733724+00:00"
@@ -13101,28 +13103,12 @@
    185,
    "2026-12-17T17:54:10.108419+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1265,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "gh:gofiber/fiber": [
-   385,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "gh:commaai/openpilot": [
-   218,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
   "hn:50936183": [
    1986,
    "2026-12-18T01:54:35.714236+00:00"
   ],
   "hn:50936130": [
    406,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134896": [
-   187,
    "2026-12-18T01:54:35.714236+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4upxdpjyu22": [
@@ -13137,64 +13123,8 @@
    195,
    "2026-12-18T01:54:35.714236+00:00"
   ],
-  "hn:50938539": [
-   769,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "hn:50938286": [
-   482,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134902": [
-   176,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134903": [
-   190,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134904": [
-   165,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4uy5qd2uk2m": [
-   274,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "hn:50943084": [
-   451,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "hn:50942394": [
-   410,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
   "hn:50942178": [
    199,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "hn:50940265": [
-   168,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "hn:50939470": [
-   87,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "hn:50939439": [
-   639,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "hn:50939388": [
-   443,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "hn:50938897": [
-   310,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "hn:50938459": [
-   207,
    "2026-12-18T01:54:35.714236+00:00"
   ],
   "hn:50935927": [
@@ -13209,93 +13139,169 @@
    112,
    "2026-12-18T01:54:35.714236+00:00"
   ],
-  "lobsters:356p4z": [
-   41,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134905": [
-   163,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134906": [
-   159,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134907": [
-   170,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134909": [
-   159,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134910": [
-   166,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134911": [
-   153,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134913": [
-   150,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134914": [
-   211,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134915": [
-   172,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134916": [
-   154,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134917": [
-   158,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134918": [
-   159,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134919": [
-   155,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
   "tg:hacker_news_feed/134920": [
    158,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4vdwembaa2g": [
-   139,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4v3kc2xbo2j": [
-   224,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4usgyz5ec2w": [
-   61,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vmblpymc2m": [
-   35,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4veonakcc2e": [
-   153,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vgb3towk2a": [
-   96,
    "2026-12-18T01:54:35.714236+00:00"
   ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vcnlfths2a": [
    739,
    "2026-12-18T01:54:35.714236+00:00"
+  ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1265,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "gh:gofiber/fiber": [
+   385,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "gh:commaai/openpilot": [
+   218,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134896": [
+   187,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "hn:50938539": [
+   782,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "hn:50938286": [
+   485,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134902": [
+   176,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134903": [
+   190,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134904": [
+   167,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4uy5qd2uk2m": [
+   280,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "hn:50943084": [
+   468,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "hn:50942394": [
+   436,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "hn:50940265": [
+   171,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "hn:50939470": [
+   87,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "hn:50939439": [
+   686,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "hn:50939388": [
+   445,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "hn:50938897": [
+   314,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "hn:50938459": [
+   210,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "lobsters:356p4z": [
+   43,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134905": [
+   163,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134906": [
+   159,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134907": [
+   170,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134909": [
+   159,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134910": [
+   167,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134911": [
+   153,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134913": [
+   150,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134914": [
+   215,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134915": [
+   172,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134916": [
+   154,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134917": [
+   158,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134918": [
+   159,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "tg:hacker_news_feed/134919": [
+   157,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4vdwembaa2g": [
+   139,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4v3kc2xbo2j": [
+   228,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4usgyz5ec2w": [
+   61,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vmblpymc2m": [
+   36,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4veonakcc2e": [
+   160,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vgb3towk2a": [
+   99,
+   "2026-12-18T02:54:19.165286+00:00"
+  ],
+  "hn:50938821": [
+   64,
+   "2026-12-18T02:54:19.165286+00:00"
   ]
  },
  "skips": {
@@ -13342,7 +13348,7 @@
   "ZDNet": 7,
   "9to5Mac": 23,
   "EFF": 3,
-  "Hacker News": 250,
+  "Hacker News": 251,
   "TechSpot": 26,
   "The Hacker News": 46,
   "Latent Space": 8,
@@ -13388,7 +13394,7 @@
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-12-17T16:05:45.546865+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-17T03:05:16.730695+00:00",
+  "Hacker News": "2026-12-18T03:05:18.145056+00:00",
   "TechSpot": "2026-12-15T10:04:49.066121+00:00",
   "The Hacker News": "2026-12-17T11:20:01.959392+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -13419,19 +13425,6 @@
   "Hacker News Feed": "2026-12-17T17:19:41.829079+00:00"
  },
  "posts": {
-  "14": {
-   "label": "Lobsters",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "title": "ابزار بصری‌سازی و دستکاری حافظه پردازش‌های در حال اجرا",
-   "url": "https://citrons.xyz/journal/2026-04-13",
-   "at": "2026-11-16T10:53:53.844566+00:00",
-   "votes": {},
-   "message_id": 1579,
-   "chat_id": -1004399820759
-  },
   "15": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19049,8 +19042,22 @@
    "votes": {},
    "message_id": 2021,
    "chat_id": -1004399820759
+  },
+  "414": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "تردید در ادعاهای اغراق‌آمیز مدیران شرکت‌های هوش مصنوعی",
+   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+   "at": "2026-12-18T02:54:26.050297+00:00",
+   "votes": {},
+   "message_id": 2022,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 414,
+ "next_post_id": 415,
  "last_update_id": 276814760
 }
