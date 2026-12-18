@@ -1,7 +1,5 @@
 {
  "seen": [
-  "TheNextWeb=619be79acad9066b1db780f13a8f6b79",
-  "p2X5RSSYFmfSFdU7pepfie",
   "6adf42d8f94165248bb604e5",
   "6ad7b1c0f2f6fb121ecbf205",
   "https://www.theregister.com/a/5306460",
@@ -2999,18 +2997,20 @@
   "TheNextWeb=bea79f3371a5d7f46ba2f4a865758182",
   "https://www.theverge.com/?p=1059006",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xarh2sgk2y",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcfr7hms2y"
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcfr7hms2y",
+  "https://openai.com/index/introducing-gpt-live-1-2",
+  "hn:50953208"
  ],
  "posted": {
   "viral": 1151,
-  "editorial": 1153
+  "editorial": 1154
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Filippo Valsorda",
   "TechSpot",
   "The Next Web",
-  "404 Media"
+  "404 Media",
+  "OpenAI"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4551,23 +4551,23 @@
     "CHATBOT"
    ],
    "at": "2026-12-18T16:04:57.075960+00:00"
+  },
+  {
+   "title": "عرضه‌ی مدل GPT-Live-1.2 با قابلیت پردازش هم‌زمان ویدیو و صدا",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI",
+   "label": "OpenAI",
+   "pool": "editorial",
+   "score": 0.68232,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-18T17:05:17.992763+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "conflicts",
-    "evaluating",
-    "framing",
-    "gender-asymmetric",
-    "harsher",
-    "llms",
-    "male",
-    "moral"
-   ],
-   "at": "2026-11-22T14:05:18.644301+00:00",
-   "url": "arxiv.org/abs/2606.14068"
-  },
   {
    "sig": [
     "compiled",
@@ -9550,41 +9550,20 @@
    ],
    "at": "2026-12-18T16:04:57.075960+00:00",
    "url": "404media.co/chinese-ai-video-generators-unleash-a-flood-of-new-nonconsensual-porn-3"
+  },
+  {
+   "sig": [
+    "1.2",
+    "full-duplex",
+    "gpt",
+    "live",
+    "video"
+   ],
+   "at": "2026-12-18T17:05:17.992763+00:00",
+   "url": "openai.com/index/introducing-gpt-live-1-2"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134691": [
-   173,
-   "2026-12-11T14:54:07.984906+00:00"
-  ],
-  "hn:50850750": [
-   340,
-   "2026-12-11T14:54:07.984906+00:00"
-  ],
-  "tg:hacker_news_feed/134707": [
-   151,
-   "2026-12-11T14:54:07.984906+00:00"
-  ],
-  "tg:hacker_news_feed/134692": [
-   201,
-   "2026-12-11T15:53:57.505073+00:00"
-  ],
-  "hn:50848651": [
-   188,
-   "2026-12-11T15:53:57.505073+00:00"
-  ],
-  "lobsters:ujrfur": [
-   38,
-   "2026-12-11T15:53:57.505073+00:00"
-  ],
-  "hn:50852005": [
-   2202,
-   "2026-12-11T15:53:57.505073+00:00"
-  ],
-  "tg:hacker_news_feed/134703": [
-   268,
-   "2026-12-11T15:53:57.505073+00:00"
-  ],
   "hn:50852885": [
    253,
    "2026-12-11T16:53:50.923187+00:00"
@@ -11857,88 +11836,8 @@
    1163,
    "2026-12-18T14:53:55.675355+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1179,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
   "hn:50946994": [
    202,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "tg:hacker_news_feed/134926": [
-   163,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "hn:50948647": [
-   506,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "gh:Leonxlnx/cinetic": [
-   768,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "lobsters:xqvw36": [
-   43,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n4wmrppu522i": [
-   17,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "hn:50950000": [
-   794,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "hn:50948271": [
-   166,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "tg:hacker_news_feed/134929": [
-   155,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "tg:hacker_news_feed/134930": [
-   179,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "tg:hacker_news_feed/134931": [
-   166,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "tg:hacker_news_feed/134932": [
-   159,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "tg:hacker_news_feed/134933": [
-   162,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "tg:hacker_news_feed/134934": [
-   161,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "hn:50950493": [
-   197,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "tg:hacker_news_feed/134935": [
-   151,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xaagqpjk2y": [
-   178,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "hn:50951711": [
-   131,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "lobsters:iqgmqg": [
-   39,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcgzujz42y": [
-   118,
    "2026-12-18T15:54:02.119809+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcfr7hms2y": [
@@ -11949,9 +11848,121 @@
    276,
    "2026-12-18T15:54:02.119809+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1179,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "tg:hacker_news_feed/134926": [
+   163,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "hn:50948647": [
+   588,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "gh:Leonxlnx/cinetic": [
+   768,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "lobsters:xqvw36": [
+   47,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n4wmrppu522i": [
+   17,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "hn:50950000": [
+   893,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "hn:50948271": [
+   169,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "tg:hacker_news_feed/134929": [
+   156,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "tg:hacker_news_feed/134930": [
+   179,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "tg:hacker_news_feed/134931": [
+   167,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "tg:hacker_news_feed/134932": [
+   160,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "tg:hacker_news_feed/134933": [
+   163,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "tg:hacker_news_feed/134934": [
+   161,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "hn:50950493": [
+   265,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "tg:hacker_news_feed/134935": [
+   151,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xaagqpjk2y": [
+   208,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "hn:50951711": [
+   252,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "lobsters:iqgmqg": [
+   66,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcgzujz42y": [
+   254,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xagczc6m22": [
-   158,
-   "2026-12-18T15:54:02.119809+00:00"
+   177,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "hn:50953208": [
+   178,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "hn:50952582": [
+   165,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "hn:50951473": [
+   80,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "hn:50949205": [
+   116,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "tg:hacker_news_feed/134938": [
+   157,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "tg:hacker_news_feed/134939": [
+   155,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "tg:hacker_news_feed/134940": [
+   156,
+   "2026-12-18T16:54:19.115208+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xe3mfngk2h": [
+   114,
+   "2026-12-18T16:54:19.115208+00:00"
   ]
  },
  "skips": {
@@ -12019,7 +12030,7 @@
   "CNews": 52,
   "Emily M. Bender": 8,
   "antirez": 6,
-  "OpenAI": 4,
+  "OpenAI": 5,
   "Hugging Face": 2,
   "Access Now": 1,
   "Google AI": 3,
@@ -12065,7 +12076,7 @@
   "CNews": "2026-11-13T11:54:14.744898+00:00",
   "Emily M. Bender": "2026-12-15T06:54:02.895575+00:00",
   "antirez": "2026-11-14T17:53:47.726773+00:00",
-  "OpenAI": "2026-12-13T05:04:53.496756+00:00",
+  "OpenAI": "2026-12-18T17:05:17.992889+00:00",
   "Hugging Face": "2026-11-11T05:54:17.268131+00:00",
   "Access Now": "2026-11-05T10:54:49.232575+00:00",
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
@@ -12075,23 +12086,6 @@
   "Hacker News Feed": "2026-12-18T12:05:17.438839+00:00"
  },
  "posts": {
-  "28": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "GAMEDEV"
-   ],
-   "title": "تلاش برای ارتقای کیفیت گرافیکی Three.js به سطح موتورهای بازی‌سازی AAA",
-   "url": "https://ben3d.ca/blog/building-the-aaa-lighting-pipeline-in-threejs",
-   "at": "2026-11-17T06:53:44.610738+00:00",
-   "votes": {},
-   "message_id": 1593,
-   "chat_id": -1004399820759,
-   "reaction_counts": {
-    "👎": 1
-   }
-  },
   "29": {
    "label": "Hacker News",
    "pool": "viral",
@@ -17704,8 +17698,23 @@
    "votes": {},
    "message_id": 2036,
    "chat_id": -1004399820759
+  },
+  "428": {
+   "label": "OpenAI",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "عرضه‌ی مدل GPT-Live-1.2 با قابلیت پردازش هم‌زمان ویدیو و صدا",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "at": "2026-12-18T16:54:21.552768+00:00",
+   "votes": {},
+   "message_id": 2037,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 428,
+ "next_post_id": 429,
  "last_update_id": 276814760
 }
