@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1022880",
-  "6ae244377d6f8605eb141fbb",
   "https://www.technologyreview.com/?p=1147838",
   "hn:50301479",
   "6ae20d592d9463895560aff8",
@@ -2999,18 +2997,20 @@
   "gh:commaai/openpilot",
   "hn:50947359",
   "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-  "https://www.securityweek.com/?p=51574"
+  "https://www.securityweek.com/?p=51574",
+  "YMRNgv9548zbJNo8tABSdb",
+  "https://www.techspot.com/news/115027-foxconn-subsidiary-fires-workers-over-theft-600000-nvidia.html"
  ],
  "posted": {
   "viral": 1148,
-  "editorial": 1150
+  "editorial": 1151
  },
  "recent_labels": [
-  "Hacker News Feed",
   "vc.ru",
   "GitHub Trending",
   "Hacker News",
-  "The Hacker News"
+  "The Hacker News",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -6016,19 +6016,22 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-18T10:05:11.103895+00:00"
+  },
+  {
+   "title": "اخراج کارکنان فاکس‌کان به دلیل سرقت تراشه‌های هوش مصنوعی انویدیا",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.32233,
+   "topics": [
+    "SECURITY",
+    "CHIP"
+   ],
+   "at": "2026-12-18T11:04:59.183453+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "runtime",
-    "show",
-    "without",
-    "zero"
-   ],
-   "at": "2026-11-22T09:03:52.658584+00:00",
-   "url": "onurgumus.github.io/zero-csharp/index"
-  },
   {
    "sig": [
     "above",
@@ -10986,17 +10989,29 @@
    ],
    "at": "2026-12-18T10:05:11.103895+00:00",
    "url": "thehackernews.com/2026/12/sonicwall-warns-of-suspected"
+  },
+  {
+   "sig": [
+    "b200",
+    "china",
+    "chips",
+    "employees",
+    "fires",
+    "foxconn",
+    "gpus",
+    "nvidia",
+    "smuggled",
+    "stealing",
+    "subsidiary",
+    "theft",
+    "were",
+    "workers"
+   ],
+   "at": "2026-12-18T11:04:59.183453+00:00",
+   "url": "tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134680": [
-   177,
-   "2026-12-11T08:54:15.145659+00:00"
-  ],
-  "tg:hacker_news_feed/134681": [
-   151,
-   "2026-12-11T08:54:15.145659+00:00"
-  ],
   "lobsters:kv2avv": [
    38,
    "2026-12-11T08:54:15.145659+00:00"
@@ -13313,10 +13328,6 @@
    30,
    "2026-12-18T08:54:15.961035+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1265,
-   "2026-12-18T09:54:18.133747+00:00"
-  ],
   "gh:gofiber/fiber": [
    385,
    "2026-12-18T09:54:18.133747+00:00"
@@ -13329,26 +13340,6 @@
    157,
    "2026-12-18T09:54:18.133747+00:00"
   ],
-  "tg:hacker_news_feed/134917": [
-   163,
-   "2026-12-18T09:54:18.133747+00:00"
-  ],
-  "tg:hacker_news_feed/134918": [
-   162,
-   "2026-12-18T09:54:18.133747+00:00"
-  ],
-  "tg:hacker_news_feed/134919": [
-   161,
-   "2026-12-18T09:54:18.133747+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vmblpymc2m": [
-   55,
-   "2026-12-18T09:54:18.133747+00:00"
-  ],
-  "hn:50945268": [
-   186,
-   "2026-12-18T09:54:18.133747+00:00"
-  ],
   "hn:50944081": [
    107,
    "2026-12-18T09:54:18.133747+00:00"
@@ -13357,37 +13348,69 @@
    90,
    "2026-12-18T09:54:18.133747+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1265,
+   "2026-12-18T10:54:04.561527+00:00"
+  ],
+  "tg:hacker_news_feed/134917": [
+   164,
+   "2026-12-18T10:54:04.561527+00:00"
+  ],
+  "tg:hacker_news_feed/134918": [
+   163,
+   "2026-12-18T10:54:04.561527+00:00"
+  ],
+  "tg:hacker_news_feed/134919": [
+   161,
+   "2026-12-18T10:54:04.561527+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vmblpymc2m": [
+   59,
+   "2026-12-18T10:54:04.561527+00:00"
+  ],
+  "hn:50945268": [
+   204,
+   "2026-12-18T10:54:04.561527+00:00"
+  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4vstwwcpc2n": [
    56,
-   "2026-12-18T09:54:18.133747+00:00"
+   "2026-12-18T10:54:04.561527+00:00"
   ],
   "hn:50946331": [
-   136,
-   "2026-12-18T09:54:18.133747+00:00"
+   159,
+   "2026-12-18T10:54:04.561527+00:00"
   ],
   "hn:50947421": [
-   331,
-   "2026-12-18T09:54:18.133747+00:00"
+   397,
+   "2026-12-18T10:54:04.561527+00:00"
   ],
   "hn:50946561": [
-   113,
-   "2026-12-18T09:54:18.133747+00:00"
+   163,
+   "2026-12-18T10:54:04.561527+00:00"
   ],
   "tg:hacker_news_feed/134925": [
-   164,
-   "2026-12-18T09:54:18.133747+00:00"
+   165,
+   "2026-12-18T10:54:04.561527+00:00"
   ],
   "hn:50946994": [
-   105,
-   "2026-12-18T09:54:18.133747+00:00"
+   110,
+   "2026-12-18T10:54:04.561527+00:00"
   ],
   "hn:50946046": [
-   115,
-   "2026-12-18T09:54:18.133747+00:00"
+   131,
+   "2026-12-18T10:54:04.561527+00:00"
   ],
   "tg:hacker_news_feed/134926": [
-   155,
-   "2026-12-18T09:54:18.133747+00:00"
+   158,
+   "2026-12-18T10:54:04.561527+00:00"
+  ],
+  "hn:50948647": [
+   91,
+   "2026-12-18T10:54:04.561527+00:00"
+  ],
+  "gh:Leonxlnx/cinetic": [
+   812,
+   "2026-12-18T10:54:04.561527+00:00"
   ]
  },
  "skips": {
@@ -13430,7 +13453,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 20,
   "Lobsters": 37,
-  "Tom's Hardware": 45,
+  "Tom's Hardware": 46,
   "ZDNet": 7,
   "9to5Mac": 24,
   "EFF": 3,
@@ -13476,7 +13499,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-13T02:04:41.473262+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-17T09:05:07.617132+00:00",
+  "Tom's Hardware": "2026-12-18T11:04:59.183574+00:00",
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-12-18T05:04:57.239132+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
@@ -13511,20 +13534,6 @@
   "Hacker News Feed": "2026-12-18T06:05:05.173149+00:00"
  },
  "posts": {
-  "22": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "هرج‌ومرج در دنیای کپی‌رایت با استفاده از هوش مصنوعی",
-   "url": "https://www.404media.co/ai-powered-copyright-hell/",
-   "at": "2026-11-16T19:47:52.967576+00:00",
-   "votes": {},
-   "message_id": 1587,
-   "chat_id": -1004399820759
-  },
   "23": {
    "label": "404 Media",
    "pool": "viral",
@@ -19139,8 +19148,22 @@
    "votes": {},
    "message_id": 2029,
    "chat_id": -1004399820759
+  },
+  "422": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "CHIP"
+   ],
+   "title": "اخراج کارکنان فاکس‌کان به دلیل سرقت تراشه‌های هوش مصنوعی انویدیا",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+   "at": "2026-12-18T10:54:06.529083+00:00",
+   "votes": {},
+   "message_id": 2030,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 422,
+ "next_post_id": 423,
  "last_update_id": 276814760
 }
