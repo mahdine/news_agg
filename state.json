@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3183106",
   "TheNextWeb=1fb4554ec4192679831737705c8839f2",
   "hn:50300618",
   "https://www.theverge.com/?p=1022880",
@@ -2999,18 +2998,19 @@
   "hn:50947153",
   "3331781",
   "tg:hacker_news_feed/134924",
-  "gh:commaai/openpilot"
+  "gh:commaai/openpilot",
+  "hn:50947359"
  ],
  "posted": {
-  "viral": 1147,
+  "viral": 1148,
   "editorial": 1149
  },
  "recent_labels": [
-  "The Next Web",
   "9to5Mac",
   "Hacker News Feed",
   "vc.ru",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Hacker News"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5991,20 +5991,21 @@
     "OPENSOURCE"
    ],
    "at": "2026-12-18T08:05:23.214804+00:00"
+  },
+  {
+   "title": "معرفی Dive Makeup به عنوان جایگزین متن‌باز برای ابزار OpenAI Skydive",
+   "url": "https://github.com/web-casa/divemakeup",
+   "source": "github.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.27718,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-18T09:05:11.992069+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "data",
-    "incidents",
-    "inference",
-    "processing",
-    "providers"
-   ],
-   "at": "2026-11-22T08:48:09.547860+00:00",
-   "url": "openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers"
-  },
   {
    "sig": [
     "act",
@@ -10993,17 +10994,19 @@
    ],
    "at": "2026-12-18T08:05:23.214804+00:00",
    "url": "github.com/commaai/openpilot"
+  },
+  {
+   "sig": [
+    "alternative",
+    "open-source",
+    "openai",
+    "skydive"
+   ],
+   "at": "2026-12-18T09:05:11.992069+00:00",
+   "url": "github.com/web-casa/divemakeup"
   }
  ],
  "snapshots": {
-  "hn:50843600": [
-   291,
-   "2026-12-11T07:54:07.424351+00:00"
-  ],
-  "hn:50843521": [
-   905,
-   "2026-12-11T07:54:07.424351+00:00"
-  ],
   "tg:hacker_news_feed/134678": [
    189,
    "2026-12-11T07:54:07.424351+00:00"
@@ -13280,14 +13283,6 @@
    215,
    "2026-12-18T06:54:10.393949+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1265,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "gh:gofiber/fiber": [
-   385,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
   "gh:commaai/openpilot": [
    218,
    "2026-12-18T07:54:29.298592+00:00"
@@ -13300,101 +13295,117 @@
    172,
    "2026-12-18T07:54:29.298592+00:00"
   ],
-  "tg:hacker_news_feed/134911": [
-   153,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "tg:hacker_news_feed/134913": [
-   151,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "tg:hacker_news_feed/134914": [
-   225,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "tg:hacker_news_feed/134915": [
-   177,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "tg:hacker_news_feed/134916": [
-   156,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "tg:hacker_news_feed/134917": [
-   161,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "tg:hacker_news_feed/134918": [
-   162,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "tg:hacker_news_feed/134919": [
-   160,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4vdwembaa2g": [
    153,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vmblpymc2m": [
-   52,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4veonakcc2e": [
-   167,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vgb3towk2a": [
-   132,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "hn:50945268": [
-   150,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "hn:50944081": [
-   106,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "hn:50943885": [
-   80,
    "2026-12-18T07:54:29.298592+00:00"
   ],
   "lobsters:q7ksw3": [
    33,
    "2026-12-18T07:54:29.298592+00:00"
   ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4vstwwcpc2n": [
-   55,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "hn:50942882": [
-   147,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "hn:50946331": [
-   102,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "hn:50943225": [
-   83,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "hn:50947421": [
-   115,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "hn:50947359": [
-   105,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
   "tg:hacker_news_feed/134924": [
    151,
    "2026-12-18T07:54:29.298592+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1265,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "gh:gofiber/fiber": [
+   385,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "tg:hacker_news_feed/134911": [
+   153,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "tg:hacker_news_feed/134913": [
+   151,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "tg:hacker_news_feed/134914": [
+   225,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "tg:hacker_news_feed/134915": [
+   179,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "tg:hacker_news_feed/134916": [
+   157,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "tg:hacker_news_feed/134917": [
+   162,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "tg:hacker_news_feed/134918": [
+   162,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "tg:hacker_news_feed/134919": [
+   161,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vmblpymc2m": [
+   55,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4veonakcc2e": [
+   170,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vgb3towk2a": [
+   138,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "hn:50945268": [
+   172,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "hn:50944081": [
+   107,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "hn:50943885": [
+   85,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4vstwwcpc2n": [
+   56,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "hn:50942882": [
+   161,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "hn:50946331": [
+   119,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "hn:50943225": [
+   91,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "hn:50947421": [
+   225,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "hn:50947359": [
+   146,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vgfdnmbc2r": [
    30,
-   "2026-12-18T07:54:29.298592+00:00"
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "hn:50946561": [
+   75,
+   "2026-12-18T08:54:15.961035+00:00"
+  ],
+  "tg:hacker_news_feed/134925": [
+   153,
+   "2026-12-18T08:54:15.961035+00:00"
   ]
  },
  "skips": {
@@ -13441,7 +13452,7 @@
   "ZDNet": 7,
   "9to5Mac": 24,
   "EFF": 3,
-  "Hacker News": 251,
+  "Hacker News": 252,
   "TechSpot": 26,
   "The Hacker News": 46,
   "Latent Space": 8,
@@ -13487,7 +13498,7 @@
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-12-18T05:04:57.239132+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-18T03:05:18.145056+00:00",
+  "Hacker News": "2026-12-18T09:05:11.992186+00:00",
   "TechSpot": "2026-12-15T10:04:49.066121+00:00",
   "The Hacker News": "2026-12-17T11:20:01.959392+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -13518,19 +13529,6 @@
   "Hacker News Feed": "2026-12-18T06:05:05.173149+00:00"
  },
  "posts": {
-  "21": {
-   "label": "Lobsters",
-   "pool": "viral",
-   "topics": [
-    "TECH"
-   ],
-   "title": "معمای دامنه ناشناخته با رتبه‌بندی غیرعادی در لیست Majestic Million",
-   "url": "https://jack.cab/blog/siterate.html",
-   "at": "2026-11-16T17:53:57.727908+00:00",
-   "votes": {},
-   "message_id": 1585,
-   "chat_id": -1004399820759
-  },
   "20": {
    "label": "Lobsters",
    "pool": "viral",
@@ -19145,8 +19143,21 @@
    "votes": {},
    "message_id": 2027,
    "chat_id": -1004399820759
+  },
+  "420": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "AI"
+   ],
+   "title": "معرفی Dive Makeup به عنوان جایگزین متن‌باز برای ابزار OpenAI Skydive",
+   "url": "https://github.com/web-casa/divemakeup",
+   "at": "2026-12-18T08:54:17.845513+00:00",
+   "votes": {},
+   "message_id": 2028,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 420,
+ "next_post_id": 421,
  "last_update_id": 276814760
 }
