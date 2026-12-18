@@ -1,6 +1,5 @@
 {
  "seen": [
-  "6ae20d592d9463895560aff8",
   "69fb9cda0b472a54fb195adf",
   "6ad666a00cd794b6e85cbe68",
   "8TaaeRST3gnm3QN476NfKE",
@@ -2999,18 +2998,19 @@
   "YMRNgv9548zbJNo8tABSdb",
   "https://www.techspot.com/news/115027-foxconn-subsidiary-fires-workers-over-theft-600000-nvidia.html",
   "tg:hacker_news_feed/134925",
-  "hn:50947421"
+  "hn:50947421",
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4wxaw272v2c"
  ],
  "posted": {
-  "viral": 1149,
+  "viral": 1150,
   "editorial": 1151
  },
  "recent_labels": [
-  "GitHub Trending",
   "Hacker News",
   "The Hacker News",
   "Tom's Hardware",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Filippo Valsorda"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -6042,25 +6042,21 @@
     "HARDWARE"
    ],
    "at": "2026-12-18T12:05:17.438720+00:00"
+  },
+  {
+   "title": "ارتقای امنیت زبان Go با پشتیبانی از رمزنگاری پساکوانتومی",
+   "url": "https://go.dev/blog/go-256ecc-pqc",
+   "source": "go.dev",
+   "label": "Filippo Valsorda",
+   "pool": "viral",
+   "score": 0.57185,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-18T13:05:00.390562+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "airborne",
-    "detect",
-    "ghost",
-    "own",
-    "passive",
-    "position",
-    "radar",
-    "revealing",
-    "threats",
-    "without"
-   ],
-   "at": "2026-11-22T10:04:58.882617+00:00",
-   "url": "theregister.com/offbeat/2026/11/22/passive-ghost-radar-can-detect-airborne-threats-without-revealing-its-own-position/5311023"
-  },
   {
    "sig": [
     "anthropic",
@@ -11006,25 +11002,30 @@
    ],
    "at": "2026-12-18T12:05:17.438720+00:00",
    "url": "github.com/jonathanmuller/nomodem"
+  },
+  {
+   "sig": [
+    "256-bit",
+    "connections",
+    "curves",
+    "elliptic",
+    "last",
+    "modules",
+    "move",
+    "negotiations",
+    "post-quantum",
+    "releases",
+    "shuffle",
+    "signatures",
+    "switch",
+    "tls",
+    "week"
+   ],
+   "at": "2026-12-18T13:05:00.390562+00:00",
+   "url": "go.dev/blog/go-256ecc-pqc"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134696": [
-   152,
-   "2026-12-11T08:54:15.145659+00:00"
-  ],
-  "hn:50845570": [
-   181,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "tg:hacker_news_feed/134682": [
-   189,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
-  "tg:hacker_news_feed/134683": [
-   170,
-   "2026-12-11T09:53:55.646099+00:00"
-  ],
   "tg:hacker_news_feed/134684": [
    210,
    "2026-12-11T09:53:55.646099+00:00"
@@ -13349,65 +13350,81 @@
    59,
    "2026-12-18T10:54:04.561527+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1179,
-   "2026-12-18T11:54:19.162090+00:00"
-  ],
-  "tg:hacker_news_feed/134919": [
-   161,
-   "2026-12-18T11:54:19.162090+00:00"
-  ],
   "hn:50945268": [
    216,
-   "2026-12-18T11:54:19.162090+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4vstwwcpc2n": [
-   56,
-   "2026-12-18T11:54:19.162090+00:00"
-  ],
-  "hn:50946331": [
-   171,
    "2026-12-18T11:54:19.162090+00:00"
   ],
   "hn:50947421": [
    469,
    "2026-12-18T11:54:19.162090+00:00"
   ],
-  "hn:50946561": [
-   206,
-   "2026-12-18T11:54:19.162090+00:00"
-  ],
   "tg:hacker_news_feed/134925": [
    167,
    "2026-12-18T11:54:19.162090+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1179,
+   "2026-12-18T12:54:01.380475+00:00"
+  ],
+  "tg:hacker_news_feed/134919": [
+   161,
+   "2026-12-18T12:54:01.380475+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4vstwwcpc2n": [
+   56,
+   "2026-12-18T12:54:01.380475+00:00"
+  ],
+  "hn:50946331": [
+   189,
+   "2026-12-18T12:54:01.380475+00:00"
+  ],
+  "hn:50946561": [
+   247,
+   "2026-12-18T12:54:01.380475+00:00"
+  ],
   "hn:50946994": [
-   126,
-   "2026-12-18T11:54:19.162090+00:00"
+   142,
+   "2026-12-18T12:54:01.380475+00:00"
   ],
   "hn:50946046": [
-   147,
-   "2026-12-18T11:54:19.162090+00:00"
+   163,
+   "2026-12-18T12:54:01.380475+00:00"
   ],
   "tg:hacker_news_feed/134926": [
    160,
-   "2026-12-18T11:54:19.162090+00:00"
+   "2026-12-18T12:54:01.380475+00:00"
   ],
   "hn:50948647": [
-   166,
-   "2026-12-18T11:54:19.162090+00:00"
+   279,
+   "2026-12-18T12:54:01.380475+00:00"
   ],
   "gh:Leonxlnx/cinetic": [
    812,
-   "2026-12-18T11:54:19.162090+00:00"
+   "2026-12-18T12:54:01.380475+00:00"
   ],
   "lobsters:xqvw36": [
-   30,
-   "2026-12-18T11:54:19.162090+00:00"
+   35,
+   "2026-12-18T12:54:01.380475+00:00"
   ],
   "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n4wmrppu522i": [
-   16,
-   "2026-12-18T11:54:19.162090+00:00"
+   17,
+   "2026-12-18T12:54:01.380475+00:00"
+  ],
+  "hn:50950000": [
+   347,
+   "2026-12-18T12:54:01.380475+00:00"
+  ],
+  "hn:50948271": [
+   152,
+   "2026-12-18T12:54:01.380475+00:00"
+  ],
+  "tg:hacker_news_feed/134929": [
+   155,
+   "2026-12-18T12:54:01.380475+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4wxaw272v2c": [
+   74,
+   "2026-12-18T12:54:01.380475+00:00"
   ]
  },
  "skips": {
@@ -13470,7 +13487,7 @@
   "SecurityWeek": 18,
   "Hi-Tech Mail": 52,
   "MIT Tech Review": 1,
-  "Filippo Valsorda": 5,
+  "Filippo Valsorda": 6,
   "Dan Luu": 1,
   "CNews": 52,
   "Emily M. Bender": 8,
@@ -13516,7 +13533,7 @@
   "SecurityWeek": "2026-11-13T15:54:47.415043+00:00",
   "Hi-Tech Mail": "2026-12-14T08:04:20.209392+00:00",
   "MIT Tech Review": "2026-11-02T13:54:53.911216+00:00",
-  "Filippo Valsorda": "2026-12-18T02:05:47.107572+00:00",
+  "Filippo Valsorda": "2026-12-18T13:05:00.390727+00:00",
   "Dan Luu": "2026-11-03T05:54:58.391973+00:00",
   "CNews": "2026-11-13T11:54:14.744898+00:00",
   "Emily M. Bender": "2026-12-15T06:54:02.895575+00:00",
@@ -13531,19 +13548,6 @@
   "Hacker News Feed": "2026-12-18T12:05:17.438839+00:00"
  },
  "posts": {
-  "24": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "title": "انتشار رایگان دوره‌های علوم کامپیوتر دانشگاه Carnegie Mellon در یوتیوب",
-   "url": "https://www.cs.cmu.edu/learn/",
-   "at": "2026-11-17T02:53:50.364697+00:00",
-   "votes": {},
-   "message_id": 1589,
-   "chat_id": -1004399820759
-  },
   "25": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19160,8 +19164,21 @@
    "votes": {},
    "message_id": 2031,
    "chat_id": -1004399820759
+  },
+  "424": {
+   "label": "Filippo Valsorda",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "ارتقای امنیت زبان Go با پشتیبانی از رمزنگاری پساکوانتومی",
+   "url": "https://go.dev/blog/go-256ecc-pqc",
+   "at": "2026-12-18T12:54:04.813587+00:00",
+   "votes": {},
+   "message_id": 2032,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 424,
+ "next_post_id": 425,
  "last_update_id": 276814760
 }
