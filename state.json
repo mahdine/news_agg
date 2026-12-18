@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.technologyreview.com/?p=1147838",
-  "hn:50301479",
   "6ae20d592d9463895560aff8",
   "69fb9cda0b472a54fb195adf",
   "6ad666a00cd794b6e85cbe68",
@@ -2999,18 +2997,20 @@
   "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
   "https://www.securityweek.com/?p=51574",
   "YMRNgv9548zbJNo8tABSdb",
-  "https://www.techspot.com/news/115027-foxconn-subsidiary-fires-workers-over-theft-600000-nvidia.html"
+  "https://www.techspot.com/news/115027-foxconn-subsidiary-fires-workers-over-theft-600000-nvidia.html",
+  "tg:hacker_news_feed/134925",
+  "hn:50947421"
  ],
  "posted": {
-  "viral": 1148,
+  "viral": 1149,
   "editorial": 1151
  },
  "recent_labels": [
-  "vc.ru",
   "GitHub Trending",
   "Hacker News",
   "The Hacker News",
-  "Tom's Hardware"
+  "Tom's Hardware",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -6029,38 +6029,22 @@
     "CHIP"
    ],
    "at": "2026-12-18T11:04:59.183453+00:00"
+  },
+  {
+   "title": "اجرای شبکه LTE روی میکروکنترلر ارزان‌قیمت ESP32-S3 بدون مودم اختصاصی",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "source": "GitHub",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.29705,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-18T12:05:17.438720+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "above",
-    "amd",
-    "ant",
-    "anthropic",
-    "bloomberg",
-    "broadcom",
-    "claude",
-    "exchanges",
-    "fortune",
-    "google",
-    "hits",
-    "ipo",
-    "micron",
-    "microsoft",
-    "nasdaq",
-    "nvidia",
-    "openai",
-    "partners",
-    "price",
-    "sound",
-    "technology",
-    "tsmc",
-    "ventures"
-   ],
-   "at": "2026-11-22T09:53:04.153337+00:00",
-   "url": "hi-tech.mail.ru/news/161258-sound-ventures-otsenili-v-7-mlrd-dolyu-v-anthropic"
-  },
   {
    "sig": [
     "airborne",
@@ -11009,17 +10993,22 @@
    ],
    "at": "2026-12-18T11:04:59.183453+00:00",
    "url": "tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china"
+  },
+  {
+   "sig": [
+    "card",
+    "chip",
+    "esp32-s3",
+    "lte",
+    "modem",
+    "nomodem",
+    "sim"
+   ],
+   "at": "2026-12-18T12:05:17.438720+00:00",
+   "url": "github.com/jonathanmuller/nomodem"
   }
  ],
  "snapshots": {
-  "lobsters:kv2avv": [
-   38,
-   "2026-12-11T08:54:15.145659+00:00"
-  ],
-  "tg:hacker_news_feed/134694": [
-   159,
-   "2026-12-11T08:54:15.145659+00:00"
-  ],
   "tg:hacker_news_feed/134696": [
    152,
    "2026-12-11T08:54:15.145659+00:00"
@@ -13348,10 +13337,6 @@
    90,
    "2026-12-18T09:54:18.133747+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1265,
-   "2026-12-18T10:54:04.561527+00:00"
-  ],
   "tg:hacker_news_feed/134917": [
    164,
    "2026-12-18T10:54:04.561527+00:00"
@@ -13360,57 +13345,69 @@
    163,
    "2026-12-18T10:54:04.561527+00:00"
   ],
-  "tg:hacker_news_feed/134919": [
-   161,
-   "2026-12-18T10:54:04.561527+00:00"
-  ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vmblpymc2m": [
    59,
    "2026-12-18T10:54:04.561527+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1179,
+   "2026-12-18T11:54:19.162090+00:00"
+  ],
+  "tg:hacker_news_feed/134919": [
+   161,
+   "2026-12-18T11:54:19.162090+00:00"
+  ],
   "hn:50945268": [
-   204,
-   "2026-12-18T10:54:04.561527+00:00"
+   216,
+   "2026-12-18T11:54:19.162090+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4vstwwcpc2n": [
    56,
-   "2026-12-18T10:54:04.561527+00:00"
+   "2026-12-18T11:54:19.162090+00:00"
   ],
   "hn:50946331": [
-   159,
-   "2026-12-18T10:54:04.561527+00:00"
+   171,
+   "2026-12-18T11:54:19.162090+00:00"
   ],
   "hn:50947421": [
-   397,
-   "2026-12-18T10:54:04.561527+00:00"
+   469,
+   "2026-12-18T11:54:19.162090+00:00"
   ],
   "hn:50946561": [
-   163,
-   "2026-12-18T10:54:04.561527+00:00"
+   206,
+   "2026-12-18T11:54:19.162090+00:00"
   ],
   "tg:hacker_news_feed/134925": [
-   165,
-   "2026-12-18T10:54:04.561527+00:00"
+   167,
+   "2026-12-18T11:54:19.162090+00:00"
   ],
   "hn:50946994": [
-   110,
-   "2026-12-18T10:54:04.561527+00:00"
+   126,
+   "2026-12-18T11:54:19.162090+00:00"
   ],
   "hn:50946046": [
-   131,
-   "2026-12-18T10:54:04.561527+00:00"
+   147,
+   "2026-12-18T11:54:19.162090+00:00"
   ],
   "tg:hacker_news_feed/134926": [
-   158,
-   "2026-12-18T10:54:04.561527+00:00"
+   160,
+   "2026-12-18T11:54:19.162090+00:00"
   ],
   "hn:50948647": [
-   91,
-   "2026-12-18T10:54:04.561527+00:00"
+   166,
+   "2026-12-18T11:54:19.162090+00:00"
   ],
   "gh:Leonxlnx/cinetic": [
    812,
-   "2026-12-18T10:54:04.561527+00:00"
+   "2026-12-18T11:54:19.162090+00:00"
+  ],
+  "lobsters:xqvw36": [
+   30,
+   "2026-12-18T11:54:19.162090+00:00"
+  ],
+  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n4wmrppu522i": [
+   16,
+   "2026-12-18T11:54:19.162090+00:00"
   ]
  },
  "skips": {
@@ -13485,7 +13482,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 44,
-  "Hacker News Feed": 118
+  "Hacker News Feed": 119
  },
  "last_post": {
   "Engadget": "2026-12-17T02:05:00.945808+00:00",
@@ -13531,22 +13528,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-18T08:05:23.214914+00:00",
-  "Hacker News Feed": "2026-12-18T06:05:05.173149+00:00"
+  "Hacker News Feed": "2026-12-18T12:05:17.438839+00:00"
  },
  "posts": {
-  "23": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "AI"
-   ],
-   "title": "جیکوب کاکسون، پژوهشگر سابق OpenAI و Anthropic که پیش‌تر نسبت به خطرات وجودی هوش مصنوعی هشدار داده بود، در یک سخنرانی در ",
-   "url": "https://bsky.app/profile/404media.co/post/3n2h6bj3cv22d",
-   "at": "2026-11-17T01:53:42.880030+00:00",
-   "votes": {},
-   "message_id": 1588,
-   "chat_id": -1004399820759
-  },
   "24": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19162,8 +19146,22 @@
    "votes": {},
    "message_id": 2030,
    "chat_id": -1004399820759
+  },
+  "423": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "اجرای شبکه LTE روی میکروکنترلر ارزان‌قیمت ESP32-S3 بدون مودم اختصاصی",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "at": "2026-12-18T11:54:21.364143+00:00",
+   "votes": {},
+   "message_id": 2031,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 423,
+ "next_post_id": 424,
  "last_update_id": 276814760
 }
