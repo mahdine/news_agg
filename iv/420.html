@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معرفی Dive Makeup به عنوان جایگزین متن‌باز برای ابزار OpenAI Skydive</title>
+<meta name="description" content="جایگزین متن‌باز و چندپلتفرمی برای Skydive؛ یک دستیار دسکتاپ بصری با GPU بومی و مبتنی بر Go + MyGo، و همراه هوش مصنوعی قابل کنترل برای macOS 14 به بالا…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="معرفی Dive Makeup به عنوان جایگزین متن‌باز برای ابزار OpenAI Skydive">
+<meta property="og:description" content="جایگزین متن‌باز و چندپلتفرمی برای Skydive؛ یک دستیار دسکتاپ بصری با GPU بومی و مبتنی بر Go + MyGo، و همراه هوش مصنوعی قابل کنترل برای macOS 14 به بالا…">
+<meta property="og:url" content="https://github.com/web-casa/divemakeup">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="معرفی Dive Makeup به عنوان جایگزین متن‌باز برای ابزار OpenAI Skydive">
+<meta name="twitter:description" content="جایگزین متن‌باز و چندپلتفرمی برای Skydive؛ یک دستیار دسکتاپ بصری با GPU بومی و مبتنی بر Go + MyGo، و همراه هوش مصنوعی قابل کنترل برای macOS 14 به بالا…">
+<meta name="twitter:image" content="https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07" alt="" loading="lazy">
+<h1>معرفی Dive Makeup به عنوان جایگزین متن‌باز برای ابزار OpenAI Skydive</h1>
+<p class="meta">Hacker News  ·  2026-12-18</p>
+<p>جایگزین متن‌باز و چندپلتفرمی برای Skydive؛ یک دستیار دسکتاپ بصری با GPU بومی و مبتنی بر Go + MyGo، و همراه هوش مصنوعی قابل کنترل برای macOS 14 به بالا، Windows 10/11 و Linux (Wayland و X11).</p>
+<p>اگر به حاشیه‌نویسی زنده صفحه و گردش‌کار دسکتاپ با راهنمای صوتی که توسط OpenAI Skydive پیشگام شد علاقه دارید، اما به پشتیبانی از Windows 10/11 و Linux، سازگاری با macOS 14+، قابلیت حسابرسی متن‌باز، یا استفاده از مدل‌های شخصی (BYOK) و آموزش محلی با هزینه صفر نیاز دارید، Dive Makeup دقیقاً برای همین نقش از پایه و به شکلی تمیز ساخته شده است:</p>
+<p>هر اسکرین‌شات زیر مستقیماً از Dive Makeup نسخه v0.4.2 گرفته شده که به‌صورت بومی روی macOS 14 Sonoma (با رزولوشن 2× Retina CoreText SF Pro) و Windows 11 24H2 (با Direct3D 11) اجرا می‌شود.</p>
+<p>نسخه v0.4.2 تجربه دسکتاپ را در MyGo v1.0.0-beta.14 با گردش‌کار پیکربندی بازطراحی‌شده برای Primary / Role Routing / API Keys Vault، بهبود رابط کاربری Glacier Silk 2× Retina و تضمین‌های سخت‌گیرانه ایمنی و امضا (ماتریس تقابلی S01–S32) ارتقا داده است:</p>
+<p>بنیان v0.4.0 (نکات برجسته معماری ۵ مرحله‌ای)</p>
+<p>- استودیو و پروفایل‌های مدل ۴ لایه: ۴ پروفایل تک‌کلیکی (Offline Practice، Local Private، Balanced Hybrid، Flagship Cloud)، مسیریابی مستقل STT/TTS برای لایه‌های L0/L1/L2/L3، پل‌های اشتراک CLI اختیاری (ADR-0006)، و پاک‌سازی خودکار کلیدها هنگام تغییر BaseURL.</p>
+<p>- ادراک و مکان‌یابی دقیق: ترکیبی از AX/UIA → SoM → Numbered Nav → VLM (ADR-0005)، پوشش‌های ۳۶ خانه‌ای Set-of-Mark ضد هم‌پوشانی، کالیبراسیون LUT برای سطح سفیدی SDR در Windows HDR، و تله‌متری تأخیر ۶ کلاک.</p>
+<p>- وایت‌برد DSL v2 و GuideMode با هزینه صفر: خطوط جوهر برداری پیش‌رونده ۶۰ فریم بر ثانیه، بازخورد bbox + پاک‌سازی افزایشی (ids)، حالت GuideMode و LocalWatcher محلی رایگان، هدایت زنده، قالب‌های گردش‌کار ایمن، و هندسه LiveBar.</p>
+<p>- MCP 2.0 و Linux M4 رسمی: محافظ Observe-First، توقف پیش‌دستانه زیر ۱۵ میلی‌ثانیه، پل MCP با پروتکل loopback HTTP/SSE، پشتیبانی رسمی از Linux Wayland/wlroots (۸ تبدیل) + X11، دستورات --doctor --json و --bench --json، و ۶ گیت CI با CGO_ENABLED=0.</p>
+<p>- عدم آلودگی متقابل: حذف LiveBar شناور و پنجره‌های حاشیه‌نویسی خود از طریق فیلترهای ضبط بومی سیستم‌عامل (SCContentFilter در macOS، WDA_EXCLUDEFROMCAPTURE در ویندوز، حذف Portal/X11 در لینوکس) با قابلیت جایگزینی ماسک منطقه‌ای و تشخیص خودکار آلودگی متقابل.</p>
+<p>- لایه‌های امنیتی حریم خصوصی: توقف یا ماسک کردن خودکار ضبط هنگام تمرکز روی مدیران رمز عبور، اعلان‌های احراز هویت سیستم‌عامل، فیلدهای SecureInput، صفحات قفل، یا پایانه‌های محافظت‌شده؛ به‌علاوه حالت خصوصی (Private Mode) برای محدود کردن ضبط به یک PID برنامه مجاز.</p>
+<p>- سندباکس‌های آفلاین و بازپخش داخلی: تمرین حاشیه‌نویسی‌های بصری بدون نیاز به کلید API یا دسترسی به شبکه در ۳ فضای کاری آزمایشی داخلی، و بررسی مراحل در تایم‌لاین بازپخش GPU صددرصد بومی.</p>
+<p>نصب‌کننده‌های از پیش ساخته شده را از GitHub Releases دانلود کنید.</p>
+<p>نیاز به Go 1.27.5 (GOTOOLCHAIN=local) دارد. همیشه از طریق dive-launcher اجرا کنید که باینری‌های جانبی را مدیریت کرده و به‌صورت پیش‌فرض در حالت Tutor (فقط خواندنی) قرار دارد:</p>
+<p># ساخت تمام ۷ باینری جانبی</p>
+<p>go build -o bin/ ./cmd/...</p>
+<p># اجرای Dive Makeup (پیش‌فرض رابط کاربری Tutor M1 فقط خواندنی؛ پیروی از زبان سیستم‌عامل در ۸ زبان)</p>
+<p>./bin/dive-launcher --lang en</p>
+<p># بررسی سلامت فقط خواندنی (بدون شبکه، بدون چاپ اسرار؛ پشتیبانی از --json)</p>
+<p>./bin/dive-launcher --doctor --json</p>
+<p># اجرای بنچمارک‌های کوچک محلی داخلی (تجزیه DSL p95، خطای بوم، نرخ توقف)</p>
+<p>./bin/dive-launcher --bench --json</p>
+<p># اجرای مجموعه ارزیابی آفلاین قطعی (۳ سندباکس + تجزیه‌کننده DSL + قوانین تصمیم‌گیری L0)</p>
+<p>./bin/dive-launcher --eval</p>
+<p># چاپ JSON پیکربندی stdio برای Claude Desktop / Cursor / Codex MCP</p>
+<p>./bin/dive-launcher --print-mcp-config</p>
+<p>گیت‌های توسعه‌دهنده، حسابرسی مجوز و دستورات بسته‌بندی محلی قابل بازتولید</p>
+<p># مجموعه کامل تأیید CI (گیت Zero-MyGo، لیست‌های مجاز ADR-0002/0004/0005/0006، گیت‌های AST 2b–2e،</p>
+<p># ۷ باینری × ۶ هدف با CGO_ENABLED=0 برای کامپایل متقاطع، تست‌های واحد، CGO_ENABLED=1 -race، go vet)</p>
+<p>./scripts/check_gates.sh</p>
+<p># حسابرسی تمام مجوزهای ماژول‌های Go شخص ثالث (اجبار به استفاده از مجوزهای آزاد MIT/BSD/ISC/Apache-2.0)</p>
+<p>./scripts/check_third_party_licenses.sh</p>
+<p># ساخت نصب‌کننده‌های قابل بازتولید به‌صورت محلی</p>
+<p>VERSION=0.4.2 ARCH=arm64 ./scripts/package_macos.sh</p>
+<p>VERSION=0.4.2 ARCH=amd64 ./scripts/package_windows.sh</p>
+<p>VERSION=0.4.2 ARCH=amd64 ./scripts/package_linux.sh</p>
+<p>Dive Makeup رابط GPU MyGo خود را به‌شدت از هسته خالص Go (Zero-MyGo) جدا می‌کند (CGO_ENABLED=0 در هر ۶ هدف: darwin/arm64, darwin/amd64, windows/amd64, windows/arm64, linux/amd64, linux/arm64). حتی اگر رابط کاربری تعویض یا به خطر بیفتد، امتیازات نوشتن پشت IPC احراز هویت شده با HMAC و تأیید شده توسط سیستم‌عامل و یک فرآیند تأیید ایزوله باقی می‌مانند.</p>
+<p>Dive Makeup ترکیبی از فازینگ بومی Go، قراردادهای پروتکل طلایی (tests/fixtures/protocol_fixtures.jsonl)، تست‌های امنیتی تقابلی S01–S32، مانیفست‌های رگرسیون بصری قطعی و تأیید دسکتاپ در سیستم‌عامل واقعی است:</p>
+<p># اجرای فازینگ بومی Go در ۶ بسته اصلی (dsl, ipc, domain, privacy, realtime/{qwen,gemini}, store)</p>
+<p>make fuzz FUZZ_TIME=10s</p>
+<p># اجرای بنچمارک‌های کوچک (تجزیه‌کننده DSL، فریم‌بندی HMAC IPC، تبدیل مختصات، اسکن‌های آلودگی متقابل 1080p)</p>
+<p>make bench</p>
+<p># اجرای مجموعه تست بصری آفلاین با بررسی مانیفست fail-closed (۷۸ از ۷۸ مورد مورد انتظار)</p>
+<p>make visual-offline</p>
+<p>برای تأیید دسکتاپ در سیستم‌عامل واقعی (pywinauto UIA + کلیک‌کردن + بازیابی پس از توقف اجباری در Windows 11، CGWindow/AXUIElement + بررسی‌های تقابلی حریم خصوصی در macOS، تست‌های Ubuntu X11/Wayland، و اکتشاف مستقل AI UX جعبه‌سیاه @midscene/computer)، به qa/README.md مراجعه کنید.</p>
+<p>Dive Makeup یک پیاده‌سازی صددرصد Clean-Room با مجوز Apache-2.0 است و فاقد هرگونه کد یا دارایی AGPL، GPL، بدون مجوز یا اختصاصی است.</p>
+<p>اطلاعیه علائم تجاری و استقلال: Skydive و ChatGPT محصولات/علائم تجاری OpenAI هستند. Dive Makeup یک جایگزین متن‌باز مستقل و Clean-Room برای Skydive با مجوز Apache-2.0 است و به OpenAI وابسته نیست، توسط آن حمایت نمی‌شود و مورد تأیید آن نیست.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/web-casa/divemakeup">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
