@@ -1,7 +1,5 @@
 {
  "seen": [
-  "8TaaeRST3gnm3QN476NfKE",
-  "hn:50300853",
   "https://slashdot.org/story/26/10/29/2143222/multi-billion-binance-hack-hitting-crypto-markets?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "X4e6CTy7RMW2vpdzbtX3pA",
   "TheNextWeb=619be79acad9066b1db780f13a8f6b79",
@@ -2999,18 +2997,20 @@
   "hn:50947421",
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4wxaw272v2c",
   "https://www.techspot.com/news/115030-russia-latest-plan-fight-vpns-50gb-foreign-mobile.html",
-  "WN9Qnb3e6ASKfLnYjELD3Y"
+  "WN9Qnb3e6ASKfLnYjELD3Y",
+  "TheNextWeb=bea79f3371a5d7f46ba2f4a865758182",
+  "https://www.theverge.com/?p=1059006"
  ],
  "posted": {
   "viral": 1150,
-  "editorial": 1152
+  "editorial": 1153
  },
  "recent_labels": [
-  "The Hacker News",
   "Tom's Hardware",
   "Hacker News Feed",
   "Filippo Valsorda",
-  "TechSpot"
+  "TechSpot",
+  "The Next Web"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4524,28 +4524,22 @@
     "VPN"
    ],
    "at": "2026-12-18T14:04:56.816373+00:00"
+  },
+  {
+   "title": "تغییر نام شرکت TP-Link Systems به Arqorem برای تفکیک از برند چینی",
+   "url": "https://thenextweb.com/news/tp-link-systems-arqorem-name-change-fcc-routers",
+   "source": "The Next Web",
+   "label": "The Next Web",
+   "pool": "editorial",
+   "score": 0.43081,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-18T15:04:48.676406+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "become",
-    "build",
-    "code",
-    "extensions",
-    "function",
-    "functions",
-    "gopgext",
-    "marked",
-    "plain",
-    "postgresql",
-    "sql",
-    "tinygo",
-    "using"
-   ],
-   "at": "2026-11-22T12:04:36.318898+00:00",
-   "url": "jespino.github.io/gopgext"
-  },
   {
    "sig": [
     "don",
@@ -9502,21 +9496,25 @@
    ],
    "at": "2026-12-18T14:04:56.816373+00:00",
    "url": "techspot.com/news/115030-russia-latest-plan-fight-vpns-50gb-foreign-mobile"
+  },
+  {
+   "sig": [
+    "approval",
+    "arqorem",
+    "becomes",
+    "changed",
+    "name",
+    "routers",
+    "systems",
+    "tp-link",
+    "wait",
+    "while"
+   ],
+   "at": "2026-12-18T15:04:48.676406+00:00",
+   "url": "thenextweb.com/news/tp-link-systems-arqorem-name-change-fcc-routers"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134687": [
-   154,
-   "2026-12-11T11:54:08.273755+00:00"
-  ],
-  "hn:50846892": [
-   257,
-   "2026-12-11T11:54:08.273755+00:00"
-  ],
-  "hn:50846518": [
-   89,
-   "2026-12-11T11:54:08.273755+00:00"
-  ],
   "tg:hacker_news_feed/134699": [
    152,
    "2026-12-11T11:54:08.273755+00:00"
@@ -11829,81 +11827,93 @@
    74,
    "2026-12-18T12:54:01.380475+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1179,
-   "2026-12-18T13:54:03.341190+00:00"
-  ],
   "hn:50946331": [
    208,
-   "2026-12-18T13:54:03.341190+00:00"
-  ],
-  "hn:50946561": [
-   287,
-   "2026-12-18T13:54:03.341190+00:00"
-  ],
-  "hn:50946994": [
-   159,
    "2026-12-18T13:54:03.341190+00:00"
   ],
   "hn:50946046": [
    176,
    "2026-12-18T13:54:03.341190+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1179,
+   "2026-12-18T14:53:55.675355+00:00"
+  ],
+  "hn:50946561": [
+   319,
+   "2026-12-18T14:53:55.675355+00:00"
+  ],
+  "hn:50946994": [
+   173,
+   "2026-12-18T14:53:55.675355+00:00"
+  ],
   "tg:hacker_news_feed/134926": [
-   160,
-   "2026-12-18T13:54:03.341190+00:00"
+   162,
+   "2026-12-18T14:53:55.675355+00:00"
   ],
   "hn:50948647": [
-   342,
-   "2026-12-18T13:54:03.341190+00:00"
+   427,
+   "2026-12-18T14:53:55.675355+00:00"
   ],
   "gh:Leonxlnx/cinetic": [
-   812,
-   "2026-12-18T13:54:03.341190+00:00"
+   768,
+   "2026-12-18T14:53:55.675355+00:00"
   ],
   "lobsters:xqvw36": [
-   38,
-   "2026-12-18T13:54:03.341190+00:00"
+   40,
+   "2026-12-18T14:53:55.675355+00:00"
   ],
   "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n4wmrppu522i": [
    17,
-   "2026-12-18T13:54:03.341190+00:00"
+   "2026-12-18T14:53:55.675355+00:00"
   ],
   "hn:50950000": [
-   546,
-   "2026-12-18T13:54:03.341190+00:00"
+   687,
+   "2026-12-18T14:53:55.675355+00:00"
   ],
   "hn:50948271": [
-   158,
-   "2026-12-18T13:54:03.341190+00:00"
+   163,
+   "2026-12-18T14:53:55.675355+00:00"
   ],
   "tg:hacker_news_feed/134929": [
    155,
-   "2026-12-18T13:54:03.341190+00:00"
+   "2026-12-18T14:53:55.675355+00:00"
   ],
   "hn:50950460": [
-   510,
-   "2026-12-18T13:54:03.341190+00:00"
+   1163,
+   "2026-12-18T14:53:55.675355+00:00"
   ],
   "tg:hacker_news_feed/134930": [
-   177,
-   "2026-12-18T13:54:03.341190+00:00"
+   179,
+   "2026-12-18T14:53:55.675355+00:00"
   ],
   "tg:hacker_news_feed/134931": [
-   161,
-   "2026-12-18T13:54:03.341190+00:00"
+   165,
+   "2026-12-18T14:53:55.675355+00:00"
   ],
   "tg:hacker_news_feed/134932": [
-   152,
-   "2026-12-18T13:54:03.341190+00:00"
+   158,
+   "2026-12-18T14:53:55.675355+00:00"
   ],
   "tg:hacker_news_feed/134933": [
-   153,
-   "2026-12-18T13:54:03.341190+00:00"
+   160,
+   "2026-12-18T14:53:55.675355+00:00"
   ],
   "tg:hacker_news_feed/134934": [
-   152,
-   "2026-12-18T13:54:03.341190+00:00"
+   159,
+   "2026-12-18T14:53:55.675355+00:00"
+  ],
+  "hn:50950493": [
+   113,
+   "2026-12-18T14:53:55.675355+00:00"
+  ],
+  "tg:hacker_news_feed/134935": [
+   151,
+   "2026-12-18T14:53:55.675355+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xaagqpjk2y": [
+   62,
+   "2026-12-18T14:53:55.675355+00:00"
   ]
  },
  "skips": {
@@ -11957,7 +11967,7 @@
   "InfoQ": 19,
   "The Register": 32,
   "Phoronix": 29,
-  "The Next Web": 33,
+  "The Next Web": 34,
   "Android Police": 20,
   "Ars Technica": 2,
   "Simon Willison": 7,
@@ -12003,7 +12013,7 @@
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-16T11:04:47.027796+00:00",
   "Phoronix": "2026-12-16T10:05:28.669612+00:00",
-  "The Next Web": "2026-12-18T04:04:58.992181+00:00",
+  "The Next Web": "2026-12-18T15:04:48.676518+00:00",
   "Android Police": "2026-11-11T05:54:23.447205+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-15T03:05:09.121066+00:00",
@@ -12027,19 +12037,6 @@
   "Hacker News Feed": "2026-12-18T12:05:17.438839+00:00"
  },
  "posts": {
-  "26": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "NETWORK"
-   ],
-   "title": "قوانین جدید Spamhaus برای ارسال ایمیل از نوامبر ۲۰۲۶",
-   "url": "https://www.spamhaus.org/sender-guidelines/",
-   "at": "2026-11-17T04:54:10.396515+00:00",
-   "votes": {},
-   "message_id": 1591,
-   "chat_id": -1004399820759
-  },
   "27": {
    "label": "Hacker News",
    "pool": "viral",
@@ -17654,8 +17651,22 @@
    "votes": {},
    "message_id": 2033,
    "chat_id": -1004399820759
+  },
+  "426": {
+   "label": "The Next Web",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "تغییر نام شرکت TP-Link Systems به Arqorem برای تفکیک از برند چینی",
+   "url": "https://thenextweb.com/news/tp-link-systems-arqorem-name-change-fcc-routers",
+   "at": "2026-12-18T14:53:57.151718+00:00",
+   "votes": {},
+   "message_id": 2035,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 426,
+ "next_post_id": 427,
  "last_update_id": 276814760
 }
