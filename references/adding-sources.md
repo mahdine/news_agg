@@ -14,6 +14,14 @@
 2. `--dry-run --explain --state <copy of real state.json>`: check the collect count for the new label, the cluster log, and that new-source items actually reach the top of the explain table.
 3. Cross-source dedup check whenever the new source overlaps an existing one: build the equivalent item from the other source, assert `cluster.url_key` equality, `cluster.build` → one cluster with the intended `lead()`, and `main._drop_repeats` drops the new-source version of an already-posted story.
 
+## Adding an `rss` source (Discover-tab suggestion or user-pasted config)
+No fetcher work — the checklist reduces to the config entry plus a CONTENT check, which is the step that actually matters here:
+1. **Feed parses ≠ feed is news.** Fetch ~5 items via `sources.fetch` and READ them: urls must be article pages and text must be prose. Reject MediaWiki `action=feedrecentchanges`-style feeds, changelog/edit-log feeds, and anything whose items are diff pages or account notices — they pass feedparser validation and the discovery probe, but yield junk posts (or burn Gemini quota on long diff-page items that clear `min_text_length`). The discovery tab only proves a url serves a parseable feed.
+2. **Topic-specific over firehose**: for a tech channel prefer the outlet's technology feed over its general news feed (same host, e.g. a `/technology/rss.xml` variant) — the general feed fills the pool with politics/celebrity items the channel never wants.
+3. **Local ConnectTimeout ≠ dead feed**: this host's network geo-blocks some feed hosts; re-verify through the user's SOCKS5 relay (`curl -x socks5h://…` with the browser UA) before rejecting. Production fetches run on GitHub Actions (US) and are unaffected by a local timeout.
+4. **`Item` has no `.title` attribute** — the title is line 1 of `.text`; scratch test scripts must print `uid`/`url`/`text`, not `title`.
+5. **User-pasted full config.yaml**: diff it against the repo file first (confirm pure additions, no comment loss), `yaml.safe_load` it, and check `label` uniqueness against existing labels before applying.
+
 ## t.me public channel (type `telegram`)
 Scrapes `https://t.me/s/<handle>` — no bot token needed.
 - 20 posts/page. **DOM order is oldest→newest** (Telegram renders it visually reversed): the FIRST `<time>` in the page is the OLDEST message.
