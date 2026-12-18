@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://slashdot.org/story/26/10/29/2143222/multi-billion-binance-hack-hitting-crypto-markets?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "X4e6CTy7RMW2vpdzbtX3pA",
   "TheNextWeb=619be79acad9066b1db780f13a8f6b79",
   "p2X5RSSYFmfSFdU7pepfie",
   "6adf42d8f94165248bb604e5",
@@ -2999,18 +2997,20 @@
   "https://www.techspot.com/news/115030-russia-latest-plan-fight-vpns-50gb-foreign-mobile.html",
   "WN9Qnb3e6ASKfLnYjELD3Y",
   "TheNextWeb=bea79f3371a5d7f46ba2f4a865758182",
-  "https://www.theverge.com/?p=1059006"
+  "https://www.theverge.com/?p=1059006",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xarh2sgk2y",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcfr7hms2y"
  ],
  "posted": {
-  "viral": 1150,
+  "viral": 1151,
   "editorial": 1153
  },
  "recent_labels": [
-  "Tom's Hardware",
   "Hacker News Feed",
   "Filippo Valsorda",
   "TechSpot",
-  "The Next Web"
+  "The Next Web",
+  "404 Media"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4537,20 +4537,23 @@
     "HARDWARE"
    ],
    "at": "2026-12-18T15:04:48.676406+00:00"
+  },
+  {
+   "title": "تولید گسترده محتوای غیراخلاقی با ابزارهای هوش مصنوعی چینی",
+   "url": "https://www.404media.co/chinese-ai-video-generators-unleash-a-flood-of-new-nonconsensual-porn-3/",
+   "source": "404media.co",
+   "label": "404 Media",
+   "pool": "viral",
+   "score": 0.9579,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-18T16:04:57.075960+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "don",
-    "fast-anything",
-    "rewrite",
-    "rust",
-    "slow"
-   ],
-   "at": "2026-11-22T13:04:39.908709+00:00",
-   "url": "github.com/el4cteo/fast-anything"
-  },
   {
    "sig": [
     "conflicts",
@@ -9512,33 +9515,44 @@
    ],
    "at": "2026-12-18T15:04:48.676406+00:00",
    "url": "thenextweb.com/news/tp-link-systems-arqorem-name-change-fcc-routers"
+  },
+  {
+   "sig": [
+    "create",
+    "designer",
+    "exact",
+    "generative",
+    "generator",
+    "image",
+    "images",
+    "loophole",
+    "media",
+    "microsoft",
+    "millions",
+    "multiple",
+    "notably",
+    "nude",
+    "other",
+    "people",
+    "produce",
+    "prompts",
+    "same",
+    "seen",
+    "sharing",
+    "swift",
+    "taylor",
+    "these",
+    "times",
+    "tools",
+    "videos",
+    "viewed",
+    "which"
+   ],
+   "at": "2026-12-18T16:04:57.075960+00:00",
+   "url": "404media.co/chinese-ai-video-generators-unleash-a-flood-of-new-nonconsensual-porn-3"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134699": [
-   152,
-   "2026-12-11T11:54:08.273755+00:00"
-  ],
-  "hn:50847154": [
-   217,
-   "2026-12-11T12:53:52.256685+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4e7mpc37k2d": [
-   5,
-   "2026-12-11T12:53:52.256685+00:00"
-  ],
-  "lobsters:dzwut4": [
-   36,
-   "2026-12-11T12:53:52.256685+00:00"
-  ],
-  "hn:50847856": [
-   1530,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
-  "hn:50851912": [
-   212,
-   "2026-12-11T13:53:56.648237+00:00"
-  ],
   "tg:hacker_news_feed/134691": [
    173,
    "2026-12-11T14:54:07.984906+00:00"
@@ -11835,85 +11849,109 @@
    176,
    "2026-12-18T13:54:03.341190+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1179,
-   "2026-12-18T14:53:55.675355+00:00"
-  ],
   "hn:50946561": [
    319,
-   "2026-12-18T14:53:55.675355+00:00"
-  ],
-  "hn:50946994": [
-   173,
-   "2026-12-18T14:53:55.675355+00:00"
-  ],
-  "tg:hacker_news_feed/134926": [
-   162,
-   "2026-12-18T14:53:55.675355+00:00"
-  ],
-  "hn:50948647": [
-   427,
-   "2026-12-18T14:53:55.675355+00:00"
-  ],
-  "gh:Leonxlnx/cinetic": [
-   768,
-   "2026-12-18T14:53:55.675355+00:00"
-  ],
-  "lobsters:xqvw36": [
-   40,
-   "2026-12-18T14:53:55.675355+00:00"
-  ],
-  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n4wmrppu522i": [
-   17,
-   "2026-12-18T14:53:55.675355+00:00"
-  ],
-  "hn:50950000": [
-   687,
-   "2026-12-18T14:53:55.675355+00:00"
-  ],
-  "hn:50948271": [
-   163,
-   "2026-12-18T14:53:55.675355+00:00"
-  ],
-  "tg:hacker_news_feed/134929": [
-   155,
    "2026-12-18T14:53:55.675355+00:00"
   ],
   "hn:50950460": [
    1163,
    "2026-12-18T14:53:55.675355+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1179,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "hn:50946994": [
+   202,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "tg:hacker_news_feed/134926": [
+   163,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "hn:50948647": [
+   506,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "gh:Leonxlnx/cinetic": [
+   768,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "lobsters:xqvw36": [
+   43,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n4wmrppu522i": [
+   17,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "hn:50950000": [
+   794,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "hn:50948271": [
+   166,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "tg:hacker_news_feed/134929": [
+   155,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
   "tg:hacker_news_feed/134930": [
    179,
-   "2026-12-18T14:53:55.675355+00:00"
+   "2026-12-18T15:54:02.119809+00:00"
   ],
   "tg:hacker_news_feed/134931": [
-   165,
-   "2026-12-18T14:53:55.675355+00:00"
+   166,
+   "2026-12-18T15:54:02.119809+00:00"
   ],
   "tg:hacker_news_feed/134932": [
-   158,
-   "2026-12-18T14:53:55.675355+00:00"
+   159,
+   "2026-12-18T15:54:02.119809+00:00"
   ],
   "tg:hacker_news_feed/134933": [
-   160,
-   "2026-12-18T14:53:55.675355+00:00"
+   162,
+   "2026-12-18T15:54:02.119809+00:00"
   ],
   "tg:hacker_news_feed/134934": [
-   159,
-   "2026-12-18T14:53:55.675355+00:00"
+   161,
+   "2026-12-18T15:54:02.119809+00:00"
   ],
   "hn:50950493": [
-   113,
-   "2026-12-18T14:53:55.675355+00:00"
+   197,
+   "2026-12-18T15:54:02.119809+00:00"
   ],
   "tg:hacker_news_feed/134935": [
    151,
-   "2026-12-18T14:53:55.675355+00:00"
+   "2026-12-18T15:54:02.119809+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xaagqpjk2y": [
-   62,
-   "2026-12-18T14:53:55.675355+00:00"
+   178,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "hn:50951711": [
+   131,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "lobsters:iqgmqg": [
+   39,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcgzujz42y": [
+   118,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcfr7hms2y": [
+   177,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xarh2sgk2y": [
+   276,
+   "2026-12-18T15:54:02.119809+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xagczc6m22": [
+   158,
+   "2026-12-18T15:54:02.119809+00:00"
   ]
  },
  "skips": {
@@ -11924,7 +11962,7 @@
   "Lobsters": 11,
   "Hacker News": 97,
   "The Next Web": 1,
-  "404 Media": 37,
+  "404 Media": 38,
   "Emily M. Bender": 13,
   "Simon Willison": 4,
   "Xe Iaso": 10,
@@ -11950,7 +11988,7 @@
   "Wired": 29,
   "TechRadar": 40,
   "Slashdot": 41,
-  "404 Media": 79,
+  "404 Media": 80,
   "Xe Iaso": 6,
   "The Verge": 23,
   "Cloudflare": 3,
@@ -11996,7 +12034,7 @@
   "Wired": "2026-12-17T18:05:06.037870+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
   "Slashdot": "2026-12-17T12:54:04.776230+00:00",
-  "404 Media": "2026-12-16T17:05:54.384437+00:00",
+  "404 Media": "2026-12-18T16:04:57.076081+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
@@ -12037,20 +12075,6 @@
   "Hacker News Feed": "2026-12-18T12:05:17.438839+00:00"
  },
  "posts": {
-  "27": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "MALWARE"
-   ],
-   "title": "حمله زنجیره تأمین به پلتفرم Optimizely و آلودگی وب‌سایت‌های بزرگ",
-   "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
-   "at": "2026-11-17T05:53:43.390660+00:00",
-   "votes": {},
-   "message_id": 1592,
-   "chat_id": -1004399820759
-  },
   "28": {
    "label": "Hacker News",
    "pool": "viral",
@@ -17665,8 +17689,23 @@
    "votes": {},
    "message_id": 2035,
    "chat_id": -1004399820759
+  },
+  "427": {
+   "label": "404 Media",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "تولید گسترده محتوای غیراخلاقی با ابزارهای هوش مصنوعی چینی",
+   "url": "https://www.404media.co/chinese-ai-video-generators-unleash-a-flood-of-new-nonconsensual-porn-3/",
+   "at": "2026-12-18T15:54:05.856346+00:00",
+   "votes": {},
+   "message_id": 2036,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 427,
+ "next_post_id": 428,
  "last_update_id": 276814760
 }
