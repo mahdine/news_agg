@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.securityweek.com/?p=50428",
-  "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/",
   "https://techcrunch.com/?p=3183106",
   "TheNextWeb=1fb4554ec4192679831737705c8839f2",
   "hn:50300618",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/134921",
   "tg:hacker_news_feed/134922",
   "hn:50947153",
-  "3331781"
+  "3331781",
+  "tg:hacker_news_feed/134924",
+  "gh:commaai/openpilot"
  ],
  "posted": {
-  "viral": 1146,
+  "viral": 1147,
   "editorial": 1149
  },
  "recent_labels": [
-  "Hacker News",
   "The Next Web",
   "9to5Mac",
   "Hacker News Feed",
-  "vc.ru"
+  "vc.ru",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5978,18 +5978,22 @@
     "PRIVACY"
    ],
    "at": "2026-12-18T07:05:05.871166+00:00"
+  },
+  {
+   "title": "ارتقای سیستم‌های کمک‌راننده خودرو با پلتفرم متن‌باز openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 1.1402,
+   "topics": [
+    "TECH",
+    "OPENSOURCE"
+   ],
+   "at": "2026-12-18T08:05:23.214804+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "mojang",
-    "port",
-    "scanning"
-   ],
-   "at": "2026-11-22T08:14:36.818211+00:00",
-   "url": "sipacid.com/blog/port-scanning-for-mojang"
-  },
   {
    "sig": [
     "data",
@@ -10968,25 +10972,30 @@
    "sig": [],
    "at": "2026-12-18T07:05:05.871166+00:00",
    "url": "vc.ru/services/3331781-yandeks-spisaniya-za-podpiski-yuristy-o-narusheniyakh-prav-potrebitel"
+  },
+  {
+   "sig": [
+    "assistance",
+    "cars",
+    "commaai",
+    "currently",
+    "driver",
+    "openpilot",
+    "operating",
+    "python",
+    "robotics",
+    "stars",
+    "supported",
+    "system",
+    "today",
+    "total",
+    "upgrades"
+   ],
+   "at": "2026-12-18T08:05:23.214804+00:00",
+   "url": "github.com/commaai/openpilot"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134677": [
-   174,
-   "2026-12-11T06:53:58.722532+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4dlmfabnq2k": [
-   11528,
-   "2026-12-11T06:53:58.722532+00:00"
-  ],
-  "hn:50844068": [
-   989,
-   "2026-12-11T07:54:07.424351+00:00"
-  ],
-  "hn:50843712": [
-   1213,
-   "2026-12-11T07:54:07.424351+00:00"
-  ],
   "hn:50843600": [
    291,
    "2026-12-11T07:54:07.424351+00:00"
@@ -13263,113 +13272,129 @@
    153,
    "2026-12-18T05:54:09.071618+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1265,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "gh:gofiber/fiber": [
-   385,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "gh:commaai/openpilot": [
-   218,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "hn:50942394": [
-   538,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
   "tg:hacker_news_feed/134909": [
    161,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "tg:hacker_news_feed/134910": [
-   171,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "tg:hacker_news_feed/134911": [
-   153,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "tg:hacker_news_feed/134913": [
-   151,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "tg:hacker_news_feed/134914": [
-   221,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "tg:hacker_news_feed/134915": [
-   176,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "tg:hacker_news_feed/134916": [
-   155,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "tg:hacker_news_feed/134917": [
-   160,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "tg:hacker_news_feed/134918": [
-   160,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "tg:hacker_news_feed/134919": [
-   160,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4vdwembaa2g": [
-   146,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vmblpymc2m": [
-   47,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4veonakcc2e": [
-   166,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vgb3towk2a": [
-   125,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "hn:50945268": [
-   138,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "hn:50944081": [
-   102,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "hn:50943885": [
-   74,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "lobsters:q7ksw3": [
-   29,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4vstwwcpc2n": [
-   54,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "hn:50942882": [
-   140,
    "2026-12-18T06:54:10.393949+00:00"
   ],
   "hn:50947153": [
    215,
    "2026-12-18T06:54:10.393949+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1265,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "gh:gofiber/fiber": [
+   385,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "gh:commaai/openpilot": [
+   218,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "hn:50942394": [
+   554,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "tg:hacker_news_feed/134910": [
+   172,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "tg:hacker_news_feed/134911": [
+   153,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "tg:hacker_news_feed/134913": [
+   151,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "tg:hacker_news_feed/134914": [
+   225,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "tg:hacker_news_feed/134915": [
+   177,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "tg:hacker_news_feed/134916": [
+   156,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "tg:hacker_news_feed/134917": [
+   161,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "tg:hacker_news_feed/134918": [
+   162,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "tg:hacker_news_feed/134919": [
+   160,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4vdwembaa2g": [
+   153,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vmblpymc2m": [
+   52,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4veonakcc2e": [
+   167,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vgb3towk2a": [
+   132,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "hn:50945268": [
+   150,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "hn:50944081": [
+   106,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "hn:50943885": [
+   80,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "lobsters:q7ksw3": [
+   33,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4vstwwcpc2n": [
+   55,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "hn:50942882": [
+   147,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
   "hn:50946331": [
-   82,
-   "2026-12-18T06:54:10.393949+00:00"
+   102,
+   "2026-12-18T07:54:29.298592+00:00"
   ],
   "hn:50943225": [
-   73,
-   "2026-12-18T06:54:10.393949+00:00"
+   83,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "hn:50947421": [
+   115,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "hn:50947359": [
+   105,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "tg:hacker_news_feed/134924": [
+   151,
+   "2026-12-18T07:54:29.298592+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vgfdnmbc2r": [
+   30,
+   "2026-12-18T07:54:29.298592+00:00"
   ]
  },
  "skips": {
@@ -13397,7 +13422,7 @@
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 57,
+  "Hacker News Feed": 58,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -13443,7 +13468,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 2,
-  "GitHub Trending": 43,
+  "GitHub Trending": 44,
   "Hacker News Feed": 118
  },
  "last_post": {
@@ -13489,23 +13514,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
-  "GitHub Trending": "2026-12-17T14:05:37.505724+00:00",
+  "GitHub Trending": "2026-12-18T08:05:23.214914+00:00",
   "Hacker News Feed": "2026-12-18T06:05:05.173149+00:00"
  },
  "posts": {
-  "19": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "TECH"
-   ],
-   "title": "معمای دامنه مرموز با میلیون‌ها بک‌لینک جعلی در رتبه‌بندی وب",
-   "url": "https://jack.cab/blog/siterate",
-   "at": "2026-11-16T15:53:55.214727+00:00",
-   "votes": {},
-   "message_id": 1584,
-   "chat_id": -1004399820759
-  },
   "21": {
    "label": "Lobsters",
    "pool": "viral",
@@ -19119,8 +19131,22 @@
    "votes": {},
    "message_id": 2026,
    "chat_id": -1004399820759
+  },
+  "419": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "OPENSOURCE"
+   ],
+   "title": "ارتقای سیستم‌های کمک‌راننده خودرو با پلتفرم متن‌باز openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "at": "2026-12-18T07:54:31.856307+00:00",
+   "votes": {},
+   "message_id": 2027,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 419,
+ "next_post_id": 420,
  "last_update_id": 276814760
 }
