@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://thehackernews.com/2026/10/hackers-actively-exploit-highly.html",
-  "https://www.infoq.com/news/2026/10/ade-dev-box-retirement/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "https://www.securityweek.com/?p=50423",
   "https://thehackernews.com/2026/10/attacker-tried-to-exploit-alpine-linuxs.html",
   "https://www.securityweek.com/?p=50428",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/134907",
   "urn:latent-space:post:post_2faf7659-228a-488b-8f53-918e14ce0c76",
   "https://9to5mac.com/?p=1090291",
-  "https://www.neowin.net/news/chatgpt-dots-come-to-apple-watch-and-gain-support-for-native-iphone-apps/"
+  "https://www.neowin.net/news/chatgpt-dots-come-to-apple-watch-and-gain-support-for-native-iphone-apps/",
+  "tg:hacker_news_feed/134921",
+  "tg:hacker_news_feed/134922"
  ],
  "posted": {
-  "viral": 1145,
+  "viral": 1146,
   "editorial": 1148
  },
  "recent_labels": [
-  "Wired",
   "Filippo Valsorda",
   "Hacker News",
   "The Next Web",
-  "9to5Mac"
+  "9to5Mac",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5952,19 +5952,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-18T05:04:57.239005+00:00"
+  },
+  {
+   "title": "تداوم پشتیبانی از قابلیت Send as در سرویس جیمیل",
+   "url": "https://support.google.com/mail/answer/17101213?hl=en",
+   "source": "Google",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 1.37193,
+   "topics": [
+    "TECH",
+    "GOOGLE"
+   ],
+   "at": "2026-12-18T06:05:05.173011+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "advice",
-    "guis",
-    "next",
-    "rust"
-   ],
-   "at": "2026-11-22T07:59:12.368224+00:00",
-   "url": "linebender.org/blog/next-100-guis"
-  },
   {
    "sig": [
     "canary",
@@ -10948,17 +10951,20 @@
    ],
    "at": "2026-12-18T05:04:57.239005+00:00",
    "url": "9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar"
+  },
+  {
+   "sig": [
+    "accounts",
+    "gmail",
+    "send",
+    "staying",
+    "third-party"
+   ],
+   "at": "2026-12-18T06:05:05.173011+00:00",
+   "url": "support.google.com/mail/answer/17101213"
   }
  ],
  "snapshots": {
-  "hn:50842707": [
-   739,
-   "2026-12-11T06:53:58.722532+00:00"
-  ],
-  "hn:50842509": [
-   564,
-   "2026-12-11T06:53:58.722532+00:00"
-  ],
   "hn:50842439": [
    131,
    "2026-12-11T06:53:58.722532+00:00"
@@ -13199,18 +13205,6 @@
    171,
    "2026-12-18T03:54:05.905180+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1265,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "gh:gofiber/fiber": [
-   385,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "gh:commaai/openpilot": [
-   218,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
   "tg:hacker_news_feed/134902": [
    176,
    "2026-12-18T04:54:04.967950+00:00"
@@ -13225,14 +13219,6 @@
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4uy5qd2uk2m": [
    295,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "hn:50942394": [
-   500,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "hn:50940265": [
-   187,
    "2026-12-18T04:54:04.967950+00:00"
   ],
   "hn:50939470": [
@@ -13255,101 +13241,129 @@
    51,
    "2026-12-18T04:54:04.967950+00:00"
   ],
-  "tg:hacker_news_feed/134905": [
-   163,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "tg:hacker_news_feed/134906": [
-   160,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "tg:hacker_news_feed/134909": [
-   160,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "tg:hacker_news_feed/134910": [
-   169,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "tg:hacker_news_feed/134911": [
-   153,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "tg:hacker_news_feed/134913": [
-   150,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "tg:hacker_news_feed/134914": [
-   216,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "tg:hacker_news_feed/134915": [
-   174,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "tg:hacker_news_feed/134916": [
-   155,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "tg:hacker_news_feed/134917": [
-   158,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "tg:hacker_news_feed/134918": [
-   159,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "tg:hacker_news_feed/134919": [
-   158,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4vdwembaa2g": [
-   145,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4v3kc2xbo2j": [
-   235,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vmblpymc2m": [
-   37,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4veonakcc2e": [
-   164,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vgb3towk2a": [
-   115,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
   "hn:50938821": [
    67,
    "2026-12-18T04:54:04.967950+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1265,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "gh:gofiber/fiber": [
+   385,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "gh:commaai/openpilot": [
+   218,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "hn:50942394": [
+   517,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "hn:50940265": [
+   189,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "tg:hacker_news_feed/134905": [
+   164,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "tg:hacker_news_feed/134906": [
+   160,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "tg:hacker_news_feed/134909": [
+   161,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "tg:hacker_news_feed/134910": [
+   169,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "tg:hacker_news_feed/134911": [
+   153,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "tg:hacker_news_feed/134913": [
+   150,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "tg:hacker_news_feed/134914": [
+   219,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "tg:hacker_news_feed/134915": [
+   174,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "tg:hacker_news_feed/134916": [
+   155,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "tg:hacker_news_feed/134917": [
+   159,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "tg:hacker_news_feed/134918": [
+   160,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "tg:hacker_news_feed/134919": [
+   160,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4vdwembaa2g": [
+   146,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4v3kc2xbo2j": [
+   237,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vmblpymc2m": [
+   42,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4veonakcc2e": [
+   164,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vgb3towk2a": [
+   121,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
   "hn:50945268": [
-   101,
-   "2026-12-18T04:54:04.967950+00:00"
+   126,
+   "2026-12-18T05:54:09.071618+00:00"
   ],
   "hn:50944081": [
-   94,
-   "2026-12-18T04:54:04.967950+00:00"
+   98,
+   "2026-12-18T05:54:09.071618+00:00"
   ],
   "hn:50943885": [
-   69,
-   "2026-12-18T04:54:04.967950+00:00"
+   71,
+   "2026-12-18T05:54:09.071618+00:00"
   ],
   "lobsters:q7ksw3": [
-   25,
-   "2026-12-18T04:54:04.967950+00:00"
+   26,
+   "2026-12-18T05:54:09.071618+00:00"
   ],
   "tg:hacker_news_feed/134921": [
-   157,
-   "2026-12-18T04:54:04.967950+00:00"
+   167,
+   "2026-12-18T05:54:09.071618+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4vstwwcpc2n": [
-   50,
-   "2026-12-18T04:54:04.967950+00:00"
+   52,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "hn:50942882": [
+   135,
+   "2026-12-18T05:54:09.071618+00:00"
+  ],
+  "tg:hacker_news_feed/134922": [
+   153,
+   "2026-12-18T05:54:09.071618+00:00"
   ]
  },
  "skips": {
@@ -13377,7 +13391,7 @@
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 56,
+  "Hacker News Feed": 57,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -13424,7 +13438,7 @@
   "Rest of World": 1,
   "LangChain Blog": 2,
   "GitHub Trending": 43,
-  "Hacker News Feed": 117
+  "Hacker News Feed": 118
  },
  "last_post": {
   "Engadget": "2026-12-17T02:05:00.945808+00:00",
@@ -13470,26 +13484,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-12T02:05:05.938991+00:00",
   "GitHub Trending": "2026-12-17T14:05:37.505724+00:00",
-  "Hacker News Feed": "2026-12-17T17:19:41.829079+00:00"
+  "Hacker News Feed": "2026-12-18T06:05:05.173149+00:00"
  },
  "posts": {
-  "17": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "اعتبار‌سنجی اثبات‌های ریاضی تولید شده توسط هوش مصنوعی در Lean",
-   "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
-   "at": "2026-11-16T13:53:45.203190+00:00",
-   "votes": {},
-   "message_id": 1582,
-   "chat_id": -1004399820759,
-   "reaction_counts": {
-    "👍": 1
-   }
-  },
   "18": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19105,8 +19102,22 @@
    "votes": {},
    "message_id": 2024,
    "chat_id": -1004399820759
+  },
+  "417": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "GOOGLE"
+   ],
+   "title": "تداوم پشتیبانی از قابلیت Send as در سرویس جیمیل",
+   "url": "https://support.google.com/mail/answer/17101213?hl=en",
+   "at": "2026-12-18T05:54:11.502642+00:00",
+   "votes": {},
+   "message_id": 2025,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 417,
+ "next_post_id": 418,
  "last_update_id": 276814760
 }
