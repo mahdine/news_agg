@@ -1,8 +1,5 @@
 {
  "seen": [
-  "10611cc3bb39d096644fd0a9aa5bfe29",
-  "3224998",
-  "a95f7f6377e61615f6b66616c5f61ef2",
   "lobsters:6ole9g",
   "https://www.engadget.com/2301934/general-motors-220-million-settle-multi-state-data-privacy-lawsuit/",
   "https://thehackernews.com/2026/10/hackers-actively-exploit-highly.html",
@@ -2999,18 +2996,21 @@
   "hn:50942178",
   "lobsters:bkiyn5",
   "tg:hacker_news_feed/134920",
-  "hn:50943084"
+  "hn:50943084",
+  "TheNextWeb=7ea46267a64ba3ae028fbc6c5f3ec4b7",
+  "tg:hacker_news_feed/134907",
+  "urn:latent-space:post:post_2faf7659-228a-488b-8f53-918e14ce0c76"
  ],
  "posted": {
   "viral": 1145,
-  "editorial": 1146
+  "editorial": 1147
  },
  "recent_labels": [
-  "9to5Mac",
   "Hacker News Feed",
   "Wired",
   "Filippo Valsorda",
-  "Hacker News"
+  "Hacker News",
+  "The Next Web"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -5925,22 +5925,22 @@
     "LLM"
    ],
    "at": "2026-12-18T03:05:18.144936+00:00"
+  },
+  {
+   "title": "سرمایه‌گذاری ۱۰۰ میلیون دلاری Anthropic برای آزمایش اکتشافات زیستی Claude",
+   "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants",
+   "source": "The Next Web",
+   "label": "The Next Web",
+   "pool": "editorial",
+   "score": 1.41798,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-18T04:04:58.992051+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "byte",
-    "dump",
-    "executables",
-    "hex",
-    "llms",
-    "read",
-    "write"
-   ],
-   "at": "2026-11-22T06:58:09.129816+00:00",
-   "url": "sgiannopoulos.github.io/blog/machine-code-programming"
-  },
   {
    "sig": [
     "5.2",
@@ -10900,17 +10900,37 @@
    ],
    "at": "2026-12-18T03:05:18.144936+00:00",
    "url": "coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud"
+  },
+  {
+   "sig": [
+    "100m",
+    "2.3",
+    "ai-generated",
+    "ainews",
+    "anthropic",
+    "biology",
+    "catalog",
+    "claude",
+    "conjectures",
+    "found",
+    "grants",
+    "hundreds",
+    "hypotheses",
+    "ideas",
+    "leads",
+    "million",
+    "offers",
+    "open",
+    "promising",
+    "pursue",
+    "scientists",
+    "test"
+   ],
+   "at": "2026-12-18T04:04:58.992051+00:00",
+   "url": "thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4dj4p5qup26": [
-   372,
-   "2026-12-11T05:54:11.733724+00:00"
-  ],
-  "gh:koala73/worldmonitor": [
-   239,
-   "2026-12-11T06:53:58.722532+00:00"
-  ],
   "hn:50843304": [
    94,
    "2026-12-11T06:53:58.722532+00:00"
@@ -13147,161 +13167,169 @@
    739,
    "2026-12-18T01:54:35.714236+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1265,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "gh:gofiber/fiber": [
-   385,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "gh:commaai/openpilot": [
-   218,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
   "tg:hacker_news_feed/134896": [
    187,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "hn:50938539": [
-   782,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "hn:50938286": [
-   485,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134902": [
-   176,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134903": [
-   190,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134904": [
-   167,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4uy5qd2uk2m": [
-   280,
    "2026-12-18T02:54:19.165286+00:00"
   ],
   "hn:50943084": [
    468,
    "2026-12-18T02:54:19.165286+00:00"
   ],
-  "hn:50942394": [
-   436,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "hn:50940265": [
-   171,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "hn:50939470": [
-   87,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "hn:50939439": [
-   686,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "hn:50939388": [
-   445,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "hn:50938897": [
-   314,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "hn:50938459": [
-   210,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "lobsters:356p4z": [
-   43,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134905": [
-   163,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134906": [
-   159,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134907": [
-   170,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134909": [
-   159,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134910": [
-   167,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134911": [
-   153,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134913": [
-   150,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134914": [
-   215,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134915": [
-   172,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134916": [
-   154,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134917": [
-   158,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134918": [
-   159,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "tg:hacker_news_feed/134919": [
-   157,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4vdwembaa2g": [
-   139,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4v3kc2xbo2j": [
-   228,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4usgyz5ec2w": [
    61,
    "2026-12-18T02:54:19.165286+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1265,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "gh:gofiber/fiber": [
+   385,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "gh:commaai/openpilot": [
+   218,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "hn:50938539": [
+   792,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "hn:50938286": [
+   488,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134902": [
+   176,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134903": [
+   191,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134904": [
+   167,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4uy5qd2uk2m": [
+   291,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "hn:50942394": [
+   470,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "hn:50940265": [
+   180,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "hn:50939470": [
+   87,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "hn:50939439": [
+   743,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "hn:50939388": [
+   449,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "hn:50938897": [
+   321,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "hn:50938459": [
+   215,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "lobsters:356p4z": [
+   49,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134905": [
+   163,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134906": [
+   160,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134907": [
+   171,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134909": [
+   160,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134910": [
+   167,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134911": [
+   153,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134913": [
+   150,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134914": [
+   215,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134915": [
+   174,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134916": [
+   155,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134917": [
+   158,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134918": [
+   159,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "tg:hacker_news_feed/134919": [
+   157,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4vdwembaa2g": [
+   145,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4v3kc2xbo2j": [
+   231,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vmblpymc2m": [
    36,
-   "2026-12-18T02:54:19.165286+00:00"
+   "2026-12-18T03:54:05.905180+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4veonakcc2e": [
-   160,
-   "2026-12-18T02:54:19.165286+00:00"
+   163,
+   "2026-12-18T03:54:05.905180+00:00"
   ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vgb3towk2a": [
-   99,
-   "2026-12-18T02:54:19.165286+00:00"
+   102,
+   "2026-12-18T03:54:05.905180+00:00"
   ],
   "hn:50938821": [
-   64,
-   "2026-12-18T02:54:19.165286+00:00"
+   65,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "hn:50945268": [
+   81,
+   "2026-12-18T03:54:05.905180+00:00"
+  ],
+  "hn:50944081": [
+   90,
+   "2026-12-18T03:54:05.905180+00:00"
   ]
  },
  "skips": {
@@ -13355,7 +13383,7 @@
   "InfoQ": 19,
   "The Register": 32,
   "Phoronix": 29,
-  "The Next Web": 32,
+  "The Next Web": 33,
   "Android Police": 20,
   "Ars Technica": 2,
   "Simon Willison": 7,
@@ -13401,7 +13429,7 @@
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-16T11:04:47.027796+00:00",
   "Phoronix": "2026-12-16T10:05:28.669612+00:00",
-  "The Next Web": "2026-12-14T10:05:19.992226+00:00",
+  "The Next Web": "2026-12-18T04:04:58.992181+00:00",
   "Android Police": "2026-11-11T05:54:23.447205+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-15T03:05:09.121066+00:00",
@@ -13425,20 +13453,6 @@
   "Hacker News Feed": "2026-12-17T17:19:41.829079+00:00"
  },
  "posts": {
-  "15": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "LINUX"
-   ],
-   "title": "مشکل در به‌روزرسانی هسته لینوکس دبیان",
-   "url": "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1154101",
-   "at": "2026-11-16T11:53:53.852047+00:00",
-   "votes": {},
-   "message_id": 1580,
-   "chat_id": -1004399820759
-  },
   "16": {
    "label": "Lobsters",
    "pool": "viral",
@@ -19056,8 +19070,22 @@
    "votes": {},
    "message_id": 2022,
    "chat_id": -1004399820759
+  },
+  "415": {
+   "label": "The Next Web",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "سرمایه‌گذاری ۱۰۰ میلیون دلاری Anthropic برای آزمایش اکتشافات زیستی Claude",
+   "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants",
+   "at": "2026-12-18T03:54:08.115366+00:00",
+   "votes": {},
+   "message_id": 2023,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 415,
+ "next_post_id": 416,
  "last_update_id": 276814760
 }
