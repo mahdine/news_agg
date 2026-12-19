@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitLab.com اکنون از کلیدهای SSH پساکوانتومی پشتیبانی می‌کند</title>
+<meta name="description" content="GitLab.com اکنون از کلیدهای SSH پساکوانتومی (post-quantum) پشتیبانی می‌کند. با استفاده از OpenSSH 10.6 یا نسخه‌های جدیدتر، تمام بخش‌های اتصال SSH که ب…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GitLab.com اکنون از کلیدهای SSH پساکوانتومی پشتیبانی می‌کند">
+<meta property="og:description" content="GitLab.com اکنون از کلیدهای SSH پساکوانتومی (post-quantum) پشتیبانی می‌کند. با استفاده از OpenSSH 10.6 یا نسخه‌های جدیدتر، تمام بخش‌های اتصال SSH که ب…">
+<meta property="og:url" content="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://res.cloudinary.com/about-gitlab-com/image/upload/v1797628723/n3zdgzfbw4lxqskgkewj.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GitLab.com اکنون از کلیدهای SSH پساکوانتومی پشتیبانی می‌کند">
+<meta name="twitter:description" content="GitLab.com اکنون از کلیدهای SSH پساکوانتومی (post-quantum) پشتیبانی می‌کند. با استفاده از OpenSSH 10.6 یا نسخه‌های جدیدتر، تمام بخش‌های اتصال SSH که ب…">
+<meta name="twitter:image" content="https://res.cloudinary.com/about-gitlab-com/image/upload/v1797628723/n3zdgzfbw4lxqskgkewj.png">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://res.cloudinary.com/about-gitlab-com/image/upload/v1797628723/n3zdgzfbw4lxqskgkewj.png" alt="" loading="lazy">
+<h1>GitLab.com اکنون از کلیدهای SSH پساکوانتومی پشتیبانی می‌کند</h1>
+<p class="meta">Hacker News  ·  2026-12-19</p>
+<p>GitLab.com اکنون از کلیدهای SSH پساکوانتومی (post-quantum) پشتیبانی می‌کند. با استفاده از OpenSSH 10.6 یا نسخه‌های جدیدتر، تمام بخش‌های اتصال SSH که برای push و pull کد استفاده می‌کنید، اکنون می‌توانند در برابر حملات رایانه‌های کوانتومی آینده مقاوم باشند. این مقاله توضیح می‌دهد که چه تغییراتی ایجاد شده، چرا این موضوع اهمیت دارد و چگونه می‌توانید در حدود پنج دقیقه یک کلید جدید اضافه کنید.</p>
+<p>چرا SSH پساکوانتومی اهمیت دارد</p>
+<p>بیشتر کلیدهای SSH امروزی از RSA، ECDSA یا Ed25519 استفاده می‌کنند. امنیت آن‌ها بر پایه مسائل ریاضی است که یک رایانه کوانتومی به اندازه کافی قدرتمند می‌تواند آن‌ها را حل کند. چنین رایانه‌ای هنوز وجود ندارد، اما آژانس‌های امنیتی به سازمان‌ها توصیه می‌کنند که از همین حالا برای آن برنامه‌ریزی کنند. در دسامبر ۲۰۲۶، آژانس امنیت ملی ایالات متحده (NSA) به سازمان‌ها اعلام کرد که محل‌های استفاده از SSH را فهرست کرده و از این الگوریتم‌های قدیمی مهاجرت کنند.</p>
+<p>اهمیت کلیدهای SSH در اینجا به این دلیل است که کلید عمومی (public key) شما در دسترس عموم قرار دارد. هر کسی می‌تواند کلیدهای عمومی SSH یک کاربر GitLab را از آدرس https://gitlab.com/&lt;username&gt;.keys دانلود کند. با یک رایانه کوانتومی، مهاجم می‌تواند از یک کلید عمومی کلاسیک برای استخراج کلید خصوصی استفاده کرده و سپس به جای شما کد push کند. یک کلید پساکوانتومی این ریسک را از بین می‌برد.</p>
+<p>آنچه GitLab.com پشتیبانی می‌کند</p>
+<p>یک اتصال SSH دارای سه بخش است که از رمزنگاری کلید عمومی استفاده می‌کنند. با OpenSSH 10.6 یا جدیدتر، هر سه بخش اکنون می‌توانند در GitLab.com پساکوانتومی باشند:</p>
+<p>هر الگوریتم یک مدل ترکیبی (hybrid) است. این مدل یک الگوریتم پساکوانتومی جدید، یعنی ML-KEM یا ML-DSA را با یک الگوریتم کلاسیک جفت می‌کند. مهاجم باید هر دو را بشکند، بنابراین حتی اگر نقصی در الگوریتم جدیدتر پیدا شود، شما همچنان محافظت می‌شوید.</p>
+<p>تبادل کلید (key exchange) شما احتمالاً همین حالا هم پساکوانتومی است. OpenSSH 10.0 و نسخه‌های جدیدتر به صورت پیش‌فرض از mlkem768x25519-sha256 استفاده می‌کنند و GitLab.com نیز از آن پشتیبانی می‌کند. کلید میزبان (host key) و کلید شخصی شما نیاز به چند مرحله دارند که در ادامه نشان داده شده است.</p>
+<p>GitLab 19.7 کلیدهای ssh-mldsa44-ed25519 را برای تمامی سطوح کاربری در GitLab.com، GitLab Self-Managed و GitLab Dedicated اضافه کرده است. شما می‌توانید از آن‌ها برای موارد زیر استفاده کنید:</p>
+<p>- Push و pull از طریق SSH.</p>
+<p>- امضای commitها.</p>
+<p>- عمل کردن به عنوان کلیدهای مرجع صدور گواهی (CA) SSH برای گروه‌ها در GitLab.com Premium و Ultimate.</p>
+<p>مراحل زیر را دنبال کنید.</p>
+<p>۱. نسخه OpenSSH خود را بررسی کنید</p>
+<p>شما به OpenSSH 10.6 یا جدیدتر نیاز دارید:</p>
+<p>ssh -V</p>
+<p>در macOS، نسخه داخلی OpenSSH بسیار قدیمی است. نسخه 10.5 کلیدها را در یک فرمت قدیمی و آزمایشی ایجاد می‌کند که با ssh-mldsa44-ed25519@openssh.com شروع می‌شود و GitLab این کلیدها را رد می‌کند. یک نسخه جدیدتر OpenSSH را با Homebrew نصب کرده و آن را در ابتدای PATH خود قرار دهید:</p>
+<p>brew install openssh</p>
+<p>echo &#x27;export PATH=&quot;$(brew --prefix openssh)/bin:$PATH&quot;&#x27; &gt;&gt; ~/.zshrc</p>
+<p>exec zsh</p>
+<p>ssh -V</p>
+<p>این دستور فقط ssh را در ترمینال شما تغییر می‌دهد. برنامه‌هایی که مستقیماً /usr/bin/ssh را فراخوانی می‌کنند، همچنان از نسخه داخلی استفاده خواهند کرد.</p>
+<p>در لینوکس، برخی از توزیع‌های فعلی هنوز OpenSSH 10.6 را ارائه نکرده‌اند. دستور ssh -V را بررسی کنید و اگر نسخه قدیمی‌تری را نشان داد، از یک بسته جدیدتر در توزیع خود استفاده کنید.</p>
+<p>۲. یک کلید پساکوانتومی تولید کنید</p>
+<p>ssh-keygen -t mldsa44-ed25519 -C &quot;your_email@example.com&quot;</p>
+<p>برای پذیرش فایل پیش‌فرض یعنی ~/.ssh/id_mldsa44_ed25519 کلید Enter را بزنید و هنگام درخواست، یک عبارت عبور (passphrase) تعیین کنید. کلید عمومی حدود ۱۸۰۰ کاراکتر طول دارد که بسیار طولانی‌تر از یک کلید Ed25519 است. این موضوع طبیعی است.</p>
+<p>۳. کلید را به GitLab اضافه کنید</p>
+<p>- کلید عمومی را کپی کنید:</p>
+<p>pbcopy &lt; ~/.ssh/id_mldsa44_ed25519.pub</p>
+<p>در لینوکس، فایل را باز کرده و محتویات آن را کپی کنید.</p>
+<p>- در GitLab.com، در گوشه سمت راست بالا، آواتار خود را انتخاب کنید.</p>
+<p>- گزینه Edit profile را انتخاب کنید.</p>
+<p>- در نوار کناری سمت چپ، SSH Keys را انتخاب کنید.</p>
+<p>- گزینه Add new key را انتخاب کرده، کلید را paste کنید و Add key را بزنید.</p>
+<p>کلید فعلی خود را تا زمانی که تست‌ها را به پایان نرسانده‌اید، نگه دارید.</p>
+<p>۴. به کلید میزبان پساکوانتومی GitLab.com اعتماد کنید</p>
+<p>فایل known_hosts شما احتمالاً حاوی یک کلید میزبان قدیمی GitLab.com است. کلید جدید را اضافه کنید تا SSH بتواند آن را تأیید کند. ابتدا کلید را دریافت کرده و اثر انگشت (fingerprint) آن را بررسی کنید:</p>
+<p>ssh-keyscan -t ssh-mldsa44-ed25519 gitlab.com | ssh-keygen -lf -</p>
+<p>خروجی باید این اثر انگشت را نشان دهد:</p>
+<p>512 SHA256:GPQejtZppT30ZIAkUg/zDhPJ8CDF7Zrn7bBE0EJO+co gitlab.com (MLDSA44-ED25519)</p>
+<p>این مقدار همچنین باید با اثر انگشت موجود در مستندات GitLab.com مطابقت داشته باشد. اگر مطابقت داشت، کلید را به known_hosts اضافه کنید:</p>
+<p>ssh-keyscan -t ssh-mldsa44-ed25519 gitlab.com &gt;&gt; ~/.ssh/known_hosts</p>
+<p>شما همچنین می‌توانید خط کامل known_hosts را از مستندات کپی کنید.</p>
+<p>۵. به SSH بگویید الگوریتم‌های پساکوانتومی را ترجیح دهد</p>
+<p>به صورت پیش‌فرض، OpenSSH همچنان یک کلید میزبان کلاسیک و کلید موجود شما را انتخاب می‌کند. این موارد را به ابتدای فایل ~/.ssh/config اضافه کنید:</p>
+<p>Host gitlab.com</p>
+<p>IdentityFile ~/.ssh/id_mldsa44_ed25519</p>
+<p>HostKeyAlgorithms ^ssh-mldsa44-ed25519</p>
+<p>KexAlgorithms ^mlkem768x25519-sha256</p>
+<p>علامت ^ هر الگوریتم را در ابتدای لیست قرار می‌دهد و بقیه را به عنوان پشتیبان نگه می‌دارد. SSH از اولین مقداری که برای هر تنظیم پیدا کند استفاده می‌کند، بنابراین این بلوک را بالاتر از هر بلوک Host * قرار دهید.</p>
+<p>۶. تأیید کنید که اتصال پساکوانتومی است</p>
+<p>ssh -v -T git@gitlab.com 2&gt;&amp;1 | grep -E &#x27;kex: algorithm|host key algorithm|Offering|Welcome&#x27;</p>
+<p>شما باید الگوریتم پساکوانتومی را برای هر سه بخش مشاهده کنید:</p>
+<p>debug1: kex: algorithm: mlkem768x25519-sha256</p>
+<p>debug1: kex: host key algorithm: ssh-mldsa44-ed25519</p>
+<p>debug1: Offering public key: /Users/you/.ssh/id_mldsa44_ed25519 MLDSA44-ED25519</p>
+<p>SHA256:...</p>
+<p>Welcome to GitLab, @you!</p>
+<p>تمام شد. ترافیک Git شما به GitLab.com اکنون از ابتدا تا انتها در برابر رایانه‌های کوانتومی آینده محافظت می‌شود.</p>
+<p>برای GitLab Self-Managed و GitLab Dedicated</p>
+<p>GitLab 19.7 به صورت پیش‌فرض کلیدهای کاربری ssh-mldsa44-ed25519 را می‌پذیرد. مدیران سیستم می‌توانند این نوع کلید را در تنظیمات محدودیت کلید SSH مجاز یا ممنوع کنند. سرور SSH نیز باید از این نوع کلید پشتیبانی کند. این یعنی gitlab-sshd از نسخه 19.7 به بعد، یا OpenSSH 10.6 به بعد روی سرور. این نوع کلید در حالت FIPS در دسترس نیست. برای جزئیات بیشتر، به بخش انواع کلیدهای SSH پشتیبانی‌شده مراجعه کنید.</p>
+<p>شروع کنید</p>
+<p>یک کلید پساکوانتومی تولید کنید و همین امروز آن را به حساب GitLab.com خود اضافه کنید. برای یادگیری بیشتر، مطلب «استفاده از کلیدهای SSH برای ارتباط با GitLab» را مطالعه کنید.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
