@@ -1,7 +1,5 @@
 {
  "seen": [
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz3wwhyqrk2y",
-  "gbhuLnATGhBVS6pEE2QtCo",
   "https://www.androidpolice.com/garmin-instinct-3-deal-amazon-early-black-friday/",
   "https://www.theregister.com/a/5306589",
   "lobsters:qsvspv",
@@ -2999,18 +2997,20 @@
   "S27rK9CUVNEuyjhyfkhBVd",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4zlp2e2wc2w",
   "https://www.phoronix.com/news/Linux-7.5-EDAC",
-  "https://www.phoronix.com/news/Linux-7.5-Btrfs"
+  "https://www.phoronix.com/news/Linux-7.5-Btrfs",
+  "tg:hacker_news_feed/134969",
+  "gh:seemoo-lab/openhaystack"
  ],
  "posted": {
-  "viral": 1158,
+  "viral": 1159,
   "editorial": 1161
  },
  "recent_labels": [
-  "The Hacker News",
   "InfoQ",
   "GitHub Trending",
   "Tom's Hardware",
-  "Phoronix"
+  "Phoronix",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4747,22 +4747,22 @@
     "HARDWARE"
    ],
    "at": "2026-12-19T14:05:10.463482+00:00"
+  },
+  {
+   "title": "ساخت ردیاب شخصی با استفاده از شبکه Find My اپل",
+   "url": "https://github.com/seemoo-lab/openhaystack",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.63704,
+   "topics": [
+    "SECURITY",
+    "APPLE"
+   ],
+   "at": "2026-12-19T15:05:41.163067+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "behavioral",
-    "building",
-    "every",
-    "gta",
-    "personal",
-    "player",
-    "profile"
-   ],
-   "at": "2026-11-23T12:04:53.647347+00:00",
-   "url": "huijzer.xyz/posts/174/gta-6-building-personal-behavioral-profile-for-eve"
-  },
   {
    "sig": [
     "agent",
@@ -9773,21 +9773,34 @@
    ],
    "at": "2026-12-19T14:05:10.463482+00:00",
    "url": "phoronix.com/news/linux-7.5-edac"
+  },
+  {
+   "sig": [
+    "airtags",
+    "apple",
+    "bluetooth",
+    "build",
+    "devices",
+    "find",
+    "framework",
+    "massive",
+    "network",
+    "openhaystack",
+    "own",
+    "personal",
+    "seemoo-lab",
+    "stars",
+    "swift",
+    "today",
+    "total",
+    "tracking",
+    "via"
+   ],
+   "at": "2026-12-19T15:05:41.163067+00:00",
+   "url": "github.com/seemoo-lab/openhaystack"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134721": [
-   152,
-   "2026-12-12T09:54:13.031209+00:00"
-  ],
-  "tg:hacker_news_feed/134722": [
-   158,
-   "2026-12-12T09:54:13.031209+00:00"
-  ],
-  "tg:hacker_news_feed/134723": [
-   151,
-   "2026-12-12T09:54:13.031209+00:00"
-  ],
   "hn:50860283": [
    122,
    "2026-12-12T09:54:13.031209+00:00"
@@ -12144,37 +12157,49 @@
    159,
    "2026-12-19T13:54:18.251226+00:00"
   ],
-  "hn:50961743": [
-   634,
-   "2026-12-19T13:54:18.251226+00:00"
-  ],
-  "tg:hacker_news_feed/134965": [
-   207,
-   "2026-12-19T13:54:18.251226+00:00"
-  ],
-  "tg:hacker_news_feed/134966": [
-   173,
-   "2026-12-19T13:54:18.251226+00:00"
-  ],
-  "gh:0x4m4/hexstrike-ai": [
-   654,
-   "2026-12-19T13:54:18.251226+00:00"
-  ],
-  "gh:seemoo-lab/openhaystack": [
-   245,
-   "2026-12-19T13:54:18.251226+00:00"
-  ],
-  "gh:NVIDIA/physicsnemo": [
-   305,
-   "2026-12-19T13:54:18.251226+00:00"
-  ],
-  "gh:immich-app/immich": [
-   197,
-   "2026-12-19T13:54:18.251226+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4zlp2e2wc2w": [
    111,
    "2026-12-19T13:54:18.251226+00:00"
+  ],
+  "hn:50961743": [
+   657,
+   "2026-12-19T14:54:44.315787+00:00"
+  ],
+  "tg:hacker_news_feed/134965": [
+   212,
+   "2026-12-19T14:54:44.315787+00:00"
+  ],
+  "tg:hacker_news_feed/134966": [
+   180,
+   "2026-12-19T14:54:44.315787+00:00"
+  ],
+  "gh:0x4m4/hexstrike-ai": [
+   654,
+   "2026-12-19T14:54:44.315787+00:00"
+  ],
+  "gh:seemoo-lab/openhaystack": [
+   245,
+   "2026-12-19T14:54:44.315787+00:00"
+  ],
+  "gh:NVIDIA/physicsnemo": [
+   305,
+   "2026-12-19T14:54:44.315787+00:00"
+  ],
+  "gh:immich-app/immich": [
+   197,
+   "2026-12-19T14:54:44.315787+00:00"
+  ],
+  "hn:50962090": [
+   157,
+   "2026-12-19T14:54:44.315787+00:00"
+  ],
+  "lobsters:hhe2zb": [
+   30,
+   "2026-12-19T14:54:44.315787+00:00"
+  ],
+  "tg:hacker_news_feed/134969": [
+   153,
+   "2026-12-19T14:54:44.315787+00:00"
   ]
  },
  "skips": {
@@ -12202,7 +12227,7 @@
   "Engadget": 2,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 58,
+  "Hacker News Feed": 59,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -12248,7 +12273,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 3,
-  "GitHub Trending": 45,
+  "GitHub Trending": 46,
   "Hacker News Feed": 123
  },
  "last_post": {
@@ -12294,24 +12319,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-19T03:04:59.600381+00:00",
-  "GitHub Trending": "2026-12-19T12:05:32.404471+00:00",
+  "GitHub Trending": "2026-12-19T15:05:41.163178+00:00",
   "Hacker News Feed": "2026-12-19T08:05:13.060983+00:00"
  },
  "posts": {
-  "43": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "CHATBOT"
-   ],
-   "title": "درگیری حقوقی یک کاربر با Meta پس از دسترسی هوش مصنوعی به حساب فیس‌بوک",
-   "url": "https://bsky.app/profile/404media.co/post/3n2jvmvnjkc27",
-   "at": "2026-11-18T04:53:49.675047+00:00",
-   "votes": {},
-   "message_id": 1620,
-   "chat_id": -1004399820759
-  },
   "44": {
    "label": "Lobsters",
    "pool": "viral",
@@ -17922,8 +17933,22 @@
    "votes": {},
    "message_id": 2051,
    "chat_id": -1004399820759
+  },
+  "443": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "APPLE"
+   ],
+   "title": "ساخت ردیاب شخصی با استفاده از شبکه Find My اپل",
+   "url": "https://github.com/seemoo-lab/openhaystack",
+   "at": "2026-12-19T14:54:47.486892+00:00",
+   "votes": {},
+   "message_id": 2052,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 443,
+ "next_post_id": 444,
  "last_update_id": 276814760
 }
