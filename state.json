@@ -1,8 +1,5 @@
 {
  "seen": [
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz3tmutcbc2f",
-  "ZiA8KccstWeZ3rduGCP4rj",
-  "https://www.securityweek.com/?p=50440",
   "6ae35c8a7dd01043261335ea",
   "yLybDwqh8QQtxFGRGgbAU6",
   "https://www.techspot.com/news/114390-elon-musk-spacexsi-offers-buy-hundreds-homes-near.html",
@@ -2999,18 +2996,21 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xspqrcmt2f",
   "tg:hacker_news_feed/134962",
   "hn:50960304",
-  "hn:50961089"
+  "hn:50961089",
+  "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+  "https://techcrunch.com/?p=3200570",
+  "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/"
  ],
  "posted": {
   "viral": 1157,
-  "editorial": 1157
+  "editorial": 1158
  },
  "recent_labels": [
-  "Hi-Tech Mail",
   "The Register",
   "404 Media",
   "Hacker News Feed",
-  "Hacker News"
+  "Hacker News",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4683,20 +4683,23 @@
     "SECURITY"
    ],
    "at": "2026-12-19T09:05:30.725687+00:00"
+  },
+  {
+   "title": "شناسایی اپلیکیشن‌های جعلی Meta Muse برای سرقت حساب‌های کاربری فیس‌بوک",
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 0.18109,
+   "topics": [
+    "SECURITY",
+    "PHISHING",
+    "APPLE"
+   ],
+   "at": "2026-12-19T10:05:21.715640+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "full",
-    "gui",
-    "linux",
-    "userspace",
-    "xnu"
-   ],
-   "at": "2026-11-23T07:06:31.756765+00:00",
-   "url": "github.com/afk-surf/xnulinux"
-  },
   {
    "sig": [
     "amerca",
@@ -9683,6 +9686,31 @@
    ],
    "at": "2026-12-19T09:05:30.725687+00:00",
    "url": "about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh"
+  },
+  {
+   "sig": [
+    "2fa",
+    "accounts",
+    "ads",
+    "app",
+    "apple",
+    "apps",
+    "conversations",
+    "despite",
+    "facebook",
+    "fake",
+    "five",
+    "hijack",
+    "instagram",
+    "meta",
+    "muse",
+    "personalize",
+    "store",
+    "voice",
+    "wants"
+   ],
+   "at": "2026-12-19T10:05:21.715640+00:00",
+   "url": "thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app"
   }
  ],
  "snapshots": {
@@ -12008,7 +12036,7 @@
   ],
   "gh:shanraisshan/claude-code-best-practice": [
    1184,
-   "2026-12-19T08:54:20.987624+00:00"
+   "2026-12-19T09:54:27.143432+00:00"
   ],
   "hn:50957554": [
    1360,
@@ -12024,35 +12052,35 @@
   ],
   "tg:hacker_news_feed/134949": [
    157,
-   "2026-12-19T08:54:20.987624+00:00"
+   "2026-12-19T09:54:27.143432+00:00"
   ],
   "tg:hacker_news_feed/134951": [
-   157,
-   "2026-12-19T08:54:20.987624+00:00"
+   158,
+   "2026-12-19T09:54:27.143432+00:00"
   ],
   "tg:hacker_news_feed/134952": [
-   206,
-   "2026-12-19T08:54:20.987624+00:00"
+   209,
+   "2026-12-19T09:54:27.143432+00:00"
   ],
   "tg:hacker_news_feed/134953": [
-   173,
-   "2026-12-19T08:54:20.987624+00:00"
+   176,
+   "2026-12-19T09:54:27.143432+00:00"
   ],
   "tg:hacker_news_feed/134954": [
    158,
-   "2026-12-19T08:54:20.987624+00:00"
+   "2026-12-19T09:54:27.143432+00:00"
   ],
   "tg:hacker_news_feed/134956": [
    153,
-   "2026-12-19T08:54:20.987624+00:00"
+   "2026-12-19T09:54:27.143432+00:00"
   ],
   "tg:hacker_news_feed/134958": [
-   155,
-   "2026-12-19T08:54:20.987624+00:00"
+   156,
+   "2026-12-19T09:54:27.143432+00:00"
   ],
   "tg:hacker_news_feed/134959": [
-   162,
-   "2026-12-19T08:54:20.987624+00:00"
+   164,
+   "2026-12-19T09:54:27.143432+00:00"
   ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4xvfnxcog2c": [
    159,
@@ -12060,19 +12088,19 @@
   ],
   "tg:hacker_news_feed/134960": [
    156,
-   "2026-12-19T08:54:20.987624+00:00"
+   "2026-12-19T09:54:27.143432+00:00"
   ],
   "hn:50958326": [
-   95,
-   "2026-12-19T08:54:20.987624+00:00"
+   99,
+   "2026-12-19T09:54:27.143432+00:00"
   ],
   "lobsters:tqjdmp": [
-   54,
-   "2026-12-19T08:54:20.987624+00:00"
+   66,
+   "2026-12-19T09:54:27.143432+00:00"
   ],
   "hn:50961743": [
-   456,
-   "2026-12-19T08:54:20.987624+00:00"
+   515,
+   "2026-12-19T09:54:27.143432+00:00"
   ],
   "hn:50957183": [
    73,
@@ -12083,8 +12111,8 @@
    "2026-12-19T08:54:20.987624+00:00"
   ],
   "tg:hacker_news_feed/134965": [
-   180,
-   "2026-12-19T08:54:20.987624+00:00"
+   189,
+   "2026-12-19T09:54:27.143432+00:00"
   ]
  },
  "skips": {
@@ -12133,7 +12161,7 @@
   "EFF": 3,
   "Hacker News": 253,
   "TechSpot": 27,
-  "The Hacker News": 47,
+  "The Hacker News": 48,
   "Latent Space": 8,
   "InfoQ": 19,
   "The Register": 33,
@@ -12179,7 +12207,7 @@
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-19T09:05:30.725838+00:00",
   "TechSpot": "2026-12-18T14:04:56.816489+00:00",
-  "The Hacker News": "2026-12-18T10:05:11.104017+00:00",
+  "The Hacker News": "2026-12-19T10:05:21.715703+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-12T10:05:13.279721+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
@@ -12208,20 +12236,6 @@
   "Hacker News Feed": "2026-12-19T08:05:13.060983+00:00"
  },
  "posts": {
-  "38": {
-   "label": "Emily M. Bender",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "نقد فنی بر ابزارهای تشخیص متن‌های تولید شده با هوش مصنوعی",
-   "url": "https://buttondown.com/maiht3k/archive/pangram-is-not-an-oracle/",
-   "at": "2026-11-17T16:53:51.397015+00:00",
-   "votes": {},
-   "message_id": 1615,
-   "chat_id": -1004399820759
-  },
   "39": {
    "label": "Hacker News",
    "pool": "viral",
@@ -17835,8 +17849,23 @@
    "votes": {},
    "message_id": 2046,
    "chat_id": -1004399820759
+  },
+  "438": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "PHISHING",
+    "APPLE"
+   ],
+   "title": "شناسایی اپلیکیشن‌های جعلی Meta Muse برای سرقت حساب‌های کاربری فیس‌بوک",
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "at": "2026-12-19T09:54:28.972520+00:00",
+   "votes": {},
+   "message_id": 2047,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 438,
+ "next_post_id": 439,
  "last_update_id": 276814760
 }
