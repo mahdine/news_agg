@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.androidpolice.com/garmin-instinct-3-deal-amazon-early-black-friday/",
-  "https://www.theregister.com/a/5306589",
-  "lobsters:qsvspv",
   "hn:50301717",
   "hn:50304358",
   "hn:50304419",
@@ -2999,18 +2996,21 @@
   "https://www.phoronix.com/news/Linux-7.5-EDAC",
   "https://www.phoronix.com/news/Linux-7.5-Btrfs",
   "tg:hacker_news_feed/134969",
-  "gh:seemoo-lab/openhaystack"
+  "gh:seemoo-lab/openhaystack",
+  "https://www.theregister.com/a/5317583",
+  "https://www.theverge.com/?p=1059120",
+  "hn:50964854"
  ],
  "posted": {
-  "viral": 1159,
+  "viral": 1160,
   "editorial": 1161
  },
  "recent_labels": [
-  "InfoQ",
   "GitHub Trending",
   "Tom's Hardware",
   "Phoronix",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Hacker News"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4760,19 +4760,22 @@
     "APPLE"
    ],
    "at": "2026-12-19T15:05:41.163067+00:00"
+  },
+  {
+   "title": "افشای اولویت‌بندی سود بر ایمنی در OpenAI و Anthropic",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "source": "npr.org",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.37308,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-19T16:04:54.641237+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agent",
-    "solve",
-    "swarm",
-    "trying"
-   ],
-   "at": "2026-11-23T13:05:04.402151+00:00",
-   "url": "pequalnp.com"
-  },
   {
    "sig": [
     "coding",
@@ -9798,25 +9801,22 @@
    ],
    "at": "2026-12-19T15:05:41.163067+00:00",
    "url": "github.com/seemoo-lab/openhaystack"
+  },
+  {
+   "sig": [
+    "anthropic",
+    "employees",
+    "former",
+    "openai",
+    "prioritized",
+    "safety",
+    "winning"
+   ],
+   "at": "2026-12-19T16:04:54.641237+00:00",
+   "url": "npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
   }
  ],
  "snapshots": {
-  "hn:50860283": [
-   122,
-   "2026-12-12T09:54:13.031209+00:00"
-  ],
-  "gh:MiniMax-AI/minimax-code": [
-   413,
-   "2026-12-12T10:53:56.619729+00:00"
-  ],
-  "gh:KKKKhazix/khazix-skills": [
-   178,
-   "2026-12-12T10:53:56.619729+00:00"
-  ],
-  "gh:xtool-org/xtool": [
-   530,
-   "2026-12-12T10:53:56.619729+00:00"
-  ],
   "gh:forcedotcom/sf-skills": [
    213,
    "2026-12-12T10:53:56.619729+00:00"
@@ -12161,45 +12161,61 @@
    111,
    "2026-12-19T13:54:18.251226+00:00"
   ],
-  "hn:50961743": [
-   657,
-   "2026-12-19T14:54:44.315787+00:00"
-  ],
-  "tg:hacker_news_feed/134965": [
-   212,
-   "2026-12-19T14:54:44.315787+00:00"
-  ],
-  "tg:hacker_news_feed/134966": [
-   180,
-   "2026-12-19T14:54:44.315787+00:00"
-  ],
-  "gh:0x4m4/hexstrike-ai": [
-   654,
-   "2026-12-19T14:54:44.315787+00:00"
-  ],
   "gh:seemoo-lab/openhaystack": [
    245,
-   "2026-12-19T14:54:44.315787+00:00"
-  ],
-  "gh:NVIDIA/physicsnemo": [
-   305,
-   "2026-12-19T14:54:44.315787+00:00"
-  ],
-  "gh:immich-app/immich": [
-   197,
-   "2026-12-19T14:54:44.315787+00:00"
-  ],
-  "hn:50962090": [
-   157,
-   "2026-12-19T14:54:44.315787+00:00"
-  ],
-  "lobsters:hhe2zb": [
-   30,
    "2026-12-19T14:54:44.315787+00:00"
   ],
   "tg:hacker_news_feed/134969": [
    153,
    "2026-12-19T14:54:44.315787+00:00"
+  ],
+  "hn:50961743": [
+   682,
+   "2026-12-19T15:53:56.078955+00:00"
+  ],
+  "tg:hacker_news_feed/134965": [
+   213,
+   "2026-12-19T15:53:56.078955+00:00"
+  ],
+  "tg:hacker_news_feed/134966": [
+   183,
+   "2026-12-19T15:53:56.078955+00:00"
+  ],
+  "gh:0x4m4/hexstrike-ai": [
+   654,
+   "2026-12-19T15:53:56.078955+00:00"
+  ],
+  "gh:NVIDIA/physicsnemo": [
+   305,
+   "2026-12-19T15:53:56.078955+00:00"
+  ],
+  "gh:immich-app/immich": [
+   197,
+   "2026-12-19T15:53:56.078955+00:00"
+  ],
+  "hn:50962090": [
+   165,
+   "2026-12-19T15:53:56.078955+00:00"
+  ],
+  "lobsters:hhe2zb": [
+   37,
+   "2026-12-19T15:53:56.078955+00:00"
+  ],
+  "hn:50965083": [
+   397,
+   "2026-12-19T15:53:56.078955+00:00"
+  ],
+  "hn:50964854": [
+   245,
+   "2026-12-19T15:53:56.078955+00:00"
+  ],
+  "tg:hacker_news_feed/134970": [
+   161,
+   "2026-12-19T15:53:56.078955+00:00"
+  ],
+  "tg:hacker_news_feed/134971": [
+   182,
+   "2026-12-19T15:53:56.078955+00:00"
   ]
  },
  "skips": {
@@ -12219,7 +12235,7 @@
   "vc.ru": 3,
   "Hi-Tech Mail": 11,
   "Slashdot": 6,
-  "The Register": 11,
+  "The Register": 12,
   "Google AI": 1,
   "Neowin": 1,
   "TechSpot": 1,
@@ -12246,7 +12262,7 @@
   "ZDNet": 7,
   "9to5Mac": 24,
   "EFF": 3,
-  "Hacker News": 253,
+  "Hacker News": 254,
   "TechSpot": 27,
   "The Hacker News": 48,
   "Latent Space": 8,
@@ -12292,7 +12308,7 @@
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-12-18T05:04:57.239132+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-19T09:05:30.725838+00:00",
+  "Hacker News": "2026-12-19T16:04:54.641345+00:00",
   "TechSpot": "2026-12-18T14:04:56.816489+00:00",
   "The Hacker News": "2026-12-19T10:05:21.715703+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -12323,19 +12339,6 @@
   "Hacker News Feed": "2026-12-19T08:05:13.060983+00:00"
  },
  "posts": {
-  "44": {
-   "label": "Lobsters",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "title": "معرفی Nimony به عنوان کامپایلر جدید و نسل سوم زبان Nim",
-   "url": "https://nimony.org/",
-   "at": "2026-11-18T05:53:47.496746+00:00",
-   "votes": {},
-   "message_id": 1621,
-   "chat_id": -1004399820759
-  },
   "45": {
    "label": "404 Media",
    "pool": "viral",
@@ -17947,8 +17950,22 @@
    "votes": {},
    "message_id": 2052,
    "chat_id": -1004399820759
+  },
+  "444": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "افشای اولویت‌بندی سود بر ایمنی در OpenAI و Anthropic",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "at": "2026-12-19T15:53:59.312686+00:00",
+   "votes": {},
+   "message_id": 2053,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 444,
+ "next_post_id": 445,
  "last_update_id": 276814760
 }
