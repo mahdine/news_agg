@@ -1,6 +1,5 @@
 {
  "seen": [
-  "TheNextWeb=62e1092e661bbef18c7c7136b23b8150",
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3mz3uq7ky72pd",
   "hn:50303791",
   "hn:50304006",
@@ -2999,18 +2998,19 @@
   "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
   "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "6b194439d0b8bfb161357042",
-  "gh:google/GNM"
+  "gh:google/GNM",
+  "S27rK9CUVNEuyjhyfkhBVd"
  ],
  "posted": {
   "viral": 1158,
-  "editorial": 1159
+  "editorial": 1160
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Hacker News",
   "The Hacker News",
   "InfoQ",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4720,19 +4720,22 @@
     "OPENSOURCE"
    ],
    "at": "2026-12-19T12:05:32.404377+00:00"
+  },
+  {
+   "title": "بازیابی آرشیو ۵۰ ترابایتی شبکه Nine PBS پس از تعطیلی سرویس‌دهنده ابری",
+   "url": "https://www.tomshardware.com/software/cloud-storage/pbs-station-recovers-50-terabytes-of-70-year-old-tv-archives-after-cloud-provider-went-under-court-ordered-iron-mountain-to-cooperate-but-station-had-to-pay-overdue-storage-fees",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.23016,
+   "topics": [
+    "TECH",
+    "CLOUD"
+   ],
+   "at": "2026-12-19T13:04:45.901727+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "joined",
-    "ntp",
-    "pool",
-    "stratum"
-   ],
-   "at": "2026-11-23T10:05:01.793390+00:00",
-   "url": "jeffgeerling.com/blog/2026/i-joined-the-ntp-pool"
-  },
   {
    "sig": [
     "a-man-and-hi",
@@ -9743,13 +9746,25 @@
    ],
    "at": "2026-12-19T12:05:32.404377+00:00",
    "url": "github.com/google/gnm"
+  },
+  {
+   "sig": [
+    "70-year-old",
+    "archives",
+    "cloud",
+    "pbs",
+    "provider",
+    "recovers",
+    "station",
+    "terabytes",
+    "under",
+    "went"
+   ],
+   "at": "2026-12-19T13:04:45.901727+00:00",
+   "url": "tomshardware.com/software/cloud-storage/pbs-station-recovers-50-terabytes-of-70-year-old-tv-archives-after-cloud-provider-went-under-court-ordered-iron-mountain-to-cooperate-but-station-had-to-pay-overdue-storage-fees"
   }
  ],
  "snapshots": {
-  "hn:50863491": [
-   127,
-   "2026-12-12T08:54:04.171881+00:00"
-  ],
   "hn:50860362": [
    353,
    "2026-12-12T09:54:13.031209+00:00"
@@ -12106,45 +12121,49 @@
    153,
    "2026-12-19T11:54:37.464793+00:00"
   ],
-  "tg:hacker_news_feed/134958": [
-   157,
-   "2026-12-19T11:54:37.464793+00:00"
-  ],
-  "tg:hacker_news_feed/134959": [
-   164,
-   "2026-12-19T11:54:37.464793+00:00"
-  ],
-  "tg:hacker_news_feed/134960": [
-   158,
-   "2026-12-19T11:54:37.464793+00:00"
-  ],
-  "hn:50961743": [
-   579,
-   "2026-12-19T11:54:37.464793+00:00"
-  ],
-  "tg:hacker_news_feed/134965": [
-   203,
-   "2026-12-19T11:54:37.464793+00:00"
-  ],
-  "tg:hacker_news_feed/134966": [
-   166,
-   "2026-12-19T11:54:37.464793+00:00"
-  ],
   "gh:google/GNM": [
    329,
    "2026-12-19T11:54:37.464793+00:00"
   ],
+  "tg:hacker_news_feed/134958": [
+   157,
+   "2026-12-19T12:53:51.870696+00:00"
+  ],
+  "tg:hacker_news_feed/134959": [
+   165,
+   "2026-12-19T12:53:51.870696+00:00"
+  ],
+  "tg:hacker_news_feed/134960": [
+   158,
+   "2026-12-19T12:53:51.870696+00:00"
+  ],
+  "hn:50961743": [
+   608,
+   "2026-12-19T12:53:51.870696+00:00"
+  ],
+  "tg:hacker_news_feed/134965": [
+   205,
+   "2026-12-19T12:53:51.870696+00:00"
+  ],
+  "tg:hacker_news_feed/134966": [
+   170,
+   "2026-12-19T12:53:51.870696+00:00"
+  ],
   "gh:0x4m4/hexstrike-ai": [
    654,
-   "2026-12-19T11:54:37.464793+00:00"
+   "2026-12-19T12:53:51.870696+00:00"
   ],
   "gh:seemoo-lab/openhaystack": [
    245,
-   "2026-12-19T11:54:37.464793+00:00"
+   "2026-12-19T12:53:51.870696+00:00"
   ],
   "gh:NVIDIA/physicsnemo": [
    305,
-   "2026-12-19T11:54:37.464793+00:00"
+   "2026-12-19T12:53:51.870696+00:00"
+  ],
+  "gh:immich-app/immich": [
+   197,
+   "2026-12-19T12:53:51.870696+00:00"
   ]
  },
  "skips": {
@@ -12187,7 +12206,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 20,
   "Lobsters": 37,
-  "Tom's Hardware": 46,
+  "Tom's Hardware": 47,
   "ZDNet": 7,
   "9to5Mac": 24,
   "EFF": 3,
@@ -12233,7 +12252,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-13T02:04:41.473262+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-18T11:04:59.183574+00:00",
+  "Tom's Hardware": "2026-12-19T13:04:45.901843+00:00",
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-12-18T05:04:57.239132+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
@@ -12268,20 +12287,6 @@
   "Hacker News Feed": "2026-12-19T08:05:13.060983+00:00"
  },
  "posts": {
-  "41": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "APPLE"
-   ],
-   "title": "تعطیلی دائمی انجمن‌های پشتیبانی اپل",
-   "url": "https://wiki.archiveteam.org/index.php/Apple_Discussions",
-   "at": "2026-11-18T02:53:52.222266+00:00",
-   "votes": {},
-   "message_id": 1618,
-   "chat_id": -1004399820759
-  },
   "42": {
    "label": "Hacker News",
    "pool": "viral",
@@ -17891,8 +17896,22 @@
    "votes": {},
    "message_id": 2049,
    "chat_id": -1004399820759
+  },
+  "441": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "CLOUD"
+   ],
+   "title": "بازیابی آرشیو ۵۰ ترابایتی شبکه Nine PBS پس از تعطیلی سرویس‌دهنده ابری",
+   "url": "https://www.tomshardware.com/software/cloud-storage/pbs-station-recovers-50-terabytes-of-70-year-old-tv-archives-after-cloud-provider-went-under-court-ordered-iron-mountain-to-cooperate-but-station-had-to-pay-overdue-storage-fees",
+   "at": "2026-12-19T12:53:53.548794+00:00",
+   "votes": {},
+   "message_id": 2050,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 441,
+ "next_post_id": 442,
  "last_update_id": 276814760
 }
