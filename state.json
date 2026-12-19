@@ -1,8 +1,5 @@
 {
  "seen": [
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3mz3uq7ky72pd",
-  "hn:50303791",
-  "hn:50304006",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz3wwhyqrk2y",
   "gbhuLnATGhBVS6pEE2QtCo",
   "https://www.androidpolice.com/garmin-instinct-3-deal-amazon-early-black-friday/",
@@ -2999,18 +2996,21 @@
   "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "6b194439d0b8bfb161357042",
   "gh:google/GNM",
-  "S27rK9CUVNEuyjhyfkhBVd"
+  "S27rK9CUVNEuyjhyfkhBVd",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4zlp2e2wc2w",
+  "https://www.phoronix.com/news/Linux-7.5-EDAC",
+  "https://www.phoronix.com/news/Linux-7.5-Btrfs"
  ],
  "posted": {
   "viral": 1158,
-  "editorial": 1160
+  "editorial": 1161
  },
  "recent_labels": [
-  "Hacker News",
   "The Hacker News",
   "InfoQ",
   "GitHub Trending",
-  "Tom's Hardware"
+  "Tom's Hardware",
+  "Phoronix"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4733,31 +4733,23 @@
     "CLOUD"
    ],
    "at": "2026-12-19T13:04:45.901727+00:00"
+  },
+  {
+   "title": "آمادگی هسته‌ی لینوکس ۷.۵ برای پشتیبانی از پردازنده‌های Zen 6",
+   "url": "https://www.phoronix.com/news/Linux-7.5-EDAC",
+   "source": "Phoronix",
+   "label": "Phoronix",
+   "pool": "editorial",
+   "score": 0.22674,
+   "topics": [
+    "TECH",
+    "LINUX",
+    "HARDWARE"
+   ],
+   "at": "2026-12-19T14:05:10.463482+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "a-man-and-hi",
-    "access",
-    "agent",
-    "baby",
-    "did",
-    "facebook",
-    "file",
-    "giving",
-    "lawsuit",
-    "locked",
-    "meta",
-    "mia",
-    "named",
-    "page",
-    "should",
-    "www.404media.co"
-   ],
-   "at": "2026-11-23T11:04:52.990371+00:00",
-   "url": "404media.co/a-man-and-his-muse-ai-agent-sue-meta"
-  },
   {
    "sig": [
     "behavioral",
@@ -9762,13 +9754,28 @@
    ],
    "at": "2026-12-19T13:04:45.901727+00:00",
    "url": "tomshardware.com/software/cloud-storage/pbs-station-recovers-50-terabytes-of-70-year-old-tv-archives-after-cloud-provider-went-under-court-ordered-iron-mountain-to-cooperate-but-station-had-to-pay-overdue-storage-fees"
+  },
+  {
+   "sig": [
+    "7.5",
+    "amd",
+    "btrfs",
+    "clients",
+    "driver",
+    "ecc",
+    "edac",
+    "enhancements",
+    "linux",
+    "memory",
+    "performance",
+    "ready",
+    "zen"
+   ],
+   "at": "2026-12-19T14:05:10.463482+00:00",
+   "url": "phoronix.com/news/linux-7.5-edac"
   }
  ],
  "snapshots": {
-  "hn:50860362": [
-   353,
-   "2026-12-12T09:54:13.031209+00:00"
-  ],
   "tg:hacker_news_feed/134721": [
    152,
    "2026-12-12T09:54:13.031209+00:00"
@@ -12134,36 +12141,40 @@
    "2026-12-19T12:53:51.870696+00:00"
   ],
   "tg:hacker_news_feed/134960": [
-   158,
-   "2026-12-19T12:53:51.870696+00:00"
+   159,
+   "2026-12-19T13:54:18.251226+00:00"
   ],
   "hn:50961743": [
-   608,
-   "2026-12-19T12:53:51.870696+00:00"
+   634,
+   "2026-12-19T13:54:18.251226+00:00"
   ],
   "tg:hacker_news_feed/134965": [
-   205,
-   "2026-12-19T12:53:51.870696+00:00"
+   207,
+   "2026-12-19T13:54:18.251226+00:00"
   ],
   "tg:hacker_news_feed/134966": [
-   170,
-   "2026-12-19T12:53:51.870696+00:00"
+   173,
+   "2026-12-19T13:54:18.251226+00:00"
   ],
   "gh:0x4m4/hexstrike-ai": [
    654,
-   "2026-12-19T12:53:51.870696+00:00"
+   "2026-12-19T13:54:18.251226+00:00"
   ],
   "gh:seemoo-lab/openhaystack": [
    245,
-   "2026-12-19T12:53:51.870696+00:00"
+   "2026-12-19T13:54:18.251226+00:00"
   ],
   "gh:NVIDIA/physicsnemo": [
    305,
-   "2026-12-19T12:53:51.870696+00:00"
+   "2026-12-19T13:54:18.251226+00:00"
   ],
   "gh:immich-app/immich": [
    197,
-   "2026-12-19T12:53:51.870696+00:00"
+   "2026-12-19T13:54:18.251226+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4zlp2e2wc2w": [
+   111,
+   "2026-12-19T13:54:18.251226+00:00"
   ]
  },
  "skips": {
@@ -12174,7 +12185,7 @@
   "Lobsters": 11,
   "Hacker News": 97,
   "The Next Web": 1,
-  "404 Media": 38,
+  "404 Media": 39,
   "Emily M. Bender": 13,
   "Simon Willison": 4,
   "Xe Iaso": 10,
@@ -12216,7 +12227,7 @@
   "Latent Space": 8,
   "InfoQ": 20,
   "The Register": 33,
-  "Phoronix": 29,
+  "Phoronix": 30,
   "The Next Web": 34,
   "Android Police": 20,
   "Ars Technica": 2,
@@ -12262,7 +12273,7 @@
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-19T11:04:56.189520+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
-  "Phoronix": "2026-12-16T10:05:28.669612+00:00",
+  "Phoronix": "2026-12-19T14:05:10.463625+00:00",
   "The Next Web": "2026-12-18T15:04:48.676518+00:00",
   "Android Police": "2026-11-11T05:54:23.447205+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
@@ -12287,20 +12298,6 @@
   "Hacker News Feed": "2026-12-19T08:05:13.060983+00:00"
  },
  "posts": {
-  "42": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "title": "شناسایی حفره امنیتی خطرناک در OpenJDK با نام Java4Shell",
-   "url": "https://calif.io/java4shell/",
-   "at": "2026-11-18T03:53:51.194800+00:00",
-   "votes": {},
-   "message_id": 1619,
-   "chat_id": -1004399820759
-  },
   "43": {
    "label": "404 Media",
    "pool": "viral",
@@ -17910,8 +17907,23 @@
    "votes": {},
    "message_id": 2050,
    "chat_id": -1004399820759
+  },
+  "442": {
+   "label": "Phoronix",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "LINUX",
+    "HARDWARE"
+   ],
+   "title": "آمادگی هسته‌ی لینوکس ۷.۵ برای پشتیبانی از پردازنده‌های Zen 6",
+   "url": "https://www.phoronix.com/news/Linux-7.5-EDAC",
+   "at": "2026-12-19T13:54:20.523328+00:00",
+   "votes": {},
+   "message_id": 2051,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 442,
+ "next_post_id": 443,
  "last_update_id": 276814760
 }
