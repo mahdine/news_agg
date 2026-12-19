@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سه باگ در پارسرِ تاییدشده‌ی Rattle از Anthropic</title>
+<meta name="description" content="من سه باگ در نحو (syntax) زبان Rattle پیدا کردم؛ یک زبان جدید شبیه به Rust از شرکت Anthropic که پارسر آن به‌صورت رسمی تایید (formally verified) شده اس…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="سه باگ در پارسرِ تاییدشده‌ی Rattle از Anthropic">
+<meta property="og:description" content="من سه باگ در نحو (syntax) زبان Rattle پیدا کردم؛ یک زبان جدید شبیه به Rust از شرکت Anthropic که پارسر آن به‌صورت رسمی تایید (formally verified) شده اس…">
+<meta property="og:url" content="https://modulovalue.com/blog/bugs-in-a-verified-parser/">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="سه باگ در پارسرِ تاییدشده‌ی Rattle از Anthropic">
+<meta name="twitter:description" content="من سه باگ در نحو (syntax) زبان Rattle پیدا کردم؛ یک زبان جدید شبیه به Rust از شرکت Anthropic که پارسر آن به‌صورت رسمی تایید (formally verified) شده اس…">
+<meta name="twitter:image" content="https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png" alt="" loading="lazy">
+<h1>سه باگ در پارسرِ تاییدشده‌ی Rattle از Anthropic</h1>
+<p class="meta">Hacker News Feed  ·  2026-12-19</p>
+<p>من سه باگ در نحو (syntax) زبان Rattle پیدا کردم؛ یک زبان جدید شبیه به Rust از شرکت Anthropic که پارسر آن به‌صورت رسمی تایید (formally verified) شده است. Anthropic دیروز این زبان را به همراه AnTT، که یک دستیار اثبات (proof assistant) برای نوشتن قراردادها و اثبات‌های این زبان است، به عنوان پیش‌نمایش تحقیقاتی منتشر کرد. در اینجا یکی از این باگ‌ها را می‌بینید:</p>
+<p>```rust</p>
+<p>fn f(c: char) -&gt; u8 {</p>
+<p>match c {</p>
+<p>#[allow(unreachable_patterns)]</p>
+<p>&#x27;a&#x27; =&gt; 1,</p>
+<p>_ =&gt; 0,</p>
+<p>}</p>
+<p>}</p>
+<p>```</p>
+<p>چگونه یک پارسرِ تاییدشده می‌تواند باگ داشته باشد؟ یک شوخی قدیمی درباره ریاضی‌دانانی که به شکار شیر می‌روند وجود دارد. چطور یک شیر را می‌گیرید؟ یکی از روش‌های مطرح‌شده در مقاله‌ی «مشارکتی در نظریه‌ی ریاضی شکار حیوانات بزرگ» تقریباً این‌گونه است: یک قفس کوچک بسازید، داخل آن بروید و بقیه جهان را به عنوان فضای داخل قفس تعریف کنید. حالا شیر در قفس است و شما بیرون هستید.</p>
+<p>اثبات درستیِ Rattle کمی به همین شکل عمل می‌کند. پارسرِ آن به‌گونه‌ای اثبات شده که با مشخصات (specification) خود، که یک گرامر نوشته‌شده به عنوان یک برنامه‌ی اجرایی است، مطابقت دارد. اثبات‌ها بررسی می‌شوند و به نظر می‌رسد پارسر دقیقاً همان کاری را انجام می‌دهد که مشخصات می‌گوید. مشکل اینجاست که مشخصات، چیزی کمی متفاوت از آنچه نویسندگانش احتمالاً در نظر داشتند را بیان می‌کند.</p>
+<p>بنابراین، آیا این‌ها باگ هستند؟ می‌توان از هر دو طرف بحث کرد. طبق تعریف، پارسر درست است و برنامه‌هایی که رد می‌کند، به‌طور رسمی Rattle نیستند. اما فکر نمی‌کنم کسی قصد داشته باشد که یک hint قبل از یک char literal باعث شکستن یک match شود، یا یک supertrait با نام spec باعث شکستن تعریف یک trait شود. این برنامه‌ها به دلیل نحوه‌ی نگارش مشخصات رد می‌شوند، نه به دلیل طراحی. این همان چیزی است که من آن را باگ می‌نامم.</p>
+<p>سه باگ</p>
+<p>هر سه مورد با یک کنترل همراه هستند؛ برنامه‌ای که در چند توکن تفاوت دارد و پذیرفته می‌شود.</p>
+<p>یک hint قبل از یک literal</p>
+<p>```rust</p>
+<p>match c {</p>
+<p>#[allow(unreachable_patterns)]</p>
+<p>&#x27;a&#x27; =&gt; 1,   // به اشتباه رد شد</p>
+<p>_ =&gt; 0,</p>
+<p>}</p>
+<p>match n {</p>
+<p>#[allow(unreachable_patterns)]</p>
+<p>1 =&gt; 1,     // به درستی پذیرفته شد</p>
+<p>_ =&gt; 0,</p>
+<p>}</p>
+<p>```</p>
+<p>یک hint، ویژگی (attribute) مانند `#[allow(...)]` است که هیچ معنایی برای برنامه ندارد. Rattle اجازه می‌دهد hintها قبل از شاخه‌های match، پارامترها و دستورات قرار بگیرند و آن‌ها را نادیده می‌گیرد. این زبان تمام توکن‌های یک hint را برای یافتن موارد اضافی بررسی می‌کند و آن بررسی، توکنِ بلافاصله بعد از ] بسته را نیز نگاه می‌کند. وقتی آن توکن یک string، char یا byte literal باشد، hint رد شده و فایل با خطا مواجه می‌شود.</p>
+<p>یک trait با نامی شبیه به کلمه کلیدی قرارداد</p>
+<p>```rust</p>
+<p>trait Shown: spec {}           // به اشتباه رد شد</p>
+<p>trait Shown: spec + Sized {}   // به درستی پذیرفته شد</p>
+<p>```</p>
+<p>کلمات always، canceled، panics_only_if، spec و total_if بندهای قرارداد را شروع می‌کنند اما در جاهای دیگر نام‌های معمولی هستند. پس از یک لیست از کران‌ها (bounds)، پارسر در چنین کلمه‌ای که با { دنبال شود متوقف می‌شود، تا ساختار `-&gt; impl Tr always {..}` کار کند. این اتفاق حتی بعد از کران‌های یک trait رخ می‌دهد، جایی که هیچ بندی نباید وجود داشته باشد.</p>
+<p>یک بند هدف (target clause) بعد از کران‌ها</p>
+<p>```rust</p>
+<p>fn f() -&gt; impl Copy for &quot;x86-64-v3&quot; { .. } { 1 }  // به اشتباه رد شد</p>
+<p>fn f() -&gt; impl Copy ensures { .. } { 1 }          // به درستی پذیرفته شد</p>
+<p>fn f() -&gt; u8 for &quot;x86-64-v3&quot; { .. } { 1 }         // به درستی پذیرفته شد</p>
+<p>```</p>
+<p>دو چیز متفاوت در Rattle با for شروع می‌شوند. یکی یک کران با رتبه بالاتر (higher-ranked bound) مانند `for&lt;&#x27;a&gt; Fn(&amp;&#x27;a u8)` است و دیگری بندی است که قراردادی را برای یک هدف مشخص می‌کند، مانند `for &quot;x86-64-v3&quot; { .. }`. پس از یک لیست از کران‌ها، پارسر هر for را به عنوان شروع یک کران دیگر در نظر می‌گیرد، بنابراین بند هدف به عنوان یک کران خوانده شده و فایل با خطا مواجه می‌شود. بررسی علامت &lt; که بعد از for در یک کران می‌آید، کافی بود.</p>
+<p>نتیجه‌گیری</p>
+<p>تایید رسمی (Formal verification) ثابت می‌کند که یک پارسر همان کاری را انجام می‌دهد که مشخصاتش می‌گوید. این روش نمی‌تواند ثابت کند که مشخصات، همان چیزی را می‌گوید که نویسندگانش در نظر داشته‌اند. اثبات‌های Rattle معتبر هستند، اما همچنان یک hint قبل از یک char literal باعث شکستن یک match می‌شود و یک supertrait با نام spec، تعریف یک trait را خراب می‌کند.</p>
+<p>من روی توسعه کامپایلر مبتنی بر مشخصات کار می‌کنم. قبلاً باگ‌های مشابهی را در پروژه‌های دیگر، مانند پارسر Dart و پارسر SQLite در drift پیدا کرده‌ام.</p>
+<p>اگر روی زبانی کار می‌کنید و می‌خواهید نگاه دومی به نحو، گرامر، پارسر یا مشخصات آن داشته باشید، من برای مشاوره در دسترس هستم؛ با ابزارهایی که سال‌ها صرف ساخت آن‌ها برای همین نوع کار کرده‌ام. و اگر فقط می‌خواهید درباره گرامرها صحبت کنید، یا پروژه شما بودجه‌ای برای مشاوره ندارد، باز هم راحت باشید و با من تماس بگیرید.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
