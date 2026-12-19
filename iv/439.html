@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloudflare قابلیت مدیریت هزینه‌ها را معرفی کرد</title>
+<meta name="description" content="Cloudflare اخیراً قابلیت Spend Management را به صورت بتا معرفی کرده است که به مشتریانِ دارای مدل پرداختِ pay-as-you-go اجازه می‌دهد محدودیت‌های هزینه …">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cloudflare قابلیت مدیریت هزینه‌ها را معرفی کرد">
+<meta property="og:description" content="Cloudflare اخیراً قابلیت Spend Management را به صورت بتا معرفی کرده است که به مشتریانِ دارای مدل پرداختِ pay-as-you-go اجازه می‌دهد محدودیت‌های هزینه …">
+<meta property="og:url" content="https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://res.infoq.com/news/2026/12/cloudflare-spending-limits/en/headerimage/generatedHeaderImage-1795210347164.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cloudflare قابلیت مدیریت هزینه‌ها را معرفی کرد">
+<meta name="twitter:description" content="Cloudflare اخیراً قابلیت Spend Management را به صورت بتا معرفی کرده است که به مشتریانِ دارای مدل پرداختِ pay-as-you-go اجازه می‌دهد محدودیت‌های هزینه …">
+<meta name="twitter:image" content="https://res.infoq.com/news/2026/12/cloudflare-spending-limits/en/headerimage/generatedHeaderImage-1795210347164.jpg">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://res.infoq.com/news/2026/12/cloudflare-spending-limits/en/headerimage/generatedHeaderImage-1795210347164.jpg" alt="" loading="lazy">
+<h1>Cloudflare قابلیت مدیریت هزینه‌ها را معرفی کرد</h1>
+<p class="meta">InfoQ  ·  2026-12-19</p>
+<p>Cloudflare اخیراً قابلیت Spend Management را به صورت بتا معرفی کرده است که به مشتریانِ دارای مدل پرداختِ pay-as-you-go اجازه می‌دهد محدودیت‌های هزینه تعیین کنند و هنگام نزدیک شدن میزان مصرف به آستانه‌های از پیش تعیین‌شده، هشدار دریافت کنند. این قابلیت که در ابتدا برای Workers و Durable Objects در دسترس است، می‌تواند پس از رسیدن به سقف تعیین‌شده، فعالیت‌های مشمول هزینه را به‌طور خودکار متوقف کند و از بروز هزینه‌های غیرمنتظره جلوگیری نماید.</p>
+<p>هنگامی که سقف هزینه تعیین‌شده پر شود، Cloudflare فراخوانی‌های جدیدِ مشمول هزینه را برای محصول مربوطه مسدود می‌کند، در حالی که سرویس‌های غیرمشمول هزینه، مانند تحویل دارایی‌های ایستا (static asset delivery)، به فعالیت خود ادامه می‌دهند. سرویس را می‌توان با افزایش سقف هزینه، غیرفعال یا حذف کردن سیاست (policy) مربوطه، یا انتظار تا چرخه صورت‌حساب بعدی، بازیابی کرد. Celso Martinho، Sid Chatterjee، Brendan Irvine-Broque، Zunayed Ali و André Cruz توضیح می‌دهند که این قابلیت چگونه پیاده‌سازی شده است:</p>
+<p>هر فراخوانی، اندازه‌گیری‌های مصرفی تولید می‌کند: درخواست‌ها، زمان CPU، مدت زمان اجرا یا عملیات ذخیره‌سازی، که بسته به نوع محصول متفاوت است. اما انتقال و پردازش این حجم از داده‌های خام از منابع تا موتور محاسبه هزینه (rating engine)، مقیاس‌پذیر و کارآمد نخواهد بود. بنابراین کاری که ما انجام می‌دهیم این است که اندازه‌گیری‌ها را تا حد امکان نزدیک به منبع، با استفاده از یک خط لوله اندازه‌گیری (metering pipeline) دو مرحله‌ای جمع‌آوری و تجمیع می‌کنیم. این کار باعث می‌شود موتور به جای پردازش تک‌تک رویدادها، مصرفِ انباشته‌شده را مشاهده کند.</p>
+<p>Cloudflare داده‌های مصرف را از طریق یک خط لوله تجمیع دو مرحله‌ای پردازش می‌کند. مرحله اول، رویدادهای خام را به اندازه‌گیری‌های مصرفِ معمولاً یک‌دقیقه‌ای تبدیل می‌کند و مرحله دوم، آن‌ها را در مجموعه‌های پنج‌دقیقه‌ای ادغام کرده و نتایج را برای تحلیل و تطبیق، بایگانی می‌کند. این کار حجم داده‌های ارسالی به Usage Engine برای محاسبات هزینه و اعمال محدودیت‌ها را کاهش می‌دهد.</p>
+<p>در یک رشته‌گفتگوی پرطرفدار در Reddit، واکنش‌ها بسیار مثبت بود و توسعه‌دهندگان از سقف‌های هزینه به عنوان راهی برای رفع یک نگرانی دیرینه استقبال کردند: صورت‌حساب‌های غیرمنتظره ناشی از مصرف بی‌رویه یا حملات ربات‌ها. کاربر Reddit با نام Mallissin می‌نویسد:</p>
+<p>«ممنون که این کار را انجام دادید. حالا شاید بتوانم شب‌ها راحت بخوابم.»</p>
+<p>کاربر DazzlingRecover5037 هشدار می‌دهد:</p>
+<p>«این محدودیت برای هر محصول است و نسخه بتا فقط Workers و Durable Objects را پوشش می‌دهد (...) نمایش هزینه‌ها با تأخیری تا حدود ۱۰ دقیقه همراه است و اعمال محدودیت به صورت ناهمگام (asynchronous) انجام می‌شود، بنابراین یک حمله سریع می‌تواند قبل از اعمال مسدودسازی، از سقف تعیین‌شده عبور کند. سقف را با کمی حاشیه امنیت، پایین‌تر از مقداری که واقعاً می‌توانید بپردازید، تنظیم کنید.»</p>
+<p>Martinho، Chatterjee، Irvine-Broque، Ali و Cruz می‌افزایند:</p>
+<p>«اگرچه زمانِ نزدیک به واقعیِ زیر ۱۰ دقیقه، یک معیار عالی است، اما ما از آن راضی نیستیم و به عنوان مهندسانِ کمال‌گرا، ایده‌های بسیار خوبی برای کاهش بیشتر این زمان داریم. انتظار داشته باشید که ما در طول زمان فاصله بین اندازه‌گیری و اعمال محدودیت را کوتاه کنیم و امیدواریم آن را به زیر یک دقیقه برسانیم.»</p>
+<p>Cloudflare تنها ارائه‌دهنده‌ای نیست که روی محدودیت‌های هزینه بهتر کار می‌کند؛ AWS نیز اخیراً Spend Limits در سطح پروژه را معرفی کرده است که در صورت رسیدن به آستانه‌های هزینه از پیش تعیین‌شده، منابع را به‌طور خودکار متوقف می‌کند. Jason Guo در مقاله‌ای در Substack به خوانندگان یادآوری می‌کند که سقف هزینه می‌تواند به یک سیاستِ قطع سرویس (outage policy) نیز تبدیل شود:</p>
+<p>«انتخاب یک محدودیت به معنای انتخاب زمانِ توقفِ کارکرد سرویس‌ها نیز هست. وقتی چندین محصول کوچک از یک حساب کاربری مشترک استفاده می‌کنند، این تصمیم شایسته توجه بیشتری است. آزمایشی که با خوشحالی آن را متوقف می‌کنید، ممکن است به همان محصول زیرساختی وابسته باشد که اپلیکیشن مورد نیاز مشتریان شما به آن متکی است.»</p>
+<p>طبق مستندات Cloudflare، محدودیت‌ها در حال حاضر از طریق داشبورد، CLI یا REST API قابل تنظیم هستند، اما فقط برای Workers و Durable Objects. Cloudflare قصد دارد این کنترل‌ها را به محصولات دیگر نیز گسترش دهد، اما هنوز مهلت زمانی قطعی یا جزئیات بیشتری ارائه نکرده است.</p>
+<p>در آینده، Cloudflare قصد دارد کنترل‌های هزینه را به کل اپلیکیشن‌ها و عوامل هوش مصنوعی (AI agents) گسترش دهد. این شرکت با برچسب‌گذاری درخواست‌های عامل‌ها و ردیابی مصرف منابع آن‌ها در بخش‌های پردازش، ذخیره‌سازی، پایگاه‌های داده و سرویس‌های هوش مصنوعی، قصد دارد از بودجه‌بندی در سطح اپلیکیشن پشتیبانی کند و اجازه دهد اپلیکیشن‌های خاص یا وظایف عامل‌ها بدون تأثیرگذاری بر سایر بار کاری (workloads)، متوقف شوند.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
