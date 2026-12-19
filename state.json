@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50301717",
-  "hn:50304358",
   "hn:50304419",
   "https://www.theverge.com/?p=1022819",
   "https://www.techspot.com/news/114388-actor-patrick-stewart-dies-86-legendary-star-star.html",
@@ -2999,18 +2997,20 @@
   "gh:seemoo-lab/openhaystack",
   "https://www.theregister.com/a/5317583",
   "https://www.theverge.com/?p=1059120",
-  "hn:50964854"
+  "hn:50964854",
+  "https://www.techspot.com/news/115024-microsoft-latest-fix-broken-windows-11-update-reinstall.html",
+  "https://www.neowin.net/news/microsoft-weekly-more-windows-update-issues-and-a-faster-xbox-app/"
  ],
  "posted": {
   "viral": 1160,
-  "editorial": 1161
+  "editorial": 1162
  },
  "recent_labels": [
-  "GitHub Trending",
   "Tom's Hardware",
   "Phoronix",
   "GitHub Trending",
-  "Hacker News"
+  "Hacker News",
+  "TechSpot"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4773,22 +4773,22 @@
     "LLM"
    ],
    "at": "2026-12-19T16:04:54.641237+00:00"
+  },
+  {
+   "title": "راهکار مایکروسافت برای رفع باگ آپدیت ویندوز ۱۱ نصب مجدد سیستم‌عامل است",
+   "url": "https://www.techspot.com/news/115024-microsoft-latest-fix-broken-windows-11-update-reinstall.html",
+   "source": "TechSpot",
+   "label": "TechSpot",
+   "pool": "editorial",
+   "score": 0.23741,
+   "topics": [
+    "TECH",
+    "WINDOWS"
+   ],
+   "at": "2026-12-19T17:05:02.445035+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "coding",
-    "first",
-    "generalized",
-    "glm-5.4",
-    "loop",
-    "toward",
-    "transformer"
-   ],
-   "at": "2026-11-23T13:57:55.487985+00:00",
-   "url": "z.ai/blog/glm-5.4"
-  },
   {
    "sig": [
     "amodei",
@@ -9814,21 +9814,27 @@
    ],
    "at": "2026-12-19T16:04:54.641237+00:00",
    "url": "npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+  },
+  {
+   "sig": [
+    "app",
+    "broken",
+    "faster",
+    "fix",
+    "issues",
+    "latest",
+    "microsoft",
+    "reinstall",
+    "update",
+    "weekly",
+    "windows",
+    "xbox"
+   ],
+   "at": "2026-12-19T17:05:02.445035+00:00",
+   "url": "techspot.com/news/115024-microsoft-latest-fix-broken-windows-11-update-reinstall"
   }
  ],
  "snapshots": {
-  "gh:forcedotcom/sf-skills": [
-   213,
-   "2026-12-12T10:53:56.619729+00:00"
-  ],
-  "hn:50860741": [
-   192,
-   "2026-12-12T10:53:56.619729+00:00"
-  ],
-  "lobsters:jcvm3y": [
-   47,
-   "2026-12-12T10:53:56.619729+00:00"
-  ],
   "tg:hacker_news_feed/134726": [
    155,
    "2026-12-12T11:53:57.979571+00:00"
@@ -12169,53 +12175,65 @@
    153,
    "2026-12-19T14:54:44.315787+00:00"
   ],
-  "hn:50961743": [
-   682,
-   "2026-12-19T15:53:56.078955+00:00"
-  ],
-  "tg:hacker_news_feed/134965": [
-   213,
-   "2026-12-19T15:53:56.078955+00:00"
-  ],
-  "tg:hacker_news_feed/134966": [
-   183,
-   "2026-12-19T15:53:56.078955+00:00"
-  ],
-  "gh:0x4m4/hexstrike-ai": [
-   654,
-   "2026-12-19T15:53:56.078955+00:00"
-  ],
-  "gh:NVIDIA/physicsnemo": [
-   305,
-   "2026-12-19T15:53:56.078955+00:00"
-  ],
-  "gh:immich-app/immich": [
-   197,
-   "2026-12-19T15:53:56.078955+00:00"
-  ],
-  "hn:50962090": [
-   165,
-   "2026-12-19T15:53:56.078955+00:00"
-  ],
-  "lobsters:hhe2zb": [
-   37,
-   "2026-12-19T15:53:56.078955+00:00"
-  ],
-  "hn:50965083": [
-   397,
-   "2026-12-19T15:53:56.078955+00:00"
-  ],
   "hn:50964854": [
    245,
    "2026-12-19T15:53:56.078955+00:00"
   ],
+  "hn:50961743": [
+   687,
+   "2026-12-19T16:54:05.117965+00:00"
+  ],
+  "tg:hacker_news_feed/134965": [
+   216,
+   "2026-12-19T16:54:05.117965+00:00"
+  ],
+  "tg:hacker_news_feed/134966": [
+   184,
+   "2026-12-19T16:54:05.117965+00:00"
+  ],
+  "gh:0x4m4/hexstrike-ai": [
+   334,
+   "2026-12-19T16:54:05.117965+00:00"
+  ],
+  "gh:NVIDIA/physicsnemo": [
+   305,
+   "2026-12-19T16:54:05.117965+00:00"
+  ],
+  "gh:immich-app/immich": [
+   197,
+   "2026-12-19T16:54:05.117965+00:00"
+  ],
+  "hn:50962090": [
+   176,
+   "2026-12-19T16:54:05.117965+00:00"
+  ],
+  "lobsters:hhe2zb": [
+   46,
+   "2026-12-19T16:54:05.117965+00:00"
+  ],
+  "hn:50965083": [
+   980,
+   "2026-12-19T16:54:05.117965+00:00"
+  ],
   "tg:hacker_news_feed/134970": [
-   161,
-   "2026-12-19T15:53:56.078955+00:00"
+   162,
+   "2026-12-19T16:54:05.117965+00:00"
   ],
   "tg:hacker_news_feed/134971": [
-   182,
-   "2026-12-19T15:53:56.078955+00:00"
+   199,
+   "2026-12-19T16:54:05.117965+00:00"
+  ],
+  "hn:50966598": [
+   238,
+   "2026-12-19T16:54:05.117965+00:00"
+  ],
+  "lobsters:ix3r0y": [
+   25,
+   "2026-12-19T16:54:05.117965+00:00"
+  ],
+  "tg:hacker_news_feed/134972": [
+   152,
+   "2026-12-19T16:54:05.117965+00:00"
   ]
  },
  "skips": {
@@ -12263,7 +12281,7 @@
   "9to5Mac": 24,
   "EFF": 3,
   "Hacker News": 254,
-  "TechSpot": 27,
+  "TechSpot": 28,
   "The Hacker News": 48,
   "Latent Space": 8,
   "InfoQ": 20,
@@ -12309,7 +12327,7 @@
   "9to5Mac": "2026-12-18T05:04:57.239132+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-19T16:04:54.641345+00:00",
-  "TechSpot": "2026-12-18T14:04:56.816489+00:00",
+  "TechSpot": "2026-12-19T17:05:02.445179+00:00",
   "The Hacker News": "2026-12-19T10:05:21.715703+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-19T11:04:56.189520+00:00",
@@ -12339,20 +12357,6 @@
   "Hacker News Feed": "2026-12-19T08:05:13.060983+00:00"
  },
  "posts": {
-  "45": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "CHATBOT"
-   ],
-   "title": "گزارش گالوپ از تعامل جوانان با هوش مصنوعی و تنهایی دیجیتال",
-   "url": "https://www.404media.co/gallup-study-friendship-ai-companions/",
-   "at": "2026-11-18T06:53:57.373528+00:00",
-   "votes": {},
-   "message_id": 1622,
-   "chat_id": -1004399820759
-  },
   "46": {
    "label": "Hacker News",
    "pool": "viral",
@@ -17964,8 +17968,22 @@
    "votes": {},
    "message_id": 2053,
    "chat_id": -1004399820759
+  },
+  "445": {
+   "label": "TechSpot",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "WINDOWS"
+   ],
+   "title": "راهکار مایکروسافت برای رفع باگ آپدیت ویندوز ۱۱ نصب مجدد سیستم‌عامل است",
+   "url": "https://www.techspot.com/news/115024-microsoft-latest-fix-broken-windows-11-update-reinstall.html",
+   "at": "2026-12-19T16:54:11.555435+00:00",
+   "votes": {},
+   "message_id": 2054,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 445,
+ "next_post_id": 446,
  "last_update_id": 276814760
 }
