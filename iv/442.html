@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>درایور EDAC لینوکس ۷.۵ برای کلاینت‌های Zen 6 با حافظه ECC آماده شد</title>
+<meta name="description" content="در میان تعداد رو به افزایش درخواست‌های اولیه (pull requests) که برای هسته لینوکس ۷.۵ ارسال شده است، تغییرات مربوط به «تشخیص و تصحیح خطا» یا همان EDAC …">
+<meta property="og:type" content="article">
+<meta property="og:title" content="درایور EDAC لینوکس ۷.۵ برای کلاینت‌های Zen 6 با حافظه ECC آماده شد">
+<meta property="og:description" content="در میان تعداد رو به افزایش درخواست‌های اولیه (pull requests) که برای هسته لینوکس ۷.۵ ارسال شده است، تغییرات مربوط به «تشخیص و تصحیح خطا» یا همان EDAC …">
+<meta property="og:url" content="https://www.phoronix.com/news/Linux-7.5-EDAC">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://www.phoronix.net/image.php?id=2026&amp;image=amd64_more_ecc">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="درایور EDAC لینوکس ۷.۵ برای کلاینت‌های Zen 6 با حافظه ECC آماده شد">
+<meta name="twitter:description" content="در میان تعداد رو به افزایش درخواست‌های اولیه (pull requests) که برای هسته لینوکس ۷.۵ ارسال شده است، تغییرات مربوط به «تشخیص و تصحیح خطا» یا همان EDAC …">
+<meta name="twitter:image" content="https://www.phoronix.net/image.php?id=2026&amp;image=amd64_more_ecc">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://www.phoronix.net/image.php?id=2026&amp;image=amd64_more_ecc" alt="" loading="lazy">
+<h1>درایور EDAC لینوکس ۷.۵ برای کلاینت‌های Zen 6 با حافظه ECC آماده شد</h1>
+<p class="meta">Phoronix  ·  2026-12-19</p>
+<p>در میان تعداد رو به افزایش درخواست‌های اولیه (pull requests) که برای هسته لینوکس ۷.۵ ارسال شده است، تغییرات مربوط به «تشخیص و تصحیح خطا» یا همان EDAC قرار دارد که امروز ارائه شد.</p>
+<p>بخش AMD در درخواست EDAC، «پشتیبانی از مدل‌های بیشتری از Family 0x1a که دارای قابلیت ECC هستند» را اضافه می‌کند. شناسه‌های مدل جدید برای Family 1Ah شامل 0x88 تا 0x8f هستند که اکنون از پشتیبانی درایور AMD64 EDAC برخوردارند. این وصله صرفاً شامل افزودن شناسه‌های مدل جدید و استفاده از مسیرهای کد موجود پیرامون طرح‌بندی ثبات v2 و پشتیبانی از دو کانال حافظه برای این مدل‌ها است.</p>
+<p>علاوه بر محدودیت دو کانال حافظه، این مدل‌های 0x88 تا 0x8f با توجه به حضورشان در سایر درایورهای لینوکسیِ متمرکز بر کلاینتِ Ryzen، پیش‌تر به عنوان پردازنده‌های کلاینت AMD Zen 6 شناخته شده بودند. درایور AMD64 EDAC برای انتقال خطاهای حافظه و اصلاحات آن‌ها به لاگ هسته استفاده می‌شود. اینکه آیا در نهایت تولیدکنندگان بیشتری از مادربوردهای AMD به طور رسمی از حافظه ECC در پردازنده‌های کلاینت Zen 6 پشتیبانی خواهند کرد یا خیر، موضوع دیگری است، اما همیشه می‌توان امیدوار بود.</p>
+<p>علاوه بر آن مدل‌های اضافی Zen 6 برای درایور AMD64 EDAC، درخواست EDAC برای لینوکس ۷.۵ همچنین درایور Loongson EDAC را بهبود می‌بخشد، درایور Aspeed EDAC اکنون از سخت‌افزار AST2700 پشتیبانی می‌کند، درایور I5000 اکنون که فردی برای نگهداری از آن داوطلب شده احیا شده است، و درایور Intel IGEN6 EDAC پشتیبانی از Wildcat Lake R را اضافه می‌کند. درایور اصلاح‌شده I5000 برای چیپست‌های Intel Greencreek و Blackford است.</p>
+<p>فهرست کامل تغییرات EDAC برای لینوکس ۷.۵ از طریق این درخواست (pull request) قابل مشاهده است.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://www.phoronix.com/news/Linux-7.5-EDAC">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
