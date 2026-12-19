@@ -1,7 +1,5 @@
 {
  "seen": [
-  "yLybDwqh8QQtxFGRGgbAU6",
-  "https://www.techspot.com/news/114390-elon-musk-spacexsi-offers-buy-hundreds-homes-near.html",
   "TheNextWeb=62e1092e661bbef18c7c7136b23b8150",
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3mz3uq7ky72pd",
   "hn:50303791",
@@ -2999,18 +2997,20 @@
   "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
   "https://techcrunch.com/?p=3200570",
   "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
-  "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "6b194439d0b8bfb161357042",
+  "gh:google/GNM"
  ],
  "posted": {
-  "viral": 1157,
+  "viral": 1158,
   "editorial": 1159
  },
  "recent_labels": [
-  "404 Media",
   "Hacker News Feed",
   "Hacker News",
   "The Hacker News",
-  "InfoQ"
+  "InfoQ",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4707,21 +4707,22 @@
    "score": 0.19921,
    "topics": [],
    "at": "2026-12-19T11:04:56.189392+00:00"
+  },
+  {
+   "title": "انتشار اکوسیستم GNM گوگل برای مدل‌سازی سه‌بعدی و پارامتریک چهره انسان",
+   "url": "https://github.com/google/GNM",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 1.20384,
+   "topics": [
+    "AI",
+    "OPENSOURCE"
+   ],
+   "at": "2026-12-19T12:05:32.404377+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "case",
-    "chatgpt",
-    "defense",
-    "the-departme",
-    "turned",
-    "www.404media.co"
-   ],
-   "at": "2026-11-23T09:04:54.191621+00:00",
-   "url": "404media.co/the-department-of-justice-is-using-ai-detector-pangram-against-defense-attorneys"
-  },
   {
    "sig": [
     "joined",
@@ -9721,13 +9722,30 @@
    ],
    "at": "2026-12-19T11:04:56.189392+00:00",
    "url": "infoq.com/news/2026/12/cloudflare-spending-limits"
+  },
+  {
+   "sig": [
+    "ecosystem",
+    "gnm",
+    "google",
+    "head",
+    "human",
+    "models",
+    "open",
+    "parametric",
+    "perception",
+    "python",
+    "stacks",
+    "stars",
+    "starting",
+    "today",
+    "total"
+   ],
+   "at": "2026-12-19T12:05:32.404377+00:00",
+   "url": "github.com/google/gnm"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134719": [
-   155,
-   "2026-12-12T08:54:04.171881+00:00"
-  ],
   "hn:50863491": [
    127,
    "2026-12-12T08:54:04.171881+00:00"
@@ -12068,67 +12086,71 @@
    177,
    "2026-12-19T10:54:02.804829+00:00"
   ],
-  "tg:hacker_news_feed/134954": [
-   158,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
-  "tg:hacker_news_feed/134956": [
-   153,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
-  "tg:hacker_news_feed/134958": [
-   157,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
-  "tg:hacker_news_feed/134959": [
-   164,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
-  "tg:hacker_news_feed/134960": [
-   156,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
   "lobsters:tqjdmp": [
    78,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
-  "hn:50961743": [
-   559,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
-  "tg:hacker_news_feed/134965": [
-   197,
    "2026-12-19T10:54:02.804829+00:00"
   ],
   "lobsters:htfge9": [
    25,
    "2026-12-19T10:54:02.804829+00:00"
   ],
-  "tg:hacker_news_feed/134966": [
-   154,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
-  "gh:google/GNM": [
-   329,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
-  "gh:0x4m4/hexstrike-ai": [
-   654,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
-  "gh:seemoo-lab/openhaystack": [
-   245,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4y5bkymss27": [
    32,
    "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "tg:hacker_news_feed/134954": [
+   158,
+   "2026-12-19T11:54:37.464793+00:00"
+  ],
+  "tg:hacker_news_feed/134956": [
+   153,
+   "2026-12-19T11:54:37.464793+00:00"
+  ],
+  "tg:hacker_news_feed/134958": [
+   157,
+   "2026-12-19T11:54:37.464793+00:00"
+  ],
+  "tg:hacker_news_feed/134959": [
+   164,
+   "2026-12-19T11:54:37.464793+00:00"
+  ],
+  "tg:hacker_news_feed/134960": [
+   158,
+   "2026-12-19T11:54:37.464793+00:00"
+  ],
+  "hn:50961743": [
+   579,
+   "2026-12-19T11:54:37.464793+00:00"
+  ],
+  "tg:hacker_news_feed/134965": [
+   203,
+   "2026-12-19T11:54:37.464793+00:00"
+  ],
+  "tg:hacker_news_feed/134966": [
+   166,
+   "2026-12-19T11:54:37.464793+00:00"
+  ],
+  "gh:google/GNM": [
+   329,
+   "2026-12-19T11:54:37.464793+00:00"
+  ],
+  "gh:0x4m4/hexstrike-ai": [
+   654,
+   "2026-12-19T11:54:37.464793+00:00"
+  ],
+  "gh:seemoo-lab/openhaystack": [
+   245,
+   "2026-12-19T11:54:37.464793+00:00"
+  ],
+  "gh:NVIDIA/physicsnemo": [
+   305,
+   "2026-12-19T11:54:37.464793+00:00"
   ]
  },
  "skips": {
   "Tom's Hardware": 11,
   "Article 19": 1,
-  "Wired": 35,
+  "Wired": 36,
   "TechRadar": 10,
   "Lobsters": 11,
   "Hacker News": 97,
@@ -12196,7 +12218,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 3,
-  "GitHub Trending": 44,
+  "GitHub Trending": 45,
   "Hacker News Feed": 123
  },
  "last_post": {
@@ -12242,23 +12264,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-19T03:04:59.600381+00:00",
-  "GitHub Trending": "2026-12-18T08:05:23.214914+00:00",
+  "GitHub Trending": "2026-12-19T12:05:32.404471+00:00",
   "Hacker News Feed": "2026-12-19T08:05:13.060983+00:00"
  },
  "posts": {
-  "40": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "TECH"
-   ],
-   "title": "افزایش اختلالات زیرساختی و نرم‌افزاری در پی کاهش نیروی انسانی متخصص",
-   "url": "https://www.404media.co/breaking-everything/",
-   "at": "2026-11-18T01:53:54.250542+00:00",
-   "votes": {},
-   "message_id": 1617,
-   "chat_id": -1004399820759
-  },
   "41": {
    "label": "Hacker News",
    "pool": "viral",
@@ -17868,8 +17877,22 @@
    "votes": {},
    "message_id": 2048,
    "chat_id": -1004399820759
+  },
+  "440": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "OPENSOURCE"
+   ],
+   "title": "انتشار اکوسیستم GNM گوگل برای مدل‌سازی سه‌بعدی و پارامتریک چهره انسان",
+   "url": "https://github.com/google/GNM",
+   "at": "2026-12-19T11:54:40.230238+00:00",
+   "votes": {},
+   "message_id": 2049,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 440,
+ "next_post_id": 441,
  "last_update_id": 276814760
 }
