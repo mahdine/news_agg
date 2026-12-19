@@ -1,6 +1,5 @@
 {
  "seen": [
-  "6ae35c8a7dd01043261335ea",
   "yLybDwqh8QQtxFGRGgbAU6",
   "https://www.techspot.com/news/114390-elon-musk-spacexsi-offers-buy-hundreds-homes-near.html",
   "TheNextWeb=62e1092e661bbef18c7c7136b23b8150",
@@ -2999,18 +2998,19 @@
   "hn:50961089",
   "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
   "https://techcrunch.com/?p=3200570",
-  "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/"
+  "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+  "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
  ],
  "posted": {
   "viral": 1157,
-  "editorial": 1158
+  "editorial": 1159
  },
  "recent_labels": [
-  "The Register",
   "404 Media",
   "Hacker News Feed",
   "Hacker News",
-  "The Hacker News"
+  "The Hacker News",
+  "InfoQ"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4697,22 +4697,19 @@
     "APPLE"
    ],
    "at": "2026-12-19T10:05:21.715640+00:00"
+  },
+  {
+   "title": "CLOUD CLOUD",
+   "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "label": "InfoQ",
+   "pool": "editorial",
+   "score": 0.19921,
+   "topics": [],
+   "at": "2026-12-19T11:04:56.189392+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "amerca",
-    "dangerous",
-    "deflock",
-    "facebook",
-    "group",
-    "organization",
-    "suspended"
-   ],
-   "at": "2026-11-23T07:53:55.260034+00:00",
-   "url": "facebook.com/shugvermonte/posts/the-deflock-america-group-with-over-840k-members-has-been-suspended-by-meta-what/10165140280736049"
-  },
   {
    "sig": [
     "case",
@@ -9711,33 +9708,22 @@
    ],
    "at": "2026-12-19T10:05:21.715640+00:00",
    "url": "thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app"
+  },
+  {
+   "sig": [
+    "cloudflare",
+    "durable",
+    "introduces",
+    "limits",
+    "objects",
+    "spending",
+    "workers"
+   ],
+   "at": "2026-12-19T11:04:56.189392+00:00",
+   "url": "infoq.com/news/2026/12/cloudflare-spending-limits"
   }
  ],
  "snapshots": {
-  "hn:50858627": [
-   607,
-   "2026-12-12T07:54:09.543763+00:00"
-  ],
-  "hn:50858350": [
-   78,
-   "2026-12-12T07:54:09.543763+00:00"
-  ],
-  "tg:hacker_news_feed/134718": [
-   177,
-   "2026-12-12T07:54:09.543763+00:00"
-  ],
-  "hn:50859662": [
-   414,
-   "2026-12-12T08:54:04.171881+00:00"
-  ],
-  "hn:50859578": [
-   699,
-   "2026-12-12T08:54:04.171881+00:00"
-  ],
-  "hn:50859459": [
-   288,
-   "2026-12-12T08:54:04.171881+00:00"
-  ],
   "tg:hacker_news_feed/134719": [
    155,
    "2026-12-12T08:54:04.171881+00:00"
@@ -12034,10 +12020,6 @@
    69,
    "2026-12-19T07:54:10.719226+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1184,
-   "2026-12-19T09:54:27.143432+00:00"
-  ],
   "hn:50957554": [
    1360,
    "2026-12-19T08:54:20.987624+00:00"
@@ -12050,57 +12032,9 @@
    461,
    "2026-12-19T08:54:20.987624+00:00"
   ],
-  "tg:hacker_news_feed/134949": [
-   157,
-   "2026-12-19T09:54:27.143432+00:00"
-  ],
-  "tg:hacker_news_feed/134951": [
-   158,
-   "2026-12-19T09:54:27.143432+00:00"
-  ],
-  "tg:hacker_news_feed/134952": [
-   209,
-   "2026-12-19T09:54:27.143432+00:00"
-  ],
-  "tg:hacker_news_feed/134953": [
-   176,
-   "2026-12-19T09:54:27.143432+00:00"
-  ],
-  "tg:hacker_news_feed/134954": [
-   158,
-   "2026-12-19T09:54:27.143432+00:00"
-  ],
-  "tg:hacker_news_feed/134956": [
-   153,
-   "2026-12-19T09:54:27.143432+00:00"
-  ],
-  "tg:hacker_news_feed/134958": [
-   156,
-   "2026-12-19T09:54:27.143432+00:00"
-  ],
-  "tg:hacker_news_feed/134959": [
-   164,
-   "2026-12-19T09:54:27.143432+00:00"
-  ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4xvfnxcog2c": [
    159,
    "2026-12-19T08:54:20.987624+00:00"
-  ],
-  "tg:hacker_news_feed/134960": [
-   156,
-   "2026-12-19T09:54:27.143432+00:00"
-  ],
-  "hn:50958326": [
-   99,
-   "2026-12-19T09:54:27.143432+00:00"
-  ],
-  "lobsters:tqjdmp": [
-   66,
-   "2026-12-19T09:54:27.143432+00:00"
-  ],
-  "hn:50961743": [
-   515,
-   "2026-12-19T09:54:27.143432+00:00"
   ],
   "hn:50957183": [
    73,
@@ -12110,9 +12044,85 @@
    75,
    "2026-12-19T08:54:20.987624+00:00"
   ],
-  "tg:hacker_news_feed/134965": [
-   189,
+  "gh:shanraisshan/claude-code-best-practice": [
+   1184,
    "2026-12-19T09:54:27.143432+00:00"
+  ],
+  "hn:50958326": [
+   99,
+   "2026-12-19T09:54:27.143432+00:00"
+  ],
+  "tg:hacker_news_feed/134949": [
+   158,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "tg:hacker_news_feed/134951": [
+   158,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "tg:hacker_news_feed/134952": [
+   212,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "tg:hacker_news_feed/134953": [
+   177,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "tg:hacker_news_feed/134954": [
+   158,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "tg:hacker_news_feed/134956": [
+   153,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "tg:hacker_news_feed/134958": [
+   157,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "tg:hacker_news_feed/134959": [
+   164,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "tg:hacker_news_feed/134960": [
+   156,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "lobsters:tqjdmp": [
+   78,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "hn:50961743": [
+   559,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "tg:hacker_news_feed/134965": [
+   197,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "lobsters:htfge9": [
+   25,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "tg:hacker_news_feed/134966": [
+   154,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "gh:google/GNM": [
+   329,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "gh:0x4m4/hexstrike-ai": [
+   654,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "gh:seemoo-lab/openhaystack": [
+   245,
+   "2026-12-19T10:54:02.804829+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4y5bkymss27": [
+   32,
+   "2026-12-19T10:54:02.804829+00:00"
   ]
  },
  "skips": {
@@ -12163,7 +12173,7 @@
   "TechSpot": 27,
   "The Hacker News": 48,
   "Latent Space": 8,
-  "InfoQ": 19,
+  "InfoQ": 20,
   "The Register": 33,
   "Phoronix": 29,
   "The Next Web": 34,
@@ -12209,7 +12219,7 @@
   "TechSpot": "2026-12-18T14:04:56.816489+00:00",
   "The Hacker News": "2026-12-19T10:05:21.715703+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
-  "InfoQ": "2026-12-12T10:05:13.279721+00:00",
+  "InfoQ": "2026-12-19T11:04:56.189520+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
   "Phoronix": "2026-12-16T10:05:28.669612+00:00",
   "The Next Web": "2026-12-18T15:04:48.676518+00:00",
@@ -12236,23 +12246,6 @@
   "Hacker News Feed": "2026-12-19T08:05:13.060983+00:00"
  },
  "posts": {
-  "39": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "ارزیابی عملکرد و هزینه‌ی ابزارهای کمکی مدل‌های هوش مصنوعی",
-   "url": "https://runta.com/blog/introducing-frontierharness-eval-v1-1/",
-   "at": "2026-11-17T17:53:59.634210+00:00",
-   "votes": {},
-   "message_id": 1616,
-   "chat_id": -1004399820759,
-   "reaction_counts": {
-    "🔥": 1
-   }
-  },
   "40": {
    "label": "404 Media",
    "pool": "viral",
@@ -17864,8 +17857,19 @@
    "votes": {},
    "message_id": 2047,
    "chat_id": -1004399820759
+  },
+  "439": {
+   "label": "InfoQ",
+   "pool": "editorial",
+   "topics": [],
+   "title": "CLOUD CLOUD",
+   "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "at": "2026-12-19T10:54:04.503065+00:00",
+   "votes": {},
+   "message_id": 2048,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 439,
+ "next_post_id": 440,
  "last_update_id": 276814760
 }
