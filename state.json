@@ -1,11 +1,5 @@
 {
  "seen": [
-  "hn:50304419",
-  "https://www.theverge.com/?p=1022819",
-  "https://www.techspot.com/news/114388-actor-patrick-stewart-dies-86-legendary-star-star.html",
-  "https://www.engadget.com/2302374/the-wikimedia-foundation-weighs-in-on-the-nyts-case-against-openai/",
-  "https://www.neowin.net/news/meta-pauses-uk-policy-changes-that-sparked-a-competition-investigation/",
-  "6ae392e8b3ee5efdf6d00c8d",
   "https://9to5mac.com/?p=1076611",
   "hn:50305272",
   "hn:50305436",
@@ -2999,18 +2993,24 @@
   "https://www.theverge.com/?p=1059120",
   "hn:50964854",
   "https://www.techspot.com/news/115024-microsoft-latest-fix-broken-windows-11-update-reinstall.html",
-  "https://www.neowin.net/news/microsoft-weekly-more-windows-update-issues-and-a-faster-xbox-app/"
+  "https://www.neowin.net/news/microsoft-weekly-more-windows-update-issues-and-a-faster-xbox-app/",
+  "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+  "hn:50965782",
+  "https://www.theregister.com/a/5317662",
+  "https://linux.slashdot.org/story/26/12/18/2045233/1password-to-ditch-corporate-linux-devices-after-fake-bogus-job-interview-led-to-breach?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.neowin.net/news/fake-job-interview-caused-1password-data-breach-exposing-customer-details/",
+  "https://www.securityweek.com/?p=51587"
  ],
  "posted": {
   "viral": 1160,
-  "editorial": 1162
+  "editorial": 1163
  },
  "recent_labels": [
-  "Tom's Hardware",
   "Phoronix",
   "GitHub Trending",
   "Hacker News",
-  "TechSpot"
+  "TechSpot",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4786,24 +4786,22 @@
     "WINDOWS"
    ],
    "at": "2026-12-19T17:05:02.445035+00:00"
+  },
+  {
+   "title": "نفوذ به ۱Password از طریق مصاحبه شغلی جعلی و سرقت داده‌های کاربران",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 0.50719,
+   "topics": [
+    "SECURITY",
+    "BREACH"
+   ],
+   "at": "2026-12-19T18:05:05.116831+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "amodei",
-    "could",
-    "games",
-    "jobs",
-    "masses",
-    "pacify",
-    "reportedly",
-    "suggested",
-    "took"
-   ],
-   "at": "2026-11-23T15:05:25.565905+00:00",
-   "url": "theverge.com/ai-artificial-intelligence/1039745/dario-amodei-video-games-ai-joblessness"
-  },
   {
    "sig": [
     "anyone",
@@ -9832,25 +9830,35 @@
    ],
    "at": "2026-12-19T17:05:02.445035+00:00",
    "url": "techspot.com/news/115024-microsoft-latest-fix-broken-windows-11-update-reinstall"
+  },
+  {
+   "sig": [
+    "1password",
+    "account",
+    "began",
+    "bogus",
+    "breach",
+    "caused",
+    "corporate",
+    "customer",
+    "data",
+    "details",
+    "devices",
+    "ditch",
+    "exposing",
+    "fake",
+    "hack",
+    "interview",
+    "job",
+    "led",
+    "linux",
+    "theft"
+   ],
+   "at": "2026-12-19T18:05:05.116831+00:00",
+   "url": "thehackernews.com/2026/12/1password-hack-began-with-fake-job"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134726": [
-   155,
-   "2026-12-12T11:53:57.979571+00:00"
-  ],
-  "tg:hacker_news_feed/134727": [
-   168,
-   "2026-12-12T11:53:57.979571+00:00"
-  ],
-  "hn:50863065": [
-   273,
-   "2026-12-12T11:53:57.979571+00:00"
-  ],
-  "tg:hacker_news_feed/134738": [
-   155,
-   "2026-12-12T11:53:57.979571+00:00"
-  ],
   "hn:50861666": [
    120,
    "2026-12-12T12:53:52.265107+00:00"
@@ -12184,56 +12192,72 @@
    "2026-12-19T16:54:05.117965+00:00"
   ],
   "tg:hacker_news_feed/134965": [
-   216,
-   "2026-12-19T16:54:05.117965+00:00"
+   217,
+   "2026-12-19T17:54:07.230425+00:00"
   ],
   "tg:hacker_news_feed/134966": [
-   184,
-   "2026-12-19T16:54:05.117965+00:00"
+   185,
+   "2026-12-19T17:54:07.230425+00:00"
   ],
   "gh:0x4m4/hexstrike-ai": [
    334,
-   "2026-12-19T16:54:05.117965+00:00"
+   "2026-12-19T17:54:07.230425+00:00"
   ],
   "gh:NVIDIA/physicsnemo": [
    305,
-   "2026-12-19T16:54:05.117965+00:00"
+   "2026-12-19T17:54:07.230425+00:00"
   ],
   "gh:immich-app/immich": [
    197,
-   "2026-12-19T16:54:05.117965+00:00"
+   "2026-12-19T17:54:07.230425+00:00"
   ],
   "hn:50962090": [
-   176,
-   "2026-12-19T16:54:05.117965+00:00"
+   179,
+   "2026-12-19T17:54:07.230425+00:00"
   ],
   "lobsters:hhe2zb": [
-   46,
-   "2026-12-19T16:54:05.117965+00:00"
+   48,
+   "2026-12-19T17:54:07.230425+00:00"
   ],
   "hn:50965083": [
-   980,
-   "2026-12-19T16:54:05.117965+00:00"
+   1475,
+   "2026-12-19T17:54:07.230425+00:00"
   ],
   "tg:hacker_news_feed/134970": [
-   162,
-   "2026-12-19T16:54:05.117965+00:00"
+   163,
+   "2026-12-19T17:54:07.230425+00:00"
   ],
   "tg:hacker_news_feed/134971": [
-   199,
-   "2026-12-19T16:54:05.117965+00:00"
+   206,
+   "2026-12-19T17:54:07.230425+00:00"
   ],
   "hn:50966598": [
-   238,
-   "2026-12-19T16:54:05.117965+00:00"
+   759,
+   "2026-12-19T17:54:07.230425+00:00"
   ],
   "lobsters:ix3r0y": [
-   25,
-   "2026-12-19T16:54:05.117965+00:00"
+   30,
+   "2026-12-19T17:54:07.230425+00:00"
   ],
   "tg:hacker_news_feed/134972": [
-   152,
-   "2026-12-19T16:54:05.117965+00:00"
+   154,
+   "2026-12-19T17:54:07.230425+00:00"
+  ],
+  "hn:50966333": [
+   140,
+   "2026-12-19T17:54:07.230425+00:00"
+  ],
+  "hn:50965782": [
+   162,
+   "2026-12-19T17:54:07.230425+00:00"
+  ],
+  "tg:hacker_news_feed/134974": [
+   236,
+   "2026-12-19T17:54:07.230425+00:00"
+  ],
+  "tg:hacker_news_feed/134975": [
+   163,
+   "2026-12-19T17:54:07.230425+00:00"
   ]
  },
  "skips": {
@@ -12282,7 +12306,7 @@
   "EFF": 3,
   "Hacker News": 254,
   "TechSpot": 28,
-  "The Hacker News": 48,
+  "The Hacker News": 49,
   "Latent Space": 8,
   "InfoQ": 20,
   "The Register": 33,
@@ -12328,7 +12352,7 @@
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-19T16:04:54.641345+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
-  "The Hacker News": "2026-12-19T10:05:21.715703+00:00",
+  "The Hacker News": "2026-12-19T18:05:05.116960+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-19T11:04:56.189520+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
@@ -12357,20 +12381,6 @@
   "Hacker News Feed": "2026-12-19T08:05:13.060983+00:00"
  },
  "posts": {
-  "46": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "کاهش ۴۰ درصدی ترافیک وب‌سایت‌ها با استفاده از هوش مصنوعی گوگل",
-   "url": "https://revscope.co/blog/search-seo-geo-2026/",
-   "at": "2026-11-18T07:53:44.479794+00:00",
-   "votes": {},
-   "message_id": 1623,
-   "chat_id": -1004399820759
-  },
   "47": {
    "label": "Hacker News",
    "pool": "viral",
@@ -17982,8 +17992,22 @@
    "votes": {},
    "message_id": 2054,
    "chat_id": -1004399820759
+  },
+  "446": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "BREACH"
+   ],
+   "title": "نفوذ به ۱Password از طریق مصاحبه شغلی جعلی و سرقت داده‌های کاربران",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "at": "2026-12-19T17:54:09.037371+00:00",
+   "votes": {},
+   "message_id": 2055,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 446,
+ "next_post_id": 447,
  "last_update_id": 276814760
 }
