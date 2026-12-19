@@ -1,7 +1,5 @@
 {
  "seen": [
-  "lobsters:htgcuc",
-  "hn:50302814",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz3slkc7az2o",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz3tmutcbc2f",
   "ZiA8KccstWeZ3rduGCP4rj",
@@ -2999,18 +2997,20 @@
   "https://www.theregister.com/a/5317504",
   "hn:50954980",
   "tg:hacker_news_feed/134948",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xspqrcmt2f"
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xspqrcmt2f",
+  "tg:hacker_news_feed/134962",
+  "hn:50960304"
  ],
  "posted": {
-  "viral": 1155,
+  "viral": 1156,
   "editorial": 1157
  },
  "recent_labels": [
-  "LangChain Blog",
   "Hacker News Feed",
   "Hi-Tech Mail",
   "The Register",
-  "404 Media"
+  "404 Media",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4658,23 +4658,22 @@
     "PRIVACY"
    ],
    "at": "2026-12-19T07:05:09.214786+00:00"
+  },
+  {
+   "title": "محدودیت‌های جدید Anthropic برای جلوگیری از پیشرفت سریع مدل‌های هوش مصنوعی",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "Anthropic",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.262,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-19T08:05:13.060891+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "alternative",
-    "archive",
-    "built",
-    "forgotten",
-    "free",
-    "internet",
-    "network",
-    "videos"
-   ],
-   "at": "2026-11-23T04:54:01.286241+00:00",
-   "url": "spelunkr.tv"
-  },
   {
    "sig": [
     "2026-11-20",
@@ -9662,17 +9661,18 @@
    ],
    "at": "2026-12-19T07:05:09.214786+00:00",
    "url": "404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for"
+  },
+  {
+   "sig": [
+    "expanding",
+    "research",
+    "safeguards"
+   ],
+   "at": "2026-12-19T08:05:13.060891+00:00",
+   "url": "anthropic.com/news/expanding-safeguards-ai-research"
   }
  ],
  "snapshots": {
-  "gh:DietrichGebert/ponytail": [
-   643,
-   "2026-12-12T06:54:09.258099+00:00"
-  ],
-  "hn:50857431": [
-   2802,
-   "2026-12-12T06:54:09.258099+00:00"
-  ],
   "tg:hacker_news_feed/134715": [
    192,
    "2026-12-12T06:54:09.258099+00:00"
@@ -11957,72 +11957,12 @@
    63,
    "2026-12-19T05:54:34.926292+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1184,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "hn:50957554": [
-   1327,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "hn:50957517": [
-   747,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "hn:50957204": [
-   420,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "hn:50957123": [
-   693,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "hn:50956920": [
-   601,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
   "hn:50956133": [
    99,
    "2026-12-19T06:54:10.723787+00:00"
   ],
   "tg:hacker_news_feed/134946": [
    154,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "tg:hacker_news_feed/134947": [
-   201,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "tg:hacker_news_feed/134949": [
-   156,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "tg:hacker_news_feed/134951": [
-   157,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "tg:hacker_news_feed/134952": [
-   197,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "tg:hacker_news_feed/134953": [
-   170,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "tg:hacker_news_feed/134954": [
-   157,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "tg:hacker_news_feed/134956": [
-   153,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "tg:hacker_news_feed/134958": [
-   154,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "tg:hacker_news_feed/134959": [
-   159,
    "2026-12-19T06:54:10.723787+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xspqrcmt2f": [
@@ -12033,37 +11973,105 @@
    74,
    "2026-12-19T06:54:10.723787+00:00"
   ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4xvfnxcog2c": [
-   155,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "hn:50960304": [
-   1127,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "tg:hacker_news_feed/134960": [
-   155,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "hn:50958326": [
-   79,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "lobsters:tqjdmp": [
-   44,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4xq3woqs22f": [
    11,
    "2026-12-19T06:54:10.723787+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1184,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "hn:50957554": [
+   1344,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "hn:50957517": [
+   799,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "hn:50957204": [
+   445,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "hn:50957123": [
+   725,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "hn:50956920": [
+   604,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "tg:hacker_news_feed/134947": [
+   202,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "tg:hacker_news_feed/134949": [
+   157,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "tg:hacker_news_feed/134951": [
+   157,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "tg:hacker_news_feed/134952": [
+   202,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "tg:hacker_news_feed/134953": [
+   172,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "tg:hacker_news_feed/134954": [
+   157,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "tg:hacker_news_feed/134956": [
+   153,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "tg:hacker_news_feed/134958": [
+   155,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "tg:hacker_news_feed/134959": [
+   161,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4xvfnxcog2c": [
+   158,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "hn:50960304": [
+   1344,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "tg:hacker_news_feed/134960": [
+   156,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "hn:50958326": [
+   88,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "lobsters:tqjdmp": [
+   48,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
   "tg:hacker_news_feed/134962": [
-   177,
-   "2026-12-19T06:54:10.723787+00:00"
+   187,
+   "2026-12-19T07:54:10.719226+00:00"
   ],
   "hn:50957129": [
-   67,
-   "2026-12-19T06:54:10.723787+00:00"
+   69,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "hn:50961743": [
+   234,
+   "2026-12-19T07:54:10.719226+00:00"
+  ],
+  "hn:50957183": [
+   71,
+   "2026-12-19T07:54:10.719226+00:00"
   ]
  },
  "skips": {
@@ -12138,7 +12146,7 @@
   "Rest of World": 1,
   "LangChain Blog": 3,
   "GitHub Trending": 44,
-  "Hacker News Feed": 122
+  "Hacker News Feed": 123
  },
  "last_post": {
   "Engadget": "2026-12-17T02:05:00.945808+00:00",
@@ -12184,23 +12192,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-19T03:04:59.600381+00:00",
   "GitHub Trending": "2026-12-18T08:05:23.214914+00:00",
-  "Hacker News Feed": "2026-12-19T04:04:58.986098+00:00"
+  "Hacker News Feed": "2026-12-19T08:05:13.060983+00:00"
  },
  "posts": {
-  "36": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "ادعای ایجاد چرخه‌ی مالی ناسالم و انحصار نظارتی توسط Anthropic",
-   "url": "https://nitter.cf/kevinnbass/status/2099621874279817638",
-   "at": "2026-11-17T14:53:50.630020+00:00",
-   "votes": {},
-   "message_id": 1601,
-   "chat_id": -1004399820759
-  },
   "37": {
    "label": "404 Media",
    "pool": "viral",
@@ -17814,8 +17808,22 @@
    "votes": {},
    "message_id": 2044,
    "chat_id": -1004399820759
+  },
+  "436": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "محدودیت‌های جدید Anthropic برای جلوگیری از پیشرفت سریع مدل‌های هوش مصنوعی",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "at": "2026-12-19T07:54:15.494559+00:00",
+   "votes": {},
+   "message_id": 2045,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 436,
+ "next_post_id": 437,
  "last_update_id": 276814760
 }
