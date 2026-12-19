@@ -1,6 +1,5 @@
 {
  "seen": [
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz3slkc7az2o",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz3tmutcbc2f",
   "ZiA8KccstWeZ3rduGCP4rj",
   "https://www.securityweek.com/?p=50440",
@@ -2999,18 +2998,19 @@
   "tg:hacker_news_feed/134948",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xspqrcmt2f",
   "tg:hacker_news_feed/134962",
-  "hn:50960304"
+  "hn:50960304",
+  "hn:50961089"
  ],
  "posted": {
-  "viral": 1156,
+  "viral": 1157,
   "editorial": 1157
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Hi-Tech Mail",
   "The Register",
   "404 Media",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Hacker News"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4671,19 +4671,21 @@
     "LLM"
    ],
    "at": "2026-12-19T08:05:13.060891+00:00"
+  },
+  {
+   "title": "پشتیبانی از کلیدهای SSH مقاوم در برابر کامپیوترهای کوانتومی در GitLab",
+   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "source": "about.gitlab.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.10233,
+   "topics": [
+    "SECURITY"
+   ],
+   "at": "2026-12-19T09:05:30.725687+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "2026-11-20",
-    "gl.inet",
-    "notice",
-    "security"
-   ],
-   "at": "2026-11-23T06:05:01.180429+00:00",
-   "url": "gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20"
-  },
   {
    "sig": [
     "full",
@@ -9670,17 +9672,20 @@
    ],
    "at": "2026-12-19T08:05:13.060891+00:00",
    "url": "anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "sig": [
+    "gitlab.com",
+    "keys",
+    "post-quantum",
+    "ssh",
+    "supports"
+   ],
+   "at": "2026-12-19T09:05:30.725687+00:00",
+   "url": "about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134715": [
-   192,
-   "2026-12-12T06:54:09.258099+00:00"
-  ],
-  "tg:hacker_news_feed/134716": [
-   227,
-   "2026-12-12T06:54:09.258099+00:00"
-  ],
   "hn:50858627": [
    607,
    "2026-12-12T07:54:09.543763+00:00"
@@ -11977,22 +11982,6 @@
    11,
    "2026-12-19T06:54:10.723787+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1184,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "hn:50957554": [
-   1344,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "hn:50957517": [
-   799,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "hn:50957204": [
-   445,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
   "hn:50957123": [
    725,
    "2026-12-19T07:54:10.719226+00:00"
@@ -12005,56 +11994,8 @@
    202,
    "2026-12-19T07:54:10.719226+00:00"
   ],
-  "tg:hacker_news_feed/134949": [
-   157,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "tg:hacker_news_feed/134951": [
-   157,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "tg:hacker_news_feed/134952": [
-   202,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "tg:hacker_news_feed/134953": [
-   172,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "tg:hacker_news_feed/134954": [
-   157,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "tg:hacker_news_feed/134956": [
-   153,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "tg:hacker_news_feed/134958": [
-   155,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "tg:hacker_news_feed/134959": [
-   161,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4xvfnxcog2c": [
-   158,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
   "hn:50960304": [
    1344,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "tg:hacker_news_feed/134960": [
-   156,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "hn:50958326": [
-   88,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "lobsters:tqjdmp": [
-   48,
    "2026-12-19T07:54:10.719226+00:00"
   ],
   "tg:hacker_news_feed/134962": [
@@ -12065,13 +12006,85 @@
    69,
    "2026-12-19T07:54:10.719226+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1184,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "hn:50957554": [
+   1360,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "hn:50957517": [
+   827,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "hn:50957204": [
+   461,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "tg:hacker_news_feed/134949": [
+   157,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "tg:hacker_news_feed/134951": [
+   157,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "tg:hacker_news_feed/134952": [
+   206,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "tg:hacker_news_feed/134953": [
+   173,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "tg:hacker_news_feed/134954": [
+   158,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "tg:hacker_news_feed/134956": [
+   153,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "tg:hacker_news_feed/134958": [
+   155,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "tg:hacker_news_feed/134959": [
+   162,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4xvfnxcog2c": [
+   159,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "tg:hacker_news_feed/134960": [
+   156,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "hn:50958326": [
+   95,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "lobsters:tqjdmp": [
+   54,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
   "hn:50961743": [
-   234,
-   "2026-12-19T07:54:10.719226+00:00"
+   456,
+   "2026-12-19T08:54:20.987624+00:00"
   ],
   "hn:50957183": [
-   71,
-   "2026-12-19T07:54:10.719226+00:00"
+   73,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "hn:50961089": [
+   75,
+   "2026-12-19T08:54:20.987624+00:00"
+  ],
+  "tg:hacker_news_feed/134965": [
+   180,
+   "2026-12-19T08:54:20.987624+00:00"
   ]
  },
  "skips": {
@@ -12118,7 +12131,7 @@
   "ZDNet": 7,
   "9to5Mac": 24,
   "EFF": 3,
-  "Hacker News": 252,
+  "Hacker News": 253,
   "TechSpot": 27,
   "The Hacker News": 47,
   "Latent Space": 8,
@@ -12164,7 +12177,7 @@
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-12-18T05:04:57.239132+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-18T09:05:11.992186+00:00",
+  "Hacker News": "2026-12-19T09:05:30.725838+00:00",
   "TechSpot": "2026-12-18T14:04:56.816489+00:00",
   "The Hacker News": "2026-12-18T10:05:11.104017+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -12195,19 +12208,6 @@
   "Hacker News Feed": "2026-12-19T08:05:13.060983+00:00"
  },
  "posts": {
-  "37": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "AI"
-   ],
-   "title": "استفاده از ابزارهای تشخیص هوش مصنوعی در دادگاه‌های فدرال آمریکا",
-   "url": "https://www.404media.co/the-department-of-justice-is-using-ai-detector-pangram-against-defense-attorneys/",
-   "at": "2026-11-17T15:56:45.812158+00:00",
-   "votes": {},
-   "message_id": 1608,
-   "chat_id": -1004399820759
-  },
   "38": {
    "label": "Emily M. Bender",
    "pool": "viral",
@@ -17822,8 +17822,21 @@
    "votes": {},
    "message_id": 2045,
    "chat_id": -1004399820759
+  },
+  "437": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "SECURITY"
+   ],
+   "title": "پشتیبانی از کلیدهای SSH مقاوم در برابر کامپیوترهای کوانتومی در GitLab",
+   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "at": "2026-12-19T08:54:22.580821+00:00",
+   "votes": {},
+   "message_id": 2046,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 437,
+ "next_post_id": 438,
  "last_update_id": 276814760
 }
