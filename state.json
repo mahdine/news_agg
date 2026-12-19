@@ -1,6 +1,5 @@
 {
  "seen": [
-  "lobsters:u7dsbx",
   "lobsters:htgcuc",
   "hn:50302814",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz3slkc7az2o",
@@ -2999,18 +2998,19 @@
   "tg:hacker_news_feed/134950",
   "https://www.theregister.com/a/5317504",
   "hn:50954980",
-  "tg:hacker_news_feed/134948"
+  "tg:hacker_news_feed/134948",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xspqrcmt2f"
  ],
  "posted": {
-  "viral": 1154,
+  "viral": 1155,
   "editorial": 1157
  },
  "recent_labels": [
-  "Hacker News Feed",
   "LangChain Blog",
   "Hacker News Feed",
   "Hi-Tech Mail",
-  "The Register"
+  "The Register",
+  "404 Media"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4645,30 +4645,22 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-19T06:05:35.520568+00:00"
+  },
+  {
+   "title": "شرکت Flock سوابق استفاده پلیس از دوربین‌های پلاک‌خوان را حذف می‌کند",
+   "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+   "source": "404media.co",
+   "label": "404 Media",
+   "pool": "viral",
+   "score": 0.06394,
+   "topics": [
+    "SECURITY",
+    "PRIVACY"
+   ],
+   "at": "2026-12-19T07:05:09.214786+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "bad",
-    "breaking-eve",
-    "continue",
-    "economy",
-    "entire",
-    "expect",
-    "guess",
-    "happen",
-    "infrastructure",
-    "must",
-    "ship",
-    "simply",
-    "theseus-ing",
-    "things",
-    "www.404media.co"
-   ],
-   "at": "2026-11-23T04:05:05.958448+00:00",
-   "url": "404media.co/breaking-everything"
-  },
   {
    "sig": [
     "alternative",
@@ -9647,13 +9639,32 @@
    ],
    "at": "2026-12-19T06:05:35.520568+00:00",
    "url": "theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504"
+  },
+  {
+   "sig": [
+    "alpr",
+    "cameras",
+    "communities",
+    "comply",
+    "cops",
+    "deletion",
+    "flock",
+    "held",
+    "impact",
+    "individual",
+    "law",
+    "move",
+    "records",
+    "show",
+    "state",
+    "using",
+    "which"
+   ],
+   "at": "2026-12-19T07:05:09.214786+00:00",
+   "url": "404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134731": [
-   156,
-   "2026-12-12T05:53:57.346803+00:00"
-  ],
   "gh:DietrichGebert/ponytail": [
    643,
    "2026-12-12T06:54:09.258099+00:00"
@@ -11890,41 +11901,25 @@
    162,
    "2026-12-19T03:54:05.777473+00:00"
   ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1184,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
   "tg:hacker_news_feed/134944": [
    158,
    "2026-12-19T04:54:00.328882+00:00"
-  ],
-  "hn:50957554": [
-   1305,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "hn:50957517": [
-   706,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "hn:50957204": [
-   402,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "hn:50957123": [
-   658,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "hn:50956920": [
-   593,
-   "2026-12-19T05:54:34.926292+00:00"
   ],
   "hn:50956530": [
    414,
    "2026-12-19T04:54:00.328882+00:00"
   ],
-  "hn:50956133": [
-   99,
-   "2026-12-19T05:54:34.926292+00:00"
+  "hn:50954298": [
+   327,
+   "2026-12-19T04:54:00.328882+00:00"
+  ],
+  "lobsters:irw4qu": [
+   50,
+   "2026-12-19T04:54:00.328882+00:00"
+  ],
+  "tg:hacker_news_feed/134950": [
+   154,
+   "2026-12-19T04:54:00.328882+00:00"
   ],
   "hn:50955630": [
    222,
@@ -11950,105 +11945,125 @@
    294,
    "2026-12-19T05:54:34.926292+00:00"
   ],
-  "hn:50954298": [
-   327,
-   "2026-12-19T04:54:00.328882+00:00"
-  ],
-  "lobsters:irw4qu": [
-   50,
-   "2026-12-19T04:54:00.328882+00:00"
-  ],
   "tg:hacker_news_feed/134945": [
    192,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "tg:hacker_news_feed/134946": [
-   154,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "tg:hacker_news_feed/134947": [
-   199,
    "2026-12-19T05:54:34.926292+00:00"
   ],
   "tg:hacker_news_feed/134948": [
    165,
    "2026-12-19T05:54:34.926292+00:00"
   ],
-  "tg:hacker_news_feed/134949": [
-   156,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "tg:hacker_news_feed/134950": [
-   154,
-   "2026-12-19T04:54:00.328882+00:00"
-  ],
-  "tg:hacker_news_feed/134951": [
-   157,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "tg:hacker_news_feed/134952": [
-   192,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "tg:hacker_news_feed/134953": [
-   168,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "tg:hacker_news_feed/134954": [
-   154,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "tg:hacker_news_feed/134956": [
-   153,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "tg:hacker_news_feed/134958": [
-   154,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "tg:hacker_news_feed/134959": [
-   158,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xspqrcmt2f": [
-   691,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xpegeex62c": [
-   74,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xlz4vsio2b": [
    63,
    "2026-12-19T05:54:34.926292+00:00"
   ],
+  "gh:shanraisshan/claude-code-best-practice": [
+   1184,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "hn:50957554": [
+   1327,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "hn:50957517": [
+   747,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "hn:50957204": [
+   420,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "hn:50957123": [
+   693,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "hn:50956920": [
+   601,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "hn:50956133": [
+   99,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "tg:hacker_news_feed/134946": [
+   154,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "tg:hacker_news_feed/134947": [
+   201,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "tg:hacker_news_feed/134949": [
+   156,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "tg:hacker_news_feed/134951": [
+   157,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "tg:hacker_news_feed/134952": [
+   197,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "tg:hacker_news_feed/134953": [
+   170,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "tg:hacker_news_feed/134954": [
+   157,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "tg:hacker_news_feed/134956": [
+   153,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "tg:hacker_news_feed/134958": [
+   154,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "tg:hacker_news_feed/134959": [
+   159,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xspqrcmt2f": [
+   730,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xpegeex62c": [
+   74,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4xvfnxcog2c": [
-   152,
-   "2026-12-19T05:54:34.926292+00:00"
+   155,
+   "2026-12-19T06:54:10.723787+00:00"
   ],
   "hn:50960304": [
-   776,
-   "2026-12-19T05:54:34.926292+00:00"
+   1127,
+   "2026-12-19T06:54:10.723787+00:00"
   ],
   "tg:hacker_news_feed/134960": [
    155,
-   "2026-12-19T05:54:34.926292+00:00"
+   "2026-12-19T06:54:10.723787+00:00"
   ],
   "hn:50958326": [
-   75,
-   "2026-12-19T05:54:34.926292+00:00"
+   79,
+   "2026-12-19T06:54:10.723787+00:00"
   ],
   "lobsters:tqjdmp": [
-   41,
-   "2026-12-19T05:54:34.926292+00:00"
+   44,
+   "2026-12-19T06:54:10.723787+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4xq3woqs22f": [
    11,
-   "2026-12-19T05:54:34.926292+00:00"
+   "2026-12-19T06:54:10.723787+00:00"
   ],
   "tg:hacker_news_feed/134962": [
-   169,
-   "2026-12-19T05:54:34.926292+00:00"
+   177,
+   "2026-12-19T06:54:10.723787+00:00"
+  ],
+  "hn:50957129": [
+   67,
+   "2026-12-19T06:54:10.723787+00:00"
   ]
  },
  "skips": {
@@ -12085,7 +12100,7 @@
   "Wired": 29,
   "TechRadar": 40,
   "Slashdot": 41,
-  "404 Media": 80,
+  "404 Media": 81,
   "Xe Iaso": 6,
   "The Verge": 23,
   "Cloudflare": 3,
@@ -12131,7 +12146,7 @@
   "Wired": "2026-12-17T18:05:06.037870+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
   "Slashdot": "2026-12-17T12:54:04.776230+00:00",
-  "404 Media": "2026-12-18T16:04:57.076081+00:00",
+  "404 Media": "2026-12-19T07:05:09.214910+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
@@ -12172,17 +12187,6 @@
   "Hacker News Feed": "2026-12-19T04:04:58.986098+00:00"
  },
  "posts": {
-  "35": {
-   "label": "Lobsters",
-   "pool": "viral",
-   "topics": [],
-   "title": "DATABASE OPENSOURCE",
-   "url": "https://redict.io/posts/2026-11-17-redict-deprecated/",
-   "at": "2026-11-17T13:53:47.033396+00:00",
-   "votes": {},
-   "message_id": 1600,
-   "chat_id": -1004399820759
-  },
   "36": {
    "label": "Hacker News",
    "pool": "viral",
@@ -17796,8 +17800,22 @@
    "votes": {},
    "message_id": 2043,
    "chat_id": -1004399820759
+  },
+  "435": {
+   "label": "404 Media",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "PRIVACY"
+   ],
+   "title": "شرکت Flock سوابق استفاده پلیس از دوربین‌های پلاک‌خوان را حذف می‌کند",
+   "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+   "at": "2026-12-19T06:54:12.715665+00:00",
+   "votes": {},
+   "message_id": 2044,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 435,
+ "next_post_id": 436,
  "last_update_id": 276814760
 }
