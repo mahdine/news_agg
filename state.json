@@ -1,6 +1,5 @@
 {
  "seen": [
-  "oH23VHRYNYRKpwCuNJwEma",
   "TheNextWeb=2a6848e1cb92e0985dabc65cbcd1b52f",
   "https://techcrunch.com/?p=3183214",
   "https://www.theverge.com/?p=1023440",
@@ -2999,18 +2998,19 @@
   "gh:NVIDIA/physicsnemo",
   "tg:hacker_news_feed/134993",
   "f60dcfe7f43b0160d5d70894f8c1ade0",
-  "gh:0x4m4/hexstrike-ai"
+  "gh:0x4m4/hexstrike-ai",
+  "hn:50973175"
  ],
  "posted": {
-  "viral": 1165,
+  "viral": 1166,
   "editorial": 1165
  },
  "recent_labels": [
-  "Slashdot",
   "Android Police",
   "Hacker News Feed",
   "GitHub Trending",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Hacker News"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4888,20 +4888,22 @@
     "AI"
    ],
    "at": "2026-12-20T08:05:08.373064+00:00"
+  },
+  {
+   "title": "بررسی فنی معماری پردازنده‌های جدید AMD EPYC با نام رمز Venice",
+   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+   "source": "chipsandcheese.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.1093,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-20T09:05:05.476651+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "drop-in",
-    "exchange",
-    "microsoft",
-    "replacement",
-    "stalwart"
-   ],
-   "at": "2026-11-24T06:05:56.248713+00:00",
-   "url": "stalw.art/blog/microsoft-exchange-replacement"
-  },
   {
    "sig": [
     "concept",
@@ -9950,13 +9952,21 @@
    ],
    "at": "2026-12-20T08:05:08.373064+00:00",
    "url": "github.com/0x4m4/hexstrike-ai"
+  },
+  {
+   "sig": [
+    "amd",
+    "canals",
+    "data",
+    "navigating",
+    "soc",
+    "venice"
+   ],
+   "at": "2026-12-20T09:05:05.476651+00:00",
+   "url": "chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4iqrbgmcb2a": [
-   383,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
   "hn:50869295": [
    111,
    "2026-12-13T07:53:51.398772+00:00"
@@ -12261,44 +12271,12 @@
    299,
    "2026-12-20T07:54:07.937330+00:00"
   ],
-  "gh:immich-app/immich": [
-   165,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "hn:50970379": [
-   373,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
   "hn:50969502": [
    109,
    "2026-12-20T07:54:07.937330+00:00"
   ],
   "hn:50969462": [
    110,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "tg:hacker_news_feed/134981": [
-   196,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "tg:hacker_news_feed/134982": [
-   205,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "tg:hacker_news_feed/134983": [
-   165,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "tg:hacker_news_feed/134986": [
-   163,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "tg:hacker_news_feed/134987": [
-   160,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52jupxheh22": [
-   272,
    "2026-12-20T07:54:07.937330+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52e2abkbo2q": [
@@ -12309,49 +12287,85 @@
    30,
    "2026-12-20T07:54:07.937330+00:00"
   ],
-  "hn:50972351": [
-   85,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "hn:50972208": [
-   581,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "tg:hacker_news_feed/134989": [
-   155,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
-   12,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
   "hn:50969998": [
    137,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "tg:hacker_news_feed/134990": [
-   158,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "tg:hacker_news_feed/134992": [
-   150,
    "2026-12-20T07:54:07.937330+00:00"
   ],
   "tg:hacker_news_feed/134993": [
    155,
    "2026-12-20T07:54:07.937330+00:00"
   ],
+  "gh:immich-app/immich": [
+   165,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "hn:50970379": [
+   378,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "tg:hacker_news_feed/134981": [
+   198,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "tg:hacker_news_feed/134982": [
+   207,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "tg:hacker_news_feed/134983": [
+   165,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "tg:hacker_news_feed/134986": [
+   163,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "tg:hacker_news_feed/134987": [
+   161,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52jupxheh22": [
+   280,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "hn:50972351": [
+   85,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "hn:50972208": [
+   642,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "tg:hacker_news_feed/134989": [
+   155,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
+   12,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "tg:hacker_news_feed/134990": [
+   159,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "tg:hacker_news_feed/134992": [
+   151,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
   "hn:50970919": [
-   101,
-   "2026-12-20T07:54:07.937330+00:00"
+   110,
+   "2026-12-20T08:54:07.427629+00:00"
   ],
   "tg:hacker_news_feed/134994": [
    163,
-   "2026-12-20T07:54:07.937330+00:00"
+   "2026-12-20T08:54:07.427629+00:00"
   ],
   "hn:50972864": [
-   71,
-   "2026-12-20T07:54:07.937330+00:00"
+   99,
+   "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "hn:50973175": [
+   74,
+   "2026-12-20T08:54:07.427629+00:00"
   ]
  },
  "skips": {
@@ -12398,7 +12412,7 @@
   "ZDNet": 7,
   "9to5Mac": 24,
   "EFF": 3,
-  "Hacker News": 255,
+  "Hacker News": 256,
   "TechSpot": 28,
   "The Hacker News": 49,
   "Latent Space": 8,
@@ -12444,7 +12458,7 @@
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-12-18T05:04:57.239132+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-20T02:54:10.248173+00:00",
+  "Hacker News": "2026-12-20T09:05:05.476782+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
   "The Hacker News": "2026-12-19T18:05:05.116960+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -12475,20 +12489,6 @@
   "Hacker News Feed": "2026-12-20T06:04:57.390751+00:00"
  },
  "posts": {
-  "54": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "شکایت یک ایجنت هوش مصنوعی از شرکت Meta",
-   "url": "https://www.youtube.com/watch?v=JTSmE-uJZM8&pp=ugUEEgJlbg%3D%3D",
-   "at": "2026-11-18T15:53:48.238019+00:00",
-   "votes": {},
-   "message_id": 1631,
-   "chat_id": -1004399820759
-  },
   "55": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18100,8 +18100,22 @@
    "votes": {},
    "message_id": 2062,
    "chat_id": -1004399820759
+  },
+  "454": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "بررسی فنی معماری پردازنده‌های جدید AMD EPYC با نام رمز Venice",
+   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+   "at": "2026-12-20T08:54:09.895390+00:00",
+   "votes": {},
+   "message_id": 2063,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 454,
+ "next_post_id": 455,
  "last_update_id": 276814760
 }
