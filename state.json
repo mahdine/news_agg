@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50307723",
-  "hn:50308240",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz4f5hoz2w2k",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz4ijgpt2h2h",
   "hn:50309266",
@@ -2999,18 +2997,20 @@
   "gh:sickn33/agentic-awesome-skills",
   "tg:hacker_news_feed/134997",
   "1484619",
-  "TheNextWeb=b1db49f8ad9f62489678c0c04526b1b6"
+  "TheNextWeb=b1db49f8ad9f62489678c0c04526b1b6",
+  "hn:50975131",
+  "hn:50977135"
  ],
  "posted": {
-  "viral": 1168,
+  "viral": 1169,
   "editorial": 1169
  },
  "recent_labels": [
-  "Phoronix",
   "LangChain Blog",
   "9to5Mac",
   "Hacker News Feed",
-  "ZDNet"
+  "ZDNet",
+  "Hacker News"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4979,43 +4979,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-20T15:04:55.229219+00:00"
+  },
+  {
+   "title": "مرورگر جدید Canvas با رابط کاربری مبتنی بر بوم بی‌نهایت",
+   "url": "https://news.ycombinator.com/item?id=50975131",
+   "source": "Hacker News",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.39195,
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "at": "2026-12-20T16:05:06.965334+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "bernhardt",
-    "birth",
-    "boots",
-    "came",
-    "curl",
-    "death",
-    "dreadfully",
-    "early",
-    "falling",
-    "firefox",
-    "gary",
-    "gears",
-    "gui",
-    "javascript",
-    "love",
-    "programs",
-    "remember",
-    "serious",
-    "solitaire",
-    "talk",
-    "try",
-    "trynix.dev",
-    "voice",
-    "watching",
-    "weather",
-    "whimsical",
-    "xeyes",
-    "yet"
-   ],
-   "at": "2026-11-24T13:07:14.270111+00:00",
-   "url": "fzakaria.com/2026/11/23/2035-came-early"
-  },
   {
    "sig": [
     "altar",
@@ -10109,21 +10088,38 @@
    ],
    "at": "2026-12-20T15:04:55.229219+00:00",
    "url": "zdnet.com/innovation/claude-quick-write-dictation-email-voice"
+  },
+  {
+   "sig": [
+    "advantage",
+    "anyone",
+    "competitive",
+    "considering",
+    "currently",
+    "does",
+    "doing",
+    "dynamics",
+    "eating",
+    "entering",
+    "even",
+    "every",
+    "future",
+    "idea",
+    "job",
+    "many",
+    "might",
+    "realistic",
+    "software",
+    "startups",
+    "very",
+    "well",
+    "world"
+   ],
+   "at": "2026-12-20T16:05:06.965334+00:00",
+   "url": "news.ycombinator.com/item"
   }
  ],
  "snapshots": {
-  "gh:MervinPraison/PraisonAI": [
-   203,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "tg:hacker_news_feed/134751": [
-   151,
-   "2026-12-13T11:53:46.488590+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j776lscs2c": [
-   14,
-   "2026-12-13T11:53:46.488590+00:00"
-  ],
   "hn:50871407": [
    386,
    "2026-12-13T11:53:46.488590+00:00"
@@ -12432,10 +12428,6 @@
    613,
    "2026-12-20T12:54:05.744332+00:00"
   ],
-  "gh:immich-app/immich": [
-   684,
-   "2026-12-20T14:53:59.791162+00:00"
-  ],
   "tg:hacker_news_feed/134989": [
    155,
    "2026-12-20T13:54:01.897688+00:00"
@@ -12444,73 +12436,89 @@
    11,
    "2026-12-20T13:54:01.897688+00:00"
   ],
-  "tg:hacker_news_feed/134990": [
-   170,
-   "2026-12-20T14:53:59.791162+00:00"
-  ],
-  "tg:hacker_news_feed/134992": [
-   152,
-   "2026-12-20T14:53:59.791162+00:00"
-  ],
-  "tg:hacker_news_feed/134994": [
-   166,
-   "2026-12-20T14:53:59.791162+00:00"
-  ],
   "hn:50972864": [
    200,
    "2026-12-20T13:54:01.897688+00:00"
-  ],
-  "lobsters:r0swnt": [
-   67,
-   "2026-12-20T14:53:59.791162+00:00"
-  ],
-  "hn:50975131": [
-   330,
-   "2026-12-20T14:53:59.791162+00:00"
-  ],
-  "gh:antirez/ds4": [
-   202,
-   "2026-12-20T14:53:59.791162+00:00"
-  ],
-  "hn:50975635": [
-   476,
-   "2026-12-20T14:53:59.791162+00:00"
-  ],
-  "hn:50976255": [
-   866,
-   "2026-12-20T14:53:59.791162+00:00"
-  ],
-  "hn:50975457": [
-   276,
-   "2026-12-20T14:53:59.791162+00:00"
-  ],
-  "hn:50975289": [
-   143,
-   "2026-12-20T14:53:59.791162+00:00"
   ],
   "tg:hacker_news_feed/134997": [
    158,
    "2026-12-20T13:54:01.897688+00:00"
   ],
+  "gh:immich-app/immich": [
+   684,
+   "2026-12-20T15:54:14.715664+00:00"
+  ],
+  "tg:hacker_news_feed/134990": [
+   170,
+   "2026-12-20T15:54:14.715664+00:00"
+  ],
+  "tg:hacker_news_feed/134992": [
+   152,
+   "2026-12-20T15:54:14.715664+00:00"
+  ],
+  "tg:hacker_news_feed/134994": [
+   166,
+   "2026-12-20T15:54:14.715664+00:00"
+  ],
+  "lobsters:r0swnt": [
+   77,
+   "2026-12-20T15:54:14.715664+00:00"
+  ],
+  "hn:50975131": [
+   424,
+   "2026-12-20T15:54:14.715664+00:00"
+  ],
+  "gh:antirez/ds4": [
+   202,
+   "2026-12-20T15:54:14.715664+00:00"
+  ],
+  "hn:50975635": [
+   658,
+   "2026-12-20T15:54:14.715664+00:00"
+  ],
+  "hn:50976255": [
+   1310,
+   "2026-12-20T15:54:14.715664+00:00"
+  ],
+  "hn:50975457": [
+   402,
+   "2026-12-20T15:54:14.715664+00:00"
+  ],
+  "hn:50975289": [
+   198,
+   "2026-12-20T15:54:14.715664+00:00"
+  ],
   "tg:hacker_news_feed/134998": [
-   205,
-   "2026-12-20T14:53:59.791162+00:00"
+   207,
+   "2026-12-20T15:54:14.715664+00:00"
   ],
   "tg:hacker_news_feed/134999": [
-   188,
-   "2026-12-20T14:53:59.791162+00:00"
+   192,
+   "2026-12-20T15:54:14.715664+00:00"
   ],
   "gh:1jehuang/jcode": [
    180,
-   "2026-12-20T14:53:59.791162+00:00"
+   "2026-12-20T15:54:14.715664+00:00"
   ],
   "gh:SnailSploit/Claude-Red": [
    191,
-   "2026-12-20T14:53:59.791162+00:00"
+   "2026-12-20T15:54:14.715664+00:00"
   ],
   "gh:openhackai/OpenHack": [
    512,
-   "2026-12-20T14:53:59.791162+00:00"
+   "2026-12-20T15:54:14.715664+00:00"
+  ],
+  "hn:50977135": [
+   200,
+   "2026-12-20T15:54:14.715664+00:00"
+  ],
+  "lobsters:scp6wz": [
+   27,
+   "2026-12-20T15:54:14.715664+00:00"
+  ],
+  "tg:hacker_news_feed/135001": [
+   157,
+   "2026-12-20T15:54:14.715664+00:00"
   ]
  },
  "skips": {
@@ -12557,7 +12565,7 @@
   "ZDNet": 8,
   "9to5Mac": 25,
   "EFF": 3,
-  "Hacker News": 257,
+  "Hacker News": 258,
   "TechSpot": 28,
   "The Hacker News": 49,
   "Latent Space": 8,
@@ -12603,7 +12611,7 @@
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-20T13:05:28.653325+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-20T10:05:13.846942+00:00",
+  "Hacker News": "2026-12-20T16:05:06.965452+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
   "The Hacker News": "2026-12-19T18:05:05.116960+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -12634,21 +12642,6 @@
   "Hacker News Feed": "2026-12-20T14:04:53.627627+00:00"
  },
  "posts": {
-  "61": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "title": "معرفی مدل هوش مصنوعی Gemini 4 Neon با قابلیت‌های پیشرفته مهندسی و تحلیل",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-   "at": "2026-11-19T04:54:04.394981+00:00",
-   "votes": {},
-   "message_id": 1638,
-   "chat_id": -1004399820759
-  },
   "62": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18257,8 +18250,22 @@
    "votes": {},
    "message_id": 2069,
    "chat_id": -1004399820759
+  },
+  "461": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "title": "مرورگر جدید Canvas با رابط کاربری مبتنی بر بوم بی‌نهایت",
+   "url": "https://news.ycombinator.com/item?id=50975131",
+   "at": "2026-12-20T15:54:16.339925+00:00",
+   "votes": {},
+   "message_id": 2070,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 461,
+ "next_post_id": 462,
  "last_update_id": 276814760
 }
