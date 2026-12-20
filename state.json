@@ -1,7 +1,5 @@
 {
  "seen": [
-  "lobsters:spv7tb",
-  "hn:50307190",
   "hn:50307723",
   "hn:50308240",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz4f5hoz2w2k",
@@ -2999,18 +2997,20 @@
   "gh:HiveForensics-AI/knolo-core",
   "https://9to5mac.com/?p=1090634",
   "gh:sickn33/agentic-awesome-skills",
-  "tg:hacker_news_feed/134997"
+  "tg:hacker_news_feed/134997",
+  "1484619",
+  "TheNextWeb=b1db49f8ad9f62489678c0c04526b1b6"
  ],
  "posted": {
   "viral": 1168,
-  "editorial": 1168
+  "editorial": 1169
  },
  "recent_labels": [
-  "Hacker News",
   "Phoronix",
   "LangChain Blog",
   "9to5Mac",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "ZDNet"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4966,14 +4966,22 @@
     "SURVEILLANCE"
    ],
    "at": "2026-12-20T14:04:53.627516+00:00"
+  },
+  {
+   "title": "قابلیت جدید Quick Write برای تایپ صوتی در اپلیکیشن دسکتاپ Claude",
+   "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
+   "source": "ZDNet",
+   "label": "ZDNet",
+   "pool": "editorial",
+   "score": 0.30581,
+   "topics": [
+    "AI",
+    "CHATBOT"
+   ],
+   "at": "2026-12-20T15:04:55.229219+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [],
-   "at": "2026-11-24T12:06:04.745352+00:00",
-   "url": "davidtemkin.github.io/declarelang"
-  },
   {
    "sig": [
     "bernhardt",
@@ -10083,6 +10091,24 @@
    ],
    "at": "2026-12-20T14:04:53.627516+00:00",
    "url": "mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance"
+  },
+  {
+   "sig": [
+    "almost",
+    "any",
+    "app",
+    "claude",
+    "computer",
+    "dictate",
+    "feature",
+    "lets",
+    "quick",
+    "text",
+    "try",
+    "write"
+   ],
+   "at": "2026-12-20T15:04:55.229219+00:00",
+   "url": "zdnet.com/innovation/claude-quick-write-dictation-email-voice"
   }
  ],
  "snapshots": {
@@ -12408,7 +12434,7 @@
   ],
   "gh:immich-app/immich": [
    684,
-   "2026-12-20T13:54:01.897688+00:00"
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "tg:hacker_news_feed/134989": [
    155,
@@ -12419,72 +12445,72 @@
    "2026-12-20T13:54:01.897688+00:00"
   ],
   "tg:hacker_news_feed/134990": [
-   169,
-   "2026-12-20T13:54:01.897688+00:00"
+   170,
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "tg:hacker_news_feed/134992": [
-   151,
-   "2026-12-20T13:54:01.897688+00:00"
+   152,
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "tg:hacker_news_feed/134994": [
-   165,
-   "2026-12-20T13:54:01.897688+00:00"
+   166,
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "hn:50972864": [
    200,
    "2026-12-20T13:54:01.897688+00:00"
   ],
   "lobsters:r0swnt": [
-   61,
-   "2026-12-20T13:54:01.897688+00:00"
+   67,
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "hn:50975131": [
-   292,
-   "2026-12-20T13:54:01.897688+00:00"
+   330,
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "gh:antirez/ds4": [
    202,
-   "2026-12-20T13:54:01.897688+00:00"
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "hn:50975635": [
-   357,
-   "2026-12-20T13:54:01.897688+00:00"
+   476,
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "hn:50976255": [
-   520,
-   "2026-12-20T13:54:01.897688+00:00"
+   866,
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "hn:50975457": [
-   177,
-   "2026-12-20T13:54:01.897688+00:00"
+   276,
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "hn:50975289": [
-   110,
-   "2026-12-20T13:54:01.897688+00:00"
+   143,
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "tg:hacker_news_feed/134997": [
    158,
    "2026-12-20T13:54:01.897688+00:00"
   ],
   "tg:hacker_news_feed/134998": [
-   200,
-   "2026-12-20T13:54:01.897688+00:00"
+   205,
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "tg:hacker_news_feed/134999": [
-   160,
-   "2026-12-20T13:54:01.897688+00:00"
+   188,
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "gh:1jehuang/jcode": [
    180,
-   "2026-12-20T13:54:01.897688+00:00"
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "gh:SnailSploit/Claude-Red": [
    191,
-   "2026-12-20T13:54:01.897688+00:00"
+   "2026-12-20T14:53:59.791162+00:00"
   ],
   "gh:openhackai/OpenHack": [
    512,
-   "2026-12-20T13:54:01.897688+00:00"
+   "2026-12-20T14:53:59.791162+00:00"
   ]
  },
  "skips": {
@@ -12528,7 +12554,7 @@
   "TechCrunch AI": 20,
   "Lobsters": 37,
   "Tom's Hardware": 47,
-  "ZDNet": 7,
+  "ZDNet": 8,
   "9to5Mac": 25,
   "EFF": 3,
   "Hacker News": 257,
@@ -12574,7 +12600,7 @@
   "TechCrunch AI": "2026-12-13T02:04:41.473262+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
   "Tom's Hardware": "2026-12-19T13:04:45.901843+00:00",
-  "ZDNet": "2026-12-10T09:06:13.874982+00:00",
+  "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-20T13:05:28.653325+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-20T10:05:13.846942+00:00",
@@ -12608,22 +12634,6 @@
   "Hacker News Feed": "2026-12-20T14:04:53.627627+00:00"
  },
  "posts": {
-  "60": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "AI"
-   ],
-   "title": "معرفی سیستم بهینه‌سازی ECC برای ارتقای عملکرد هوش مصنوعی در کدنویسی",
-   "url": "https://github.com/affaan-m/ECC",
-   "at": "2026-11-19T03:54:13.896060+00:00",
-   "votes": {},
-   "message_id": 1637,
-   "chat_id": -1004399820759,
-   "reaction_counts": {
-    "👍": 1
-   }
-  },
   "61": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18233,8 +18243,22 @@
    "votes": {},
    "message_id": 2068,
    "chat_id": -1004399820759
+  },
+  "460": {
+   "label": "ZDNet",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "CHATBOT"
+   ],
+   "title": "قابلیت جدید Quick Write برای تایپ صوتی در اپلیکیشن دسکتاپ Claude",
+   "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
+   "at": "2026-12-20T14:54:01.868859+00:00",
+   "votes": {},
+   "message_id": 2069,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 460,
+ "next_post_id": 461,
  "last_update_id": 276814760
 }
