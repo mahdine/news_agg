@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API جدید Content Mapper در TypeScript یک تحول بزرگ است</title>
+<meta name="description" content="TypeScript 7.1 بی‌سروصدا قابلیتی را معرفی کرده که کمتر کسی انتظارش را داشت: Content Mappers. این یک سیستم پلاگین واقعی و رسمی است که مستقیماً در کامپا…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="API جدید Content Mapper در TypeScript یک تحول بزرگ است">
+<meta property="og:description" content="TypeScript 7.1 بی‌سروصدا قابلیتی را معرفی کرده که کمتر کسی انتظارش را داشت: Content Mappers. این یک سیستم پلاگین واقعی و رسمی است که مستقیماً در کامپا…">
+<meta property="og:url" content="https://colinhacks.com/essays/typescript-content-mappers">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://colinhacks.com/content-mappers/prism.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="API جدید Content Mapper در TypeScript یک تحول بزرگ است">
+<meta name="twitter:description" content="TypeScript 7.1 بی‌سروصدا قابلیتی را معرفی کرده که کمتر کسی انتظارش را داشت: Content Mappers. این یک سیستم پلاگین واقعی و رسمی است که مستقیماً در کامپا…">
+<meta name="twitter:image" content="https://colinhacks.com/content-mappers/prism.png">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://colinhacks.com/content-mappers/prism.png" alt="" loading="lazy">
+<h1>API جدید Content Mapper در TypeScript یک تحول بزرگ است</h1>
+<p class="meta">Hacker News  ·  2026-12-20</p>
+<p>TypeScript 7.1 بی‌سروصدا قابلیتی را معرفی کرده که کمتر کسی انتظارش را داشت: Content Mappers. این یک سیستم پلاگین واقعی و رسمی است که مستقیماً در کامپایلر TypeScript ساخته شده است. اگر به هر نوع ابزار توسعه‌دهنده‌ای (dev tools) مشغول هستید، این یک روش کاملاً جدید برای ادغام ابزارهای خارجی مستقیماً در پروژه‌های TypeScript بدون نیاز به هک‌های LSP یا ترفندهای جادویی است.</p>
+<p>کد زیر با استفاده از TypeScript استاندارد (vanilla) کامپایل می‌شود. بله، شما واقعاً می‌توانید فایل‌های .sql، .toml و موارد دیگر را مستقیماً از یک فایل .ts وارد (import) کنید. کافی است نشانگر موس را روی هر متغیری نگه دارید تا امضای نوع (type signature) آن را ببینید.</p>
+<p>هنگامی که فایل‌های get_author.sql، config.toml یا Counter.vue را ویرایش و ذخیره می‌کنید، هر فایل .ts که آن‌ها را وارد کرده باشد، بلافاصله بدون نیاز به تولید فایل‌های .d.ts روی دیسک یا اجرای یک watcher در پس‌زمینه، انواع (types) جدید را دریافت می‌کند.</p>
+<p>ده سال راه‌حل‌های موقت</p>
+<p>در تمام طول عمر TypeScript، کامپایلر فقط .ts، .js و .json را می‌شناخت. (البته به علاوه .tsx، .jsx، .mts، .mjs، .cts، .cjs، .d.ts، .d.mts، .d.cts... که متوجه منظور شدید).</p>
+<p>برنامه‌های واقعی فقط از این فرمت‌ها ساخته نمی‌شوند. آن‌ها پر از فایل‌های .vue، .svelte، .astro، .mdx، .css، .sql، .graphql، .toml، .yaml و .env هستند.</p>
+<p>از آنجایی که tsc نمی‌توانست هیچ‌کدام از این‌ها را بخواند، اکوسیستم یک دهه را صرف ساخت راه‌حل‌های موقت کرد:</p>
+<p>- ابزارهای Codegen (مانند graphql-codegen، prisma generate، sqlc، typed-css-modules): اجرای یک دیمون که هر بار با ویرایش فایل منبع، فایل‌های .ts یا .d.ts را روی دیسک تولید می‌کند؛ سپس باید هفته خود را صرف سر و کله زدن با خروجی‌های قدیمی، تداخل‌های ادغام (merge conflicts) و انحراف در CI کنید.</p>
+<p>- کامپایلرهای Wrapper (مانند vue-tsc، svelte-check، astro check): به جای نوشتن فایل‌های تولیدشده روی دیسک، فریم‌ورک‌های فرانت‌اند، tsc را در حافظه دستکاری (monkey-patch) کردند و یک CLI و پلاگین ویرایشگر موازی برای بررسی مستقیم فایل‌های .vue یا .svelte ارائه دادند. وقتی TypeScript 7 به Go منتقل شد، دستکاری JS به هر حال از کار افتاد.</p>
+<p>- بازنویسی همه چیز در TypeScript: استفاده از Tagged templates، کوئری‌سازها، DSLهای ORM و اسکیماهای تایپ‌شده .env؛ ما مدام فرمت‌های غیر JS را به فایل‌های .ts می‌کشاندیم، چون رها کردن TypeScript به معنای از دست دادن بررسی نوع (type checking) بود.</p>
+<p>هیچ‌کدام از این‌ها عالی نیستند. شما یا باید از انواع ایستا (static types) صرف‌نظر می‌کردید، یا مراقب یک watcher تولید کد می‌بودید، یا یک زبان دیگر را در یک DSL مربوط به TypeScript می‌گنجاندید.</p>
+<p>یک سیستم پلاگین واقعی برای tsc</p>
+<p>Content Mappers همان سیستم پلاگین واقعی و رسمی برای tsc است که مردم یک دهه به دنبال آن بودند. (البته توجهی به این واقعیت نداشته باشید که یک API پلاگین TypeScript به مدت ۹ سال وجود داشته است... آن برای LSPها بود و هیچ‌کس از آن استفاده نمی‌کند.)</p>
+<p>با Content Mappers، هم tsc و هم ویرایشگر شما از طریق JSON-RPC روی stdio با یک فایل اجرایی خارجی صحبت می‌کنند. هیچ جادویی در کار نیست؛ شما پکیج را در tsconfig.json ثبت می‌کنید:</p>
+<p>پکیج مذکور در package.json خود دستوری برای اجرا و پسوندهای فایل پیش‌فرض را اعلام می‌کند:</p>
+<p>وقتی tsc یک import برای یک پسوند ثبت‌شده می‌بیند، محتوای فایل را به پردازش mapper می‌فرستد و یک ماژول مجازی TypeScript دریافت می‌کند. یک mapper همچنین می‌تواند دو مورد اضافی را برگرداند که باعث می‌شود ویرایش کد، بومی (native) به نظر برسد.</p>
+<p>Diagnostics به mapper اجازه می‌دهد تا خطاهای نحوی یا دامنه‌ای را از فایل منبع - مانند یک ستون اشتباه در .sql یا یک ردیف بدفرمت در .csv - به عنوان خطاهای معمولی tsc در خط و ستون صحیح نمایش دهد.</p>
+<p>Span mappings محدوده‌ها در TypeScript مجازی را به موقعیت‌هایی در فایل اصلی متصل می‌کنند، بنابراین قابلیت‌های hover، go-to-definition و rename در فایل‌های غیر TS نیز کار می‌کنند. فریم‌ورک‌هایی مانند Vue قبلاً یک سرور زبان اختصاصی (Volar) و یک CLI wrapper (vue-tsc) را فقط برای رسیدن به این هدف نگهداری می‌کردند. با span mappings، نسخه استاندارد tsc و سرور زبان داخلی TypeScript 7 مستقیماً این کار را انجام می‌دهند.</p>
+<p>از آنجایی که mappers کدهای خارجی را اجرا می‌کنند، اجرای CLI نیازمند --runExternalCode (tsc --noEmit --runExternalCode) است و VS Code آن‌ها را پشت قابلیت workspace trust محدود می‌کند. و از آنجایی که پروتکل فقط JSON-RPC روی stdio است، یک mapper لازم نیست حتماً با JavaScript نوشته شود؛ می‌تواند با Rust یا Go اجرا شود یا با یک دیتابیس زنده صحبت کند.</p>
+<p>نکته: Content Mappers فقط بررسی نوع (tsc و ویرایشگر شما) را مدیریت می‌کنند. TypeScript برای فایل‌های نگاشت‌شده (mapped) کد JS تولید نمی‌کند، بنابراین همچنان باید آن‌ها را با یک پلاگین باندلر (Vite، webpack، Next.js) یا یک لودر Node --import برای زمان اجرا (runtime) جفت کنید.</p>
+<p>موارد استفاده</p>
+<p>تیم TypeScript، قابلیت Content Mappers را معرفی کرد تا فریم‌ورک‌های فرانت‌اند مانند Vue، Svelte، Astro، Ember و MDX بتوانند با کامپایلر Go در TypeScript 7 بدون نیاز به wrapperهای موازی *-tsc کار کنند. همان مکانیزم برای هر فرمت فایلی که به TypeScript وارد می‌کنید، اعمال می‌شود.</p>
+<p>واردات SQL با امنیت نوع (Type-safe)</p>
+<p>Reylo یک Content Mapper است که به شما اجازه می‌دهد فایل‌های SQL را با اطلاعات کامل نوع وارد کنید. (افشا: من آن را ساخته‌ام.) یک فایل .sql ساده بنویسید:</p>
+<p>و آن را مستقیماً با کلاینت دیتابیس خود (در اینجا postgres.js) به TypeScript وارد کنید:</p>
+<p>نحوه عملکرد: mapper مربوط به Reylo یک موتور تحلیل Rust را روی دیتابیس توسعه شما (Postgres، MySQL، SQLite یا DuckDB) اجرا می‌کند و انواع پارامترها، انواع ستون‌ها، قابلیت null بودن، ساختارهای JSON تو در تو و کاردینالیتی ردیف‌ها را استنتاج می‌کند. اگر ستونی را در Postgres تغییر نام دهید یا یک کوئری را در .sql اشتباه تایپ کنید، tsc بلافاصله آن را علامت‌گذاری می‌کند. اطلاعات بیشتر در reylo.dev.</p>
+<p>ماژول‌های CSS تایپ‌شده</p>
+<p>پکیج css-modules-content-mapper (توسط Remco Haszing و Brody McKee) جایگزین روش کلاسیک declare module &quot;*.module.css&quot; { const s می‌شود.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://colinhacks.com/essays/typescript-content-mappers">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
