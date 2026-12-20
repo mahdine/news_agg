@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3183083",
-  "SzKzMkwE5nUhotzE7DSmbc",
   "UNAXuYaxHe7Aw8q5jK4Vwj",
   "hn:50305320",
   "hn:50305637",
@@ -2999,18 +2997,20 @@
   "https://tech.slashdot.org/story/26/12/20/0815228/xkcd-comic-internet-friends-raises-question-has-the-internet-lost-its-sense-of-community?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "8pcuwAZb6VyVU8C8b8SD9E",
   "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
-  "https://www.phoronix.com/news/Linux-7.5-Last-Minute-AMDGPU"
+  "https://www.phoronix.com/news/Linux-7.5-Last-Minute-AMDGPU",
+  "https://www.langchain.com/blog/knowledge-factory",
+  "gh:HiveForensics-AI/knolo-core"
  ],
  "posted": {
   "viral": 1167,
-  "editorial": 1166
+  "editorial": 1167
  },
  "recent_labels": [
   "GitHub Trending",
-  "GitHub Trending",
   "Hacker News",
   "Hacker News",
-  "Phoronix"
+  "Phoronix",
+  "LangChain Blog"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4926,19 +4926,23 @@
     "LINUX"
    ],
    "at": "2026-12-20T11:05:09.417337+00:00"
+  },
+  {
+   "title": "ساخت کارخانه‌ی دانش برای بهبود عملکرد ایجنت‌های هوش مصنوعی",
+   "url": "https://www.langchain.com/blog/knowledge-factory",
+   "source": "LangChain Blog",
+   "label": "LangChain Blog",
+   "pool": "editorial",
+   "score": 1.28116,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-20T12:04:49.314850+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "bf16-level",
-    "file",
-    "nariq",
-    "qwen3.8-27b"
-   ],
-   "at": "2026-11-24T09:05:37.653159+00:00",
-   "url": "huggingface.co/nari-labs/qwen3.8-27b-nariq-gguf"
-  },
   {
    "sig": [
     "dumb",
@@ -9990,25 +9994,43 @@
    ],
    "at": "2026-12-20T11:05:09.417337+00:00",
    "url": "phoronix.com/news/linux-7.5-final-drm-misc-next"
+  },
+  {
+   "sig": [
+    "agents",
+    "another",
+    "build",
+    "deterministic",
+    "digest",
+    "factory",
+    "framework",
+    "hiveforensics-ai",
+    "image",
+    "javascript",
+    "knolo-core",
+    "knowledge",
+    "local-first",
+    "locally",
+    "mcp",
+    "mount",
+    "open",
+    "pack",
+    "pin",
+    "portable",
+    "prove",
+    "required",
+    "share",
+    "stars",
+    "today",
+    "total",
+    "vector",
+    "verifiable"
+   ],
+   "at": "2026-12-20T12:04:49.314850+00:00",
+   "url": "langchain.com/blog/knowledge-factory"
   }
  ],
  "snapshots": {
-  "hn:50870018": [
-   958,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "hn:50869920": [
-   264,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "hn:50869674": [
-   130,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
-  "hn:50869666": [
-   191,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
   "lobsters:sc7ltz": [
    28,
    "2026-12-13T08:54:07.452071+00:00"
@@ -12337,61 +12359,77 @@
    116,
    "2026-12-20T09:54:18.061325+00:00"
   ],
-  "gh:immich-app/immich": [
-   165,
-   "2026-12-20T10:54:13.958984+00:00"
-  ],
   "tg:hacker_news_feed/134983": [
    166,
-   "2026-12-20T10:54:13.958984+00:00"
-  ],
-  "tg:hacker_news_feed/134986": [
-   163,
-   "2026-12-20T10:54:13.958984+00:00"
-  ],
-  "tg:hacker_news_feed/134987": [
-   162,
-   "2026-12-20T10:54:13.958984+00:00"
-  ],
-  "hn:50972351": [
-   85,
-   "2026-12-20T10:54:13.958984+00:00"
-  ],
-  "hn:50972208": [
-   711,
-   "2026-12-20T10:54:13.958984+00:00"
-  ],
-  "tg:hacker_news_feed/134989": [
-   155,
-   "2026-12-20T10:54:13.958984+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
-   12,
-   "2026-12-20T10:54:13.958984+00:00"
-  ],
-  "tg:hacker_news_feed/134990": [
-   162,
-   "2026-12-20T10:54:13.958984+00:00"
-  ],
-  "tg:hacker_news_feed/134992": [
-   151,
-   "2026-12-20T10:54:13.958984+00:00"
-  ],
-  "tg:hacker_news_feed/134994": [
-   163,
-   "2026-12-20T10:54:13.958984+00:00"
-  ],
-  "hn:50972864": [
-   152,
-   "2026-12-20T10:54:13.958984+00:00"
-  ],
-  "lobsters:r0swnt": [
-   35,
    "2026-12-20T10:54:13.958984+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n53hb6464m2r": [
    60,
    "2026-12-20T10:54:13.958984+00:00"
+  ],
+  "gh:immich-app/immich": [
+   684,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "tg:hacker_news_feed/134986": [
+   164,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "tg:hacker_news_feed/134987": [
+   163,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "hn:50972351": [
+   85,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "hn:50972208": [
+   732,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "tg:hacker_news_feed/134989": [
+   155,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
+   11,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "tg:hacker_news_feed/134990": [
+   166,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "tg:hacker_news_feed/134992": [
+   151,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "tg:hacker_news_feed/134994": [
+   165,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "hn:50972864": [
+   167,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "lobsters:r0swnt": [
+   39,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "hn:50975131": [
+   153,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "gh:sickn33/agentic-awesome-skills": [
+   613,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "gh:HiveForensics-AI/knolo-core": [
+   326,
+   "2026-12-20T11:53:53.203659+00:00"
+  ],
+  "gh:antirez/ds4": [
+   202,
+   "2026-12-20T11:53:53.203659+00:00"
   ]
  },
  "skips": {
@@ -12464,7 +12502,7 @@
   "Access Now": 1,
   "Google AI": 3,
   "Rest of World": 1,
-  "LangChain Blog": 3,
+  "LangChain Blog": 4,
   "GitHub Trending": 48,
   "Hacker News Feed": 125
  },
@@ -12510,25 +12548,11 @@
   "Access Now": "2026-11-05T10:54:49.232575+00:00",
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
-  "LangChain Blog": "2026-12-19T03:04:59.600381+00:00",
+  "LangChain Blog": "2026-12-20T12:04:49.314969+00:00",
   "GitHub Trending": "2026-12-20T08:05:08.373197+00:00",
   "Hacker News Feed": "2026-12-20T06:04:57.390751+00:00"
  },
  "posts": {
-  "57": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "title": "ابزار Claude-BugHunter برای خودکارسازی عملیات تست نفوذ و شکار باگ",
-   "url": "https://github.com/elementalsouls/Claude-BugHunter",
-   "at": "2026-11-18T20:20:44.443523+00:00",
-   "votes": {},
-   "message_id": 1634,
-   "chat_id": -1004399820759
-  },
   "58": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18139,8 +18163,23 @@
    "votes": {},
    "message_id": 2065,
    "chat_id": -1004399820759
+  },
+  "457": {
+   "label": "LangChain Blog",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "ساخت کارخانه‌ی دانش برای بهبود عملکرد ایجنت‌های هوش مصنوعی",
+   "url": "https://www.langchain.com/blog/knowledge-factory",
+   "at": "2026-12-20T11:53:54.614661+00:00",
+   "votes": {},
+   "message_id": 2066,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 457,
+ "next_post_id": 458,
  "last_update_id": 276814760
 }
