@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50305225",
   "hn:50306008",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz46hakwvg2l",
   "hn:50306442",
@@ -2999,18 +2998,19 @@
   "hn:50972693",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52satto7b2a",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n532mz7zcy2p",
-  "https://slashdot.org/story/26/12/20/0323257/microsoft-tops-list-of-2026s-biggest-outages?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+  "https://slashdot.org/story/26/12/20/0323257/microsoft-tops-list-of-2026s-biggest-outages?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.androidpolice.com/motorola-razr-flex-27-leaked-its-biggest-advantage-over-samsung-galaxy-z-fold-8/"
  ],
  "posted": {
   "viral": 1162,
-  "editorial": 1164
+  "editorial": 1165
  },
  "recent_labels": [
-  "TechSpot",
   "The Hacker News",
   "Hacker News Feed",
   "Hacker News",
-  "Slashdot"
+  "Slashdot",
+  "Android Police"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4837,32 +4837,22 @@
     "MICROSOFT"
    ],
    "at": "2026-12-20T03:54:48.526104+00:00"
+  },
+  {
+   "title": "رقابت قیمتی موتورولا با سامسونگ در بازار گوشی‌های تاشو",
+   "url": "https://www.androidpolice.com/motorola-razr-flex-27-leaked-its-biggest-advantage-over-samsung-galaxy-z-fold-8/",
+   "source": "Android Police",
+   "label": "Android Police",
+   "pool": "editorial",
+   "score": 0.08679,
+   "topics": [
+    "TECH",
+    "MOBILE"
+   ],
+   "at": "2026-12-20T05:04:55.453395+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "ads",
-    "ai-generated",
-    "channel",
-    "customized",
-    "demographic",
-    "evystadium.bsky.social",
-    "feeds",
-    "google",
-    "history",
-    "info",
-    "presumably",
-    "protagonist",
-    "take",
-    "wants",
-    "watch",
-    "where",
-    "youtube"
-   ],
-   "at": "2026-11-24T02:04:59.159802+00:00",
-   "url": "bsky.app/profile/404media.co/post/3n2ytweed7k2g"
-  },
   {
    "sig": [
     "arm",
@@ -9869,25 +9859,23 @@
    ],
    "at": "2026-12-20T03:54:48.526104+00:00",
    "url": "slashdot.org/story/26/12/20/0323257/microsoft-tops-list-of-2026s-biggest-outages"
+  },
+  {
+   "sig": [
+    "advantage",
+    "biggest",
+    "flex",
+    "fold",
+    "galaxy",
+    "leaked",
+    "motorola",
+    "razr"
+   ],
+   "at": "2026-12-20T05:04:55.453395+00:00",
+   "url": "androidpolice.com/motorola-razr-flex-27-leaked-its-biggest-advantage-over-samsung-galaxy-z-fold-8"
   }
  ],
  "snapshots": {
-  "hn:50868134": [
-   158,
-   "2026-12-13T05:54:02.888573+00:00"
-  ],
-  "tg:hacker_news_feed/134744": [
-   175,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "tg:hacker_news_feed/134745": [
-   151,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "tg:hacker_news_feed/134758": [
-   152,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
   "lobsters:6cvngk": [
    26,
    "2026-12-13T06:53:54.709337+00:00"
@@ -12100,18 +12088,6 @@
    158,
    "2026-12-20T02:54:06.673920+00:00"
   ],
-  "gh:0x4m4/hexstrike-ai": [
-   299,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "gh:NVIDIA/physicsnemo": [
-   304,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "gh:immich-app/immich": [
-   165,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
   "hn:50966598": [
    2585,
    "2026-12-20T03:54:42.617020+00:00"
@@ -12124,54 +12100,6 @@
    511,
    "2026-12-20T03:54:42.617020+00:00"
   ],
-  "tg:hacker_news_feed/134974": [
-   290,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "tg:hacker_news_feed/134975": [
-   172,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50970379": [
-   351,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50969502": [
-   89,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50969462": [
-   93,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50969015": [
-   202,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50968279": [
-   433,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50968231": [
-   109,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50967977": [
-   184,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50967791": [
-   193,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50967788": [
-   90,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50967147": [
-   154,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
   "hn:50966622": [
    149,
    "2026-12-20T03:54:42.617020+00:00"
@@ -12180,97 +12108,173 @@
    91,
    "2026-12-20T03:54:42.617020+00:00"
   ],
-  "lobsters:pxroda": [
-   71,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
   "lobsters:rzpbu5": [
    43,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "tg:hacker_news_feed/134976": [
-   158,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "tg:hacker_news_feed/134977": [
-   158,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "tg:hacker_news_feed/134981": [
-   188,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "tg:hacker_news_feed/134982": [
-   195,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "tg:hacker_news_feed/134983": [
-   163,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "tg:hacker_news_feed/134986": [
-   160,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "tg:hacker_news_feed/134987": [
-   158,
    "2026-12-20T03:54:42.617020+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52satto7b2a": [
    368,
    "2026-12-20T03:54:42.617020+00:00"
   ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52jupxheh22": [
-   243,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52e2abkbo2q": [
-   336,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n525e3ib3w22": [
-   268,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52cbsrjsc26": [
-   27,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52bpjxozk2c": [
-   15,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50972351": [
-   83,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50972208": [
-   276,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "tg:hacker_news_feed/134989": [
-   152,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
-   10,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50969998": [
-   98,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50968901": [
-   676,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
-  "hn:50968353": [
-   1985,
-   "2026-12-20T03:54:42.617020+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n532mz7zcy2p": [
    144,
    "2026-12-20T03:54:42.617020+00:00"
+  ],
+  "gh:0x4m4/hexstrike-ai": [
+   299,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "gh:NVIDIA/physicsnemo": [
+   304,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "gh:immich-app/immich": [
+   165,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "tg:hacker_news_feed/134974": [
+   290,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "tg:hacker_news_feed/134975": [
+   172,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50970379": [
+   358,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50969502": [
+   97,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50969462": [
+   99,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50969015": [
+   205,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50968279": [
+   446,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50968231": [
+   110,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50967977": [
+   193,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50967791": [
+   198,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50967788": [
+   92,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50967147": [
+   160,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "lobsters:pxroda": [
+   72,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "tg:hacker_news_feed/134976": [
+   158,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "tg:hacker_news_feed/134977": [
+   158,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "tg:hacker_news_feed/134981": [
+   192,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "tg:hacker_news_feed/134982": [
+   198,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "tg:hacker_news_feed/134983": [
+   164,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "tg:hacker_news_feed/134986": [
+   161,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "tg:hacker_news_feed/134987": [
+   158,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52jupxheh22": [
+   256,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52e2abkbo2q": [
+   343,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n525e3ib3w22": [
+   271,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52cbsrjsc26": [
+   28,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52bpjxozk2c": [
+   15,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50972351": [
+   85,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50972208": [
+   395,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "tg:hacker_news_feed/134989": [
+   155,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
+   11,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50969998": [
+   105,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50968901": [
+   721,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50968353": [
+   2059,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "hn:50972876": [
+   162,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "tg:hacker_news_feed/134990": [
+   153,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "tg:hacker_news_feed/134992": [
+   150,
+   "2026-12-20T04:54:02.047035+00:00"
+  ],
+  "tg:hacker_news_feed/134993": [
+   155,
+   "2026-12-20T04:54:02.047035+00:00"
   ]
  },
  "skips": {
@@ -12325,7 +12329,7 @@
   "The Register": 33,
   "Phoronix": 30,
   "The Next Web": 34,
-  "Android Police": 20,
+  "Android Police": 21,
   "Ars Technica": 2,
   "Simon Willison": 7,
   "Simon Willison RSS": 6,
@@ -12371,7 +12375,7 @@
   "The Register": "2026-12-19T06:05:35.520658+00:00",
   "Phoronix": "2026-12-19T14:05:10.463625+00:00",
   "The Next Web": "2026-12-18T15:04:48.676518+00:00",
-  "Android Police": "2026-11-11T05:54:23.447205+00:00",
+  "Android Police": "2026-12-20T05:04:55.453522+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-15T03:05:09.121066+00:00",
   "Simon Willison RSS": "2026-11-09T05:54:14.907823+00:00",
@@ -12394,20 +12398,6 @@
   "Hacker News Feed": "2026-12-20T02:05:04.490215+00:00"
  },
  "posts": {
-  "50": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "مدل‌های Claude با آموزش گسترده روی توالی‌های پروتئینی به درک بیولوژیکی رسیدند",
-   "url": "http://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/",
-   "at": "2026-11-18T11:53:41.748742+00:00",
-   "votes": {},
-   "message_id": 1627,
-   "chat_id": -1004399820759
-  },
   "51": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18019,8 +18009,22 @@
    "votes": {},
    "message_id": 2058,
    "chat_id": -1004399820759
+  },
+  "450": {
+   "label": "Android Police",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "MOBILE"
+   ],
+   "title": "رقابت قیمتی موتورولا با سامسونگ در بازار گوشی‌های تاشو",
+   "url": "https://www.androidpolice.com/motorola-razr-flex-27-leaked-its-biggest-advantage-over-samsung-galaxy-z-fold-8/",
+   "at": "2026-12-20T04:54:03.935640+00:00",
+   "votes": {},
+   "message_id": 2059,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 450,
+ "next_post_id": 451,
  "last_update_id": 276814760
 }
