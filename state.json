@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50306008",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz46hakwvg2l",
   "hn:50306442",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz4a7vqwg22b",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz4bsdhorf2n",
@@ -2999,18 +2997,20 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52satto7b2a",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n532mz7zcy2p",
   "https://slashdot.org/story/26/12/20/0323257/microsoft-tops-list-of-2026s-biggest-outages?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "https://www.androidpolice.com/motorola-razr-flex-27-leaked-its-biggest-advantage-over-samsung-galaxy-z-fold-8/"
+  "https://www.androidpolice.com/motorola-razr-flex-27-leaked-its-biggest-advantage-over-samsung-galaxy-z-fold-8/",
+  "tg:hacker_news_feed/134995",
+  "hn:50972876"
  ],
  "posted": {
-  "viral": 1162,
+  "viral": 1163,
   "editorial": 1165
  },
  "recent_labels": [
-  "The Hacker News",
   "Hacker News Feed",
   "Hacker News",
   "Slashdot",
-  "Android Police"
+  "Android Police",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4850,21 +4850,22 @@
     "MOBILE"
    ],
    "at": "2026-12-20T05:04:55.453395+00:00"
+  },
+  {
+   "title": "عرضه‌ی مدل هوش مصنوعی DeepSeek V4.1 Flash با قابلیت‌های بدون سانسور",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "source": "compute.cheap",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 1.70677,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-20T06:04:57.390617+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "arm",
-    "december",
-    "discontinued",
-    "per",
-    "request",
-    "site"
-   ],
-   "at": "2026-11-24T03:04:46.416040+00:00",
-   "url": "arm.jonpalmisc.com"
-  },
   {
    "sig": [
     "getting",
@@ -9873,21 +9874,22 @@
    ],
    "at": "2026-12-20T05:04:55.453395+00:00",
    "url": "androidpolice.com/motorola-razr-flex-27-leaked-its-biggest-advantage-over-samsung-galaxy-z-fold-8"
+  },
+  {
+   "sig": [
+    "cheapest",
+    "deepseek",
+    "fastest",
+    "flash",
+    "token",
+    "uncensored",
+    "v4.1"
+   ],
+   "at": "2026-12-20T06:04:57.390617+00:00",
+   "url": "compute.cheap/models/deepseek-v4-1-flash"
   }
  ],
  "snapshots": {
-  "lobsters:6cvngk": [
-   26,
-   "2026-12-13T06:53:54.709337+00:00"
-  ],
-  "tg:hacker_news_feed/134746": [
-   165,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "tg:hacker_news_feed/134747": [
-   167,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
   "tg:hacker_news_feed/134748": [
    162,
    "2026-12-13T07:53:51.398772+00:00"
@@ -12120,52 +12122,12 @@
    144,
    "2026-12-20T03:54:42.617020+00:00"
   ],
-  "gh:0x4m4/hexstrike-ai": [
-   299,
-   "2026-12-20T04:54:02.047035+00:00"
-  ],
-  "gh:NVIDIA/physicsnemo": [
-   304,
-   "2026-12-20T04:54:02.047035+00:00"
-  ],
-  "gh:immich-app/immich": [
-   165,
-   "2026-12-20T04:54:02.047035+00:00"
-  ],
   "tg:hacker_news_feed/134974": [
    290,
    "2026-12-20T04:54:02.047035+00:00"
   ],
   "tg:hacker_news_feed/134975": [
    172,
-   "2026-12-20T04:54:02.047035+00:00"
-  ],
-  "hn:50970379": [
-   358,
-   "2026-12-20T04:54:02.047035+00:00"
-  ],
-  "hn:50969502": [
-   97,
-   "2026-12-20T04:54:02.047035+00:00"
-  ],
-  "hn:50969462": [
-   99,
-   "2026-12-20T04:54:02.047035+00:00"
-  ],
-  "hn:50969015": [
-   205,
-   "2026-12-20T04:54:02.047035+00:00"
-  ],
-  "hn:50968279": [
-   446,
-   "2026-12-20T04:54:02.047035+00:00"
-  ],
-  "hn:50968231": [
-   110,
-   "2026-12-20T04:54:02.047035+00:00"
-  ],
-  "hn:50967977": [
-   193,
    "2026-12-20T04:54:02.047035+00:00"
   ],
   "hn:50967791": [
@@ -12180,101 +12142,153 @@
    160,
    "2026-12-20T04:54:02.047035+00:00"
   ],
+  "gh:0x4m4/hexstrike-ai": [
+   299,
+   "2026-12-20T05:54:04.953395+00:00"
+  ],
+  "gh:NVIDIA/physicsnemo": [
+   304,
+   "2026-12-20T05:54:04.953395+00:00"
+  ],
+  "gh:immich-app/immich": [
+   165,
+   "2026-12-20T05:54:04.953395+00:00"
+  ],
+  "hn:50970379": [
+   366,
+   "2026-12-20T05:54:04.953395+00:00"
+  ],
+  "hn:50969502": [
+   107,
+   "2026-12-20T05:54:04.953395+00:00"
+  ],
+  "hn:50969462": [
+   105,
+   "2026-12-20T05:54:04.953395+00:00"
+  ],
+  "hn:50969015": [
+   207,
+   "2026-12-20T05:54:04.953395+00:00"
+  ],
+  "hn:50968279": [
+   451,
+   "2026-12-20T05:54:04.953395+00:00"
+  ],
+  "hn:50968231": [
+   110,
+   "2026-12-20T05:54:04.953395+00:00"
+  ],
+  "hn:50967977": [
+   197,
+   "2026-12-20T05:54:04.953395+00:00"
+  ],
   "lobsters:pxroda": [
-   72,
-   "2026-12-20T04:54:02.047035+00:00"
+   74,
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "tg:hacker_news_feed/134976": [
    158,
-   "2026-12-20T04:54:02.047035+00:00"
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "tg:hacker_news_feed/134977": [
    158,
-   "2026-12-20T04:54:02.047035+00:00"
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "tg:hacker_news_feed/134981": [
-   192,
-   "2026-12-20T04:54:02.047035+00:00"
+   193,
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "tg:hacker_news_feed/134982": [
-   198,
-   "2026-12-20T04:54:02.047035+00:00"
+   201,
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "tg:hacker_news_feed/134983": [
-   164,
-   "2026-12-20T04:54:02.047035+00:00"
+   165,
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "tg:hacker_news_feed/134986": [
    161,
-   "2026-12-20T04:54:02.047035+00:00"
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "tg:hacker_news_feed/134987": [
-   158,
-   "2026-12-20T04:54:02.047035+00:00"
+   159,
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52jupxheh22": [
-   256,
-   "2026-12-20T04:54:02.047035+00:00"
+   266,
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52e2abkbo2q": [
-   343,
-   "2026-12-20T04:54:02.047035+00:00"
+   353,
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n525e3ib3w22": [
-   271,
-   "2026-12-20T04:54:02.047035+00:00"
+   273,
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52cbsrjsc26": [
    28,
-   "2026-12-20T04:54:02.047035+00:00"
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52bpjxozk2c": [
    15,
-   "2026-12-20T04:54:02.047035+00:00"
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "hn:50972351": [
    85,
-   "2026-12-20T04:54:02.047035+00:00"
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "hn:50972208": [
-   395,
-   "2026-12-20T04:54:02.047035+00:00"
+   462,
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "tg:hacker_news_feed/134989": [
    155,
-   "2026-12-20T04:54:02.047035+00:00"
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
    11,
-   "2026-12-20T04:54:02.047035+00:00"
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "hn:50969998": [
-   105,
-   "2026-12-20T04:54:02.047035+00:00"
+   117,
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "hn:50968901": [
-   721,
-   "2026-12-20T04:54:02.047035+00:00"
+   766,
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "hn:50968353": [
-   2059,
-   "2026-12-20T04:54:02.047035+00:00"
+   2118,
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "hn:50972876": [
-   162,
-   "2026-12-20T04:54:02.047035+00:00"
+   300,
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "tg:hacker_news_feed/134990": [
-   153,
-   "2026-12-20T04:54:02.047035+00:00"
+   157,
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "tg:hacker_news_feed/134992": [
    150,
-   "2026-12-20T04:54:02.047035+00:00"
+   "2026-12-20T05:54:04.953395+00:00"
   ],
   "tg:hacker_news_feed/134993": [
    155,
-   "2026-12-20T04:54:02.047035+00:00"
+   "2026-12-20T05:54:04.953395+00:00"
+  ],
+  "hn:50970919": [
+   87,
+   "2026-12-20T05:54:04.953395+00:00"
+  ],
+  "tg:hacker_news_feed/134994": [
+   162,
+   "2026-12-20T05:54:04.953395+00:00"
+  ],
+  "tg:hacker_news_feed/134995": [
+   159,
+   "2026-12-20T05:54:04.953395+00:00"
   ]
  },
  "skips": {
@@ -12349,7 +12363,7 @@
   "Rest of World": 1,
   "LangChain Blog": 3,
   "GitHub Trending": 46,
-  "Hacker News Feed": 124
+  "Hacker News Feed": 125
  },
  "last_post": {
   "Engadget": "2026-12-17T02:05:00.945808+00:00",
@@ -12395,23 +12409,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-19T03:04:59.600381+00:00",
   "GitHub Trending": "2026-12-19T15:05:41.163178+00:00",
-  "Hacker News Feed": "2026-12-20T02:05:04.490215+00:00"
+  "Hacker News Feed": "2026-12-20T06:04:57.390751+00:00"
  },
  "posts": {
-  "51": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "بررسی دلایل کندی عملکرد مدل هوش مصنوعی Gemini 4 Carbon",
-   "url": "https://kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long/",
-   "at": "2026-11-18T12:53:51.813290+00:00",
-   "votes": {},
-   "message_id": 1628,
-   "chat_id": -1004399820759
-  },
   "52": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18023,8 +18023,22 @@
    "votes": {},
    "message_id": 2059,
    "chat_id": -1004399820759
+  },
+  "451": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "عرضه‌ی مدل هوش مصنوعی DeepSeek V4.1 Flash با قابلیت‌های بدون سانسور",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "at": "2026-12-20T05:54:07.060021+00:00",
+   "votes": {},
+   "message_id": 2060,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 451,
+ "next_post_id": 452,
  "last_update_id": 276814760
 }
