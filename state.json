@@ -1,8 +1,5 @@
 {
  "seen": [
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz4bsdhorf2n",
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3mz4bt4ntps2s",
-  "6adf41f52b5fc20f5f0e3547",
   "oH23VHRYNYRKpwCuNJwEma",
   "TheNextWeb=2a6848e1cb92e0985dabc65cbcd1b52f",
   "https://techcrunch.com/?p=3183214",
@@ -2999,17 +2996,20 @@
   "tg:hacker_news_feed/134995",
   "hn:50972876",
   "https://tech.slashdot.org/story/26/12/20/0456256/im-resigning-from-google-deepmind-we-must-slow-ai-development---now?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "gh:NVIDIA/physicsnemo"
+  "gh:NVIDIA/physicsnemo",
+  "tg:hacker_news_feed/134993",
+  "f60dcfe7f43b0160d5d70894f8c1ade0",
+  "gh:0x4m4/hexstrike-ai"
  ],
  "posted": {
-  "viral": 1164,
+  "viral": 1165,
   "editorial": 1165
  },
  "recent_labels": [
-  "Hacker News",
   "Slashdot",
   "Android Police",
   "Hacker News Feed",
+  "GitHub Trending",
   "GitHub Trending"
  ],
  "last_digest": "2026-12-18",
@@ -4876,23 +4876,21 @@
     "PYTHON"
    ],
    "at": "2026-12-20T07:05:01.997507+00:00"
+  },
+  {
+   "title": "ابزار HexStrike AI برای خودکارسازی تست نفوذ با مدل‌های زبانی",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.16349,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-20T08:05:08.373064+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "character",
-    "congress",
-    "failure",
-    "huang",
-    "nvidia",
-    "outrageous",
-    "return",
-    "shreds"
-   ],
-   "at": "2026-11-24T05:04:49.487961+00:00",
-   "url": "cnbc.com/2026/11/23/nvidia-jensen-huang-congress-trump"
-  },
   {
    "sig": [
     "drop-in",
@@ -9911,13 +9909,50 @@
    ],
    "at": "2026-12-20T07:05:01.997507+00:00",
    "url": "github.com/nvidia/physicsnemo"
+  },
+  {
+   "sig": [
+    "0x4m4",
+    "advanced",
+    "agents",
+    "automated",
+    "automation",
+    "autonomously",
+    "bounty",
+    "bridge",
+    "bug",
+    "capabilities",
+    "claude",
+    "copilot",
+    "cybersecurity",
+    "discovery",
+    "etc",
+    "gpt",
+    "hexstrike",
+    "hexstrike-ai",
+    "lets",
+    "llms",
+    "mcp",
+    "offensive",
+    "pentesting",
+    "python",
+    "real-world",
+    "research",
+    "run",
+    "seamlessly",
+    "security",
+    "server",
+    "stars",
+    "today",
+    "tools",
+    "total",
+    "vulnerability"
+   ],
+   "at": "2026-12-20T08:05:08.373064+00:00",
+   "url": "github.com/0x4m4/hexstrike-ai"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134748": [
-   162,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4iqrbgmcb2a": [
    383,
    "2026-12-13T07:53:51.398772+00:00"
@@ -12166,34 +12201,6 @@
    160,
    "2026-12-20T04:54:02.047035+00:00"
   ],
-  "gh:0x4m4/hexstrike-ai": [
-   299,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "gh:NVIDIA/physicsnemo": [
-   304,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "gh:immich-app/immich": [
-   165,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "hn:50970379": [
-   370,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "hn:50969502": [
-   108,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "hn:50969462": [
-   110,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "hn:50969015": [
-   210,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
   "hn:50968279": [
    451,
    "2026-12-20T05:54:04.953395+00:00"
@@ -12218,69 +12225,9 @@
    158,
    "2026-12-20T05:54:04.953395+00:00"
   ],
-  "tg:hacker_news_feed/134981": [
-   195,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "tg:hacker_news_feed/134982": [
-   204,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "tg:hacker_news_feed/134983": [
-   165,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "tg:hacker_news_feed/134986": [
-   162,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "tg:hacker_news_feed/134987": [
-   160,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52jupxheh22": [
-   271,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52e2abkbo2q": [
-   362,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n525e3ib3w22": [
    273,
    "2026-12-20T05:54:04.953395+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52cbsrjsc26": [
-   30,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52bpjxozk2c": [
-   16,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "hn:50972351": [
-   85,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "hn:50972208": [
-   501,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "tg:hacker_news_feed/134989": [
-   155,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
-   11,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "hn:50969998": [
-   121,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "hn:50968901": [
-   788,
-   "2026-12-20T06:54:04.622102+00:00"
   ],
   "hn:50968353": [
    2118,
@@ -12290,29 +12237,121 @@
    300,
    "2026-12-20T05:54:04.953395+00:00"
   ],
-  "tg:hacker_news_feed/134990": [
-   157,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "tg:hacker_news_feed/134992": [
-   150,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "tg:hacker_news_feed/134993": [
-   155,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "hn:50970919": [
-   98,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
-  "tg:hacker_news_feed/134994": [
-   163,
-   "2026-12-20T06:54:04.622102+00:00"
-  ],
   "tg:hacker_news_feed/134995": [
    159,
    "2026-12-20T05:54:04.953395+00:00"
+  ],
+  "gh:NVIDIA/physicsnemo": [
+   304,
+   "2026-12-20T06:54:04.622102+00:00"
+  ],
+  "hn:50969015": [
+   210,
+   "2026-12-20T06:54:04.622102+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52bpjxozk2c": [
+   16,
+   "2026-12-20T06:54:04.622102+00:00"
+  ],
+  "hn:50968901": [
+   788,
+   "2026-12-20T06:54:04.622102+00:00"
+  ],
+  "gh:0x4m4/hexstrike-ai": [
+   299,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "gh:immich-app/immich": [
+   165,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "hn:50970379": [
+   373,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "hn:50969502": [
+   109,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "hn:50969462": [
+   110,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "tg:hacker_news_feed/134981": [
+   196,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "tg:hacker_news_feed/134982": [
+   205,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "tg:hacker_news_feed/134983": [
+   165,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "tg:hacker_news_feed/134986": [
+   163,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "tg:hacker_news_feed/134987": [
+   160,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52jupxheh22": [
+   272,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52e2abkbo2q": [
+   366,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52cbsrjsc26": [
+   30,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "hn:50972351": [
+   85,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "hn:50972208": [
+   581,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "tg:hacker_news_feed/134989": [
+   155,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
+   12,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "hn:50969998": [
+   137,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "tg:hacker_news_feed/134990": [
+   158,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "tg:hacker_news_feed/134992": [
+   150,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "tg:hacker_news_feed/134993": [
+   155,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "hn:50970919": [
+   101,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "tg:hacker_news_feed/134994": [
+   163,
+   "2026-12-20T07:54:07.937330+00:00"
+  ],
+  "hn:50972864": [
+   71,
+   "2026-12-20T07:54:07.937330+00:00"
   ]
  },
  "skips": {
@@ -12340,7 +12379,7 @@
   "Engadget": 3,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 60,
+  "Hacker News Feed": 61,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -12386,7 +12425,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 3,
-  "GitHub Trending": 47,
+  "GitHub Trending": 48,
   "Hacker News Feed": 125
  },
  "last_post": {
@@ -12432,23 +12471,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-19T03:04:59.600381+00:00",
-  "GitHub Trending": "2026-12-20T07:05:01.997624+00:00",
+  "GitHub Trending": "2026-12-20T08:05:08.373197+00:00",
   "Hacker News Feed": "2026-12-20T06:04:57.390751+00:00"
  },
  "posts": {
-  "53": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "NETWORK"
-   ],
-   "title": "اختلال در دسترسی به پلتفرم Codeberg",
-   "url": "https://news.ycombinator.com/item?id=50542948",
-   "at": "2026-11-18T14:54:12.017072+00:00",
-   "votes": {},
-   "message_id": 1630,
-   "chat_id": -1004399820759
-  },
   "54": {
    "label": "404 Media",
    "pool": "viral",
@@ -18061,8 +18087,21 @@
    "votes": {},
    "message_id": 2061,
    "chat_id": -1004399820759
+  },
+  "453": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI"
+   ],
+   "title": "ابزار HexStrike AI برای خودکارسازی تست نفوذ با مدل‌های زبانی",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "at": "2026-12-20T07:54:15.100460+00:00",
+   "votes": {},
+   "message_id": 2062,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 453,
+ "next_post_id": 454,
  "last_update_id": 276814760
 }
