@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بهبودها و اصلاحات لحظه آخری Nouveau برای Linux 7.5</title>
+<meta name="description" content="این هفته شاهد ارسال آخرین دسته از تغییرات drm-misc-next به DRM-Next، پیش از آغاز پنجره ادغام Linux 7.5 بودیم که انتظار می‌رود از فردا شروع شود.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="بهبودها و اصلاحات لحظه آخری Nouveau برای Linux 7.5">
+<meta property="og:description" content="این هفته شاهد ارسال آخرین دسته از تغییرات drm-misc-next به DRM-Next، پیش از آغاز پنجره ادغام Linux 7.5 بودیم که انتظار می‌رود از فردا شروع شود.">
+<meta property="og:url" content="https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://www.phoronix.net/image.php?id=evga_geforce_gtx750&amp;image=evga_gtx750_sys1">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="بهبودها و اصلاحات لحظه آخری Nouveau برای Linux 7.5">
+<meta name="twitter:description" content="این هفته شاهد ارسال آخرین دسته از تغییرات drm-misc-next به DRM-Next، پیش از آغاز پنجره ادغام Linux 7.5 بودیم که انتظار می‌رود از فردا شروع شود.">
+<meta name="twitter:image" content="https://www.phoronix.net/image.php?id=evga_geforce_gtx750&amp;image=evga_gtx750_sys1">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://www.phoronix.net/image.php?id=evga_geforce_gtx750&amp;image=evga_gtx750_sys1" alt="" loading="lazy">
+<h1>بهبودها و اصلاحات لحظه آخری Nouveau برای Linux 7.5</h1>
+<p class="meta">Phoronix  ·  2026-12-20</p>
+<p>این هفته شاهد ارسال آخرین دسته از تغییرات drm-misc-next به DRM-Next، پیش از آغاز پنجره ادغام Linux 7.5 بودیم که انتظار می‌رود از فردا شروع شود.</p>
+<p>این دسته نهایی از تغییرات drm-misc-next که برای Linux 7.5 گنجانده شده، عمدتاً مربوط به رفع باگ‌ها است. اصلاحاتی در خودآزمایی DMA-BUF، اصلاحاتی در مستندات هسته و چندین مورد جزئی دیگر وجود دارد. همچنین پنل Mi Pad Pro 5G اضافه شده و پشتیبانی GPU برای Sky1 Orion 06 به درایور Panthor DRM افزوده شده است. درایور متن‌باز NVIDIA یعنی Nouveau نیز چند اصلاح قابل ذکر دارد.</p>
+<p>نخست اینکه برای کسانی که هنوز از Apple iMac G4 / PowerMac6,1 قدیمی با پردازنده گرافیکی GeForce FX Go5200 &quot;NV34M&quot; استفاده می‌کنند، یک اصلاح کاربری ارائه شده است. در این سخت‌افزار قدیمی، پنل پس از suspend/resume در لینوکس سیاه می‌ماند. اکنون به لطف Matt Turner، اصلاحی در Linux 7.5 ارائه شده که از حالت خواب PMU در iMac G4 به درستی پشتیبانی می‌کند تا مشکل سیاه ماندن پنل دیگر رخ ندهد.</p>
+<p>مجموعه دیگری از وصله‌های Nouveau که بخشی از drm-misc-next هستند، برای پشتیبانی از اندازه بزرگ‌تر GPFIFO ring buffer در معماری Maxwell و جدیدتر است. این تغییر، اندازه GPFIFO ring buffer را از ۵۱۰ ورودی به ۱۶,۳۸۲ ورودی برای فضای کاربری (user-space) افزایش می‌دهد. این افزایش چشمگیر باید به مدیریت تعداد بیشتری از push-bufferها در حین اجرا کمک کند. این موضوع همچنین با رفتار درایور اختصاصی NVIDIA در لینوکس مطابقت دارد.</p>
+<p>جزئیات بیشتر درباره این تغییرات drm-misc-next برای Linux 7.5 از طریق درخواست ادغام (pull request) دیرهنگام قابل مشاهده است.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
