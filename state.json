@@ -1,6 +1,5 @@
 {
  "seen": [
-  "TheNextWeb=2a6848e1cb92e0985dabc65cbcd1b52f",
   "https://techcrunch.com/?p=3183214",
   "https://www.theverge.com/?p=1023440",
   "01M66XYRNK559YY01V2P37EBD7",
@@ -2999,17 +2998,18 @@
   "tg:hacker_news_feed/134993",
   "f60dcfe7f43b0160d5d70894f8c1ade0",
   "gh:0x4m4/hexstrike-ai",
-  "hn:50973175"
+  "hn:50973175",
+  "hn:50974454"
  ],
  "posted": {
-  "viral": 1166,
+  "viral": 1167,
   "editorial": 1165
  },
  "recent_labels": [
-  "Android Police",
   "Hacker News Feed",
   "GitHub Trending",
   "GitHub Trending",
+  "Hacker News",
   "Hacker News"
  ],
  "last_digest": "2026-12-18",
@@ -4901,22 +4901,21 @@
     "HARDWARE"
    ],
    "at": "2026-12-20T09:05:05.476651+00:00"
+  },
+  {
+   "title": "معرفی قابلیت Content Mapper در TypeScript 7.1 برای یکپارچه‌سازی ابزارهای جانبی",
+   "url": "https://colinhacks.com/essays/typescript-content-mappers",
+   "source": "colinhacks.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.19208,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-20T10:05:13.846830+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "concept",
-    "detect",
-    "injections",
-    "introspection",
-    "latent",
-    "llms",
-    "prior"
-   ],
-   "at": "2026-11-24T07:08:17.293021+00:00",
-   "url": "arxiv.org/abs/2602.20031"
-  },
   {
    "sig": [
     "7-1",
@@ -9964,17 +9963,21 @@
    ],
    "at": "2026-12-20T09:05:05.476651+00:00",
    "url": "chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
+  },
+  {
+   "sig": [
+    "api",
+    "big",
+    "content",
+    "deal",
+    "mapper",
+    "typescript"
+   ],
+   "at": "2026-12-20T10:05:13.846830+00:00",
+   "url": "colinhacks.com/essays/typescript-content-mappers"
   }
  ],
  "snapshots": {
-  "hn:50869295": [
-   111,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
-  "hn:50873078": [
-   120,
-   "2026-12-13T07:53:51.398772+00:00"
-  ],
   "gh:mksglu/context-mode": [
    1274,
    "2026-12-13T08:54:07.452071+00:00"
@@ -12295,10 +12298,6 @@
    155,
    "2026-12-20T07:54:07.937330+00:00"
   ],
-  "gh:immich-app/immich": [
-   165,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
   "hn:50970379": [
    378,
    "2026-12-20T08:54:07.427629+00:00"
@@ -12307,65 +12306,77 @@
    198,
    "2026-12-20T08:54:07.427629+00:00"
   ],
-  "tg:hacker_news_feed/134982": [
-   207,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "tg:hacker_news_feed/134983": [
-   165,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "tg:hacker_news_feed/134986": [
-   163,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "tg:hacker_news_feed/134987": [
-   161,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52jupxheh22": [
-   280,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "hn:50972351": [
-   85,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "hn:50972208": [
-   642,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "tg:hacker_news_feed/134989": [
-   155,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
-   12,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "tg:hacker_news_feed/134990": [
-   159,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "tg:hacker_news_feed/134992": [
-   151,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "hn:50970919": [
-   110,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "tg:hacker_news_feed/134994": [
-   163,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "hn:50972864": [
-   99,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
   "hn:50973175": [
    74,
    "2026-12-20T08:54:07.427629+00:00"
+  ],
+  "gh:immich-app/immich": [
+   165,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "tg:hacker_news_feed/134982": [
+   209,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "tg:hacker_news_feed/134983": [
+   166,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "tg:hacker_news_feed/134986": [
+   163,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "tg:hacker_news_feed/134987": [
+   162,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52jupxheh22": [
+   281,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "hn:50972351": [
+   85,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "hn:50972208": [
+   688,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "tg:hacker_news_feed/134989": [
+   155,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
+   12,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "tg:hacker_news_feed/134990": [
+   162,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "tg:hacker_news_feed/134992": [
+   151,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "hn:50970919": [
+   114,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "tg:hacker_news_feed/134994": [
+   163,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "hn:50972864": [
+   129,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "hn:50974454": [
+   116,
+   "2026-12-20T09:54:18.061325+00:00"
+  ],
+  "lobsters:r0swnt": [
+   25,
+   "2026-12-20T09:54:18.061325+00:00"
   ]
  },
  "skips": {
@@ -12412,7 +12423,7 @@
   "ZDNet": 7,
   "9to5Mac": 24,
   "EFF": 3,
-  "Hacker News": 256,
+  "Hacker News": 257,
   "TechSpot": 28,
   "The Hacker News": 49,
   "Latent Space": 8,
@@ -12458,7 +12469,7 @@
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
   "9to5Mac": "2026-12-18T05:04:57.239132+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
-  "Hacker News": "2026-12-20T09:05:05.476782+00:00",
+  "Hacker News": "2026-12-20T10:05:13.846942+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
   "The Hacker News": "2026-12-19T18:05:05.116960+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -12489,20 +12500,6 @@
   "Hacker News Feed": "2026-12-20T06:04:57.390751+00:00"
  },
  "posts": {
-  "55": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "title": "کشف دو آسیب‌پذیری بحرانی با قابلیت اجرای کد از راه دور در NGINX",
-   "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
-   "at": "2026-11-18T16:53:58.508086+00:00",
-   "votes": {},
-   "message_id": 1632,
-   "chat_id": -1004399820759
-  },
   "56": {
    "label": "Xe Iaso",
    "pool": "viral",
@@ -18114,8 +18111,21 @@
    "votes": {},
    "message_id": 2063,
    "chat_id": -1004399820759
+  },
+  "455": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "معرفی قابلیت Content Mapper در TypeScript 7.1 برای یکپارچه‌سازی ابزارهای جانبی",
+   "url": "https://colinhacks.com/essays/typescript-content-mappers",
+   "at": "2026-12-20T09:54:19.851149+00:00",
+   "votes": {},
+   "message_id": 2064,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 455,
+ "next_post_id": 456,
  "last_update_id": 276814760
 }
