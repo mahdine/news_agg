@@ -1,7 +1,5 @@
 {
  "seen": [
-  "UNAXuYaxHe7Aw8q5jK4Vwj",
-  "hn:50305320",
   "hn:50305637",
   "lobsters:spv7tb",
   "hn:50307190",
@@ -2999,18 +2997,20 @@
   "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
   "https://www.phoronix.com/news/Linux-7.5-Last-Minute-AMDGPU",
   "https://www.langchain.com/blog/knowledge-factory",
-  "gh:HiveForensics-AI/knolo-core"
+  "gh:HiveForensics-AI/knolo-core",
+  "https://9to5mac.com/?p=1090634",
+  "gh:sickn33/agentic-awesome-skills"
  ],
  "posted": {
   "viral": 1167,
-  "editorial": 1167
+  "editorial": 1168
  },
  "recent_labels": [
-  "GitHub Trending",
   "Hacker News",
   "Hacker News",
   "Phoronix",
-  "LangChain Blog"
+  "LangChain Blog",
+  "9to5Mac"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4940,19 +4940,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-20T12:04:49.314850+00:00"
+  },
+  {
+   "title": "قابلیت انتقال تنظیمات پروژه‌های برنامه‌نویسی به اپلیکیشن Perplexity برای مک",
+   "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
+   "source": "9to5Mac",
+   "label": "9to5Mac",
+   "pool": "editorial",
+   "score": 1.33403,
+   "topics": [
+    "AI",
+    "APPLE"
+   ],
+   "at": "2026-12-20T13:05:28.653208+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "dumb",
-    "enough",
-    "making",
-    "smart"
-   ],
-   "at": "2026-11-24T10:05:38.427869+00:00",
-   "url": "qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough"
-  },
   {
    "sig": [
     "circuits",
@@ -10028,13 +10031,46 @@
    ],
    "at": "2026-12-20T12:04:49.314850+00:00",
    "url": "langchain.com/blog/knowledge-factory"
+  },
+  {
+   "sig": [
+    "aas",
+    "adds",
+    "agent",
+    "agent-owned",
+    "agentic-awesome-skills",
+    "catalog",
+    "claude",
+    "cli",
+    "code",
+    "codex",
+    "core",
+    "cursor",
+    "discovery",
+    "gemini",
+    "import",
+    "local",
+    "mac",
+    "mcp",
+    "perplexity",
+    "plan",
+    "plugins",
+    "preview",
+    "python",
+    "reusable",
+    "selection",
+    "setup",
+    "sickn33",
+    "skills",
+    "stars",
+    "today",
+    "total"
+   ],
+   "at": "2026-12-20T13:05:28.653208+00:00",
+   "url": "9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code"
   }
  ],
  "snapshots": {
-  "lobsters:sc7ltz": [
-   28,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
   "gh:zed-industries/gpui": [
    649,
    "2026-12-13T09:53:52.880731+00:00"
@@ -12367,69 +12403,73 @@
    60,
    "2026-12-20T10:54:13.958984+00:00"
   ],
-  "gh:immich-app/immich": [
-   684,
-   "2026-12-20T11:53:53.203659+00:00"
-  ],
   "tg:hacker_news_feed/134986": [
    164,
-   "2026-12-20T11:53:53.203659+00:00"
-  ],
-  "tg:hacker_news_feed/134987": [
-   163,
-   "2026-12-20T11:53:53.203659+00:00"
-  ],
-  "hn:50972351": [
-   85,
-   "2026-12-20T11:53:53.203659+00:00"
-  ],
-  "hn:50972208": [
-   732,
-   "2026-12-20T11:53:53.203659+00:00"
-  ],
-  "tg:hacker_news_feed/134989": [
-   155,
-   "2026-12-20T11:53:53.203659+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
-   11,
-   "2026-12-20T11:53:53.203659+00:00"
-  ],
-  "tg:hacker_news_feed/134990": [
-   166,
-   "2026-12-20T11:53:53.203659+00:00"
-  ],
-  "tg:hacker_news_feed/134992": [
-   151,
-   "2026-12-20T11:53:53.203659+00:00"
-  ],
-  "tg:hacker_news_feed/134994": [
-   165,
-   "2026-12-20T11:53:53.203659+00:00"
-  ],
-  "hn:50972864": [
-   167,
-   "2026-12-20T11:53:53.203659+00:00"
-  ],
-  "lobsters:r0swnt": [
-   39,
-   "2026-12-20T11:53:53.203659+00:00"
-  ],
-  "hn:50975131": [
-   153,
-   "2026-12-20T11:53:53.203659+00:00"
-  ],
-  "gh:sickn33/agentic-awesome-skills": [
-   613,
    "2026-12-20T11:53:53.203659+00:00"
   ],
   "gh:HiveForensics-AI/knolo-core": [
    326,
    "2026-12-20T11:53:53.203659+00:00"
   ],
+  "gh:immich-app/immich": [
+   684,
+   "2026-12-20T12:54:05.744332+00:00"
+  ],
+  "tg:hacker_news_feed/134987": [
+   163,
+   "2026-12-20T12:54:05.744332+00:00"
+  ],
+  "hn:50972351": [
+   85,
+   "2026-12-20T12:54:05.744332+00:00"
+  ],
+  "hn:50972208": [
+   764,
+   "2026-12-20T12:54:05.744332+00:00"
+  ],
+  "tg:hacker_news_feed/134989": [
+   155,
+   "2026-12-20T12:54:05.744332+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
+   11,
+   "2026-12-20T12:54:05.744332+00:00"
+  ],
+  "tg:hacker_news_feed/134990": [
+   166,
+   "2026-12-20T12:54:05.744332+00:00"
+  ],
+  "tg:hacker_news_feed/134992": [
+   151,
+   "2026-12-20T12:54:05.744332+00:00"
+  ],
+  "tg:hacker_news_feed/134994": [
+   165,
+   "2026-12-20T12:54:05.744332+00:00"
+  ],
+  "hn:50972864": [
+   181,
+   "2026-12-20T12:54:05.744332+00:00"
+  ],
+  "lobsters:r0swnt": [
+   53,
+   "2026-12-20T12:54:05.744332+00:00"
+  ],
+  "hn:50975131": [
+   246,
+   "2026-12-20T12:54:05.744332+00:00"
+  ],
+  "gh:sickn33/agentic-awesome-skills": [
+   613,
+   "2026-12-20T12:54:05.744332+00:00"
+  ],
   "gh:antirez/ds4": [
    202,
-   "2026-12-20T11:53:53.203659+00:00"
+   "2026-12-20T12:54:05.744332+00:00"
+  ],
+  "hn:50975635": [
+   191,
+   "2026-12-20T12:54:05.744332+00:00"
   ]
  },
  "skips": {
@@ -12474,7 +12514,7 @@
   "Lobsters": 37,
   "Tom's Hardware": 47,
   "ZDNet": 7,
-  "9to5Mac": 24,
+  "9to5Mac": 25,
   "EFF": 3,
   "Hacker News": 257,
   "TechSpot": 28,
@@ -12520,7 +12560,7 @@
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
   "Tom's Hardware": "2026-12-19T13:04:45.901843+00:00",
   "ZDNet": "2026-12-10T09:06:13.874982+00:00",
-  "9to5Mac": "2026-12-18T05:04:57.239132+00:00",
+  "9to5Mac": "2026-12-20T13:05:28.653325+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-20T10:05:13.846942+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
@@ -12553,20 +12593,6 @@
   "Hacker News Feed": "2026-12-20T06:04:57.390751+00:00"
  },
  "posts": {
-  "58": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "CHIP"
-   ],
-   "title": "بهینه‌سازی طراحی تراشه‌های سیلیکونی با استفاده از مدل‌های هوش مصنوعی OpenAI",
-   "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
-   "at": "2026-11-19T01:54:53.826216+00:00",
-   "votes": {},
-   "message_id": 1635,
-   "chat_id": -1004399820759
-  },
   "59": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18178,8 +18204,22 @@
    "votes": {},
    "message_id": 2066,
    "chat_id": -1004399820759
+  },
+  "458": {
+   "label": "9to5Mac",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "APPLE"
+   ],
+   "title": "قابلیت انتقال تنظیمات پروژه‌های برنامه‌نویسی به اپلیکیشن Perplexity برای مک",
+   "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
+   "at": "2026-12-20T12:54:37.040805+00:00",
+   "votes": {},
+   "message_id": 2067,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 458,
+ "next_post_id": 459,
  "last_update_id": 276814760
 }
