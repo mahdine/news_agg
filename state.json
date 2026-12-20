@@ -1,8 +1,5 @@
 {
  "seen": [
-  "hn:50310398",
-  "hn:50310796",
-  "hn:50311686",
   "lobsters:xudbqx",
   "lobsters:o1z9mm",
   "lobsters:fskctn",
@@ -2999,18 +2996,21 @@
   "tg:hacker_news_feed/134994",
   "https://games.slashdot.org/story/26/12/20/042223/skydance-expands-xbox-based-productions-with-halo-movie-warcraft-tv-show?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.neowin.net/news/halo-is-getting-its-first-movie-alongside-a-warcraft-tv-series-under-skydance/",
-  "gh:immich-app/immich"
+  "gh:immich-app/immich",
+  "TheNextWeb=b41703d7b6f9200e001ab3db8b792a9a",
+  "hn:50976255",
+  "tg:hacker_news_feed/134998"
  ],
  "posted": {
   "viral": 1170,
-  "editorial": 1169
+  "editorial": 1170
  },
  "recent_labels": [
-  "9to5Mac",
   "Hacker News Feed",
   "ZDNet",
   "Hacker News",
-  "GitHub Trending"
+  "GitHub Trending",
+  "The Next Web"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5004,22 +5004,22 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-20T17:04:48.597736+00:00"
+  },
+  {
+   "title": "انتقاد Nvidia و ایلان ماسک از محدودیت‌های تحقیقاتی Anthropic",
+   "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
+   "source": "The Next Web",
+   "label": "The Next Web",
+   "pool": "editorial",
+   "score": 0.23574,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-20T18:04:48.503586+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "capex",
-    "cheaper",
-    "jevons",
-    "paradox",
-    "pay",
-    "tokens",
-    "won"
-   ],
-   "at": "2026-11-24T16:08:31.136406+00:00",
-   "url": "philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex"
-  },
   {
    "sig": [
     "agents",
@@ -10138,29 +10138,25 @@
    ],
    "at": "2026-12-20T17:04:48.597736+00:00",
    "url": "github.com/immich-app/immich"
+  },
+  {
+   "sig": [
+    "agrees",
+    "anthropic",
+    "backlash",
+    "block",
+    "joins",
+    "musk",
+    "nvidia",
+    "research",
+    "traffic",
+    "websites"
+   ],
+   "at": "2026-12-20T18:04:48.503586+00:00",
+   "url": "thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence"
   }
  ],
  "snapshots": {
-  "hn:50871407": [
-   386,
-   "2026-12-13T11:53:46.488590+00:00"
-  ],
-  "tg:hacker_news_feed/134752": [
-   152,
-   "2026-12-13T12:53:55.562629+00:00"
-  ],
-  "hn:50871717": [
-   129,
-   "2026-12-13T12:53:55.562629+00:00"
-  ],
-  "tg:hacker_news_feed/134754": [
-   161,
-   "2026-12-13T13:53:57.858313+00:00"
-  ],
-  "hn:50872367": [
-   99,
-   "2026-12-13T13:53:57.858313+00:00"
-  ],
   "hn:50875995": [
    163,
    "2026-12-13T13:53:57.858313+00:00"
@@ -12465,10 +12461,6 @@
    158,
    "2026-12-20T13:54:01.897688+00:00"
   ],
-  "gh:immich-app/immich": [
-   684,
-   "2026-12-20T16:53:55.538281+00:00"
-  ],
   "tg:hacker_news_feed/134990": [
    170,
    "2026-12-20T15:54:14.715664+00:00"
@@ -12476,10 +12468,6 @@
   "tg:hacker_news_feed/134992": [
    152,
    "2026-12-20T15:54:14.715664+00:00"
-  ],
-  "tg:hacker_news_feed/134994": [
-   166,
-   "2026-12-20T16:53:55.538281+00:00"
   ],
   "lobsters:r0swnt": [
    77,
@@ -12489,57 +12477,85 @@
    424,
    "2026-12-20T15:54:14.715664+00:00"
   ],
-  "gh:antirez/ds4": [
-   202,
-   "2026-12-20T16:53:55.538281+00:00"
-  ],
-  "hn:50975635": [
-   806,
-   "2026-12-20T16:53:55.538281+00:00"
-  ],
-  "hn:50976255": [
-   1669,
-   "2026-12-20T16:53:55.538281+00:00"
-  ],
-  "hn:50975457": [
-   506,
-   "2026-12-20T16:53:55.538281+00:00"
-  ],
-  "hn:50975289": [
-   220,
-   "2026-12-20T16:53:55.538281+00:00"
-  ],
-  "tg:hacker_news_feed/134998": [
-   209,
-   "2026-12-20T16:53:55.538281+00:00"
-  ],
-  "tg:hacker_news_feed/134999": [
-   197,
-   "2026-12-20T16:53:55.538281+00:00"
-  ],
-  "gh:1jehuang/jcode": [
-   180,
-   "2026-12-20T16:53:55.538281+00:00"
-  ],
-  "gh:SnailSploit/Claude-Red": [
-   191,
-   "2026-12-20T16:53:55.538281+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   512,
-   "2026-12-20T16:53:55.538281+00:00"
-  ],
   "hn:50977135": [
    200,
    "2026-12-20T15:54:14.715664+00:00"
+  ],
+  "gh:immich-app/immich": [
+   684,
+   "2026-12-20T16:53:55.538281+00:00"
+  ],
+  "tg:hacker_news_feed/134994": [
+   166,
+   "2026-12-20T16:53:55.538281+00:00"
   ],
   "lobsters:scp6wz": [
    30,
    "2026-12-20T16:53:55.538281+00:00"
   ],
+  "gh:antirez/ds4": [
+   202,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
+  "hn:50975635": [
+   906,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
+  "hn:50976255": [
+   1897,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
+  "hn:50975457": [
+   579,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
+  "hn:50975289": [
+   229,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
+  "tg:hacker_news_feed/134998": [
+   212,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
+  "tg:hacker_news_feed/134999": [
+   205,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
+  "gh:1jehuang/jcode": [
+   180,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
+  "gh:SnailSploit/Claude-Red": [
+   191,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   512,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
   "tg:hacker_news_feed/135001": [
-   159,
-   "2026-12-20T16:53:55.538281+00:00"
+   161,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
+  "hn:50977377": [
+   72,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
+  "hn:50974465": [
+   94,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
+  "lobsters:ehd2d8": [
+   32,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
+  "tg:hacker_news_feed/135003": [
+   179,
+   "2026-12-20T17:53:55.194105+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n54kxpx6tk22": [
+   93,
+   "2026-12-20T17:53:55.194105+00:00"
   ]
  },
  "skips": {
@@ -12593,7 +12609,7 @@
   "InfoQ": 20,
   "The Register": 33,
   "Phoronix": 31,
-  "The Next Web": 34,
+  "The Next Web": 35,
   "Android Police": 21,
   "Ars Technica": 2,
   "Simon Willison": 7,
@@ -12639,7 +12655,7 @@
   "InfoQ": "2026-12-19T11:04:56.189520+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
   "Phoronix": "2026-12-20T11:05:09.417462+00:00",
-  "The Next Web": "2026-12-18T15:04:48.676518+00:00",
+  "The Next Web": "2026-12-20T18:04:48.503720+00:00",
   "Android Police": "2026-12-20T05:04:55.453522+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-15T03:05:09.121066+00:00",
@@ -12663,20 +12679,6 @@
   "Hacker News Feed": "2026-12-20T14:04:53.627627+00:00"
  },
  "posts": {
-  "63": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "شتاب‌دهی به مهندسی معکوس و هک سخت‌افزار با استفاده از هوش مصنوعی",
-   "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
-   "at": "2026-11-19T06:54:13.073724+00:00",
-   "votes": {},
-   "message_id": 1640,
-   "chat_id": -1004399820759
-  },
   "64": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -18281,8 +18283,22 @@
    "votes": {},
    "message_id": 2071,
    "chat_id": -1004399820759
+  },
+  "463": {
+   "label": "The Next Web",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "انتقاد Nvidia و ایلان ماسک از محدودیت‌های تحقیقاتی Anthropic",
+   "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
+   "at": "2026-12-20T17:53:57.155021+00:00",
+   "votes": {},
+   "message_id": 2072,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 463,
+ "next_post_id": 464,
  "last_update_id": 276814760
 }
