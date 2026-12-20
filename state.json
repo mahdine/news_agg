@@ -1,10 +1,5 @@
 {
  "seen": [
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz4f5hoz2w2k",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz4ijgpt2h2h",
-  "hn:50309266",
-  "hn:50309534",
-  "hn:50309647",
   "hn:50310398",
   "hn:50310796",
   "hn:50311686",
@@ -2999,18 +2994,23 @@
   "1484619",
   "TheNextWeb=b1db49f8ad9f62489678c0c04526b1b6",
   "hn:50975131",
-  "hn:50977135"
+  "hn:50977135",
+  "TheNextWeb=f5fc58af52ee6876cce5222342de1317",
+  "tg:hacker_news_feed/134994",
+  "https://games.slashdot.org/story/26/12/20/042223/skydance-expands-xbox-based-productions-with-halo-movie-warcraft-tv-show?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.neowin.net/news/halo-is-getting-its-first-movie-alongside-a-warcraft-tv-series-under-skydance/",
+  "gh:immich-app/immich"
  ],
  "posted": {
-  "viral": 1169,
+  "viral": 1170,
   "editorial": 1169
  },
  "recent_labels": [
-  "LangChain Blog",
   "9to5Mac",
   "Hacker News Feed",
   "ZDNet",
-  "Hacker News"
+  "Hacker News",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4992,19 +4992,21 @@
     "APPLE"
    ],
    "at": "2026-12-20T16:05:06.965334+00:00"
+  },
+  {
+   "title": "معرفی ابزار مدیریت عکس و ویدیو Immich برای میزبانی شخصی",
+   "url": "https://github.com/immich-app/immich",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.3293,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-20T17:04:48.597736+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "altar",
-    "brendan",
-    "gregg",
-    "worshipping"
-   ],
-   "at": "2026-11-24T14:05:39.832732+00:00",
-   "url": "fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg"
-  },
   {
    "sig": [
     "capex",
@@ -10117,6 +10119,25 @@
    ],
    "at": "2026-12-20T16:05:06.965334+00:00",
    "url": "news.ycombinator.com/item"
+  },
+  {
+   "sig": [
+    "high",
+    "immich",
+    "immich-app",
+    "management",
+    "performance",
+    "photo",
+    "self-hosted",
+    "solution",
+    "stars",
+    "today",
+    "total",
+    "typescript",
+    "video"
+   ],
+   "at": "2026-12-20T17:04:48.597736+00:00",
+   "url": "github.com/immich-app/immich"
   }
  ],
  "snapshots": {
@@ -12446,7 +12467,7 @@
   ],
   "gh:immich-app/immich": [
    684,
-   "2026-12-20T15:54:14.715664+00:00"
+   "2026-12-20T16:53:55.538281+00:00"
   ],
   "tg:hacker_news_feed/134990": [
    170,
@@ -12458,7 +12479,7 @@
   ],
   "tg:hacker_news_feed/134994": [
    166,
-   "2026-12-20T15:54:14.715664+00:00"
+   "2026-12-20T16:53:55.538281+00:00"
   ],
   "lobsters:r0swnt": [
    77,
@@ -12470,55 +12491,55 @@
   ],
   "gh:antirez/ds4": [
    202,
-   "2026-12-20T15:54:14.715664+00:00"
+   "2026-12-20T16:53:55.538281+00:00"
   ],
   "hn:50975635": [
-   658,
-   "2026-12-20T15:54:14.715664+00:00"
+   806,
+   "2026-12-20T16:53:55.538281+00:00"
   ],
   "hn:50976255": [
-   1310,
-   "2026-12-20T15:54:14.715664+00:00"
+   1669,
+   "2026-12-20T16:53:55.538281+00:00"
   ],
   "hn:50975457": [
-   402,
-   "2026-12-20T15:54:14.715664+00:00"
+   506,
+   "2026-12-20T16:53:55.538281+00:00"
   ],
   "hn:50975289": [
-   198,
-   "2026-12-20T15:54:14.715664+00:00"
+   220,
+   "2026-12-20T16:53:55.538281+00:00"
   ],
   "tg:hacker_news_feed/134998": [
-   207,
-   "2026-12-20T15:54:14.715664+00:00"
+   209,
+   "2026-12-20T16:53:55.538281+00:00"
   ],
   "tg:hacker_news_feed/134999": [
-   192,
-   "2026-12-20T15:54:14.715664+00:00"
+   197,
+   "2026-12-20T16:53:55.538281+00:00"
   ],
   "gh:1jehuang/jcode": [
    180,
-   "2026-12-20T15:54:14.715664+00:00"
+   "2026-12-20T16:53:55.538281+00:00"
   ],
   "gh:SnailSploit/Claude-Red": [
    191,
-   "2026-12-20T15:54:14.715664+00:00"
+   "2026-12-20T16:53:55.538281+00:00"
   ],
   "gh:openhackai/OpenHack": [
    512,
-   "2026-12-20T15:54:14.715664+00:00"
+   "2026-12-20T16:53:55.538281+00:00"
   ],
   "hn:50977135": [
    200,
    "2026-12-20T15:54:14.715664+00:00"
   ],
   "lobsters:scp6wz": [
-   27,
-   "2026-12-20T15:54:14.715664+00:00"
+   30,
+   "2026-12-20T16:53:55.538281+00:00"
   ],
   "tg:hacker_news_feed/135001": [
-   157,
-   "2026-12-20T15:54:14.715664+00:00"
+   159,
+   "2026-12-20T16:53:55.538281+00:00"
   ]
  },
  "skips": {
@@ -12528,7 +12549,7 @@
   "TechRadar": 11,
   "Lobsters": 11,
   "Hacker News": 97,
-  "The Next Web": 1,
+  "The Next Web": 2,
   "404 Media": 40,
   "Emily M. Bender": 13,
   "Simon Willison": 4,
@@ -12537,7 +12558,7 @@
   "CNews": 22,
   "vc.ru": 3,
   "Hi-Tech Mail": 11,
-  "Slashdot": 7,
+  "Slashdot": 8,
   "The Register": 12,
   "Google AI": 1,
   "Neowin": 1,
@@ -12592,7 +12613,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 4,
-  "GitHub Trending": 48,
+  "GitHub Trending": 49,
   "Hacker News Feed": 126
  },
  "last_post": {
@@ -12638,27 +12659,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-20T12:04:49.314969+00:00",
-  "GitHub Trending": "2026-12-20T08:05:08.373197+00:00",
+  "GitHub Trending": "2026-12-20T17:04:48.597791+00:00",
   "Hacker News Feed": "2026-12-20T14:04:53.627627+00:00"
  },
  "posts": {
-  "62": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "آیا هوش مصنوعی واقعاً می‌تواند برای سرمایه‌گذاران ثروت‌آفرین باشد",
-   "url": "https://colossus.com/article/ai-will-not-make-you-rich/",
-   "at": "2026-11-19T05:54:00.248819+00:00",
-   "votes": {},
-   "message_id": 1639,
-   "chat_id": -1004399820759,
-   "reaction_counts": {
-    "👍": 1
-   }
-  },
   "63": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18264,8 +18268,21 @@
    "votes": {},
    "message_id": 2070,
    "chat_id": -1004399820759
+  },
+  "462": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "معرفی ابزار مدیریت عکس و ویدیو Immich برای میزبانی شخصی",
+   "url": "https://github.com/immich-app/immich",
+   "at": "2026-12-20T16:53:58.816136+00:00",
+   "votes": {},
+   "message_id": 2071,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 462,
+ "next_post_id": 463,
  "last_update_id": 276814760
 }
