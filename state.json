@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50305637",
   "lobsters:spv7tb",
   "hn:50307190",
   "hn:50307723",
@@ -2999,18 +2998,19 @@
   "https://www.langchain.com/blog/knowledge-factory",
   "gh:HiveForensics-AI/knolo-core",
   "https://9to5mac.com/?p=1090634",
-  "gh:sickn33/agentic-awesome-skills"
+  "gh:sickn33/agentic-awesome-skills",
+  "tg:hacker_news_feed/134997"
  ],
  "posted": {
-  "viral": 1167,
+  "viral": 1168,
   "editorial": 1168
  },
  "recent_labels": [
   "Hacker News",
-  "Hacker News",
   "Phoronix",
   "LangChain Blog",
-  "9to5Mac"
+  "9to5Mac",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4953,21 +4953,22 @@
     "APPLE"
    ],
    "at": "2026-12-20T13:05:28.653208+00:00"
+  },
+  {
+   "title": "چالش قانونی استفاده از دوربین‌های پلاک‌خوان در پنسیلوانیا",
+   "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+   "source": "mcall.com",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 1.20022,
+   "topics": [
+    "SECURITY",
+    "SURVEILLANCE"
+   ],
+   "at": "2026-12-20T14:04:53.627516+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "circuits",
-    "elixir",
-    "fpga",
-    "functions",
-    "hls",
-    "written"
-   ],
-   "at": "2026-11-24T11:04:51.425480+00:00",
-   "url": "github.com/elixir-hls/elixir-hls"
-  },
   {
    "sig": [],
    "at": "2026-11-24T12:06:04.745352+00:00",
@@ -10068,45 +10069,23 @@
    ],
    "at": "2026-12-20T13:05:28.653208+00:00",
    "url": "9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code"
+  },
+  {
+   "sig": [
+    "appear",
+    "cameras",
+    "law",
+    "license",
+    "pennsylvania",
+    "plate",
+    "surveillance",
+    "violate"
+   ],
+   "at": "2026-12-20T14:04:53.627516+00:00",
+   "url": "mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance"
   }
  ],
  "snapshots": {
-  "gh:zed-industries/gpui": [
-   649,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "hn:50870672": [
-   749,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4ixwrnvg22c": [
-   7,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "hn:50870425": [
-   102,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jnawajk22q": [
-   318,
-   "2026-12-13T09:53:52.880731+00:00"
-  ],
-  "tg:hacker_news_feed/134750": [
-   164,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4j2t3icrs2b": [
-   76,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4j2pywvz22c": [
-   30,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
-  "hn:50870982": [
-   283,
-   "2026-12-13T10:54:10.137957+00:00"
-  ],
   "gh:MervinPraison/PraisonAI": [
    203,
    "2026-12-13T10:54:10.137957+00:00"
@@ -12411,10 +12390,6 @@
    326,
    "2026-12-20T11:53:53.203659+00:00"
   ],
-  "gh:immich-app/immich": [
-   684,
-   "2026-12-20T12:54:05.744332+00:00"
-  ],
   "tg:hacker_news_feed/134987": [
    163,
    "2026-12-20T12:54:05.744332+00:00"
@@ -12427,49 +12402,89 @@
    764,
    "2026-12-20T12:54:05.744332+00:00"
   ],
-  "tg:hacker_news_feed/134989": [
-   155,
-   "2026-12-20T12:54:05.744332+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
-   11,
-   "2026-12-20T12:54:05.744332+00:00"
-  ],
-  "tg:hacker_news_feed/134990": [
-   166,
-   "2026-12-20T12:54:05.744332+00:00"
-  ],
-  "tg:hacker_news_feed/134992": [
-   151,
-   "2026-12-20T12:54:05.744332+00:00"
-  ],
-  "tg:hacker_news_feed/134994": [
-   165,
-   "2026-12-20T12:54:05.744332+00:00"
-  ],
-  "hn:50972864": [
-   181,
-   "2026-12-20T12:54:05.744332+00:00"
-  ],
-  "lobsters:r0swnt": [
-   53,
-   "2026-12-20T12:54:05.744332+00:00"
-  ],
-  "hn:50975131": [
-   246,
-   "2026-12-20T12:54:05.744332+00:00"
-  ],
   "gh:sickn33/agentic-awesome-skills": [
    613,
    "2026-12-20T12:54:05.744332+00:00"
   ],
+  "gh:immich-app/immich": [
+   684,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "tg:hacker_news_feed/134989": [
+   155,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
+   11,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "tg:hacker_news_feed/134990": [
+   169,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "tg:hacker_news_feed/134992": [
+   151,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "tg:hacker_news_feed/134994": [
+   165,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "hn:50972864": [
+   200,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "lobsters:r0swnt": [
+   61,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "hn:50975131": [
+   292,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
   "gh:antirez/ds4": [
    202,
-   "2026-12-20T12:54:05.744332+00:00"
+   "2026-12-20T13:54:01.897688+00:00"
   ],
   "hn:50975635": [
+   357,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "hn:50976255": [
+   520,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "hn:50975457": [
+   177,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "hn:50975289": [
+   110,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "tg:hacker_news_feed/134997": [
+   158,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "tg:hacker_news_feed/134998": [
+   200,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "tg:hacker_news_feed/134999": [
+   160,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "gh:1jehuang/jcode": [
+   180,
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "gh:SnailSploit/Claude-Red": [
    191,
-   "2026-12-20T12:54:05.744332+00:00"
+   "2026-12-20T13:54:01.897688+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   512,
+   "2026-12-20T13:54:01.897688+00:00"
   ]
  },
  "skips": {
@@ -12544,7 +12559,7 @@
   "Rest of World": 1,
   "LangChain Blog": 4,
   "GitHub Trending": 48,
-  "Hacker News Feed": 125
+  "Hacker News Feed": 126
  },
  "last_post": {
   "Engadget": "2026-12-17T02:05:00.945808+00:00",
@@ -12590,23 +12605,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-20T12:04:49.314969+00:00",
   "GitHub Trending": "2026-12-20T08:05:08.373197+00:00",
-  "Hacker News Feed": "2026-12-20T06:04:57.390751+00:00"
+  "Hacker News Feed": "2026-12-20T14:04:53.627627+00:00"
  },
  "posts": {
-  "59": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "HARDWARE"
-   ],
-   "title": "تاریخچه تکامل معماری پردازنده‌های x86 از آغاز تا مدل 486",
-   "url": "https://pikuma.com/blog/history-of-x86-4004-to-486",
-   "at": "2026-11-19T02:54:11.358966+00:00",
-   "votes": {},
-   "message_id": 1636,
-   "chat_id": -1004399820759
-  },
   "60": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -18218,8 +18219,22 @@
    "votes": {},
    "message_id": 2067,
    "chat_id": -1004399820759
+  },
+  "459": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "SURVEILLANCE"
+   ],
+   "title": "چالش قانونی استفاده از دوربین‌های پلاک‌خوان در پنسیلوانیا",
+   "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+   "at": "2026-12-20T13:54:04.020854+00:00",
+   "votes": {},
+   "message_id": 2068,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 459,
+ "next_post_id": 460,
  "last_update_id": 276814760
 }
