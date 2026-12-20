@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3183214",
-  "https://www.theverge.com/?p=1023440",
-  "01M66XYRNK559YY01V2P37EBD7",
-  "v3mAgRZG7MadYjauwF7xnL",
-  "https://www.androidpolice.com/google-pixel-11-pro-deal-lowest-price-amazon-early-black-friday/",
   "https://techcrunch.com/?p=3183083",
   "SzKzMkwE5nUhotzE7DSmbc",
   "UNAXuYaxHe7Aw8q5jK4Vwj",
@@ -2999,18 +2994,23 @@
   "f60dcfe7f43b0160d5d70894f8c1ade0",
   "gh:0x4m4/hexstrike-ai",
   "hn:50973175",
-  "hn:50974454"
+  "hn:50974454",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n53hb6464m2r",
+  "https://tech.slashdot.org/story/26/12/20/0815228/xkcd-comic-internet-friends-raises-question-has-the-internet-lost-its-sense-of-community?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "8pcuwAZb6VyVU8C8b8SD9E",
+  "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
+  "https://www.phoronix.com/news/Linux-7.5-Last-Minute-AMDGPU"
  ],
  "posted": {
   "viral": 1167,
-  "editorial": 1165
+  "editorial": 1166
  },
  "recent_labels": [
-  "Hacker News Feed",
   "GitHub Trending",
   "GitHub Trending",
   "Hacker News",
-  "Hacker News"
+  "Hacker News",
+  "Phoronix"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4913,25 +4913,22 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-20T10:05:13.846830+00:00"
+  },
+  {
+   "title": "بهبودهای درایور Nouveau و تغییرات جدید در هسته لینوکس ۷.۵",
+   "url": "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
+   "source": "Phoronix",
+   "label": "Phoronix",
+   "pool": "editorial",
+   "score": 0.20707,
+   "topics": [
+    "TECH",
+    "LINUX"
+   ],
+   "at": "2026-12-20T11:05:09.417337+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "7-1",
-    "approve",
-    "center",
-    "controversial",
-    "data",
-    "michigan",
-    "project",
-    "regents",
-    "university",
-    "voted"
-   ],
-   "at": "2026-11-24T08:05:22.094379+00:00",
-   "url": "404media.co/ypsilanti-michigan-data-center-vote"
-  },
   {
    "sig": [
     "bf16-level",
@@ -9975,13 +9972,27 @@
    ],
    "at": "2026-12-20T10:05:13.846830+00:00",
    "url": "colinhacks.com/essays/typescript-content-mappers"
+  },
+  {
+   "sig": [
+    "7.5",
+    "amd",
+    "fixes",
+    "hardware",
+    "improvements",
+    "last",
+    "linux",
+    "minute",
+    "nouveau",
+    "sees",
+    "sends",
+    "updates"
+   ],
+   "at": "2026-12-20T11:05:09.417337+00:00",
+   "url": "phoronix.com/news/linux-7.5-final-drm-misc-next"
   }
  ],
  "snapshots": {
-  "gh:mksglu/context-mode": [
-   1274,
-   "2026-12-13T08:54:07.452071+00:00"
-  ],
   "hn:50870018": [
    958,
    "2026-12-13T08:54:07.452071+00:00"
@@ -12310,84 +12321,88 @@
    74,
    "2026-12-20T08:54:07.427629+00:00"
   ],
-  "gh:immich-app/immich": [
-   165,
-   "2026-12-20T09:54:18.061325+00:00"
-  ],
   "tg:hacker_news_feed/134982": [
    209,
-   "2026-12-20T09:54:18.061325+00:00"
-  ],
-  "tg:hacker_news_feed/134983": [
-   166,
-   "2026-12-20T09:54:18.061325+00:00"
-  ],
-  "tg:hacker_news_feed/134986": [
-   163,
-   "2026-12-20T09:54:18.061325+00:00"
-  ],
-  "tg:hacker_news_feed/134987": [
-   162,
    "2026-12-20T09:54:18.061325+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52jupxheh22": [
    281,
    "2026-12-20T09:54:18.061325+00:00"
   ],
-  "hn:50972351": [
-   85,
-   "2026-12-20T09:54:18.061325+00:00"
-  ],
-  "hn:50972208": [
-   688,
-   "2026-12-20T09:54:18.061325+00:00"
-  ],
-  "tg:hacker_news_feed/134989": [
-   155,
-   "2026-12-20T09:54:18.061325+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
-   12,
-   "2026-12-20T09:54:18.061325+00:00"
-  ],
-  "tg:hacker_news_feed/134990": [
-   162,
-   "2026-12-20T09:54:18.061325+00:00"
-  ],
-  "tg:hacker_news_feed/134992": [
-   151,
-   "2026-12-20T09:54:18.061325+00:00"
-  ],
   "hn:50970919": [
    114,
-   "2026-12-20T09:54:18.061325+00:00"
-  ],
-  "tg:hacker_news_feed/134994": [
-   163,
-   "2026-12-20T09:54:18.061325+00:00"
-  ],
-  "hn:50972864": [
-   129,
    "2026-12-20T09:54:18.061325+00:00"
   ],
   "hn:50974454": [
    116,
    "2026-12-20T09:54:18.061325+00:00"
   ],
+  "gh:immich-app/immich": [
+   165,
+   "2026-12-20T10:54:13.958984+00:00"
+  ],
+  "tg:hacker_news_feed/134983": [
+   166,
+   "2026-12-20T10:54:13.958984+00:00"
+  ],
+  "tg:hacker_news_feed/134986": [
+   163,
+   "2026-12-20T10:54:13.958984+00:00"
+  ],
+  "tg:hacker_news_feed/134987": [
+   162,
+   "2026-12-20T10:54:13.958984+00:00"
+  ],
+  "hn:50972351": [
+   85,
+   "2026-12-20T10:54:13.958984+00:00"
+  ],
+  "hn:50972208": [
+   711,
+   "2026-12-20T10:54:13.958984+00:00"
+  ],
+  "tg:hacker_news_feed/134989": [
+   155,
+   "2026-12-20T10:54:13.958984+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
+   12,
+   "2026-12-20T10:54:13.958984+00:00"
+  ],
+  "tg:hacker_news_feed/134990": [
+   162,
+   "2026-12-20T10:54:13.958984+00:00"
+  ],
+  "tg:hacker_news_feed/134992": [
+   151,
+   "2026-12-20T10:54:13.958984+00:00"
+  ],
+  "tg:hacker_news_feed/134994": [
+   163,
+   "2026-12-20T10:54:13.958984+00:00"
+  ],
+  "hn:50972864": [
+   152,
+   "2026-12-20T10:54:13.958984+00:00"
+  ],
   "lobsters:r0swnt": [
-   25,
-   "2026-12-20T09:54:18.061325+00:00"
+   35,
+   "2026-12-20T10:54:13.958984+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n53hb6464m2r": [
+   60,
+   "2026-12-20T10:54:13.958984+00:00"
   ]
  },
  "skips": {
   "Tom's Hardware": 11,
   "Article 19": 1,
   "Wired": 36,
-  "TechRadar": 10,
+  "TechRadar": 11,
   "Lobsters": 11,
   "Hacker News": 97,
   "The Next Web": 1,
-  "404 Media": 39,
+  "404 Media": 40,
   "Emily M. Bender": 13,
   "Simon Willison": 4,
   "Xe Iaso": 10,
@@ -12395,7 +12410,7 @@
   "CNews": 22,
   "vc.ru": 3,
   "Hi-Tech Mail": 11,
-  "Slashdot": 6,
+  "Slashdot": 7,
   "The Register": 12,
   "Google AI": 1,
   "Neowin": 1,
@@ -12429,7 +12444,7 @@
   "Latent Space": 8,
   "InfoQ": 20,
   "The Register": 33,
-  "Phoronix": 30,
+  "Phoronix": 31,
   "The Next Web": 34,
   "Android Police": 21,
   "Ars Technica": 2,
@@ -12475,7 +12490,7 @@
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-19T11:04:56.189520+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
-  "Phoronix": "2026-12-19T14:05:10.463625+00:00",
+  "Phoronix": "2026-12-20T11:05:09.417462+00:00",
   "The Next Web": "2026-12-18T15:04:48.676518+00:00",
   "Android Police": "2026-12-20T05:04:55.453522+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
@@ -12500,20 +12515,6 @@
   "Hacker News Feed": "2026-12-20T06:04:57.390751+00:00"
  },
  "posts": {
-  "56": {
-   "label": "Xe Iaso",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "RUST"
-   ],
-   "title": "انتقاد طنزآمیز از مشکلات مدیریت حافظه در زبان‌های برنامه‌نویسی",
-   "url": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-123633/?utm_campaign=mi_irl&utm_medium=social&utm_source=bluesky",
-   "at": "2026-11-18T17:53:57.347009+00:00",
-   "votes": {},
-   "message_id": 1633,
-   "chat_id": -1004399820759
-  },
   "57": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -18124,8 +18125,22 @@
    "votes": {},
    "message_id": 2064,
    "chat_id": -1004399820759
+  },
+  "456": {
+   "label": "Phoronix",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "LINUX"
+   ],
+   "title": "بهبودهای درایور Nouveau و تغییرات جدید در هسته لینوکس ۷.۵",
+   "url": "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
+   "at": "2026-12-20T10:54:19.172062+00:00",
+   "votes": {},
+   "message_id": 2065,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 456,
+ "next_post_id": 457,
  "last_update_id": 276814760
 }
