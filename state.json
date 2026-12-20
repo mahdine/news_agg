@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50306442",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz4a7vqwg22b",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz4bsdhorf2n",
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3mz4bt4ntps2s",
   "6adf41f52b5fc20f5f0e3547",
@@ -2999,18 +2997,20 @@
   "https://slashdot.org/story/26/12/20/0323257/microsoft-tops-list-of-2026s-biggest-outages?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.androidpolice.com/motorola-razr-flex-27-leaked-its-biggest-advantage-over-samsung-galaxy-z-fold-8/",
   "tg:hacker_news_feed/134995",
-  "hn:50972876"
+  "hn:50972876",
+  "https://tech.slashdot.org/story/26/12/20/0456256/im-resigning-from-google-deepmind-we-must-slow-ai-development---now?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "gh:NVIDIA/physicsnemo"
  ],
  "posted": {
-  "viral": 1163,
+  "viral": 1164,
   "editorial": 1165
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Hacker News",
   "Slashdot",
   "Android Police",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -4863,19 +4863,22 @@
     "LLM"
    ],
    "at": "2026-12-20T06:04:57.390617+00:00"
+  },
+  {
+   "title": "معرفی فریم‌ورک متن‌باز NVIDIA PhysicsNeMo برای مدل‌های هوش مصنوعی علمی",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.2979,
+   "topics": [
+    "AI",
+    "PYTHON"
+   ],
+   "at": "2026-12-20T07:05:01.997507+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "getting",
-    "gpui",
-    "own",
-    "repository"
-   ],
-   "at": "2026-11-24T03:54:11.804818+00:00",
-   "url": "github.com/zed-industries/gpui"
-  },
   {
    "sig": [
     "character",
@@ -9887,6 +9890,27 @@
    ],
    "at": "2026-12-20T06:04:57.390617+00:00",
    "url": "compute.cheap/models/deepseek-v4-1-flash"
+  },
+  {
+   "sig": [
+    "deploying",
+    "framework",
+    "implementing",
+    "models",
+    "nvidia",
+    "open-source",
+    "physics-ai",
+    "physicsnemo",
+    "python",
+    "researching",
+    "stars",
+    "state-of-the-art",
+    "today",
+    "total",
+    "training"
+   ],
+   "at": "2026-12-20T07:05:01.997507+00:00",
+   "url": "github.com/nvidia/physicsnemo"
   }
  ],
  "snapshots": {
@@ -12144,31 +12168,31 @@
   ],
   "gh:0x4m4/hexstrike-ai": [
    299,
-   "2026-12-20T05:54:04.953395+00:00"
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "gh:NVIDIA/physicsnemo": [
    304,
-   "2026-12-20T05:54:04.953395+00:00"
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "gh:immich-app/immich": [
    165,
-   "2026-12-20T05:54:04.953395+00:00"
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "hn:50970379": [
-   366,
-   "2026-12-20T05:54:04.953395+00:00"
+   370,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "hn:50969502": [
-   107,
-   "2026-12-20T05:54:04.953395+00:00"
+   108,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "hn:50969462": [
-   105,
-   "2026-12-20T05:54:04.953395+00:00"
+   110,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "hn:50969015": [
-   207,
-   "2026-12-20T05:54:04.953395+00:00"
+   210,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "hn:50968279": [
    451,
@@ -12195,68 +12219,68 @@
    "2026-12-20T05:54:04.953395+00:00"
   ],
   "tg:hacker_news_feed/134981": [
-   193,
-   "2026-12-20T05:54:04.953395+00:00"
+   195,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "tg:hacker_news_feed/134982": [
-   201,
-   "2026-12-20T05:54:04.953395+00:00"
+   204,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "tg:hacker_news_feed/134983": [
    165,
-   "2026-12-20T05:54:04.953395+00:00"
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "tg:hacker_news_feed/134986": [
-   161,
-   "2026-12-20T05:54:04.953395+00:00"
+   162,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "tg:hacker_news_feed/134987": [
-   159,
-   "2026-12-20T05:54:04.953395+00:00"
+   160,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52jupxheh22": [
-   266,
-   "2026-12-20T05:54:04.953395+00:00"
+   271,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52e2abkbo2q": [
-   353,
-   "2026-12-20T05:54:04.953395+00:00"
+   362,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n525e3ib3w22": [
    273,
    "2026-12-20T05:54:04.953395+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52cbsrjsc26": [
-   28,
-   "2026-12-20T05:54:04.953395+00:00"
+   30,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52bpjxozk2c": [
-   15,
-   "2026-12-20T05:54:04.953395+00:00"
+   16,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "hn:50972351": [
    85,
-   "2026-12-20T05:54:04.953395+00:00"
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "hn:50972208": [
-   462,
-   "2026-12-20T05:54:04.953395+00:00"
+   501,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "tg:hacker_news_feed/134989": [
    155,
-   "2026-12-20T05:54:04.953395+00:00"
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52xdyy26c2p": [
    11,
-   "2026-12-20T05:54:04.953395+00:00"
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "hn:50969998": [
-   117,
-   "2026-12-20T05:54:04.953395+00:00"
+   121,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "hn:50968901": [
-   766,
-   "2026-12-20T05:54:04.953395+00:00"
+   788,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "hn:50968353": [
    2118,
@@ -12268,23 +12292,23 @@
   ],
   "tg:hacker_news_feed/134990": [
    157,
-   "2026-12-20T05:54:04.953395+00:00"
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "tg:hacker_news_feed/134992": [
    150,
-   "2026-12-20T05:54:04.953395+00:00"
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "tg:hacker_news_feed/134993": [
    155,
-   "2026-12-20T05:54:04.953395+00:00"
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "hn:50970919": [
-   87,
-   "2026-12-20T05:54:04.953395+00:00"
+   98,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "tg:hacker_news_feed/134994": [
-   162,
-   "2026-12-20T05:54:04.953395+00:00"
+   163,
+   "2026-12-20T06:54:04.622102+00:00"
   ],
   "tg:hacker_news_feed/134995": [
    159,
@@ -12362,7 +12386,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 3,
-  "GitHub Trending": 46,
+  "GitHub Trending": 47,
   "Hacker News Feed": 125
  },
  "last_post": {
@@ -12408,24 +12432,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-19T03:04:59.600381+00:00",
-  "GitHub Trending": "2026-12-19T15:05:41.163178+00:00",
+  "GitHub Trending": "2026-12-20T07:05:01.997624+00:00",
   "Hacker News Feed": "2026-12-20T06:04:57.390751+00:00"
  },
  "posts": {
-  "52": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "GOOGLE"
-   ],
-   "title": "سقوط ترافیک وب‌سایت‌ها در پی تغییرات موتور جستجوی گوگل",
-   "url": "https://nicolasbouliane.com/blog/death-by-ai",
-   "at": "2026-11-18T13:54:07.588975+00:00",
-   "votes": {},
-   "message_id": 1629,
-   "chat_id": -1004399820759
-  },
   "53": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18037,8 +18047,22 @@
    "votes": {},
    "message_id": 2060,
    "chat_id": -1004399820759
+  },
+  "452": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "PYTHON"
+   ],
+   "title": "معرفی فریم‌ورک متن‌باز NVIDIA PhysicsNeMo برای مدل‌های هوش مصنوعی علمی",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "at": "2026-12-20T06:54:07.983527+00:00",
+   "votes": {},
+   "message_id": 2061,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 452,
+ "next_post_id": 453,
  "last_update_id": 276814760
 }
