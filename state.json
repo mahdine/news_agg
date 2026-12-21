@@ -1,6 +1,5 @@
 {
  "seen": [
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3mz4i3sto6c2s",
   "https://hardware.slashdot.org/story/26/10/30/2017206/sam-altman-thinks-your-pc-is-wasting-precious-ram?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "hn:50305797",
   "https://yro.slashdot.org/story/26/10/30/213231/meta-settles-another-social-media-addiction-case-just-before-trial?utm_source=rss1.0mainlinkanon&utm_medium=feed",
@@ -2999,18 +2998,19 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55pcia7sh2r",
   "https://slashdot.org/story/26/12/21/048238/openai-shuts-down-experimental-model-after-agents-create-an-ai-daughter-organize-a-wedding?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n55pazm2lk2u",
-  "https://www.neowin.net/news/openais-ai-agents-trained-their-own-language-model-and-called-it-their-daughter/"
+  "https://www.neowin.net/news/openais-ai-agents-trained-their-own-language-model-and-called-it-their-daughter/",
+  "https://www.cnews.ru/news/line/2026-12-21_konturelba_zapustila"
  ],
  "posted": {
   "viral": 1173,
-  "editorial": 1172
+  "editorial": 1173
  },
  "recent_labels": [
-  "Simon Willison",
   "Slashdot",
   "Hacker News Feed",
   "Hacker News Feed",
-  "Slashdot"
+  "Slashdot",
+  "CNews"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5084,18 +5084,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-21T05:54:22.461636+00:00"
+  },
+  {
+   "title": "راه‌اندازی دستیار هوشمند برای پاسخگویی به پرسش‌های مالیاتی در سرویس Kontur.Elba",
+   "url": "https://www.cnews.ru/news/line/2026-12-21_konturelba_zapustila",
+   "source": "CNews",
+   "label": "CNews",
+   "pool": "editorial",
+   "score": 0.20363,
+   "topics": [
+    "AI",
+    "CHATBOT"
+   ],
+   "at": "2026-12-21T07:05:18.906624+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "drinking",
-    "kitchen",
-    "wine"
-   ],
-   "at": "2026-11-25T05:05:07.010445+00:00",
-   "url": "scottaaronson.blog"
-  },
   {
    "sig": [
     "cloudflare",
@@ -10269,17 +10273,14 @@
    ],
    "at": "2026-12-21T05:54:22.461636+00:00",
    "url": "slashdot.org/story/26/12/21/048238/openai-shuts-down-experimental-model-after-agents-create-an-ai-daughter-organize-a-wedding"
+  },
+  {
+   "sig": [],
+   "at": "2026-12-21T07:05:18.906624+00:00",
+   "url": "cnews.ru/news/line/2026-12-21_konturelba_zapustila"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134790": [
-   151,
-   "2026-12-14T08:54:03.482598+00:00"
-  ],
-  "tg:hacker_news_feed/134776": [
-   174,
-   "2026-12-14T09:54:12.330337+00:00"
-  ],
   "tg:hacker_news_feed/134777": [
    158,
    "2026-12-14T09:54:12.330337+00:00"
@@ -12500,38 +12501,6 @@
    151,
    "2026-12-21T04:54:35.924379+00:00"
   ],
-  "gh:antirez/ds4": [
-   202,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "gh:1jehuang/jcode": [
-   180,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "gh:SnailSploit/Claude-Red": [
-   188,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   511,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "hn:50983734": [
-   752,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "hn:50982847": [
-   482,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "hn:50981562": [
-   73,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "hn:50980867": [
-   953,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
   "hn:50979897": [
    392,
    "2026-12-21T05:54:19.141057+00:00"
@@ -12552,104 +12521,8 @@
    161,
    "2026-12-21T05:54:19.141057+00:00"
   ],
-  "tg:hacker_news_feed/135006": [
-   159,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "tg:hacker_news_feed/135007": [
-   168,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "tg:hacker_news_feed/135009": [
-   164,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "tg:hacker_news_feed/135010": [
-   157,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "tg:hacker_news_feed/135012": [
-   176,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "tg:hacker_news_feed/135013": [
-   169,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "tg:hacker_news_feed/135016": [
-   150,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n54tmvxyie2f": [
-   1115,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n54v47bvjc2t": [
-   288,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n54ofmycxa2c": [
    60,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n554s24bh22u": [
-   10,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "hn:50984048": [
-   431,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "hn:50983657": [
-   706,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "hn:50983461": [
-   209,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "tg:hacker_news_feed/135017": [
-   152,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "tg:hacker_news_feed/135018": [
-   150,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "tg:hacker_news_feed/135019": [
-   206,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "hn:50984235": [
-   307,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "hn:50984133": [
-   290,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "tg:hacker_news_feed/135020": [
-   195,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "tg:hacker_news_feed/135022": [
-   168,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "tg:hacker_news_feed/135023": [
-   159,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "tg:hacker_news_feed/135024": [
-   175,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "hn:50984921": [
-   260,
-   "2026-12-21T05:54:19.141057+00:00"
-  ],
-  "lobsters:ahbqfs": [
-   28,
    "2026-12-21T05:54:19.141057+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55pcia7sh2r": [
@@ -12660,17 +12533,153 @@
    173,
    "2026-12-21T05:54:19.141057+00:00"
   ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n55lvamrns27": [
+  "gh:antirez/ds4": [
+   202,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "gh:1jehuang/jcode": [
+   180,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "gh:SnailSploit/Claude-Red": [
+   188,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   511,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "hn:50983734": [
+   828,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "hn:50982847": [
+   538,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "hn:50981562": [
+   81,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "hn:50980867": [
+   985,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135006": [
+   160,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135007": [
+   169,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135009": [
+   165,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135010": [
+   157,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135012": [
+   179,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135013": [
+   170,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135016": [
+   150,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n54tmvxyie2f": [
+   1155,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n54v47bvjc2t": [
+   288,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n554s24bh22u": [
    10,
-   "2026-12-21T05:54:19.141057+00:00"
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "hn:50984048": [
+   536,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "hn:50983657": [
+   848,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "hn:50983461": [
+   242,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135017": [
+   153,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135018": [
+   150,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135019": [
+   214,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "hn:50984235": [
+   392,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "hn:50984133": [
+   329,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135020": [
+   199,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135022": [
+   170,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135023": [
+   161,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135024": [
+   180,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "hn:50984921": [
+   318,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "lobsters:ahbqfs": [
+   31,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n55lvamrns27": [
+   13,
+   "2026-12-21T06:54:20.370824+00:00"
   ],
   "hn:50984976": [
-   148,
-   "2026-12-21T05:54:19.141057+00:00"
+   175,
+   "2026-12-21T06:54:20.370824+00:00"
   ],
   "tg:hacker_news_feed/135026": [
-   155,
-   "2026-12-21T05:54:19.141057+00:00"
+   160,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135027": [
+   165,
+   "2026-12-21T06:54:20.370824+00:00"
+  ],
+  "tg:hacker_news_feed/135028": [
+   160,
+   "2026-12-21T06:54:20.370824+00:00"
   ]
  },
  "skips": {
@@ -12735,7 +12744,7 @@
   "MIT Tech Review": 1,
   "Filippo Valsorda": 6,
   "Dan Luu": 1,
-  "CNews": 52,
+  "CNews": 53,
   "Emily M. Bender": 8,
   "antirez": 6,
   "OpenAI": 5,
@@ -12781,7 +12790,7 @@
   "MIT Tech Review": "2026-11-02T13:54:53.911216+00:00",
   "Filippo Valsorda": "2026-12-18T13:05:00.390727+00:00",
   "Dan Luu": "2026-11-03T05:54:58.391973+00:00",
-  "CNews": "2026-11-13T11:54:14.744898+00:00",
+  "CNews": "2026-12-21T07:05:18.906742+00:00",
   "Emily M. Bender": "2026-12-15T06:54:02.895575+00:00",
   "antirez": "2026-11-14T17:53:47.726773+00:00",
   "OpenAI": "2026-12-18T17:05:17.992889+00:00",
@@ -12794,23 +12803,6 @@
   "Hacker News Feed": "2026-12-21T05:05:33.598910+00:00"
  },
  "posts": {
-  "69": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "title": "آسیب‌پذیری بحرانی در Ruby منجر به اجرای کد از راه دور شد",
-   "url": "https://verialabs.com/ruby2shell/",
-   "at": "2026-11-19T12:53:57.488535+00:00",
-   "votes": {},
-   "message_id": 1646,
-   "chat_id": -1004399820759,
-   "reaction_counts": {
-    "👎": 1
-   }
-  },
   "70": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18416,8 +18408,22 @@
    "votes": {},
    "message_id": 2077,
    "chat_id": -1004399820759
+  },
+  "469": {
+   "label": "CNews",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "CHATBOT"
+   ],
+   "title": "راه‌اندازی دستیار هوشمند برای پاسخگویی به پرسش‌های مالیاتی در سرویس Kontur.Elba",
+   "url": "https://www.cnews.ru/news/line/2026-12-21_konturelba_zapustila",
+   "at": "2026-12-21T06:54:27.888355+00:00",
+   "votes": {},
+   "message_id": 2078,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 469,
+ "next_post_id": 470,
  "last_update_id": 276814760
 }
