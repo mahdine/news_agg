@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://thehackernews.com/2026/10/a-shared-chatgpt-link-could-run.html",
-  "cca4d905f5f873851030af123d00a4b1",
-  "8349bc39d914d2e52b50ec2b0d9a4d16",
-  "29TPGYfyaMqBMqb3i4jxmU",
-  "cZX7bHQZXDoWKyaarRvSj8",
   "https://www.infoq.com/news/2026/10/google-pagebreak-security-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "https://www.techspot.com/downloads/7158-microsoft-edge.html",
   "https://www.neowin.net/news/microsoft-will-soon-allow-organizations-to-auto-launch-edge-on-windows-startup/",
@@ -2999,18 +2994,23 @@
   "tg:hacker_news_feed/135044",
   "hn:50990663",
   "https://openai.com/index/gpt-ada-physics",
-  "gh:fastrepl/anarlog"
+  "gh:fastrepl/anarlog",
+  "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "tg:hacker_news_feed/135039",
+  "https://openai.com/index/voyager",
+  "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
+  "https://www.neowin.net/news/openai-introduces-gpt-ada-a-powerful-new-ai-model-you-cant-access-yet/"
  ],
  "posted": {
   "viral": 1177,
-  "editorial": 1179
+  "editorial": 1180
  },
  "recent_labels": [
-  "Simon Willison RSS",
   "Tom's Hardware",
   "The Next Web",
   "LangChain Blog",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Slashdot"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5227,20 +5227,22 @@
     "OPENSOURCE"
    ],
    "at": "2026-12-21T17:05:32.597997+00:00"
+  },
+  {
+   "title": "دسترسی محدود شرکت‌ها به مدل‌های هوش مصنوعی پیشرفته OpenAI",
+   "url": "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "label": "Slashdot",
+   "pool": "editorial",
+   "score": 1.66447,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-21T17:54:40.521512+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "27.3",
-    "accessibility",
-    "macos",
-    "permission",
-    "warning"
-   ],
-   "at": "2026-12-04T03:06:46.103287+00:00",
-   "url": "wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous"
-  },
   {
    "sig": [
     "aka",
@@ -10459,21 +10461,33 @@
    ],
    "at": "2026-12-21T17:05:32.597997+00:00",
    "url": "github.com/fastrepl/anarlog"
+  },
+  {
+   "sig": [
+    "access",
+    "advanced",
+    "announced",
+    "companies",
+    "firms",
+    "give",
+    "gpt-ada",
+    "internal",
+    "introduces",
+    "model",
+    "models",
+    "offers",
+    "openai",
+    "powerful",
+    "program",
+    "select",
+    "voyager",
+    "yet"
+   ],
+   "at": "2026-12-21T17:54:40.521512+00:00",
+   "url": "tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models"
   }
  ],
  "snapshots": {
-  "hn:50891170": [
-   177,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "lobsters:mksrel": [
-   58,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4o6kpzyts2z": [
-   36,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ndgyzyoh2d": [
    856,
    "2026-12-15T03:54:07.859750+00:00"
@@ -12706,161 +12720,173 @@
    462,
    "2026-12-21T15:54:44.702857+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   454,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1189,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
   "tg:hacker_news_feed/135026": [
    174,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "tg:hacker_news_feed/135027": [
-   184,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "tg:hacker_news_feed/135028": [
-   196,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
-   304,
    "2026-12-21T16:54:32.172435+00:00"
   ],
   "gh:fastrepl/anarlog": [
    791,
    "2026-12-21T16:54:32.172435+00:00"
   ],
-  "gh:debpalash/VoiceStudio": [
-   1738,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "hn:50988234": [
-   516,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "hn:50988103": [
-   1913,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "tg:hacker_news_feed/135030": [
-   151,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "gh:HuskerMinion/techo5": [
-   158,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "tg:hacker_news_feed/135031": [
-   172,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "tg:hacker_news_feed/135032": [
-   195,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "hn:50987861": [
-   332,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "lobsters:ptiq4n": [
-   107,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "tg:hacker_news_feed/135034": [
-   156,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "tg:hacker_news_feed/135035": [
-   154,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "hn:50989370": [
-   137,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "tg:hacker_news_feed/135036": [
-   157,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "hn:50989948": [
-   320,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "lobsters:pp8kbt": [
-   37,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "tg:hacker_news_feed/135037": [
-   154,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "hn:50991352": [
-   955,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "hn:50991112": [
-   172,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
   "hn:50990663": [
    269,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "hn:50989626": [
-   222,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "lobsters:widi4g": [
-   38,
    "2026-12-21T16:54:32.172435+00:00"
   ],
   "lobsters:v42p9p": [
    29,
    "2026-12-21T16:54:32.172435+00:00"
   ],
-  "tg:hacker_news_feed/135039": [
-   177,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "tg:hacker_news_feed/135041": [
-   204,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n56tbng2yskx": [
-   119,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "hn:50992330": [
-   95,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "tg:hacker_news_feed/135042": [
-   162,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "tg:hacker_news_feed/135043": [
-   154,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
   "tg:hacker_news_feed/135044": [
    170,
    "2026-12-21T16:54:32.172435+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   454,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1189,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "tg:hacker_news_feed/135027": [
+   184,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "tg:hacker_news_feed/135028": [
+   197,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
+   311,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "gh:debpalash/VoiceStudio": [
+   1738,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "hn:50988234": [
+   570,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "hn:50988103": [
+   2098,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "tg:hacker_news_feed/135030": [
+   151,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "gh:HuskerMinion/techo5": [
+   158,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "tg:hacker_news_feed/135031": [
+   172,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "tg:hacker_news_feed/135032": [
+   196,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "hn:50987861": [
+   362,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "lobsters:ptiq4n": [
+   122,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "tg:hacker_news_feed/135034": [
+   156,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "tg:hacker_news_feed/135035": [
+   154,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "hn:50989370": [
+   146,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "tg:hacker_news_feed/135036": [
+   160,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "hn:50989948": [
+   367,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "lobsters:pp8kbt": [
+   40,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "tg:hacker_news_feed/135037": [
+   154,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "hn:50991352": [
+   1385,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "hn:50991112": [
+   261,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "hn:50989626": [
+   290,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "lobsters:widi4g": [
+   41,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "tg:hacker_news_feed/135039": [
+   179,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "tg:hacker_news_feed/135041": [
+   205,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n56tbng2yskx": [
+   127,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "hn:50992330": [
+   173,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "tg:hacker_news_feed/135042": [
+   163,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "tg:hacker_news_feed/135043": [
+   156,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
   "gh:deepseek-ai/3FS": [
    482,
-   "2026-12-21T16:54:32.172435+00:00"
+   "2026-12-21T17:54:14.243602+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n56u7bxizw2b": [
-   71,
-   "2026-12-21T16:54:32.172435+00:00"
+   75,
+   "2026-12-21T17:54:14.243602+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n56x23qk2k2t": [
-   6,
-   "2026-12-21T16:54:32.172435+00:00"
+   11,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "lobsters:vz2uyr": [
+   25,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "tg:hacker_news_feed/135045": [
+   150,
+   "2026-12-21T17:54:14.243602+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n56xzidha22o": [
+   102,
+   "2026-12-21T17:54:14.243602+00:00"
   ]
  },
  "skips": {
@@ -12896,7 +12922,7 @@
   "Neowin": 28,
   "Wired": 30,
   "TechRadar": 40,
-  "Slashdot": 44,
+  "Slashdot": 45,
   "404 Media": 81,
   "Xe Iaso": 6,
   "The Verge": 23,
@@ -12942,7 +12968,7 @@
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
   "Wired": "2026-12-21T11:06:52.168685+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
-  "Slashdot": "2026-12-21T05:54:22.461763+00:00",
+  "Slashdot": "2026-12-21T17:54:40.521628+00:00",
   "404 Media": "2026-12-19T07:05:09.214910+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
@@ -12984,19 +13010,6 @@
   "Hacker News Feed": "2026-12-21T12:06:00.317819+00:00"
  },
  "posts": {
-  "80": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "NETWORK"
-   ],
-   "title": "گفتگوی شنیدنی با وینت سرف درباره تاریخچه اینترنت و پروتکل TCP/IP",
-   "url": "https://seremot.com/p/vint-cerf-on-why-tcpip-was-never",
-   "at": "2026-11-20T06:54:01.206688+00:00",
-   "votes": {},
-   "message_id": 1657,
-   "chat_id": -1004399820759
-  },
   "81": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18602,8 +18615,22 @@
    "votes": {},
    "message_id": 2088,
    "chat_id": -1004399820759
+  },
+  "480": {
+   "label": "Slashdot",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "دسترسی محدود شرکت‌ها به مدل‌های هوش مصنوعی پیشرفته OpenAI",
+   "url": "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "at": "2026-12-21T17:54:40.079539+00:00",
+   "votes": {},
+   "message_id": 2089,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 480,
+ "next_post_id": 481,
  "last_update_id": 276814760
 }
