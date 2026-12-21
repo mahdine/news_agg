@@ -1,9 +1,5 @@
 {
  "seen": [
-  "hn:50310431",
-  "https://apple.slashdot.org/story/26/10/30/216221/apple-is-entering-its-slop-era?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "https://www.techspot.com/news/114393-ai-hardware-crunch-has-reached-humble-circuit-board.html",
-  "hn:50312739",
   "hn:50312922",
   "https://thehackernews.com/2026/10/cloudflare-reports-182-million-network.html",
   "67463b86d8f07d6a30d2b661",
@@ -2999,18 +2995,22 @@
   "hn:50988148",
   "TheNextWeb=88a9e655bc0dc41533525c3f645be2e9",
   "https://techcrunch.com/?p=3201831",
-  "https://www.theverge.com/?p=1060096"
+  "https://www.theverge.com/?p=1060096",
+  "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+  "gh:MengTo/Skills",
+  "https://www.langchain.com/blog/building-persistent-agents",
+  "https://www.langchain.com/blog/patterns-for-building-persistent-agents"
  ],
  "posted": {
   "viral": 1176,
-  "editorial": 1178
+  "editorial": 1179
  },
  "recent_labels": [
-  "Wired",
   "Hacker News Feed",
   "Simon Willison RSS",
   "Tom's Hardware",
-  "The Next Web"
+  "The Next Web",
+  "LangChain Blog"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5199,19 +5199,23 @@
     "CHATBOT"
    ],
    "at": "2026-12-21T15:06:12.797886+00:00"
+  },
+  {
+   "title": "طراحی مجدد رابط خط فرمان LangSmith بر اساس نیازهای ایجنت‌های هوش مصنوعی",
+   "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+   "source": "LangChain Blog",
+   "label": "LangChain Blog",
+   "pool": "editorial",
+   "score": 1.34594,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-21T16:07:09.507955+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "human",
-    "qwen",
-    "thoughts",
-    "transferring"
-   ],
-   "at": "2026-12-03T18:05:15.263990+00:00",
-   "url": "ruxytrace.com/research/thought-transfer"
-  },
   {
    "sig": [
     "implemented",
@@ -10395,45 +10399,42 @@
    ],
    "at": "2026-12-21T15:06:12.797886+00:00",
    "url": "thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping"
+  },
+  {
+   "sig": [
+    "agent",
+    "agents",
+    "apps",
+    "build",
+    "builders",
+    "building",
+    "claude",
+    "cli",
+    "codex",
+    "coding",
+    "courses",
+    "cursor",
+    "designcode",
+    "designers",
+    "games",
+    "html",
+    "mengto",
+    "other",
+    "patterns",
+    "persistent",
+    "skills",
+    "stars",
+    "teach",
+    "today",
+    "tools",
+    "total",
+    "using"
+   ],
+   "at": "2026-12-21T16:07:09.507955+00:00",
+   "url": "langchain.com/blog/building-a-cli-for-coding-agents"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n3j3hmqs2k": [
-   455,
-   "2026-12-14T17:54:05.805600+00:00"
-  ],
-  "hn:50889591": [
-   267,
-   "2026-12-14T17:54:05.805600+00:00"
-  ],
-  "hn:50888828": [
-   139,
-   "2026-12-14T17:54:05.805600+00:00"
-  ],
-  "hn:50890747": [
-   1824,
-   "2026-12-15T01:54:17.548977+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n6klybv42r": [
-   319,
-   "2026-12-15T01:54:17.548977+00:00"
-  ],
-  "hn:50890044": [
-   289,
-   "2026-12-15T01:54:17.548977+00:00"
-  ],
-  "hn:50890715": [
-   66,
-   "2026-12-15T01:54:17.548977+00:00"
-  ],
-  "tg:hacker_news_feed/134801": [
-   210,
-   "2026-12-15T01:54:17.548977+00:00"
-  ],
-  "tg:hacker_news_feed/134794": [
-   172,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
   "tg:hacker_news_feed/134795": [
    186,
    "2026-12-15T02:54:13.943398+00:00"
@@ -12670,14 +12671,6 @@
    172,
    "2026-12-21T13:54:01.747296+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   454,
-   "2026-12-21T14:54:17.115500+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1189,
-   "2026-12-21T14:54:17.115500+00:00"
-  ],
   "tg:hacker_news_feed/135020": [
    215,
    "2026-12-21T14:54:17.115500+00:00"
@@ -12706,97 +12699,141 @@
    375,
    "2026-12-21T14:54:17.115500+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   454,
+   "2026-12-21T15:54:44.702857+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1189,
+   "2026-12-21T15:54:44.702857+00:00"
+  ],
   "tg:hacker_news_feed/135026": [
    173,
-   "2026-12-21T14:54:17.115500+00:00"
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "tg:hacker_news_feed/135027": [
    184,
-   "2026-12-21T14:54:17.115500+00:00"
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "tg:hacker_news_feed/135028": [
    193,
-   "2026-12-21T14:54:17.115500+00:00"
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
-   293,
-   "2026-12-21T14:54:17.115500+00:00"
+   300,
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qchksac2e": [
    41,
-   "2026-12-21T14:54:17.115500+00:00"
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "gh:fastrepl/anarlog": [
    791,
-   "2026-12-21T14:54:17.115500+00:00"
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "gh:debpalash/VoiceStudio": [
    1738,
-   "2026-12-21T14:54:17.115500+00:00"
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "hn:50988234": [
-   412,
-   "2026-12-21T14:54:17.115500+00:00"
+   474,
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "hn:50988103": [
-   1475,
-   "2026-12-21T14:54:17.115500+00:00"
+   1719,
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "tg:hacker_news_feed/135030": [
    151,
-   "2026-12-21T14:54:17.115500+00:00"
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "gh:HuskerMinion/techo5": [
    158,
-   "2026-12-21T14:54:17.115500+00:00"
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "gh:MengTo/Skills": [
    462,
-   "2026-12-21T14:54:17.115500+00:00"
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "tg:hacker_news_feed/135031": [
-   167,
-   "2026-12-21T14:54:17.115500+00:00"
+   168,
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "tg:hacker_news_feed/135032": [
-   191,
-   "2026-12-21T14:54:17.115500+00:00"
+   193,
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "hn:50987861": [
-   251,
-   "2026-12-21T14:54:17.115500+00:00"
+   305,
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "lobsters:ptiq4n": [
-   69,
-   "2026-12-21T14:54:17.115500+00:00"
+   95,
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "tg:hacker_news_feed/135034": [
-   153,
-   "2026-12-21T14:54:17.115500+00:00"
+   155,
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "tg:hacker_news_feed/135035": [
    153,
-   "2026-12-21T14:54:17.115500+00:00"
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "hn:50989370": [
-   105,
-   "2026-12-21T14:54:17.115500+00:00"
+   120,
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "tg:hacker_news_feed/135036": [
-   152,
-   "2026-12-21T14:54:17.115500+00:00"
+   153,
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "hn:50989948": [
-   152,
-   "2026-12-21T14:54:17.115500+00:00"
+   259,
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "lobsters:pp8kbt": [
-   25,
-   "2026-12-21T14:54:17.115500+00:00"
+   27,
+   "2026-12-21T15:54:44.702857+00:00"
   ],
   "tg:hacker_news_feed/135037": [
-   150,
-   "2026-12-21T14:54:17.115500+00:00"
+   152,
+   "2026-12-21T15:54:44.702857+00:00"
+  ],
+  "hn:50991352": [
+   375,
+   "2026-12-21T15:54:44.702857+00:00"
+  ],
+  "hn:50991112": [
+   80,
+   "2026-12-21T15:54:44.702857+00:00"
+  ],
+  "hn:50990663": [
+   145,
+   "2026-12-21T15:54:44.702857+00:00"
+  ],
+  "hn:50989626": [
+   155,
+   "2026-12-21T15:54:44.702857+00:00"
+  ],
+  "lobsters:widi4g": [
+   33,
+   "2026-12-21T15:54:44.702857+00:00"
+  ],
+  "lobsters:v42p9p": [
+   29,
+   "2026-12-21T15:54:44.702857+00:00"
+  ],
+  "tg:hacker_news_feed/135039": [
+   174,
+   "2026-12-21T15:54:44.702857+00:00"
+  ],
+  "tg:hacker_news_feed/135041": [
+   201,
+   "2026-12-21T15:54:44.702857+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n56tbng2yskx": [
+   89,
+   "2026-12-21T15:54:44.702857+00:00"
   ]
  },
  "skips": {
@@ -12869,7 +12906,7 @@
   "Access Now": 1,
   "Google AI": 3,
   "Rest of World": 1,
-  "LangChain Blog": 4,
+  "LangChain Blog": 5,
   "GitHub Trending": 49,
   "Hacker News Feed": 130
  },
@@ -12915,25 +12952,11 @@
   "Access Now": "2026-11-05T10:54:49.232575+00:00",
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
-  "LangChain Blog": "2026-12-20T12:04:49.314969+00:00",
+  "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-20T17:04:48.597791+00:00",
   "Hacker News Feed": "2026-12-21T12:06:00.317819+00:00"
  },
  "posts": {
-  "78": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "ابزار هوش مصنوعی برای جستجوی متمرکز در شبکه‌های اجتماعی و وب",
-   "url": "https://github.com/mvanhorn/last30days-skill",
-   "at": "2026-11-20T04:54:17.566504+00:00",
-   "votes": {},
-   "message_id": 1655,
-   "chat_id": -1004399820759
-  },
   "79": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -18535,8 +18558,23 @@
    "votes": {},
    "message_id": 2086,
    "chat_id": -1004399820759
+  },
+  "478": {
+   "label": "LangChain Blog",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "طراحی مجدد رابط خط فرمان LangSmith بر اساس نیازهای ایجنت‌های هوش مصنوعی",
+   "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+   "at": "2026-12-21T15:54:54.261464+00:00",
+   "votes": {},
+   "message_id": 2087,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 478,
+ "next_post_id": 479,
  "last_update_id": 276814760
 }
