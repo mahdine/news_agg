@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وب‌کامپوننتِ Datasette Lite</title>
+<meta name="description" content="Datasette Lite نسخه‌ای از Datasette، یعنی همان اپلیکیشن وب پایتونی است که به‌طور کامل در مرورگر وب و با استفاده از WebAssembly و Pyodide اجرا می‌شود. …">
+<meta property="og:type" content="article">
+<meta property="og:title" content="وب‌کامپوننتِ Datasette Lite">
+<meta property="og:description" content="Datasette Lite نسخه‌ای از Datasette، یعنی همان اپلیکیشن وب پایتونی است که به‌طور کامل در مرورگر وب و با استفاده از WebAssembly و Pyodide اجرا می‌شود. …">
+<meta property="og:url" content="https://datasette.io/videos/day-20-datasette-lite-web-component">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://i.ytimg.com/vi/-UymVrp2UnA/maxresdefault.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="وب‌کامپوننتِ Datasette Lite">
+<meta name="twitter:description" content="Datasette Lite نسخه‌ای از Datasette، یعنی همان اپلیکیشن وب پایتونی است که به‌طور کامل در مرورگر وب و با استفاده از WebAssembly و Pyodide اجرا می‌شود. …">
+<meta name="twitter:image" content="https://i.ytimg.com/vi/-UymVrp2UnA/maxresdefault.jpg">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://i.ytimg.com/vi/-UymVrp2UnA/maxresdefault.jpg" alt="" loading="lazy">
+<h1>وب‌کامپوننتِ Datasette Lite</h1>
+<p class="meta">Simon Willison  ·  2026-12-21</p>
+<p>Datasette Lite نسخه‌ای از Datasette، یعنی همان اپلیکیشن وب پایتونی است که به‌طور کامل در مرورگر وب و با استفاده از WebAssembly و Pyodide اجرا می‌شود. امروز، من روش جدیدی برای استفاده از Datasette Lite در قالب یک وب‌کامپوننت اضافه کرده‌ام.</p>
+<p>برای شفاف‌سازی باید بگویم که پیش از این، Datasette Lite همیشه در آدرس lite.datasette.io در دسترس بود. هر کسی می‌توانست به آنجا برود، داده‌ها را بارگذاری کند و شروع به کار با آن‌ها نماید. اما اگر می‌خواستید آن را روی سرور خودتان میزبانی کنید یا در وب‌سایت شخصی‌تان قرار دهید، باید از هفت‌خوان رستمِ مستندنشده عبور می‌کردید.</p>
+<p>از امروز، می‌توانید به‌جای آن از این وب‌کامپوننت جدید استفاده کنید. وب‌کامپوننت‌ها به‌عنوان عناصر سفارشی HTML عمل می‌کنند. هنگامی که آن‌ها را بارگذاری کردید، می‌توانید یک تگ HTML با نام &lt;datasette-lite&gt; را مستقیماً در صفحه خود قرار دهید تا نسخه کاملی از Datasette Lite دقیقاً در همان‌جایی که تگ را گذاشته‌اید، تعبیه شود.</p>
+<p>این یک نمونه نمایشی کوچک است که به شما کمک می‌کند آن وب‌کامپوننت را بسازید و پیکربندی کنید.</p>
+<p>در حال حاضر در این صفحه، ما datasette-lite را داریم که ویژگی path=&quot;/&quot; برای آن تنظیم شده است؛ این ویژگی به آن می‌گوید که هنگام بارگذاری اولیه صفحه، کدام بخش از Datasette باید نمایش داده شود.</p>
+<p>بیایید یک دیتابیس نمونه اضافه کنیم. من دستور load demo.db را می‌دهم و همان‌طور که می‌بینید، کد HTML در اینجا به‌روزرسانی شده است.</p>
+<p>حالا عبارت datasette-lite path= و سپس src= را داریم که این یک URL به آن دیتابیس نمونه است.</p>
+<p>اکنون ما یک دیتابیس نمونه داریم و همه‌چیز در آن به‌گونه‌ای کار می‌کند که گویی یک نمونه کامل از Datasette است. شما می‌توانید جداول را مرور کنید و کوئری‌های SQL اجرا کنید. تمام آن قابلیت‌ها در دسترس است.</p>
+<p>و تنها کاری که برای این کار باید انجام دهید این است که دیتابیس SQLite خود را روی URLای میزبانی کنید که Datasette بتواند به آن دسترسی داشته باشد.</p>
+<p>حتی لازم نیست تا این حد پیش بروید. اگر CSV نمونه را به‌صورت درون‌خطی (inline) بارگذاری کنیم، می‌بینید که مقداری داده CSV مستقیماً در همین صفحه داریم.</p>
+<p>و این در واقع در خودِ HTML گنجانده شده است. شما یک وب‌کامپوننت datasette-lite دارید و درون آن یک تگ script با نوع &quot;text/csv&quot;، یک ویژگی data-table که نام جدول را مشخص می‌کند، و سپس همان داده‌های CSV قرار دارد که مستقیماً وارد صفحه می‌شوند.</p>
+<p>این بلوک HTML برای اینکه Datasette آن جدول را بارگذاری کند، آن را به دیتابیس SQLite خودش وارد کند و رابط کاربری Datasette را پیرامون آن در دسترس قرار دهد، کافی است.</p>
+<p>چند گزینه دیگر هم در اینجا دارید؛ می‌توانیم هدر و فوتر را مخفی کنیم که باعث می‌شود محیط کاربری جمع‌وجورتر شود.</p>
+<p>اگر گزینه auto height را فعال کنیم، کمی جاوااسکریپت اضافی تنظیم می‌شود که اندازه iframe حاوی Datasette را دقیقاً به اندازه‌ای تغییر می‌دهد که محتوا در آن جای بگیرد.</p>
+<p>شما می‌توانید CSS سفارشی اضافه کنید. بیایید رنگ h1ها را قرمز کنیم. حالا آن h1 قرمز است. تمام این موارد به عنصر HTML نیز منتقل می‌شود. ما اکنون css=&quot;h1 { color: red }&quot; را به‌عنوان یکی از ویژگی‌هایی که در اینجا استفاده می‌کنیم، در اختیار داریم.</p>
+<p>یک ویژگی آخر که احتمالاً بسیار مفید است، این است که می‌توان با استفاده از جاوااسکریپت شخصی خودتان نیز با این عنصر در صفحه تعامل داشت.</p>
+<p>در اینجا کاری که انجام داده‌ایم این است: const ds = document.querySelector(&#x27;datasette-lite&#x27;). بنابراین ما یک ارجاع به آن عنصر HTML گرفته‌ایم و اکنون می‌توانیم کدی مانند await ds.query() را اجرا کنیم و یک کوئری SQL به آن بدهیم؛ این دستور یک شیء JSON با نتایج آن کوئری برمی‌گرداند.</p>
+<p>بنابراین می‌توانید Datasette Lite را در یک صفحه قرار دهید و سپس شروع به اجرای کوئری‌های SQL از سایر بخش‌های جاوااسکریپت خود کنید. رویدادهایی نیز وجود دارند که می‌توانید به آن‌ها گوش دهید تا کارهایی مانند واکنش نشان دادن به صفحه‌ای که نمایش داده می‌شود، انجام دهید. حتی می‌توانید رابط کاربری Datasette Lite را به‌طور کامل مخفی کنید و فقط از طریق این API جاوااسکریپتی با آن تعامل داشته باشید و رابط‌های کاربری سفارشی خودتان را بر پایه آن بسازید.</p>
+<p>وب‌کامپوننت Datasette Lite اکنون در npm منتشر شده است. بنابراین می‌توانید آن را با دستور npm install به پروژه خود اضافه کنید و همچنین می‌توانید از طریق CDNهایی مانند unpkg.com به آن ارجاع دهید؛ کاری که ما در اینجا در سازنده وب‌کامپوننت انجام می‌دهیم تا بتوانید موارد را مستقیماً کپی و پیست کنید.</p>
+<p>و اگر می‌خواهید Datasette Lite را در سایت خودتان یا حتی به‌صورت کاملاً آفلاین و بدون ارتباط با هیچ میزبان دیگری در اینترنت اجرا کنید، این کار هم به‌خوبی انجام می‌شود.</p>
+<p>یک ویژگی اضافی هم اضافه می‌کنم. Datasette Lite از پلاگین‌ها پشتیبانی می‌کند. برای مثال، اگر Datasette Charts را اضافه کنید و این دمو را دوباره راه‌اندازی کنید، اکنون Datasette Lite را با CSV درون‌خطی‌مان بارگذاری می‌کنیم و پلاگین نمودارها را نیز به آن صفحه می‌آورد.</p>
+<p>این اتفاق در HTML رخ می‌دهد. ما ویژگی install=&quot;datasette-charts&quot; را داریم. این یک لیست جدا شده با فاصله از پلاگین‌هایی است که می‌خواهید بارگذاری کنید. شما حتی می‌توانید URLهایی به پلاگین‌های سفارشی که در جایی از اینترنت به‌عنوان Python wheel میزبانی کرده‌اید را نیز بارگذاری کنید.</p>
+<p>این وب‌کامپوننت جدید Datasette Lite است. تازه از تنور درآمده است. من امروز اولین نسخه آلفا را منتشر کردم و بسیار مشتاقم ببینم مردم با این چه می‌کنند و همچنین آن را تکامل دهم تا نیازهای دیگری که ممکن است افراد برای تعبیه Datasette Lite در اپلیکیشن‌های وب خود داشته باشند، برآورده شود.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://datasette.io/videos/day-20-datasette-lite-web-component">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
