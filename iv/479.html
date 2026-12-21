@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نوت‌پد هوش مصنوعی متن‌باز و محلی برای جلسات.</title>
+<meta name="description" content="anarlog یک جایگزین متن‌باز برای Granola است. این برنامه بدون نیاز به ارسال ربات برای پیوستن به تماس، از جلسات شما یادداشت‌برداری می‌کند: برنامه به صدا…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="نوت‌پد هوش مصنوعی متن‌باز و محلی برای جلسات.">
+<meta property="og:description" content="anarlog یک جایگزین متن‌باز برای Granola است. این برنامه بدون نیاز به ارسال ربات برای پیوستن به تماس، از جلسات شما یادداشت‌برداری می‌کند: برنامه به صدا…">
+<meta property="og:url" content="https://github.com/fastrepl/anarlog">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="نوت‌پد هوش مصنوعی متن‌باز و محلی برای جلسات.">
+<meta name="twitter:description" content="anarlog یک جایگزین متن‌باز برای Granola است. این برنامه بدون نیاز به ارسال ربات برای پیوستن به تماس، از جلسات شما یادداشت‌برداری می‌کند: برنامه به صدا…">
+<meta name="twitter:image" content="https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2" alt="" loading="lazy">
+<h1>نوت‌پد هوش مصنوعی متن‌باز و محلی برای جلسات.</h1>
+<p class="meta">GitHub Trending  ·  2026-12-21</p>
+<p>anarlog یک جایگزین متن‌باز برای Granola است. این برنامه بدون نیاز به ارسال ربات برای پیوستن به تماس، از جلسات شما یادداشت‌برداری می‌کند: برنامه به صدای دستگاه شما گوش می‌دهد، می‌تواند روی سیستم خودتان عملیات تبدیل گفتار به متن (transcribe) را انجام دهد و یادداشت‌های شما را در یک پایگاه داده محلی SQLite نگه می‌دارد.</p>
+<p>در macOS 15 یا بالاتر:</p>
+<p>brew install --cask anarlog</p>
+<p>نسخه‌های Windows و Linux (بتا) و فایل DMG برای macOS در آدرس anarlog.so/download موجود هستند. تمام گزینه‌ها در بخش Install قرار دارند.</p>
+<p>هر نسخه، همراه با SHA-256 checksum برای هر بیلد، در GitHub Releases قرار دارد.</p>
+<p>تبدیل گفتار به متن زنده روی دستگاه (Soniqo, Apple Speech) نیازمند یک Mac با تراشه Apple Silicon پشتیبانی‌شده است. مدل‌های داخلی Whisper نیز روی Apple Silicon، Windows و Linux (در معماری x86-64، پردازنده‌ای با AVX2, FMA, F16C و BMI2) به صورت دسته‌ای (batch) و نه زنده، عملیات تبدیل را انجام می‌دهند. در Macهای اینتلی، از یک سرور تبدیل گفتار محلی یا ارائه‌دهنده‌ای که انتخاب می‌کنید، استفاده کنید.</p>
+<p>sudo install -d -m 0755 /etc/apt/keyrings</p>
+<p>curl -fsSL https://anarlog.so/apt/anarlog-archive-keyring.asc \</p>
+<p>| sudo tee /etc/apt/keyrings/anarlog.asc &gt; /dev/null</p>
+<p>sudo chmod a+r /etc/apt/keyrings/anarlog.asc</p>
+<p>sudo tee /etc/apt/sources.list.d/anarlog.sources &gt; /dev/null &lt;&lt;&#x27;EOF&#x27;</p>
+<p>Types: deb</p>
+<p>URIs: https://anarlog.so/apt</p>
+<p>Suites: stable</p>
+<p>Components: main</p>
+<p>Signed-By: /etc/apt/keyrings/anarlog.asc</p>
+<p>EOF</p>
+<p>sudo apt update &amp;&amp; sudo apt install anarlog</p>
+<p>نسخه‌های جدید پس از آن از طریق apt upgrade دریافت می‌شوند. حالا اولین جلسه خود را ضبط کنید.</p>
+<p>- هیچ رباتی به تماس شما نمی‌پیوندد. anarlog صدا را مستقیماً روی دستگاه شما ضبط می‌کند. هیچ چیزی در لیست شرکت‌کنندگان ظاهر نمی‌شود.</p>
+<p>- هر زمان که بخواهید محلی است. مدل‌های تبدیل گفتار داخلی روی دستگاه اجرا می‌شوند: به صورت زنده در Macهای Apple Silicon پشتیبانی‌شده، و Whisper به صورت دسته‌ای در Apple Silicon، Windows و Linux. با استفاده از یک سرور مدل محلی مانند Ollama یا LM Studio، خلاصه‌ها و چت نیز روی کامپیوتر شما اجرا می‌شوند؛ اگر در چت وارد سیستم شوید و از جستجوی وب استفاده کنید، پرس‌وجوی جستجو به سرویس میزبانی‌شده Anarlog ارسال می‌شود.</p>
+<p>- داده‌های شما در قالبی که می‌توانید بخوانید. یادداشت‌ها و متن‌های تبدیل‌شده در SQLite محلی ذخیره می‌شوند، فایل‌های ضبط‌شده فایل‌های محلی هستند و هر زمان که بخواهید می‌توانید خروجی Markdown بگیرید.</p>
+<p>- هوش مصنوعی خودتان را بیاورید. از API key خودتان با یک ارائه‌دهنده پشتیبانی‌شده یا هر سرور محلی سازگار با OpenAI استفاده کنید.</p>
+<p>- فضای ابری اختیاری است. ضبط و یادداشت‌های محلی نیازی به حساب کاربری ندارند. هوش مصنوعی میزبانی‌شده، CloudSync رمزنگاری‌شده و اشتراک‌گذاری از ویژگی‌های Anarlog Pro هستند و Anarlog Cloud در ایالات متحده اجرا می‌شود. CloudSync به‌طور پیش‌فرض برای نسخه Pro فعال است و پس از پایان تنظیمات رمزنگاری شروع به کار می‌کند؛ می‌توانید آن را در مسیر Settings → Sync خاموش کنید.</p>
+<p>- دارای مجوز MIT. آن را فورک کنید، بررسی کنید یا خودتان بسازید.</p>
+<p>هر سه ابزار، یادداشت‌های هوش مصنوعی برای جلسات می‌نویسند. تفاوت آن‌ها در محل ذخیره‌سازی و پردازش جلسات و همچنین امکان دسترسی به کد منبع است.</p>
+<p>آن‌ها در برخی موارد از anarlog جلوتر هستند: Otter Notetaker می‌تواند در تماسی که شما غایب هستید شرکت کند، Granola یک فضای کاری مدیریت‌شده برای یادداشت‌های اشتراکی و تقویت‌شده با هوش مصنوعی ارائه می‌دهد و هر دو دارای گزارش‌های SOC 2 Type II هستند. anarlog ادعای SOC 2، ISO 27001 یا HIPAA ندارد و فضای ابری اختیاری آن در ایالات متحده اجرا می‌شود.</p>
+<p>جزئیات ارائه‌دهندگان در دسامبر 2026 بر اساس صفحات عمومی آن‌ها بررسی شد: امنیت، تبدیل گفتار و سوالات متداول داده‌های Granola؛ Otter Notetaker، اپلیکیشن دسکتاپ، ضبط آفلاین، و حریم خصوصی و امنیت. مقایسه‌های کامل در anarlog vs Granola و anarlog vs Otter موجود است.</p>
+<p>اگر anarlog با نحوه کار شما سازگار است، به مخزن آن در گیت‌هاب ستاره بدهید. این کار به دیگران کمک می‌کند تا آن را پیدا کنند.</p>
+<p>Anarlog 2.0 جایگزین پوسته Tauri و WebView سیستم با یک رابط کاربری بومی Rust ساخته‌شده بر پایه GPUI شده است. یادداشت‌های شما در همان پایگاه داده محلی SQLite باقی می‌مانند. در macOS، در مقایسه با نسخه 1.4.35:</p>
+<p>نتایج Linux و Windows، ابزار تست و نکات مهم در Rebuilding Anarlog in GPUI موجود است. یادداشت‌های انتشار در changelog قرار دارند.</p>
+<p>anarlog تبدیل گفتار صوتی را از مدل زبانی که برای خلاصه‌ها و چت استفاده می‌شود، جدا نگه می‌دارد. شما می‌توانید هر کدام را بدون تغییر دیگری عوض کنید.</p>
+<p>ارائه‌دهنده و مدل انتخابی شما، یا مسیر مدیریت‌شده، همیشه در مسیر Settings → Voice و Settings → Intelligence قابل مشاهده هستند. برای اطلاع از مسیرهای فعلی، لیست مدل‌های محلی و مرزهای حریم خصوصی، بخش Models and providers را بخوانید.</p>
+<p>دستور anarlog یک CLI و یک سرور MCP محلی در یک فایل اجرایی است. این دستور پایگاه داده محلی اپلیکیشن دسکتاپ را می‌خواند، بنابراین عامل‌ها (agents) می‌توانند بدون نیاز به حساب ابری، جلسات شما را جستجو و مطالعه کنند. آن را از مسیر Settings → Integrations (زیر بخش Advanced، سپس CLI &amp; MCP) در نسخه‌های دانلود مستقیم اپلیکیشن دسکتاپ نصب کنید. نسخه Mac App Store شامل این مورد نیست، بنابراین آن را از سورس بسازید:</p>
+<p>cargo install --locked --path apps/cli</p>
+<p>anarlog --version</p>
+<p>برای اتصال یک کلاینت MCP از طریق stdio:</p>
+<p>{</p>
+<p>&quot;mcpServers&quot;: {</p>
+<p>&quot;anarlog&quot;: {</p>
+<p>&quot;command&quot;: &quot;anarlog&quot;,</p>
+<p>&quot;args&quot;: [&quot;mcp&quot;]</p>
+<p>}</p>
+<p>}</p>
+<p>}</p>
+<p>سرور محلی هیچ پورتی را باز نمی‌کند و هیچ داده‌ای از جلسات را به سرورهای Anarlog نمی‌فرستد. به بخش CLI installation and MCP for agents مراجعه کنید.</p>
+<p>بخش‌های Issues و Discussions در گیت‌هاب برای این مخزن غیرفعال هستند. باگ‌ها را گزارش کنید و درخواست‌های ویژگی خود را در Discord مطرح کنید و سیستم‌عامل و نسخه Anarlog خود را ذکر کنید.</p>
+<p>اپلیکیشن دسکتاپ و وب‌سایت با رویکرد &quot;محلی-اول&quot; بدون نیاز به هیچ راز (secret) شروع به کار می‌کنند. هوش مصنوعی میزبانی‌شده، CloudSync، احراز هویت، صورت‌حساب و یکپارچه‌سازی‌های متصل، نیازمند سرویس‌ها و تنظیمات محلی اختیاری خود هستند.</p>
+<p>شما به Node.js 22 یا بالاتر، pnpm 11.1.1، Rust (فایل rust-toolchain.toml برای ورک‌اسپیس ریشه و apps/desktop/rust-toolchain.toml برای اپلیکیشن دسکتاپ) و process-compose 1.122.0 یا بالاتر (brew install process-compose در macOS) نیاز دارید. Macهای Apple Silicon همچنین برای کامپایل کتابخانه شیدر MLX به Xcode با کامپوننت Metal Toolchain نیاز دارند (Xcode 26 و بالاتر: DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild -downloadComponent MetalToolchain)؛ ابزارهای Command Line Tools به تنهایی کافی نیستند. در Debian یا Ubuntu، مخزن می‌تواند زنجیره‌های ابزار و بسته‌های سیستمی مورد نیاز را نصب کند:</p>
+<p>bash scripts/setup-linux.sh</p>
+<p>ورک‌اسپیس را نصب کرده و اپلیکیشنی که می‌خواهید روی آن کار کنید را اجرا کنید:</p>
+<p>pnpm install --frozen-lockfile</p>
+<p>pnpm dev:desktop</p>
+<p># یا</p>
+<p>pnpm dev:web</p>
+<p>Process Compose ابتدا رابط کاربری مشترک را می‌سازد، فرآیندهای اپلیکیشن را مدیریت می‌کند و لاگ‌ها را در .process-compose/ ذخیره می‌کند. پس از پیکربندی بک‌اند اختیاری، از pnpm dev برای ترکیب دسکتاپ، وب، API و استک محلی Supabase استفاده کنید.</p>
+<p>برای تنظیمات بک‌اند، کنترل‌های فرآیند، دستورات اعتبارسنجی، مالکیت کد و گردش کار مشارکت، فایل CONTRIBUTING.md را بخوانید. برای توضیح ایندکس‌شده از کد یک زیرسیستم، از DeepWiki بپرسید.</p>
+<p>anarlog در ابتدا با نام Hyprnote شروع شد، سپس برای مدت کوتاهی از نام char استفاده کرد.</p>
+<p>Fastrepl اکنون دو محصول می‌سازد. anarlog ابزار یادداشت‌برداری جلسات متن‌باز و محلی Fastrepl است که به‌طور فعال توسعه یافته و برای تیم‌ها و شرکت‌ها پشتیبانی تجاری می‌شود: یک کلاینت اجتماعی با مجوز MIT به علاوه کنترل‌های سازمانی با مجوز تجاری و ضبط میزبانی‌شده توسط مشتری (بخش Enterprise و EU &amp; GDPR را ببینید). char نوت‌پد هوش مصنوعی جداگانه Fastrepl برای مدیریت کارها است.</p>
+<p>اپلیکیشن اجتماعی با مجوز MIT باقی می‌ماند، قابل فورک، قابل ساخت از سورس و ساخته‌شده برای یادداشت‌های محلی است که شما کنترل می‌کنید.</p>
+<p>اگر از Granola به اینجا آمده‌اید، خوش آمدید. اگر از Hyprnote آمده‌اید، بازگشتتان را خوش‌آمد می‌گوییم.</p>
+<p>در هر صورت، این متعلق به شماست.</p>
+<p>Pull requestها و اصلاحات مستندات پذیرفته می‌شوند.</p>
+<p>- قبل از باز کردن یک pull request، فایل CONTRIBUTING.md را بخوانید.</p>
+<p>- باگ‌ها را در Discord گزارش کنید.</p>
+<p>- در Discord یا r/anarlog به جامعه بپیوندید.</p>
+<p>مشارکت‌های خارج از پوشه enterprise/ تحت مجوز MIT توزیع می‌شوند.</p>
+<p>- اپلیکیشن اجتماعی: MIT</p>
+<p>- کامپوننت‌های سازمانی: تجاری</p>
+<p>- مرز کامل: LICENSING.md</p>
+<p>نگهداری توسط fastrepl.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/fastrepl/anarlog">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
