@@ -1,9 +1,5 @@
 {
  "seen": [
-  "hn:50305797",
-  "https://yro.slashdot.org/story/26/10/30/213231/meta-settles-another-social-media-addiction-case-just-before-trial?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "https://www.engadget.com/2302956/meta-settles-another-social-media-addiction-case-just-before-trial/",
-  "hn:50310937",
   "6ae4b1a65ad2ab653323a35a",
   "https://www.securityweek.com/?p=50430",
   "https://9to5mac.com/?p=1076725",
@@ -2999,18 +2995,22 @@
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n55pazm2lk2u",
   "https://www.neowin.net/news/openais-ai-agents-trained-their-own-language-model-and-called-it-their-daughter/",
   "https://www.cnews.ru/news/line/2026-12-21_konturelba_zapustila",
-  "hn:50986383"
+  "hn:50986383",
+  "8c53880e7de01f0824bbde6d21cd4e9b",
+  "https://www.cnews.ru/news/line/2026-12-21_realme_predstavlyaet_v_rossii",
+  "tg:hacker_news_feed/135029",
+  "hn:50983461"
  ],
  "posted": {
-  "viral": 1174,
+  "viral": 1175,
   "editorial": 1173
  },
  "recent_labels": [
   "Hacker News Feed",
-  "Hacker News Feed",
   "Slashdot",
   "CNews",
-  "Hacker News"
+  "Hacker News",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5110,23 +5110,23 @@
     "OPENSOURCE"
    ],
    "at": "2026-12-21T07:55:30.280278+00:00"
+  },
+  {
+   "title": "ارزیابی یک‌ساله‌ی قانون رقابت در بازار گوشی‌های هوشمند ژاپن",
+   "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+   "source": "Tokyo Brief",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.41944,
+   "topics": [
+    "TECH",
+    "APPLE",
+    "GOOGLE"
+   ],
+   "at": "2026-12-21T09:06:12.599355+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "busy",
-    "cio",
-    "doing",
-    "instead",
-    "job",
-    "too",
-    "treasury",
-    "vibecoding"
-   ],
-   "at": "2026-11-25T07:06:00.021119+00:00",
-   "url": "github.com/samcorcos/legatum/issues/147"
-  },
   {
    "sig": [
     "12.4.16",
@@ -10291,17 +10291,25 @@
    ],
    "at": "2026-12-21T07:55:30.280278+00:00",
    "url": "mitncpulse.dev"
+  },
+  {
+   "sig": [
+    "act",
+    "app",
+    "browser",
+    "fall",
+    "fees",
+    "japan",
+    "search",
+    "smartphone",
+    "switched",
+    "year"
+   ],
+   "at": "2026-12-21T09:06:12.599355+00:00",
+   "url": "tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
   }
  ],
  "snapshots": {
-  "hn:50882876": [
-   599,
-   "2026-12-14T09:54:12.330337+00:00"
-  ],
-  "tg:hacker_news_feed/134788": [
-   151,
-   "2026-12-14T09:54:12.330337+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4mb436gtg2i": [
    153,
    "2026-12-14T09:54:12.330337+00:00"
@@ -12542,30 +12550,6 @@
    985,
    "2026-12-21T06:54:20.370824+00:00"
   ],
-  "gh:antirez/ds4": [
-   202,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "gh:1jehuang/jcode": [
-   180,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "gh:SnailSploit/Claude-Red": [
-   188,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   511,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "hn:50983734": [
-   880,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "hn:50982847": [
-   618,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
   "hn:50981562": [
    86,
    "2026-12-21T07:54:05.133535+00:00"
@@ -12586,18 +12570,6 @@
    157,
    "2026-12-21T07:54:05.133535+00:00"
   ],
-  "tg:hacker_news_feed/135012": [
-   179,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "tg:hacker_news_feed/135013": [
-   170,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "tg:hacker_news_feed/135016": [
-   150,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n54tmvxyie2f": [
    1181,
    "2026-12-21T07:54:05.133535+00:00"
@@ -12606,93 +12578,137 @@
    289,
    "2026-12-21T07:54:05.133535+00:00"
   ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n554s24bh22u": [
-   10,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "hn:50984048": [
-   640,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "hn:50983657": [
-   945,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "hn:50983461": [
-   269,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "tg:hacker_news_feed/135017": [
-   153,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "tg:hacker_news_feed/135018": [
-   150,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "tg:hacker_news_feed/135019": [
-   218,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "hn:50984235": [
-   473,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "hn:50984133": [
-   378,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "tg:hacker_news_feed/135020": [
-   206,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "tg:hacker_news_feed/135022": [
-   174,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "tg:hacker_news_feed/135023": [
-   165,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "tg:hacker_news_feed/135024": [
-   187,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "hn:50984921": [
-   379,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "lobsters:ahbqfs": [
-   34,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n55lvamrns27": [
-   13,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "hn:50984976": [
-   205,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "tg:hacker_news_feed/135026": [
-   163,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "tg:hacker_news_feed/135027": [
-   172,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "tg:hacker_news_feed/135028": [
-   173,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
   "hn:50986383": [
    192,
    "2026-12-21T07:54:05.133535+00:00"
   ],
+  "gh:antirez/ds4": [
+   202,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "gh:1jehuang/jcode": [
+   180,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "gh:SnailSploit/Claude-Red": [
+   188,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   511,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "hn:50983734": [
+   908,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "hn:50982847": [
+   720,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "tg:hacker_news_feed/135012": [
+   180,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "tg:hacker_news_feed/135013": [
+   171,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "tg:hacker_news_feed/135016": [
+   150,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n554s24bh22u": [
+   10,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "hn:50984048": [
+   739,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "hn:50983657": [
+   964,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "hn:50983461": [
+   308,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "tg:hacker_news_feed/135017": [
+   153,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "tg:hacker_news_feed/135018": [
+   150,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "tg:hacker_news_feed/135019": [
+   225,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "hn:50984235": [
+   508,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "hn:50984133": [
+   404,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "tg:hacker_news_feed/135020": [
+   206,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "tg:hacker_news_feed/135022": [
+   176,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "tg:hacker_news_feed/135023": [
+   166,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "tg:hacker_news_feed/135024": [
+   192,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "hn:50984921": [
+   442,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "lobsters:ahbqfs": [
+   37,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n55lvamrns27": [
+   13,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "hn:50984976": [
+   232,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "tg:hacker_news_feed/135026": [
+   166,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "tg:hacker_news_feed/135027": [
+   177,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "tg:hacker_news_feed/135028": [
+   178,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
-   141,
-   "2026-12-21T07:54:05.133535+00:00"
+   174,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "tg:hacker_news_feed/135029": [
+   153,
+   "2026-12-21T08:54:02.282439+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qchksac2e": [
+   31,
+   "2026-12-21T08:54:02.282439+00:00"
   ]
  },
  "skips": {
@@ -12710,7 +12726,7 @@
   "Simon Willison RSS": 1,
   "CNews": 22,
   "vc.ru": 3,
-  "Hi-Tech Mail": 11,
+  "Hi-Tech Mail": 12,
   "Slashdot": 8,
   "The Register": 12,
   "Google AI": 1,
@@ -12767,7 +12783,7 @@
   "Rest of World": 1,
   "LangChain Blog": 4,
   "GitHub Trending": 49,
-  "Hacker News Feed": 128
+  "Hacker News Feed": 129
  },
  "last_post": {
   "Engadget": "2026-12-17T02:05:00.945808+00:00",
@@ -12813,24 +12829,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-20T12:04:49.314969+00:00",
   "GitHub Trending": "2026-12-20T17:04:48.597791+00:00",
-  "Hacker News Feed": "2026-12-21T05:05:33.598910+00:00"
+  "Hacker News Feed": "2026-12-21T09:06:12.599408+00:00"
  },
  "posts": {
-  "71": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "PRIVACY",
-    "SURVEILLANCE"
-   ],
-   "title": "همکاری مخفیانه AT&T و ICE برای نظارت گسترده بر تماس‌های تلفنی",
-   "url": "https://www.404media.co/ice-is-paying-at-t-to-dig-through-a-mountain-of-call-records-hemisphere-data-analytical-services/",
-   "at": "2026-11-19T14:54:20.243297+00:00",
-   "votes": {},
-   "message_id": 1648,
-   "chat_id": -1004399820759
-  },
   "72": {
    "label": "404 Media",
    "pool": "viral",
@@ -18435,8 +18436,23 @@
    "votes": {},
    "message_id": 2079,
    "chat_id": -1004399820759
+  },
+  "471": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "APPLE",
+    "GOOGLE"
+   ],
+   "title": "ارزیابی یک‌ساله‌ی قانون رقابت در بازار گوشی‌های هوشمند ژاپن",
+   "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+   "at": "2026-12-21T08:54:34.802296+00:00",
+   "votes": {},
+   "message_id": 2080,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 471,
+ "next_post_id": 472,
  "last_update_id": 276814760
 }
