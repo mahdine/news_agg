@@ -1,9 +1,5 @@
 {
  "seen": [
-  "hn:50312922",
-  "https://thehackernews.com/2026/10/cloudflare-reports-182-million-network.html",
-  "67463b86d8f07d6a30d2b661",
-  "urn:latent-space:post:post_da09d759-cdcb-4e0e-8da3-a546632e0a0f",
   "https://thehackernews.com/2026/10/a-shared-chatgpt-link-could-run.html",
   "cca4d905f5f873851030af123d00a4b1",
   "8349bc39d914d2e52b50ec2b0d9a4d16",
@@ -2999,18 +2995,22 @@
   "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
   "gh:MengTo/Skills",
   "https://www.langchain.com/blog/building-persistent-agents",
-  "https://www.langchain.com/blog/patterns-for-building-persistent-agents"
+  "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+  "tg:hacker_news_feed/135044",
+  "hn:50990663",
+  "https://openai.com/index/gpt-ada-physics",
+  "gh:fastrepl/anarlog"
  ],
  "posted": {
-  "viral": 1176,
+  "viral": 1177,
   "editorial": 1179
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Simon Willison RSS",
   "Tom's Hardware",
   "The Next Web",
-  "LangChain Blog"
+  "LangChain Blog",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5213,21 +5213,23 @@
     "CHATBOT"
    ],
    "at": "2026-12-21T16:07:09.507955+00:00"
+  },
+  {
+   "title": "نرم‌افزار متن‌باز Anarlog برای یادداشت‌برداری هوشمند و محلی در جلسات",
+   "url": "https://github.com/fastrepl/anarlog",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 1.33972,
+   "topics": [
+    "AI",
+    "RUST",
+    "OPENSOURCE"
+   ],
+   "at": "2026-12-21T17:05:32.597997+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "implemented",
-    "mass",
-    "police",
-    "redmond",
-    "secretly",
-    "surveillance"
-   ],
-   "at": "2026-12-04T02:05:13.873242+00:00",
-   "url": "eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance"
-  },
   {
    "sig": [
     "27.3",
@@ -10432,37 +10434,34 @@
    ],
    "at": "2026-12-21T16:07:09.507955+00:00",
    "url": "langchain.com/blog/building-a-cli-for-coding-agents"
+  },
+  {
+   "sig": [
+    "alternative",
+    "anarlog",
+    "bot-free",
+    "byok",
+    "fastrepl",
+    "gpui",
+    "granola",
+    "local",
+    "local-first",
+    "meetings",
+    "native",
+    "notepad",
+    "open-source",
+    "private",
+    "rust",
+    "sqlite",
+    "stars",
+    "today",
+    "total"
+   ],
+   "at": "2026-12-21T17:05:32.597997+00:00",
+   "url": "github.com/fastrepl/anarlog"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134795": [
-   186,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50891230": [
-   571,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50891222": [
-   478,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50891433": [
-   245,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50891104": [
-   327,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50891739": [
-   134,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
-  "hn:50891531": [
-   202,
-   "2026-12-15T02:54:13.943398+00:00"
-  ],
   "hn:50891170": [
    177,
    "2026-12-15T02:54:13.943398+00:00"
@@ -12699,141 +12698,169 @@
    375,
    "2026-12-21T14:54:17.115500+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   454,
-   "2026-12-21T15:54:44.702857+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1189,
-   "2026-12-21T15:54:44.702857+00:00"
-  ],
-  "tg:hacker_news_feed/135026": [
-   173,
-   "2026-12-21T15:54:44.702857+00:00"
-  ],
-  "tg:hacker_news_feed/135027": [
-   184,
-   "2026-12-21T15:54:44.702857+00:00"
-  ],
-  "tg:hacker_news_feed/135028": [
-   193,
-   "2026-12-21T15:54:44.702857+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
-   300,
-   "2026-12-21T15:54:44.702857+00:00"
-  ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qchksac2e": [
    41,
-   "2026-12-21T15:54:44.702857+00:00"
-  ],
-  "gh:fastrepl/anarlog": [
-   791,
-   "2026-12-21T15:54:44.702857+00:00"
-  ],
-  "gh:debpalash/VoiceStudio": [
-   1738,
-   "2026-12-21T15:54:44.702857+00:00"
-  ],
-  "hn:50988234": [
-   474,
-   "2026-12-21T15:54:44.702857+00:00"
-  ],
-  "hn:50988103": [
-   1719,
-   "2026-12-21T15:54:44.702857+00:00"
-  ],
-  "tg:hacker_news_feed/135030": [
-   151,
-   "2026-12-21T15:54:44.702857+00:00"
-  ],
-  "gh:HuskerMinion/techo5": [
-   158,
    "2026-12-21T15:54:44.702857+00:00"
   ],
   "gh:MengTo/Skills": [
    462,
    "2026-12-21T15:54:44.702857+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   454,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1189,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "tg:hacker_news_feed/135026": [
+   174,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "tg:hacker_news_feed/135027": [
+   184,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "tg:hacker_news_feed/135028": [
+   196,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
+   304,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "gh:fastrepl/anarlog": [
+   791,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "gh:debpalash/VoiceStudio": [
+   1738,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "hn:50988234": [
+   516,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "hn:50988103": [
+   1913,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "tg:hacker_news_feed/135030": [
+   151,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "gh:HuskerMinion/techo5": [
+   158,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
   "tg:hacker_news_feed/135031": [
-   168,
-   "2026-12-21T15:54:44.702857+00:00"
+   172,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "tg:hacker_news_feed/135032": [
-   193,
-   "2026-12-21T15:54:44.702857+00:00"
+   195,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "hn:50987861": [
-   305,
-   "2026-12-21T15:54:44.702857+00:00"
+   332,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "lobsters:ptiq4n": [
-   95,
-   "2026-12-21T15:54:44.702857+00:00"
+   107,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "tg:hacker_news_feed/135034": [
-   155,
-   "2026-12-21T15:54:44.702857+00:00"
+   156,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "tg:hacker_news_feed/135035": [
-   153,
-   "2026-12-21T15:54:44.702857+00:00"
+   154,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "hn:50989370": [
-   120,
-   "2026-12-21T15:54:44.702857+00:00"
+   137,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "tg:hacker_news_feed/135036": [
-   153,
-   "2026-12-21T15:54:44.702857+00:00"
+   157,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "hn:50989948": [
-   259,
-   "2026-12-21T15:54:44.702857+00:00"
+   320,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "lobsters:pp8kbt": [
-   27,
-   "2026-12-21T15:54:44.702857+00:00"
+   37,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "tg:hacker_news_feed/135037": [
-   152,
-   "2026-12-21T15:54:44.702857+00:00"
+   154,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "hn:50991352": [
-   375,
-   "2026-12-21T15:54:44.702857+00:00"
+   955,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "hn:50991112": [
-   80,
-   "2026-12-21T15:54:44.702857+00:00"
+   172,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "hn:50990663": [
-   145,
-   "2026-12-21T15:54:44.702857+00:00"
+   269,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "hn:50989626": [
-   155,
-   "2026-12-21T15:54:44.702857+00:00"
+   222,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "lobsters:widi4g": [
-   33,
-   "2026-12-21T15:54:44.702857+00:00"
+   38,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "lobsters:v42p9p": [
    29,
-   "2026-12-21T15:54:44.702857+00:00"
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "tg:hacker_news_feed/135039": [
-   174,
-   "2026-12-21T15:54:44.702857+00:00"
+   177,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "tg:hacker_news_feed/135041": [
-   201,
-   "2026-12-21T15:54:44.702857+00:00"
+   204,
+   "2026-12-21T16:54:32.172435+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n56tbng2yskx": [
-   89,
-   "2026-12-21T15:54:44.702857+00:00"
+   119,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "hn:50992330": [
+   95,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "tg:hacker_news_feed/135042": [
+   162,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "tg:hacker_news_feed/135043": [
+   154,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "tg:hacker_news_feed/135044": [
+   170,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "gh:deepseek-ai/3FS": [
+   482,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n56u7bxizw2b": [
+   71,
+   "2026-12-21T16:54:32.172435+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n56x23qk2k2t": [
+   6,
+   "2026-12-21T16:54:32.172435+00:00"
   ]
  },
  "skips": {
@@ -12861,7 +12888,7 @@
   "Engadget": 4,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 61,
+  "Hacker News Feed": 62,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -12907,7 +12934,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 49,
+  "GitHub Trending": 50,
   "Hacker News Feed": 130
  },
  "last_post": {
@@ -12953,23 +12980,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-20T17:04:48.597791+00:00",
+  "GitHub Trending": "2026-12-21T17:05:32.598139+00:00",
   "Hacker News Feed": "2026-12-21T12:06:00.317819+00:00"
  },
  "posts": {
-  "79": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "title": "معرفی فریم‌ورک Superpowers برای بهبود عملکرد ایجنت‌های برنامه‌نویس",
-   "url": "https://github.com/obra/superpowers",
-   "at": "2026-11-20T05:54:06.306166+00:00",
-   "votes": {},
-   "message_id": 1656,
-   "chat_id": -1004399820759
-  },
   "80": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18573,8 +18587,23 @@
    "votes": {},
    "message_id": 2087,
    "chat_id": -1004399820759
+  },
+  "479": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "RUST",
+    "OPENSOURCE"
+   ],
+   "title": "نرم‌افزار متن‌باز Anarlog برای یادداشت‌برداری هوشمند و محلی در جلسات",
+   "url": "https://github.com/fastrepl/anarlog",
+   "at": "2026-12-21T16:54:37.295603+00:00",
+   "votes": {},
+   "message_id": 2088,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 479,
+ "next_post_id": 480,
  "last_update_id": 276814760
 }
