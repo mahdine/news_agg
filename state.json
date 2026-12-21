@@ -1,7 +1,5 @@
 {
  "seen": [
-  "6ae4b1a65ad2ab653323a35a",
-  "https://www.securityweek.com/?p=50430",
   "https://9to5mac.com/?p=1076725",
   "https://www.theverge.com/?p=1023974",
   "TheNextWeb=d5826ee55cfb5f6e7624b9845511fd38",
@@ -2999,18 +2997,20 @@
   "8c53880e7de01f0824bbde6d21cd4e9b",
   "https://www.cnews.ru/news/line/2026-12-21_realme_predstavlyaet_v_rossii",
   "tg:hacker_news_feed/135029",
-  "hn:50983461"
+  "hn:50983461",
+  "c5ERHUubsUBDZS3JE3n7oM",
+  "https://www.cnews.ru/news/line/2026-12-21_palit_rasshiryaet_linejku_mini-pk"
  ],
  "posted": {
   "viral": 1175,
-  "editorial": 1173
+  "editorial": 1174
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Slashdot",
   "CNews",
   "Hacker News",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5124,23 +5124,22 @@
     "GOOGLE"
    ],
    "at": "2026-12-21T09:06:12.599355+00:00"
+  },
+  {
+   "title": "اجرای مدل هوش مصنوعی DeepSeek روی پردازنده AMD با حافظه ۱۹۲ گیگابایتی",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.45615,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-21T10:08:46.721427+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "12.4.16",
-    "13.0.14",
-    "13.1.11",
-    "13.2.7",
-    "13.3.2",
-    "cves",
-    "grafana",
-    "multiple"
-   ],
-   "at": "2026-11-25T08:04:59.032838+00:00",
-   "url": "grafana.com/grafana/download"
-  },
   {
    "sig": [
     "1.27",
@@ -10307,21 +10306,25 @@
    ],
    "at": "2026-12-21T09:06:12.599355+00:00",
    "url": "tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
+  },
+  {
+   "sig": [
+    "192gb",
+    "763-billion-parameter",
+    "amd",
+    "chip",
+    "deepseek",
+    "model",
+    "palit",
+    "runs",
+    "ryzen",
+    "single"
+   ],
+   "at": "2026-12-21T10:08:46.721427+00:00",
+   "url": "tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4mb436gtg2i": [
-   153,
-   "2026-12-14T09:54:12.330337+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4llbdyy432d": [
-   10,
-   "2026-12-14T10:54:03.310676+00:00"
-  ],
-  "gh:heygen-com/hyperframes": [
-   2731,
-   "2026-12-14T10:54:03.310676+00:00"
-  ],
   "hn:50883369": [
    517,
    "2026-12-14T11:53:56.707258+00:00"
@@ -12582,133 +12585,145 @@
    192,
    "2026-12-21T07:54:05.133535+00:00"
   ],
-  "gh:antirez/ds4": [
-   202,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "gh:1jehuang/jcode": [
-   180,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "gh:SnailSploit/Claude-Red": [
-   188,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   511,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "hn:50983734": [
-   908,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "hn:50982847": [
-   720,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
   "tg:hacker_news_feed/135012": [
    180,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "tg:hacker_news_feed/135013": [
-   171,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "tg:hacker_news_feed/135016": [
-   150,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n554s24bh22u": [
-   10,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "hn:50984048": [
-   739,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "hn:50983657": [
-   964,
    "2026-12-21T08:54:02.282439+00:00"
   ],
   "hn:50983461": [
    308,
    "2026-12-21T08:54:02.282439+00:00"
   ],
-  "tg:hacker_news_feed/135017": [
-   153,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "tg:hacker_news_feed/135018": [
-   150,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "tg:hacker_news_feed/135019": [
-   225,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "hn:50984235": [
-   508,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "hn:50984133": [
-   404,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "tg:hacker_news_feed/135020": [
-   206,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "tg:hacker_news_feed/135022": [
-   176,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "tg:hacker_news_feed/135023": [
-   166,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "tg:hacker_news_feed/135024": [
-   192,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "hn:50984921": [
-   442,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
   "lobsters:ahbqfs": [
    37,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n55lvamrns27": [
-   13,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "hn:50984976": [
-   232,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "tg:hacker_news_feed/135026": [
-   166,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "tg:hacker_news_feed/135027": [
-   177,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "tg:hacker_news_feed/135028": [
-   178,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
-   174,
    "2026-12-21T08:54:02.282439+00:00"
   ],
   "tg:hacker_news_feed/135029": [
    153,
    "2026-12-21T08:54:02.282439+00:00"
   ],
+  "gh:antirez/ds4": [
+   202,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "gh:1jehuang/jcode": [
+   180,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "gh:SnailSploit/Claude-Red": [
+   188,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   511,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "hn:50983734": [
+   963,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "hn:50982847": [
+   859,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "tg:hacker_news_feed/135013": [
+   172,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "tg:hacker_news_feed/135016": [
+   150,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n554s24bh22u": [
+   10,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "hn:50984048": [
+   788,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "hn:50983657": [
+   975,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "tg:hacker_news_feed/135017": [
+   153,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "tg:hacker_news_feed/135018": [
+   150,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "tg:hacker_news_feed/135019": [
+   226,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "hn:50984235": [
+   564,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "hn:50984133": [
+   407,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "tg:hacker_news_feed/135020": [
+   207,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "tg:hacker_news_feed/135022": [
+   176,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "tg:hacker_news_feed/135023": [
+   167,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "tg:hacker_news_feed/135024": [
+   197,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "hn:50984921": [
+   448,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n55lvamrns27": [
+   13,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "hn:50984976": [
+   258,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "tg:hacker_news_feed/135026": [
+   168,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "tg:hacker_news_feed/135027": [
+   179,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "tg:hacker_news_feed/135028": [
+   181,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
+   198,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qchksac2e": [
    31,
-   "2026-12-21T08:54:02.282439+00:00"
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "lobsters:y0iwmd": [
+   25,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "gh:fastrepl/anarlog": [
+   533,
+   "2026-12-21T09:54:16.880957+00:00"
+  ],
+  "gh:debpalash/VoiceStudio": [
+   659,
+   "2026-12-21T09:54:16.880957+00:00"
   ]
  },
  "skips": {
@@ -12751,7 +12766,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 20,
   "Lobsters": 37,
-  "Tom's Hardware": 47,
+  "Tom's Hardware": 48,
   "ZDNet": 8,
   "9to5Mac": 25,
   "EFF": 3,
@@ -12797,7 +12812,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-13T02:04:41.473262+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-19T13:04:45.901843+00:00",
+  "Tom's Hardware": "2026-12-21T10:08:46.721543+00:00",
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-20T13:05:28.653325+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
@@ -12832,19 +12847,6 @@
   "Hacker News Feed": "2026-12-21T09:06:12.599408+00:00"
  },
  "posts": {
-  "72": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "TECH"
-   ],
-   "title": "تبعیض نژادی در جانمایی مراکز داده ایالات متحده",
-   "url": "https://www.404media.co/redlining-ai-data-centers-and-race-study/",
-   "at": "2026-11-19T15:54:21.193179+00:00",
-   "votes": {},
-   "message_id": 1649,
-   "chat_id": -1004399820759
-  },
   "73": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18451,8 +18453,22 @@
    "votes": {},
    "message_id": 2080,
    "chat_id": -1004399820759
+  },
+  "472": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "اجرای مدل هوش مصنوعی DeepSeek روی پردازنده AMD با حافظه ۱۹۲ گیگابایتی",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+   "at": "2026-12-21T09:56:12.382736+00:00",
+   "votes": {},
+   "message_id": 2081,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 472,
+ "next_post_id": 473,
  "last_update_id": 276814760
 }
