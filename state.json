@@ -1,7 +1,5 @@
 {
  "seen": [
-  "TheNextWeb=d5826ee55cfb5f6e7624b9845511fd38",
-  "112503 at https://www.eff.org",
   "PQv5RD4LQ5KFM9u7nniftJ",
   "9nVJzsdn7zPKthi6qypujL",
   "PxNeyWBYuLNWCVqkVYgfRN",
@@ -2999,18 +2997,20 @@
   "c5ERHUubsUBDZS3JE3n7oM",
   "https://www.cnews.ru/news/line/2026-12-21_palit_rasshiryaet_linejku_mini-pk",
   "6afc8c857073e76a25272b7e",
-  "tg:hacker_news_feed/135033"
+  "tg:hacker_news_feed/135033",
+  "https://simonwillison.net/2026/Dec/19/datasette-io/",
+  "https://www.theverge.com/?p=1056947"
  ],
  "posted": {
   "viral": 1176,
-  "editorial": 1175
+  "editorial": 1176
  },
  "recent_labels": [
-  "Hacker News",
   "Hacker News Feed",
   "Tom's Hardware",
   "Wired",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Simon Willison RSS"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5162,18 +5162,21 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-21T12:06:00.317698+00:00"
+  },
+  {
+   "title": "بررسی معماری فنی و ابزارهای ساخت وب‌سایت Datasette",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "source": "Simon Willison RSS",
+   "label": "Simon Willison RSS",
+   "pool": "editorial",
+   "score": 0.3285,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-21T13:05:09.727462+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "26.11",
-    "nixos",
-    "released"
-   ],
-   "at": "2026-12-03T14:09:10.789734+00:00",
-   "url": "nixos.org/blog/announcements/2026/nixos-2611"
-  },
   {
    "sig": [
     "access",
@@ -10334,29 +10337,43 @@
    ],
    "at": "2026-12-21T12:06:00.317698+00:00",
    "url": "buttondown.com/hillelwayne/archive/formal-methods-theater"
+  },
+  {
+   "sig": [
+    "advent",
+    "architectural",
+    "baked",
+    "behind-the-scenes",
+    "built",
+    "calendar",
+    "claude",
+    "code",
+    "constructed",
+    "data",
+    "datasette",
+    "datasette.io",
+    "day",
+    "github",
+    "look",
+    "macwhisper",
+    "ourselves",
+    "pages",
+    "pattern",
+    "repository",
+    "runs",
+    "see",
+    "simonw",
+    "top",
+    "transcript",
+    "using",
+    "video",
+    "works"
+   ],
+   "at": "2026-12-21T13:05:09.727462+00:00",
+   "url": "simonwillison.net/2026/dec/19/datasette-io"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134784": [
-   175,
-   "2026-12-14T14:54:21.866744+00:00"
-  ],
-  "hn:50888073": [
-   402,
-   "2026-12-14T14:54:21.866744+00:00"
-  ],
-  "tg:hacker_news_feed/134793": [
-   169,
-   "2026-12-14T14:54:21.866744+00:00"
-  ],
-  "tg:hacker_news_feed/134786": [
-   169,
-   "2026-12-14T15:54:02.264420+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n6ij4twc2h": [
-   745,
-   "2026-12-14T15:54:02.264420+00:00"
-  ],
   "tg:hacker_news_feed/134787": [
    182,
    "2026-12-14T16:54:11.563511+00:00"
@@ -12601,141 +12618,161 @@
    10,
    "2026-12-21T10:54:21.830456+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   180,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   511,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
   "hn:50983734": [
    1001,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "tg:hacker_news_feed/135016": [
-   150,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "hn:50984048": [
-   797,
    "2026-12-21T11:55:03.260128+00:00"
   ],
   "hn:50983657": [
    991,
    "2026-12-21T11:55:03.260128+00:00"
   ],
-  "tg:hacker_news_feed/135017": [
-   153,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "tg:hacker_news_feed/135018": [
-   150,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "tg:hacker_news_feed/135019": [
-   229,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "hn:50984235": [
-   625,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "hn:50984133": [
-   414,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "tg:hacker_news_feed/135020": [
-   210,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "tg:hacker_news_feed/135022": [
-   179,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "tg:hacker_news_feed/135023": [
-   170,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "tg:hacker_news_feed/135024": [
-   200,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "hn:50984921": [
-   464,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n55lvamrns27": [
-   16,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "hn:50984976": [
-   299,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "tg:hacker_news_feed/135026": [
-   168,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "tg:hacker_news_feed/135027": [
-   183,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "tg:hacker_news_feed/135028": [
-   190,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
-   226,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qchksac2e": [
-   34,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "lobsters:y0iwmd": [
-   30,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "gh:fastrepl/anarlog": [
-   791,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "gh:debpalash/VoiceStudio": [
-   659,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "hn:50988234": [
-   177,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "hn:50988103": [
-   513,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "tg:hacker_news_feed/135030": [
-   151,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "gh:HuskerMinion/techo5": [
-   158,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "gh:MengTo/Skills": [
-   462,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "tg:hacker_news_feed/135031": [
-   158,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "tg:hacker_news_feed/135032": [
-   180,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
   "tg:hacker_news_feed/135033": [
    151,
    "2026-12-21T11:55:03.260128+00:00"
+  ],
+  "gh:1jehuang/jcode": [
+   180,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   511,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135016": [
+   150,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "hn:50984048": [
+   798,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135017": [
+   153,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135018": [
+   150,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135019": [
+   231,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "hn:50984235": [
+   662,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "hn:50984133": [
+   416,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135020": [
+   211,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135022": [
+   179,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135023": [
+   171,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135024": [
+   203,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "hn:50984921": [
+   472,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n55lvamrns27": [
+   16,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "hn:50984976": [
+   319,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135026": [
+   171,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135027": [
+   183,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135028": [
+   192,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
+   254,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qchksac2e": [
+   35,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "lobsters:y0iwmd": [
+   34,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "gh:fastrepl/anarlog": [
+   791,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "gh:debpalash/VoiceStudio": [
+   659,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "hn:50988234": [
+   254,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "hn:50988103": [
+   841,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135030": [
+   151,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "gh:HuskerMinion/techo5": [
+   158,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "gh:MengTo/Skills": [
+   462,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135031": [
+   163,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135032": [
+   185,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "hn:50988148": [
+   163,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "hn:50987861": [
+   107,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "lobsters:ptiq4n": [
+   26,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135034": [
+   153,
+   "2026-12-21T12:54:11.928389+00:00"
+  ],
+  "tg:hacker_news_feed/135035": [
+   153,
+   "2026-12-21T12:54:11.928389+00:00"
   ]
  },
  "skips": {
@@ -12793,7 +12830,7 @@
   "Android Police": 21,
   "Ars Technica": 2,
   "Simon Willison": 8,
-  "Simon Willison RSS": 6,
+  "Simon Willison RSS": 7,
   "vc.ru": 17,
   "SecurityWeek": 18,
   "Hi-Tech Mail": 53,
@@ -12839,7 +12876,7 @@
   "Android Police": "2026-12-20T05:04:55.453522+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-21T02:05:47.722919+00:00",
-  "Simon Willison RSS": "2026-11-09T05:54:14.907823+00:00",
+  "Simon Willison RSS": "2026-12-21T13:05:09.727580+00:00",
   "vc.ru": "2026-12-18T07:05:05.871290+00:00",
   "SecurityWeek": "2026-11-13T15:54:47.415043+00:00",
   "Hi-Tech Mail": "2026-12-19T05:05:05.105200+00:00",
@@ -12859,19 +12896,6 @@
   "Hacker News Feed": "2026-12-21T12:06:00.317819+00:00"
  },
  "posts": {
-  "75": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "TECH"
-   ],
-   "title": "ارتباطات غیرقابل مسدودسازی با استفاده از امواج گرانشی",
-   "url": "https://www.science.org/doi/10.1126/sciadv.aee0802",
-   "at": "2026-11-20T01:54:21.846613+00:00",
-   "votes": {},
-   "message_id": 1652,
-   "chat_id": -1004399820759
-  },
   "76": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -18475,8 +18499,21 @@
    "votes": {},
    "message_id": 2083,
    "chat_id": -1004399820759
+  },
+  "475": {
+   "label": "Simon Willison RSS",
+   "pool": "editorial",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "بررسی معماری فنی و ابزارهای ساخت وب‌سایت Datasette",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "at": "2026-12-21T12:54:15.787848+00:00",
+   "votes": {},
+   "message_id": 2084,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 475,
+ "next_post_id": 476,
  "last_update_id": 276814760
 }
