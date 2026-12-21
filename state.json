@@ -1,9 +1,5 @@
 {
  "seen": [
-  "PQv5RD4LQ5KFM9u7nniftJ",
-  "9nVJzsdn7zPKthi6qypujL",
-  "PxNeyWBYuLNWCVqkVYgfRN",
-  "https://9to5mac.com/?p=1076738",
   "adeJAF8SSLiWSiyMc4MJ7h",
   "BvRiF9BaXmF3g3c3B8ADVb",
   "hn:50312756",
@@ -2999,18 +2995,22 @@
   "6afc8c857073e76a25272b7e",
   "tg:hacker_news_feed/135033",
   "https://simonwillison.net/2026/Dec/19/datasette-io/",
-  "https://www.theverge.com/?p=1056947"
+  "https://www.theverge.com/?p=1056947",
+  "https://www.engadget.com/2352039/xbox-and-skydance-team-up-to-make-a-halo-movie-and-warcraft-tv-series/",
+  "https://www.theverge.com/?p=1060075",
+  "TtCqaXtehiiZ4M7TVdBpHa",
+  "hn:50988148"
  ],
  "posted": {
   "viral": 1176,
-  "editorial": 1176
+  "editorial": 1177
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Tom's Hardware",
   "Wired",
   "Hacker News Feed",
-  "Simon Willison RSS"
+  "Simon Willison RSS",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5174,36 +5174,21 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-21T13:05:09.727462+00:00"
+  },
+  {
+   "title": "ممنوعیت استفاده از محتوای بازی‌های Epic Games برای آموزش مدل‌های هوش مصنوعی",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/despite-going-all-in-on-ai-and-testing-a-vibe-coded-launcher-epic-games-bans-ai-models-from-training-on-its-games-updated-terms-shield-audio-visual-and-text-ip-including-on-fortnite-and-rocket-league",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.44201,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-21T14:19:46.010600+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "access",
-    "app",
-    "apple",
-    "call",
-    "cases",
-    "chats",
-    "could",
-    "found",
-    "government",
-    "josephcox.bsky.social",
-    "location",
-    "malware",
-    "mic",
-    "phone",
-    "piece",
-    "researchers",
-    "store",
-    "track",
-    "turn",
-    "ultramob",
-    "whatsapp"
-   ],
-   "at": "2026-12-03T14:55:50.558145+00:00",
-   "url": "bsky.app/profile/404media.co/post/3n3rhfafmkk27"
-  },
   {
    "sig": [
     "downloader",
@@ -10371,17 +10356,28 @@
    ],
    "at": "2026-12-21T13:05:09.727462+00:00",
    "url": "simonwillison.net/2026/dec/19/datasette-io"
+  },
+  {
+   "sig": [
+    "bans",
+    "content",
+    "despite",
+    "epic",
+    "games",
+    "going",
+    "launcher",
+    "models",
+    "prohibits",
+    "testing",
+    "train",
+    "training",
+    "vibe-coded"
+   ],
+   "at": "2026-12-21T14:19:46.010600+00:00",
+   "url": "tomshardware.com/tech-industry/artificial-intelligence/despite-going-all-in-on-ai-and-testing-a-vibe-coded-launcher-epic-games-bans-ai-models-from-training-on-its-games-updated-terms-shield-audio-visual-and-text-ip-including-on-fortnite-and-rocket-league"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134787": [
-   182,
-   "2026-12-14T16:54:11.563511+00:00"
-  ],
-  "hn:50885546": [
-   224,
-   "2026-12-14T16:54:11.563511+00:00"
-  ],
   "hn:50888693": [
    98,
    "2026-12-14T17:54:05.805600+00:00"
@@ -12630,14 +12626,6 @@
    151,
    "2026-12-21T11:55:03.260128+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   180,
-   "2026-12-21T12:54:11.928389+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   511,
-   "2026-12-21T12:54:11.928389+00:00"
-  ],
   "tg:hacker_news_feed/135016": [
    150,
    "2026-12-21T12:54:11.928389+00:00"
@@ -12646,133 +12634,149 @@
    798,
    "2026-12-21T12:54:11.928389+00:00"
   ],
-  "tg:hacker_news_feed/135017": [
-   153,
-   "2026-12-21T12:54:11.928389+00:00"
-  ],
-  "tg:hacker_news_feed/135018": [
-   150,
-   "2026-12-21T12:54:11.928389+00:00"
-  ],
-  "tg:hacker_news_feed/135019": [
-   231,
-   "2026-12-21T12:54:11.928389+00:00"
-  ],
-  "hn:50984235": [
-   662,
-   "2026-12-21T12:54:11.928389+00:00"
-  ],
   "hn:50984133": [
    416,
    "2026-12-21T12:54:11.928389+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   454,
+   "2026-12-21T13:54:01.747296+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1189,
+   "2026-12-21T13:54:01.747296+00:00"
+  ],
+  "tg:hacker_news_feed/135017": [
+   153,
+   "2026-12-21T13:54:01.747296+00:00"
+  ],
+  "tg:hacker_news_feed/135018": [
+   150,
+   "2026-12-21T13:54:01.747296+00:00"
+  ],
+  "tg:hacker_news_feed/135019": [
+   232,
+   "2026-12-21T13:54:01.747296+00:00"
+  ],
+  "hn:50984235": [
+   666,
+   "2026-12-21T13:54:01.747296+00:00"
+  ],
   "tg:hacker_news_feed/135020": [
-   211,
-   "2026-12-21T12:54:11.928389+00:00"
+   213,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "tg:hacker_news_feed/135022": [
-   179,
-   "2026-12-21T12:54:11.928389+00:00"
+   180,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "tg:hacker_news_feed/135023": [
-   171,
-   "2026-12-21T12:54:11.928389+00:00"
+   172,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "tg:hacker_news_feed/135024": [
-   203,
-   "2026-12-21T12:54:11.928389+00:00"
+   204,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "hn:50984921": [
-   472,
-   "2026-12-21T12:54:11.928389+00:00"
+   477,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n55lvamrns27": [
    16,
-   "2026-12-21T12:54:11.928389+00:00"
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "hn:50984976": [
-   319,
-   "2026-12-21T12:54:11.928389+00:00"
+   353,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "tg:hacker_news_feed/135026": [
    171,
-   "2026-12-21T12:54:11.928389+00:00"
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "tg:hacker_news_feed/135027": [
-   183,
-   "2026-12-21T12:54:11.928389+00:00"
+   184,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "tg:hacker_news_feed/135028": [
-   192,
-   "2026-12-21T12:54:11.928389+00:00"
+   193,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
-   254,
-   "2026-12-21T12:54:11.928389+00:00"
+   275,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qchksac2e": [
-   35,
-   "2026-12-21T12:54:11.928389+00:00"
+   39,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "lobsters:y0iwmd": [
-   34,
-   "2026-12-21T12:54:11.928389+00:00"
+   36,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "gh:fastrepl/anarlog": [
    791,
-   "2026-12-21T12:54:11.928389+00:00"
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "gh:debpalash/VoiceStudio": [
-   659,
-   "2026-12-21T12:54:11.928389+00:00"
+   1738,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "hn:50988234": [
-   254,
-   "2026-12-21T12:54:11.928389+00:00"
+   326,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "hn:50988103": [
-   841,
-   "2026-12-21T12:54:11.928389+00:00"
+   1161,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "tg:hacker_news_feed/135030": [
    151,
-   "2026-12-21T12:54:11.928389+00:00"
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "gh:HuskerMinion/techo5": [
    158,
-   "2026-12-21T12:54:11.928389+00:00"
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "gh:MengTo/Skills": [
    462,
-   "2026-12-21T12:54:11.928389+00:00"
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "tg:hacker_news_feed/135031": [
-   163,
-   "2026-12-21T12:54:11.928389+00:00"
+   164,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "tg:hacker_news_feed/135032": [
-   185,
-   "2026-12-21T12:54:11.928389+00:00"
+   187,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "hn:50988148": [
-   163,
-   "2026-12-21T12:54:11.928389+00:00"
+   172,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "hn:50987861": [
-   107,
-   "2026-12-21T12:54:11.928389+00:00"
+   180,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "lobsters:ptiq4n": [
-   26,
-   "2026-12-21T12:54:11.928389+00:00"
+   47,
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "tg:hacker_news_feed/135034": [
    153,
-   "2026-12-21T12:54:11.928389+00:00"
+   "2026-12-21T13:54:01.747296+00:00"
   ],
   "tg:hacker_news_feed/135035": [
    153,
-   "2026-12-21T12:54:11.928389+00:00"
+   "2026-12-21T13:54:01.747296+00:00"
+  ],
+  "hn:50989370": [
+   73,
+   "2026-12-21T13:54:01.747296+00:00"
+  ],
+  "tg:hacker_news_feed/135036": [
+   150,
+   "2026-12-21T13:54:01.747296+00:00"
   ]
  },
  "skips": {
@@ -12797,7 +12801,7 @@
   "Neowin": 1,
   "TechSpot": 1,
   "9to5Mac": 9,
-  "Engadget": 3,
+  "Engadget": 4,
   "antirez": 2,
   "The Verge": 2,
   "Hacker News Feed": 61,
@@ -12815,7 +12819,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 20,
   "Lobsters": 37,
-  "Tom's Hardware": 48,
+  "Tom's Hardware": 49,
   "ZDNet": 8,
   "9to5Mac": 25,
   "EFF": 3,
@@ -12861,7 +12865,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-13T02:04:41.473262+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-21T10:08:46.721543+00:00",
+  "Tom's Hardware": "2026-12-21T14:19:46.010742+00:00",
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-20T13:05:28.653325+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
@@ -12896,20 +12900,6 @@
   "Hacker News Feed": "2026-12-21T12:06:00.317819+00:00"
  },
  "posts": {
-  "76": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "ابزار Firecrawl برای تبدیل وب‌سایت‌ها به داده‌های قابل فهم برای هوش مصنوعی",
-   "url": "https://github.com/firecrawl/firecrawl",
-   "at": "2026-11-20T02:54:15.421637+00:00",
-   "votes": {},
-   "message_id": 1653,
-   "chat_id": -1004399820759
-  },
   "77": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18512,8 +18502,21 @@
    "votes": {},
    "message_id": 2084,
    "chat_id": -1004399820759
+  },
+  "476": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "AI"
+   ],
+   "title": "ممنوعیت استفاده از محتوای بازی‌های Epic Games برای آموزش مدل‌های هوش مصنوعی",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/despite-going-all-in-on-ai-and-testing-a-vibe-coded-launcher-epic-games-bans-ai-models-from-training-on-its-games-updated-terms-shield-audio-visual-and-text-ip-including-on-fortnite-and-rocket-league",
+   "at": "2026-12-21T13:54:30.300082+00:00",
+   "votes": {},
+   "message_id": 2085,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 476,
+ "next_post_id": 477,
  "last_update_id": 276814760
 }
