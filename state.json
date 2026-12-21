@@ -1,8 +1,5 @@
 {
  "seen": [
-  "adeJAF8SSLiWSiyMc4MJ7h",
-  "BvRiF9BaXmF3g3c3B8ADVb",
-  "hn:50312756",
   "hn:50310431",
   "https://apple.slashdot.org/story/26/10/30/216221/apple-is-entering-its-slop-era?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.techspot.com/news/114393-ai-hardware-crunch-has-reached-humble-circuit-board.html",
@@ -2999,18 +2996,21 @@
   "https://www.engadget.com/2352039/xbox-and-skydance-team-up-to-make-a-halo-movie-and-warcraft-tv-series/",
   "https://www.theverge.com/?p=1060075",
   "TtCqaXtehiiZ4M7TVdBpHa",
-  "hn:50988148"
+  "hn:50988148",
+  "TheNextWeb=88a9e655bc0dc41533525c3f645be2e9",
+  "https://techcrunch.com/?p=3201831",
+  "https://www.theverge.com/?p=1060096"
  ],
  "posted": {
   "viral": 1176,
-  "editorial": 1177
+  "editorial": 1178
  },
  "recent_labels": [
-  "Tom's Hardware",
   "Wired",
   "Hacker News Feed",
   "Simon Willison RSS",
-  "Tom's Hardware"
+  "Tom's Hardware",
+  "The Next Web"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5186,23 +5186,22 @@
     "AI"
    ],
    "at": "2026-12-21T14:19:46.010600+00:00"
+  },
+  {
+   "title": "همکاری آمازون و Instinct برای پیشنهاد محصولات از طریق هوش مصنوعی",
+   "url": "https://thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping",
+   "source": "The Next Web",
+   "label": "The Next Web",
+   "pool": "editorial",
+   "score": 1.10729,
+   "topics": [
+    "AI",
+    "CHATBOT"
+   ],
+   "at": "2026-12-21T15:06:12.797886+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "downloader",
-    "ghost-downloader-3",
-    "need",
-    "python",
-    "stars",
-    "today",
-    "total",
-    "xiaoyouchr"
-   ],
-   "at": "2026-12-03T16:06:20.164535+00:00",
-   "url": "github.com/xiaoyouchr/ghost-downloader-3"
-  },
   {
    "sig": [
     "human",
@@ -10375,21 +10374,30 @@
    ],
    "at": "2026-12-21T14:19:46.010600+00:00",
    "url": "tomshardware.com/tech-industry/artificial-intelligence/despite-going-all-in-on-ai-and-testing-a-vibe-coded-launcher-epic-games-bans-ai-models-from-training-on-its-games-updated-terms-shield-audio-visual-and-text-ip-including-on-fortnite-and-rocket-league"
+  },
+  {
+   "sig": [
+    "access",
+    "agent",
+    "alexa",
+    "amazon",
+    "browse",
+    "buy",
+    "check",
+    "first",
+    "given",
+    "instinct",
+    "lets",
+    "listings",
+    "need",
+    "products",
+    "recommend"
+   ],
+   "at": "2026-12-21T15:06:12.797886+00:00",
+   "url": "thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping"
   }
  ],
  "snapshots": {
-  "hn:50888693": [
-   98,
-   "2026-12-14T17:54:05.805600+00:00"
-  ],
-  "tg:hacker_news_feed/134792": [
-   235,
-   "2026-12-14T17:54:05.805600+00:00"
-  ],
-  "hn:50889233": [
-   662,
-   "2026-12-14T17:54:05.805600+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4n3j3hmqs2k": [
    455,
    "2026-12-14T17:54:05.805600+00:00"
@@ -12638,14 +12646,6 @@
    416,
    "2026-12-21T12:54:11.928389+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   454,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1189,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
   "tg:hacker_news_feed/135017": [
    153,
    "2026-12-21T13:54:01.747296+00:00"
@@ -12662,121 +12662,141 @@
    666,
    "2026-12-21T13:54:01.747296+00:00"
   ],
-  "tg:hacker_news_feed/135020": [
-   213,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "tg:hacker_news_feed/135022": [
-   180,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "tg:hacker_news_feed/135023": [
-   172,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "tg:hacker_news_feed/135024": [
-   204,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "hn:50984921": [
-   477,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n55lvamrns27": [
-   16,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "hn:50984976": [
-   353,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "tg:hacker_news_feed/135026": [
-   171,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "tg:hacker_news_feed/135027": [
-   184,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "tg:hacker_news_feed/135028": [
-   193,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
-   275,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qchksac2e": [
-   39,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
   "lobsters:y0iwmd": [
    36,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "gh:fastrepl/anarlog": [
-   791,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "gh:debpalash/VoiceStudio": [
-   1738,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "hn:50988234": [
-   326,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "hn:50988103": [
-   1161,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "tg:hacker_news_feed/135030": [
-   151,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "gh:HuskerMinion/techo5": [
-   158,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "gh:MengTo/Skills": [
-   462,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "tg:hacker_news_feed/135031": [
-   164,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "tg:hacker_news_feed/135032": [
-   187,
    "2026-12-21T13:54:01.747296+00:00"
   ],
   "hn:50988148": [
    172,
    "2026-12-21T13:54:01.747296+00:00"
   ],
-  "hn:50987861": [
+  "gh:1jehuang/jcode": [
+   454,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1189,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "tg:hacker_news_feed/135020": [
+   215,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "tg:hacker_news_feed/135022": [
    180,
-   "2026-12-21T13:54:01.747296+00:00"
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "tg:hacker_news_feed/135023": [
+   172,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "tg:hacker_news_feed/135024": [
+   206,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "hn:50984921": [
+   482,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n55lvamrns27": [
+   17,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "hn:50984976": [
+   375,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "tg:hacker_news_feed/135026": [
+   173,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "tg:hacker_news_feed/135027": [
+   184,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "tg:hacker_news_feed/135028": [
+   193,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
+   293,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qchksac2e": [
+   41,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "gh:fastrepl/anarlog": [
+   791,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "gh:debpalash/VoiceStudio": [
+   1738,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "hn:50988234": [
+   412,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "hn:50988103": [
+   1475,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "tg:hacker_news_feed/135030": [
+   151,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "gh:HuskerMinion/techo5": [
+   158,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "gh:MengTo/Skills": [
+   462,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "tg:hacker_news_feed/135031": [
+   167,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "tg:hacker_news_feed/135032": [
+   191,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "hn:50987861": [
+   251,
+   "2026-12-21T14:54:17.115500+00:00"
   ],
   "lobsters:ptiq4n": [
-   47,
-   "2026-12-21T13:54:01.747296+00:00"
+   69,
+   "2026-12-21T14:54:17.115500+00:00"
   ],
   "tg:hacker_news_feed/135034": [
    153,
-   "2026-12-21T13:54:01.747296+00:00"
+   "2026-12-21T14:54:17.115500+00:00"
   ],
   "tg:hacker_news_feed/135035": [
    153,
-   "2026-12-21T13:54:01.747296+00:00"
+   "2026-12-21T14:54:17.115500+00:00"
   ],
   "hn:50989370": [
-   73,
-   "2026-12-21T13:54:01.747296+00:00"
+   105,
+   "2026-12-21T14:54:17.115500+00:00"
   ],
   "tg:hacker_news_feed/135036": [
+   152,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "hn:50989948": [
+   152,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "lobsters:pp8kbt": [
+   25,
+   "2026-12-21T14:54:17.115500+00:00"
+  ],
+  "tg:hacker_news_feed/135037": [
    150,
-   "2026-12-21T13:54:01.747296+00:00"
+   "2026-12-21T14:54:17.115500+00:00"
   ]
  },
  "skips": {
@@ -12830,7 +12850,7 @@
   "InfoQ": 20,
   "The Register": 33,
   "Phoronix": 31,
-  "The Next Web": 35,
+  "The Next Web": 36,
   "Android Police": 21,
   "Ars Technica": 2,
   "Simon Willison": 8,
@@ -12876,7 +12896,7 @@
   "InfoQ": "2026-12-19T11:04:56.189520+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
   "Phoronix": "2026-12-20T11:05:09.417462+00:00",
-  "The Next Web": "2026-12-20T18:04:48.503720+00:00",
+  "The Next Web": "2026-12-21T15:06:12.798001+00:00",
   "Android Police": "2026-12-20T05:04:55.453522+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-21T02:05:47.722919+00:00",
@@ -12900,20 +12920,6 @@
   "Hacker News Feed": "2026-12-21T12:06:00.317819+00:00"
  },
  "posts": {
-  "77": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "title": "شناسایی و رفع آسیب‌پذیری سرریز بافر در OpenSSL",
-   "url": "https://github.com/openssl/openssl/pull/33652",
-   "at": "2026-11-20T03:54:12.258698+00:00",
-   "votes": {},
-   "message_id": 1654,
-   "chat_id": -1004399820759
-  },
   "78": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -18515,8 +18521,22 @@
    "votes": {},
    "message_id": 2085,
    "chat_id": -1004399820759
+  },
+  "477": {
+   "label": "The Next Web",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "CHATBOT"
+   ],
+   "title": "همکاری آمازون و Instinct برای پیشنهاد محصولات از طریق هوش مصنوعی",
+   "url": "https://thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping",
+   "at": "2026-12-21T14:54:31.990880+00:00",
+   "votes": {},
+   "message_id": 2086,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 477,
+ "next_post_id": 478,
  "last_update_id": 276814760
 }
