@@ -1,8 +1,5 @@
 {
  "seen": [
-  "lobsters:soosuu",
-  "6ae3cd3d378f1dacd59d6cc7",
-  "fXrfnWq963FrXsJnY9rNf7",
   "https://www.phoronix.com/news/GNOME-Establishes-RFC",
   "hn:50314654",
   "TheNextWeb=1d50906718dbdc31ad6ebd19ddabb7aa",
@@ -2999,18 +2996,21 @@
   "tg:hacker_news_feed/135075",
   "https://9to5mac.com/?p=1090978",
   "tg:hacker_news_feed/135076",
-  "hn:51002442"
+  "hn:51002442",
+  "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+  "1873810460179add10e322f5f5144f80",
+  "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
  ],
  "posted": {
   "viral": 1181,
-  "editorial": 1183
+  "editorial": 1184
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Hacker News",
   "Tom's Hardware",
   "9to5Mac",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5329,18 +5329,23 @@
     "AI"
    ],
    "at": "2026-12-22T07:54:13.102478+00:00"
+  },
+  {
+   "title": "بدافزارهای موبایلی برای سرقت اطلاعات کیف پول‌های دیجیتال",
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 0.59786,
+   "topics": [
+    "SECURITY",
+    "MALWARE",
+    "CRYPTO"
+   ],
+   "at": "2026-12-22T09:05:10.190753+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "claude",
-    "finance",
-    "personal"
-   ],
-   "at": "2026-12-04T11:04:45.136124+00:00",
-   "url": "claude.com/resources/articles/introducing-personal-finance-in-claude"
-  },
   {
    "sig": [
     "advisory",
@@ -10604,13 +10609,31 @@
    ],
    "at": "2026-12-22T07:54:13.102478+00:00",
    "url": "comentr.com/aiml/01mae52zvhw781p059b8jc3b27"
+  },
+  {
+   "sig": [
+    "android",
+    "antigravity",
+    "app",
+    "apps",
+    "crypto",
+    "google",
+    "investment",
+    "ios",
+    "iphone",
+    "malware",
+    "releases",
+    "rooting",
+    "scam",
+    "spreads",
+    "targeting",
+    "wallet"
+   ],
+   "at": "2026-12-22T09:05:10.190753+00:00",
+   "url": "thehackernews.com/2026/12/investment-scam-spreads-android-rooting"
   }
  ],
  "snapshots": {
-  "lobsters:wmzyo6": [
-   106,
-   "2026-12-15T15:54:07.122309+00:00"
-  ],
   "gh:shiyu-coder/Kronos": [
    321,
    "2026-12-15T15:54:07.122309+00:00"
@@ -12879,34 +12902,6 @@
    153,
    "2026-12-22T06:53:58.580260+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   442,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1134,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "gh:debpalash/VoiceStudio": [
-   1640,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "gh:HuskerMinion/techo5": [
-   159,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "gh:deepseek-ai/3FS": [
-   396,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "hn:50999499": [
-   626,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "hn:50997945": [
-   75,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
   "hn:50997088": [
    799,
    "2026-12-22T07:54:07.104190+00:00"
@@ -12919,74 +12914,6 @@
    153,
    "2026-12-22T07:54:07.104190+00:00"
   ],
-  "tg:hacker_news_feed/135060": [
-   196,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "tg:hacker_news_feed/135061": [
-   179,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n57mpx5cdc2l": [
-   225,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57oqmdfvc2m": [
-   6,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57i245z6n22": [
-   7,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "hn:50997969": [
-   63,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "hn:51000025": [
-   192,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "hn:50999149": [
-   153,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "hn:50998800": [
-   114,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "hn:50998337": [
-   98,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "tg:hacker_news_feed/135066": [
-   179,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57roi6wzc2w": [
-   8,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "lobsters:raco1t": [
-   32,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "tg:hacker_news_feed/135069": [
-   180,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "tg:hacker_news_feed/135071": [
-   163,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "tg:hacker_news_feed/135073": [
-   151,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
-   52,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
   "hn:51002442": [
    428,
    "2026-12-22T07:54:07.104190+00:00"
@@ -12995,17 +12922,117 @@
    57,
    "2026-12-22T07:54:07.104190+00:00"
   ],
-  "hn:51001491": [
-   68,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
-  "lobsters:xl2iuk": [
-   28,
-   "2026-12-22T07:54:07.104190+00:00"
-  ],
   "tg:hacker_news_feed/135076": [
    186,
    "2026-12-22T07:54:07.104190+00:00"
+  ],
+  "gh:1jehuang/jcode": [
+   442,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1134,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "gh:debpalash/VoiceStudio": [
+   1640,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "gh:HuskerMinion/techo5": [
+   159,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "gh:deepseek-ai/3FS": [
+   396,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "hn:50999499": [
+   686,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "hn:50997945": [
+   75,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "tg:hacker_news_feed/135060": [
+   198,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "tg:hacker_news_feed/135061": [
+   180,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n57mpx5cdc2l": [
+   232,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57oqmdfvc2m": [
+   7,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57i245z6n22": [
+   7,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "hn:50997969": [
+   64,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "hn:51000025": [
+   206,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "hn:50999149": [
+   153,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "hn:50998800": [
+   120,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "hn:50998337": [
+   104,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "tg:hacker_news_feed/135066": [
+   182,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57roi6wzc2w": [
+   8,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "lobsters:raco1t": [
+   32,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "tg:hacker_news_feed/135069": [
+   181,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "tg:hacker_news_feed/135071": [
+   165,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "tg:hacker_news_feed/135073": [
+   151,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
+   66,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "hn:51001491": [
+   73,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "lobsters:xl2iuk": [
+   40,
+   "2026-12-22T08:54:08.173163+00:00"
+  ],
+  "hn:51000529": [
+   169,
+   "2026-12-22T08:54:08.173163+00:00"
   ]
  },
  "skips": {
@@ -13054,7 +13081,7 @@
   "EFF": 3,
   "Hacker News": 260,
   "TechSpot": 28,
-  "The Hacker News": 49,
+  "The Hacker News": 50,
   "Latent Space": 8,
   "InfoQ": 20,
   "The Register": 33,
@@ -13100,7 +13127,7 @@
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-22T05:05:29.295636+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
-  "The Hacker News": "2026-12-19T18:05:05.116960+00:00",
+  "The Hacker News": "2026-12-22T09:05:10.190877+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-19T11:04:56.189520+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
@@ -13129,19 +13156,6 @@
   "Hacker News Feed": "2026-12-22T07:54:13.102668+00:00"
  },
  "posts": {
-  "88": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "AI"
-   ],
-   "title": "ابزار متن‌باز AutoClip برای تدوین خودکار ویدیوهای طولانی با هوش مصنوعی",
-   "url": "https://github.com/zhouxiaoka/autoclip",
-   "at": "2026-11-20T14:54:28.365604+00:00",
-   "votes": {},
-   "message_id": 1665,
-   "chat_id": -1004399820759
-  },
   "89": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18746,8 +18760,23 @@
    "votes": {},
    "message_id": 2096,
    "chat_id": -1004399820759
+  },
+  "488": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "MALWARE",
+    "CRYPTO"
+   ],
+   "title": "بدافزارهای موبایلی برای سرقت اطلاعات کیف پول‌های دیجیتال",
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "at": "2026-12-22T08:54:10.629241+00:00",
+   "votes": {},
+   "message_id": 2097,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 488,
+ "next_post_id": 489,
  "last_update_id": 276814760
 }
