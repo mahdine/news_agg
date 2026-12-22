@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
-  "TheNextWeb=eb7cfab03771314c913044bcd9280244",
-  "https://www.phoronix.com/news/KDE-Plasma-6.9-More-Performance",
-  "BJGYisGNMQDKTSAr6BYho4",
-  "https://hardware.slashdot.org/story/26/10/30/2355244/supersonic-airliner-in-doubt-as-company-shifts-to-powering-ai-data-centers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "nZUw9jU7u6AjqZbEAvevm5",
   "b3df08c417f31eb64a7152e8594eedb8",
   "https://www.techspot.com/news/114397-smart-screwdriver-uses-camera-ai-identify-screws-set.html",
@@ -2999,18 +2994,23 @@
   "https://www.theverge.com/?p=1060822",
   "https://slashdot.org/story/26/12/21/1649244/metas-muse-will-use-ai-convos-for-ads?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://9to5mac.com/?p=1091051",
-  "TheNextWeb=a8dff478e17959918c374dc895b51150"
+  "TheNextWeb=a8dff478e17959918c374dc895b51150",
+  "https://www.theregister.com/a/5318101",
+  "d35efb153ab6057d6963af4bc6cbd8c2",
+  "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+  "https://science.slashdot.org/story/26/12/22/0013203/spacex-launches-starship-aiming-for-first-double-catch?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "gh:deepseek-ai/3FS"
  ],
  "posted": {
-  "viral": 1183,
+  "viral": 1184,
   "editorial": 1185
  },
  "recent_labels": [
-  "Hacker News Feed",
   "The Hacker News",
   "Hacker News Feed",
   "GitHub Trending",
-  "Slashdot"
+  "Slashdot",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5383,26 +5383,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-22T11:54:01.582384+00:00"
+  },
+  {
+   "title": "معرفی سیستم فایل توزیع‌شده 3FS برای بهینه‌سازی آموزش و استنتاج هوش مصنوعی",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.70862,
+   "topics": [
+    "TECH",
+    "LLM"
+   ],
+   "at": "2026-12-22T13:05:14.142939+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "10h",
-    "20-min",
-    "76k",
-    "alert",
-    "bill",
-    "collections",
-    "fired",
-    "gcp",
-    "google",
-    "late",
-    "sent"
-   ],
-   "at": "2026-12-04T15:54:39.961832+00:00",
-   "url": "reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai"
-  },
   {
    "sig": [
     "syntax",
@@ -10687,25 +10683,30 @@
    ],
    "at": "2026-12-22T11:54:01.582384+00:00",
    "url": "tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other"
+  },
+  {
+   "sig": [
+    "3fs",
+    "address",
+    "challenges",
+    "deepseek-ai",
+    "designed",
+    "distributed",
+    "file",
+    "high-performance",
+    "inference",
+    "stars",
+    "system",
+    "today",
+    "total",
+    "training",
+    "workloads"
+   ],
+   "at": "2026-12-22T13:05:14.142939+00:00",
+   "url": "github.com/deepseek-ai/3fs"
   }
  ],
  "snapshots": {
-  "hn:50903429": [
-   91,
-   "2026-12-15T16:54:18.199044+00:00"
-  ],
-  "hn:50903761": [
-   310,
-   "2026-12-15T16:54:18.199044+00:00"
-  ],
-  "lobsters:jtfdpl": [
-   31,
-   "2026-12-15T16:54:18.199044+00:00"
-  ],
-  "tg:hacker_news_feed/134821": [
-   172,
-   "2026-12-16T01:54:08.564400+00:00"
-  ],
   "tg:hacker_news_feed/134822": [
    161,
    "2026-12-16T01:54:08.564400+00:00"
@@ -13002,22 +13003,6 @@
    155,
    "2026-12-22T09:54:11.226979+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   336,
-   "2026-12-22T11:53:59.409714+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1088,
-   "2026-12-22T11:53:59.409714+00:00"
-  ],
-  "gh:deepseek-ai/3FS": [
-   568,
-   "2026-12-22T11:53:59.409714+00:00"
-  ],
-  "hn:50999499": [
-   838,
-   "2026-12-22T11:53:59.409714+00:00"
-  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57oqmdfvc2m": [
    10,
    "2026-12-22T10:54:07.041382+00:00"
@@ -13030,65 +13015,97 @@
    132,
    "2026-12-22T10:54:07.041382+00:00"
   ],
-  "tg:hacker_news_feed/135066": [
-   192,
+  "gh:nextlevelbuilder/ui-ux-pro-max-skill": [
+   415,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "hn:50999499": [
+   838,
    "2026-12-22T11:53:59.409714+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57roi6wzc2w": [
    8,
    "2026-12-22T11:53:59.409714+00:00"
   ],
-  "tg:hacker_news_feed/135069": [
-   185,
-   "2026-12-22T11:53:59.409714+00:00"
-  ],
-  "tg:hacker_news_feed/135071": [
-   168,
-   "2026-12-22T11:53:59.409714+00:00"
-  ],
-  "tg:hacker_news_feed/135073": [
-   153,
-   "2026-12-22T11:53:59.409714+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
-   97,
-   "2026-12-22T11:53:59.409714+00:00"
-  ],
-  "hn:51001491": [
-   105,
-   "2026-12-22T11:53:59.409714+00:00"
-  ],
   "lobsters:xl2iuk": [
    63,
    "2026-12-22T11:53:59.409714+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   336,
+   "2026-12-22T12:54:15.135761+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1088,
+   "2026-12-22T12:54:15.135761+00:00"
+  ],
+  "gh:deepseek-ai/3FS": [
+   568,
+   "2026-12-22T12:54:15.135761+00:00"
+  ],
+  "tg:hacker_news_feed/135066": [
+   192,
+   "2026-12-22T12:54:15.135761+00:00"
+  ],
+  "tg:hacker_news_feed/135069": [
+   186,
+   "2026-12-22T12:54:15.135761+00:00"
+  ],
+  "tg:hacker_news_feed/135071": [
+   169,
+   "2026-12-22T12:54:15.135761+00:00"
+  ],
+  "tg:hacker_news_feed/135073": [
+   153,
+   "2026-12-22T12:54:15.135761+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
+   112,
+   "2026-12-22T12:54:15.135761+00:00"
+  ],
+  "hn:51001491": [
+   116,
+   "2026-12-22T12:54:15.135761+00:00"
+  ],
   "hn:51000529": [
-   178,
-   "2026-12-22T11:53:59.409714+00:00"
+   184,
+   "2026-12-22T12:54:15.135761+00:00"
   ],
   "hn:51002321": [
-   154,
-   "2026-12-22T11:53:59.409714+00:00"
+   185,
+   "2026-12-22T12:54:15.135761+00:00"
   ],
   "tg:hacker_news_feed/135080": [
    162,
-   "2026-12-22T11:53:59.409714+00:00"
+   "2026-12-22T12:54:15.135761+00:00"
   ],
   "tg:hacker_news_feed/135081": [
    150,
-   "2026-12-22T11:53:59.409714+00:00"
+   "2026-12-22T12:54:15.135761+00:00"
   ],
   "gh:NVIDIA/NOCA": [
    3282,
-   "2026-12-22T11:53:59.409714+00:00"
-  ],
-  "gh:nextlevelbuilder/ui-ux-pro-max-skill": [
-   415,
-   "2026-12-22T10:54:07.041382+00:00"
+   "2026-12-22T12:54:15.135761+00:00"
   ],
   "gh:hacksider/Deep-Live-Cam": [
    412,
-   "2026-12-22T11:53:59.409714+00:00"
+   "2026-12-22T12:54:15.135761+00:00"
+  ],
+  "hn:51001954": [
+   73,
+   "2026-12-22T12:54:15.135761+00:00"
+  ],
+  "hn:51000342": [
+   73,
+   "2026-12-22T12:54:15.135761+00:00"
+  ],
+  "lobsters:xplxoo": [
+   25,
+   "2026-12-22T12:54:15.135761+00:00"
+  ],
+  "tg:hacker_news_feed/135082": [
+   150,
+   "2026-12-22T12:54:15.135761+00:00"
   ]
  },
  "skips": {
@@ -13108,7 +13125,7 @@
   "vc.ru": 3,
   "Hi-Tech Mail": 12,
   "Slashdot": 8,
-  "The Register": 12,
+  "The Register": 13,
   "Google AI": 1,
   "Neowin": 1,
   "TechSpot": 2,
@@ -13162,7 +13179,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 51,
+  "GitHub Trending": 52,
   "Hacker News Feed": 134
  },
  "last_post": {
@@ -13208,23 +13225,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-22T11:05:11.828731+00:00",
+  "GitHub Trending": "2026-12-22T13:05:14.143052+00:00",
   "Hacker News Feed": "2026-12-22T10:05:08.669828+00:00"
  },
  "posts": {
-  "92": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "title": "ابزار طراحی نمودار برای دستیابی به خروجی‌های HTML و SVG در هوش مصنوعی",
-   "url": "https://github.com/cathrynlavery/diagram-design",
-   "at": "2026-11-21T01:54:10.279232+00:00",
-   "votes": {},
-   "message_id": 1670,
-   "chat_id": -1004399820759
-  },
   "93": {
    "label": "404 Media",
    "pool": "viral",
@@ -18830,8 +18834,22 @@
    "votes": {},
    "message_id": 2100,
    "chat_id": -1004399820759
+  },
+  "492": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "LLM"
+   ],
+   "title": "معرفی سیستم فایل توزیع‌شده 3FS برای بهینه‌سازی آموزش و استنتاج هوش مصنوعی",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "at": "2026-12-22T12:54:18.312418+00:00",
+   "votes": {},
+   "message_id": 2101,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 492,
+ "next_post_id": 493,
  "last_update_id": 276814760
 }
