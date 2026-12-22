@@ -1,7 +1,5 @@
 {
  "seen": [
-  "b3df08c417f31eb64a7152e8594eedb8",
-  "https://www.techspot.com/news/114397-smart-screwdriver-uses-camera-ai-identify-screws-set.html",
   "6ae4b3341f3fe0a242c4a038",
   "6ae4a64c4075b5f5ef4aa641",
   "https://www.neowin.net/deals/bose-quietcomfort-2nd-gen-wireless-headphones-drop-to-their-lowest-price-yet/",
@@ -2999,18 +2997,20 @@
   "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
   "https://science.slashdot.org/story/26/12/22/0013203/spacex-launches-starship-aiming-for-first-double-catch?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "gh:deepseek-ai/3FS",
-  "hn:51005157"
+  "hn:51005157",
+  "TheNextWeb=4bdbb491717f19995da1ee690f91ade1",
+  "https://www.theverge.com/?p=1060746"
  ],
  "posted": {
   "viral": 1185,
-  "editorial": 1185
+  "editorial": 1186
  },
  "recent_labels": [
-  "Hacker News Feed",
   "GitHub Trending",
   "Slashdot",
   "GitHub Trending",
-  "Hacker News"
+  "Hacker News",
+  "The Next Web"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5408,21 +5408,22 @@
     "TECH"
    ],
    "at": "2026-12-22T14:19:17.071648+00:00"
+  },
+  {
+   "title": "پایان کار مرورگر Arc و تمرکز The Browser Company بر Dia",
+   "url": "https://thenextweb.com/news/arc-browser-shut-down-browser-company-dia-data-deleted",
+   "source": "The Next Web",
+   "label": "The Next Web",
+   "pool": "editorial",
+   "score": 0.3364,
+   "topics": [
+    "TECH",
+    "BROWSER"
+   ],
+   "at": "2026-12-22T15:05:23.591345+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "ads",
-    "android",
-    "bloat",
-    "cleanyourtv",
-    "google",
-    "remove"
-   ],
-   "at": "2026-12-04T18:04:54.803859+00:00",
-   "url": "cleanyour.tv"
-  },
   {
    "sig": [
     "asking",
@@ -10721,33 +10722,26 @@
    ],
    "at": "2026-12-22T14:19:17.071648+00:00",
    "url": "developer.bosch-homecomfortgroup.com"
+  },
+  {
+   "sig": [
+    "age",
+    "arc",
+    "browser",
+    "cites",
+    "dead",
+    "down",
+    "everywhere",
+    "maker",
+    "security",
+    "shuts",
+    "today"
+   ],
+   "at": "2026-12-22T15:05:23.591345+00:00",
+   "url": "thenextweb.com/news/arc-browser-shut-down-browser-company-dia-data-deleted"
   }
  ],
  "snapshots": {
-  "hn:50905670": [
-   73,
-   "2026-12-16T01:54:08.564400+00:00"
-  ],
-  "hn:50905666": [
-   551,
-   "2026-12-16T01:54:08.564400+00:00"
-  ],
-  "tg:hacker_news_feed/134838": [
-   156,
-   "2026-12-16T01:54:08.564400+00:00"
-  ],
-  "hn:50906074": [
-   1426,
-   "2026-12-16T02:54:30.477845+00:00"
-  ],
-  "hn:50912948": [
-   286,
-   "2026-12-16T02:54:30.477845+00:00"
-  ],
-  "hn:50906352": [
-   457,
-   "2026-12-16T02:54:30.477845+00:00"
-  ],
   "hn:50906326": [
    59,
    "2026-12-16T02:54:30.477845+00:00"
@@ -13048,81 +13042,105 @@
    73,
    "2026-12-22T12:54:15.135761+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   336,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1088,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "tg:hacker_news_feed/135066": [
-   192,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "tg:hacker_news_feed/135069": [
-   187,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "tg:hacker_news_feed/135071": [
-   171,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "tg:hacker_news_feed/135073": [
-   154,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
-   130,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "hn:51001491": [
-   133,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "hn:51002321": [
-   221,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "tg:hacker_news_feed/135080": [
-   164,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "tg:hacker_news_feed/135081": [
-   150,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "gh:NVIDIA/NOCA": [
-   2494,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "gh:hacksider/Deep-Live-Cam": [
-   412,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "hn:51001954": [
-   75,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "lobsters:xplxoo": [
-   28,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "tg:hacker_news_feed/135082": [
-   150,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
   "hn:51005157": [
    178,
    "2026-12-22T13:54:03.241079+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   336,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1088,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "tg:hacker_news_feed/135066": [
+   192,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "tg:hacker_news_feed/135069": [
+   188,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "tg:hacker_news_feed/135071": [
+   172,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "tg:hacker_news_feed/135073": [
+   155,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
+   161,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "hn:51001491": [
+   149,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "hn:51002321": [
+   256,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "tg:hacker_news_feed/135080": [
+   164,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "tg:hacker_news_feed/135081": [
+   150,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "gh:NVIDIA/NOCA": [
+   2494,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "gh:hacksider/Deep-Live-Cam": [
+   412,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "hn:51001954": [
+   76,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "lobsters:xplxoo": [
+   30,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "tg:hacker_news_feed/135082": [
+   150,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
   "lobsters:givqzm": [
-   26,
-   "2026-12-22T13:54:03.241079+00:00"
+   28,
+   "2026-12-22T14:54:29.699616+00:00"
   ],
   "tg:hacker_news_feed/135084": [
-   152,
-   "2026-12-22T13:54:03.241079+00:00"
+   153,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "hn:51006911": [
+   86,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "tg:hacker_news_feed/135085": [
+   156,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bcbu5l3r2c": [
+   90,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bba6crmk2g": [
+   146,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5b7kzk6gc2o": [
+   277,
+   "2026-12-22T14:54:29.699616+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5a7rs72d62a": [
+   61,
+   "2026-12-22T14:54:29.699616+00:00"
   ]
  },
  "skips": {
@@ -13176,7 +13194,7 @@
   "InfoQ": 20,
   "The Register": 33,
   "Phoronix": 31,
-  "The Next Web": 36,
+  "The Next Web": 37,
   "Android Police": 21,
   "Ars Technica": 2,
   "Simon Willison": 8,
@@ -13222,7 +13240,7 @@
   "InfoQ": "2026-12-19T11:04:56.189520+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
   "Phoronix": "2026-12-20T11:05:09.417462+00:00",
-  "The Next Web": "2026-12-21T15:06:12.798001+00:00",
+  "The Next Web": "2026-12-22T15:05:23.591486+00:00",
   "Android Police": "2026-12-20T05:04:55.453522+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-21T02:05:47.722919+00:00",
@@ -13246,20 +13264,6 @@
   "Hacker News Feed": "2026-12-22T10:05:08.669828+00:00"
  },
  "posts": {
-  "94": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "OPENSOURCE"
-   ],
-   "title": "معرفی پلتفرم AFFiNE به عنوان جایگزین متن‌باز برای Notion و Miro",
-   "url": "https://github.com/toeverything/AFFiNE",
-   "at": "2026-11-21T03:54:19.287035+00:00",
-   "votes": {},
-   "message_id": 1672,
-   "chat_id": -1004399820759
-  },
   "95": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18864,8 +18868,22 @@
    "votes": {},
    "message_id": 2102,
    "chat_id": -1004399820759
+  },
+  "494": {
+   "label": "The Next Web",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "BROWSER"
+   ],
+   "title": "پایان کار مرورگر Arc و تمرکز The Browser Company بر Dia",
+   "url": "https://thenextweb.com/news/arc-browser-shut-down-browser-company-dia-data-deleted",
+   "at": "2026-12-22T14:54:31.241887+00:00",
+   "votes": {},
+   "message_id": 2103,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 494,
+ "next_post_id": 495,
  "last_update_id": 276814760
 }
