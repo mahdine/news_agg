@@ -1,19 +1,5 @@
 {
  "seen": [
-  "https://www.neowin.net/news/microsoft-edge-getting-a-feature-that-will-make-launching-the-browser-faster/",
-  "https://9to5mac.com/?p=1076731",
-  "https://9to5mac.com/?p=1076736",
-  "https://science.slashdot.org/story/26/10/30/2344228/googles-first-data-center-satellite-is-online-and-writing-poetry?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "https://techcrunch.com/?p=3183584",
-  "https://www.theverge.com/?p=1023528",
-  "9eLgKjpZmUV3H8ghjGCLtC",
-  "https://www.neowin.net/deals/asus-rog-peltas-price-crashes-to-79-in-latest-deal-39-discount/",
-  "fdf076d915bb342bf55bfb887a1bcf2f",
-  "d4cf6f9632c15f55a5f5b75d832757ed",
-  "https://www.theverge.com/?p=1023649",
-  "https://techcrunch.com/?p=3183738",
-  "https://techcrunch.com/?p=3183862",
-  "https://www.androidpolice.com/bose-quietcomfort-headphones-for-199-is-a-price-we-didnt-see-coming/",
   "https://www.infoq.com/news/2026/10/localstack-azure-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "https://www.theregister.com/a/5306499",
   "https://www.neowin.net/news/here-are-all-the-new-features-microsoft-added-to-intune-in-october-2026/",
@@ -2999,18 +2985,32 @@
   "https://www.neowin.net/news/openai-introduces-gpt-ada-a-powerful-new-ai-model-you-cant-access-yet/",
   "tg:hacker_news_feed/135062",
   "tg:hacker_news_feed/135063",
-  "hn:50997270"
+  "hn:50997270",
+  "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "hn:50999634",
+  "hn:50999227",
+  "hn:50995718",
+  "hn:50995436",
+  "tg:hacker_news_feed/135055",
+  "tg:hacker_news_feed/135059",
+  "tg:hacker_news_feed/135064",
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n57q5663m22m",
+  "https://techcrunch.com/?p=3201963",
+  "1486178",
+  "https://www.neowin.net/news/anthropic-launches-claude-opus-56-and-sonnet-56-raises-holiday-usage-limits/",
+  "https://9to5mac.com/?p=1091022",
+  "TheNextWeb=f5e9fe6d78bf73228dd1b263395189c4"
  ],
  "posted": {
   "viral": 1178,
-  "editorial": 1180
+  "editorial": 1181
  },
  "recent_labels": [
-  "The Next Web",
   "LangChain Blog",
   "GitHub Trending",
   "Slashdot",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Simon Willison RSS"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5252,21 +5252,22 @@
     "SECURITY"
    ],
    "at": "2026-12-22T01:54:07.338659+00:00"
+  },
+  {
+   "title": "عرضه‌ی مدل‌های جدید Claude 5.6 و محدودیت‌های جنجالی Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "source": "Simon Willison RSS",
+   "label": "Simon Willison RSS",
+   "pool": "editorial",
+   "score": 0.97881,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-22T03:05:06.070808+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "emulator",
-    "hindustani",
-    "sad",
-    "terminal",
-    "type",
-    "very"
-   ],
-   "at": "2026-12-04T05:04:57.928016+00:00",
-   "url": "ankursethi.com/blog/terminal-emulators-complex-scripts"
-  },
   {
    "sig": [
     "alter",
@@ -10499,21 +10500,44 @@
    ],
    "at": "2026-12-22T01:54:07.338659+00:00",
    "url": "cgd.pt"
+  },
+  {
+   "sig": [
+    "5.6",
+    "anthropic",
+    "biology",
+    "blocks",
+    "card",
+    "claude",
+    "cryptography",
+    "details",
+    "enhanced",
+    "here",
+    "holiday",
+    "launches",
+    "let",
+    "limits",
+    "models",
+    "opus",
+    "pdf",
+    "provided",
+    "raises",
+    "releases",
+    "restrictions",
+    "skills",
+    "sonnet",
+    "system",
+    "tokenizer",
+    "upgrades",
+    "usage",
+    "work",
+    "write"
+   ],
+   "at": "2026-12-22T03:05:06.070808+00:00",
+   "url": "simonwillison.net/2026/dec/21/claude-5-6"
   }
  ],
  "snapshots": {
-  "hn:50897868": [
-   79,
-   "2026-12-15T09:53:52.815782+00:00"
-  ],
-  "gh:abhinavxd/libredesk": [
-   768,
-   "2026-12-15T10:54:10.343716+00:00"
-  ],
-  "gh:Alishahryar1/free-claude-code": [
-   496,
-   "2026-12-15T10:54:10.343716+00:00"
-  ],
   "gh:Genymobile/scrcpy": [
    174,
    "2026-12-15T10:54:10.343716+00:00"
@@ -12678,22 +12702,6 @@
    25,
    "2026-12-21T17:54:14.243602+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   442,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1134,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "gh:debpalash/VoiceStudio": [
-   1640,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "gh:HuskerMinion/techo5": [
-   159,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
   "tg:hacker_news_feed/135037": [
    157,
    "2026-12-22T01:54:04.404712+00:00"
@@ -12706,160 +12714,8 @@
    496,
    "2026-12-22T01:54:04.404712+00:00"
   ],
-  "tg:hacker_news_feed/135041": [
-   212,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n56tbng2yskx": [
-   158,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50992330": [
-   447,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "tg:hacker_news_feed/135042": [
-   173,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "tg:hacker_news_feed/135043": [
-   163,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "gh:deepseek-ai/3FS": [
-   396,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n56u7bxizw2b": [
-   100,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n56x23qk2k2t": [
-   17,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "tg:hacker_news_feed/135045": [
-   155,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n56xzidha22o": [
-   144,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50999634": [
-   70,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50999499": [
-   70,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50999227": [
-   1225,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50998128": [
-   263,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50997945": [
-   67,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
   "hn:50997270": [
    390,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50997263": [
-   229,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50997088": [
-   900,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50996047": [
-   539,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50995718": [
-   3275,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50995436": [
-   177,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50995231": [
-   265,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50994725": [
-   572,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50994523": [
-   182,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50994499": [
-   193,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50994244": [
-   1261,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50994007": [
-   632,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50993159": [
-   283,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "hn:50992860": [
-   60,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "tg:hacker_news_feed/135048": [
-   154,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "tg:hacker_news_feed/135050": [
-   163,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "tg:hacker_news_feed/135052": [
-   220,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "tg:hacker_news_feed/135053": [
-   174,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "tg:hacker_news_feed/135055": [
-   257,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "tg:hacker_news_feed/135057": [
-   168,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "tg:hacker_news_feed/135058": [
-   153,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "tg:hacker_news_feed/135059": [
-   195,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "tg:hacker_news_feed/135060": [
-   182,
-   "2026-12-22T01:54:04.404712+00:00"
-  ],
-  "tg:hacker_news_feed/135061": [
-   166,
    "2026-12-22T01:54:04.404712+00:00"
   ],
   "tg:hacker_news_feed/135062": [
@@ -12870,37 +12726,217 @@
    157,
    "2026-12-22T01:54:04.404712+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   442,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1134,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "gh:debpalash/VoiceStudio": [
+   1640,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "gh:HuskerMinion/techo5": [
+   159,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135041": [
+   212,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n56tbng2yskx": [
+   163,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50992330": [
+   455,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135042": [
+   173,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135043": [
+   163,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "gh:deepseek-ai/3FS": [
+   396,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n56u7bxizw2b": [
+   100,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n56x23qk2k2t": [
+   17,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135045": [
+   155,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n56xzidha22o": [
+   144,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50999634": [
+   176,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50999499": [
+   210,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50999227": [
+   1556,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50998128": [
+   315,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50997945": [
+   66,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50997263": [
+   252,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50997088": [
+   979,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50996047": [
+   594,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50995718": [
+   3363,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50995436": [
+   177,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50995231": [
+   292,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50994725": [
+   575,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50994523": [
+   221,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50994499": [
+   198,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50994244": [
+   1267,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50994007": [
+   669,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50993159": [
+   288,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50992860": [
+   60,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135048": [
+   154,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135050": [
+   163,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135052": [
+   220,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135053": [
+   175,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135055": [
+   259,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135057": [
+   169,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135058": [
+   153,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135059": [
+   198,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135060": [
+   183,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135061": [
+   168,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
   "tg:hacker_news_feed/135064": [
-   245,
-   "2026-12-22T01:54:04.404712+00:00"
+   250,
+   "2026-12-22T02:54:08.756433+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n573k6vsok2c": [
-   178,
-   "2026-12-22T01:54:04.404712+00:00"
+   185,
+   "2026-12-22T02:54:08.756433+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n57q5663m22m": [
-   41,
-   "2026-12-22T01:54:04.404712+00:00"
+   42,
+   "2026-12-22T02:54:08.756433+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n57bv5omi22h": [
-   119,
-   "2026-12-22T01:54:04.404712+00:00"
+   120,
+   "2026-12-22T02:54:08.756433+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n56zzbgtys22": [
    70,
-   "2026-12-22T01:54:04.404712+00:00"
+   "2026-12-22T02:54:08.756433+00:00"
   ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n57mpx5cdc2l": [
-   190,
-   "2026-12-22T01:54:04.404712+00:00"
+   200,
+   "2026-12-22T02:54:08.756433+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57oqmdfvc2m": [
    6,
-   "2026-12-22T01:54:04.404712+00:00"
+   "2026-12-22T02:54:08.756433+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57i245z6n22": [
    7,
-   "2026-12-22T01:54:04.404712+00:00"
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50997969": [
+   53,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "hn:50995849": [
+   92,
+   "2026-12-22T02:54:08.756433+00:00"
+  ],
+  "tg:hacker_news_feed/135065": [
+   158,
+   "2026-12-22T02:54:08.756433+00:00"
   ]
  },
  "skips": {
@@ -12958,7 +12994,7 @@
   "Android Police": 21,
   "Ars Technica": 2,
   "Simon Willison": 8,
-  "Simon Willison RSS": 7,
+  "Simon Willison RSS": 8,
   "vc.ru": 17,
   "SecurityWeek": 18,
   "Hi-Tech Mail": 53,
@@ -13004,7 +13040,7 @@
   "Android Police": "2026-12-20T05:04:55.453522+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-21T02:05:47.722919+00:00",
-  "Simon Willison RSS": "2026-12-21T13:05:09.727580+00:00",
+  "Simon Willison RSS": "2026-12-22T03:05:06.070938+00:00",
   "vc.ru": "2026-12-18T07:05:05.871290+00:00",
   "SecurityWeek": "2026-11-13T15:54:47.415043+00:00",
   "Hi-Tech Mail": "2026-12-19T05:05:05.105200+00:00",
@@ -13024,20 +13060,6 @@
   "Hacker News Feed": "2026-12-22T01:54:07.338777+00:00"
  },
  "posts": {
-  "82": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "PYTHON"
-   ],
-   "title": "پروژه CLI-Anything برای تعامل هوش مصنوعی با نرم‌افزارهای دسکتاپ",
-   "url": "https://github.com/HKUDS/CLI-Anything",
-   "at": "2026-11-20T08:53:56.667680+00:00",
-   "votes": {},
-   "message_id": 1659,
-   "chat_id": -1004399820759
-  },
   "83": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -18641,8 +18663,22 @@
    "votes": {},
    "message_id": 2090,
    "chat_id": -1004399820759
+  },
+  "482": {
+   "label": "Simon Willison RSS",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "عرضه‌ی مدل‌های جدید Claude 5.6 و محدودیت‌های جنجالی Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "at": "2026-12-22T02:54:10.469222+00:00",
+   "votes": {},
+   "message_id": 2091,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 482,
+ "next_post_id": 483,
  "last_update_id": 276814760
 }
