@@ -1,8 +1,5 @@
 {
  "seen": [
-  "TheNextWeb=1d50906718dbdc31ad6ebd19ddabb7aa",
-  "https://www.theregister.com/a/5306103",
-  "3XFZaPvnPsDEawqTkmnJjW",
   "https://www.neowin.net/reviews/call-of-duty-modern-warfare-4-review-absolute-cinema/",
   "https://www.androidpolice.com/galaxy-pause-point-alternative/",
   "6ae4e6ac964b916949bd58ed",
@@ -2999,18 +2996,21 @@
   "1873810460179add10e322f5f5144f80",
   "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
   "tg:hacker_news_feed/135078",
-  "hn:51000025"
+  "hn:51000025",
+  "https://www.techspot.com/news/115063-jensen-huang-tells-nvidia-employees-you-down-read.html",
+  "TheNextWeb=334f356196d1b22e0178f36a36c44370",
+  "gh:nextlevelbuilder/ui-ux-pro-max-skill"
  ],
  "posted": {
-  "viral": 1182,
+  "viral": 1183,
   "editorial": 1184
  },
  "recent_labels": [
-  "Tom's Hardware",
   "9to5Mac",
   "Hacker News Feed",
   "The Hacker News",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5356,20 +5356,22 @@
     "LLM"
    ],
    "at": "2026-12-22T10:05:08.669708+00:00"
+  },
+  {
+   "title": "ابزار هوش مصنوعی برای طراحی خودکار سیستم‌های رابط کاربری",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 1.68834,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-22T11:05:11.828616+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "almost",
-    "emudhra",
-    "found",
-    "key",
-    "private"
-   ],
-   "at": "2026-12-04T13:04:57.040470+00:00",
-   "url": "blog.hboeck.de/archives/910-how-i-almost-found-the-emudhra-d4-private-key"
-  },
   {
    "sig": [
     "agents",
@@ -10643,25 +10645,30 @@
    ],
    "at": "2026-12-22T10:05:08.669708+00:00",
    "url": "mesmer.tools/free-tools/tts-generator"
+  },
+  {
+   "sig": [
+    "across",
+    "building",
+    "design",
+    "intelligence",
+    "multiple",
+    "nextlevelbuilder",
+    "platforms",
+    "professional",
+    "provides",
+    "python",
+    "skill",
+    "stars",
+    "today",
+    "total",
+    "ui-ux-pro-max-skill"
+   ],
+   "at": "2026-12-22T11:05:11.828616+00:00",
+   "url": "github.com/nextlevelbuilder/ui-ux-pro-max-skill"
   }
  ],
  "snapshots": {
-  "hn:50903585": [
-   807,
-   "2026-12-15T16:54:18.199044+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4pozfocfr2f": [
-   350,
-   "2026-12-15T16:54:18.199044+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4plixmfhs2y": [
-   392,
-   "2026-12-15T16:54:18.199044+00:00"
-  ],
-  "hn:50905789": [
-   285,
-   "2026-12-15T16:54:18.199044+00:00"
-  ],
   "hn:50903429": [
    91,
    "2026-12-15T16:54:18.199044+00:00"
@@ -12946,28 +12953,12 @@
    32,
    "2026-12-22T08:54:08.173163+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   442,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1134,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
   "gh:debpalash/VoiceStudio": [
    1640,
    "2026-12-22T09:54:11.226979+00:00"
   ],
   "gh:HuskerMinion/techo5": [
    159,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "gh:deepseek-ai/3FS": [
-   396,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "hn:50999499": [
-   750,
    "2026-12-22T09:54:11.226979+00:00"
   ],
   "tg:hacker_news_feed/135061": [
@@ -12978,73 +12969,105 @@
    241,
    "2026-12-22T09:54:11.226979+00:00"
   ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57oqmdfvc2m": [
-   10,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
   "hn:51000025": [
    228,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "hn:50999149": [
-   155,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "hn:50998800": [
-   125,
    "2026-12-22T09:54:11.226979+00:00"
   ],
   "hn:50998337": [
    110,
    "2026-12-22T09:54:11.226979+00:00"
   ],
-  "tg:hacker_news_feed/135066": [
-   186,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57roi6wzc2w": [
-   8,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "tg:hacker_news_feed/135069": [
-   183,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "tg:hacker_news_feed/135071": [
-   166,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "tg:hacker_news_feed/135073": [
-   151,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
-   75,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "hn:51001491": [
-   88,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "lobsters:xl2iuk": [
-   47,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "hn:51000529": [
-   177,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "hn:51002321": [
-   82,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
   "tg:hacker_news_feed/135078": [
    155,
    "2026-12-22T09:54:11.226979+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   442,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1134,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "gh:deepseek-ai/3FS": [
+   396,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "hn:50999499": [
+   802,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57oqmdfvc2m": [
+   10,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "hn:50999149": [
+   155,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "hn:50998800": [
+   132,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "tg:hacker_news_feed/135066": [
+   191,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57roi6wzc2w": [
+   8,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "tg:hacker_news_feed/135069": [
+   184,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "tg:hacker_news_feed/135071": [
+   166,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "tg:hacker_news_feed/135073": [
+   152,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
+   88,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "hn:51001491": [
+   96,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "lobsters:xl2iuk": [
+   58,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "hn:51000529": [
+   177,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "hn:51002321": [
+   120,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
   "tg:hacker_news_feed/135080": [
-   157,
-   "2026-12-22T09:54:11.226979+00:00"
+   158,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "tg:hacker_news_feed/135081": [
+   150,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "gh:NVIDIA/NOCA": [
+   3282,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "gh:nextlevelbuilder/ui-ux-pro-max-skill": [
+   415,
+   "2026-12-22T10:54:07.041382+00:00"
+  ],
+  "gh:hacksider/Deep-Live-Cam": [
+   412,
+   "2026-12-22T10:54:07.041382+00:00"
   ]
  },
  "skips": {
@@ -13067,7 +13090,7 @@
   "The Register": 12,
   "Google AI": 1,
   "Neowin": 1,
-  "TechSpot": 1,
+  "TechSpot": 2,
   "9to5Mac": 9,
   "Engadget": 4,
   "antirez": 2,
@@ -13118,7 +13141,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 50,
+  "GitHub Trending": 51,
   "Hacker News Feed": 134
  },
  "last_post": {
@@ -13164,25 +13187,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-21T17:05:32.598139+00:00",
+  "GitHub Trending": "2026-12-22T11:05:11.828731+00:00",
   "Hacker News Feed": "2026-12-22T10:05:08.669828+00:00"
  },
  "posts": {
-  "90": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "APPLE",
-    "BROWSER"
-   ],
-   "title": "محدودیت‌های اپل برای استفاده از موتورهای مرورگر غیر از WebKit در iOS",
-   "url": "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/",
-   "at": "2026-11-20T16:53:57.364417+00:00",
-   "votes": {},
-   "message_id": 1668,
-   "chat_id": -1004399820759
-  },
   "91": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18786,8 +18794,22 @@
    "votes": {},
    "message_id": 2098,
    "chat_id": -1004399820759
+  },
+  "490": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "ابزار هوش مصنوعی برای طراحی خودکار سیستم‌های رابط کاربری",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "at": "2026-12-22T10:54:17.661443+00:00",
+   "votes": {},
+   "message_id": 2099,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 490,
+ "next_post_id": 491,
  "last_update_id": 276814760
 }
