@@ -1,10 +1,5 @@
 {
  "seen": [
-  "6ae4b3341f3fe0a242c4a038",
-  "6ae4a64c4075b5f5ef4aa641",
-  "https://www.neowin.net/deals/bose-quietcomfort-2nd-gen-wireless-headphones-drop-to-their-lowest-price-yet/",
-  "hn:50314666",
-  "hn:50315226",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz6bityenn2n",
   "hn:50315990",
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3mz6g4uyhss2e",
@@ -2999,18 +2994,23 @@
   "gh:deepseek-ai/3FS",
   "hn:51005157",
   "TheNextWeb=4bdbb491717f19995da1ee690f91ade1",
-  "https://www.theverge.com/?p=1060746"
+  "https://www.theverge.com/?p=1060746",
+  "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+  "https://www.theregister.com/a/5318126",
+  "1486465",
+  "https://www.androidpolice.com/google-pushes-another-massive-google-home-update-before-christmas/",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bcbu5l3r2c"
  ],
  "posted": {
-  "viral": 1185,
+  "viral": 1186,
   "editorial": 1186
  },
  "recent_labels": [
-  "GitHub Trending",
   "Slashdot",
   "GitHub Trending",
   "Hacker News",
-  "The Next Web"
+  "The Next Web",
+  "404 Media"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5421,20 +5421,23 @@
     "BROWSER"
    ],
    "at": "2026-12-22T15:05:23.591345+00:00"
+  },
+  {
+   "title": "نفوذ پیام‌های تولیدشده با هوش مصنوعی به پیام‌رسان‌های امن",
+   "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+   "source": "404media.co",
+   "label": "404 Media",
+   "pool": "viral",
+   "score": 0.72359,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-22T16:08:47.107591+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "asking",
-    "discovery",
-    "dot",
-    "openai",
-    "without"
-   ],
-   "at": "2026-12-05T02:05:17.879907+00:00",
-   "url": "echo.ls/dots-cwc"
-  },
   {
    "sig": [
     "broken",
@@ -10739,25 +10742,24 @@
    ],
    "at": "2026-12-22T15:05:23.591345+00:00",
    "url": "thenextweb.com/news/arc-browser-shut-down-browser-company-dia-data-deleted"
+  },
+  {
+   "sig": [
+    "account",
+    "away",
+    "even",
+    "inundated",
+    "island",
+    "people",
+    "signal",
+    "talk",
+    "using"
+   ],
+   "at": "2026-12-22T16:08:47.107591+00:00",
+   "url": "404media.co/please-stop-talking-to-me-with-ai"
   }
  ],
  "snapshots": {
-  "hn:50906326": [
-   59,
-   "2026-12-16T02:54:30.477845+00:00"
-  ],
-  "hn:50906148": [
-   285,
-   "2026-12-16T02:54:30.477845+00:00"
-  ],
-  "hn:50906026": [
-   147,
-   "2026-12-16T02:54:30.477845+00:00"
-  ],
-  "hn:50905945": [
-   108,
-   "2026-12-16T02:54:30.477845+00:00"
-  ],
   "hn:50905886": [
    201,
    "2026-12-16T02:54:30.477845+00:00"
@@ -13046,101 +13048,117 @@
    178,
    "2026-12-22T13:54:03.241079+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   336,
-   "2026-12-22T14:54:29.699616+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1088,
-   "2026-12-22T14:54:29.699616+00:00"
-  ],
   "tg:hacker_news_feed/135066": [
    192,
-   "2026-12-22T14:54:29.699616+00:00"
-  ],
-  "tg:hacker_news_feed/135069": [
-   188,
-   "2026-12-22T14:54:29.699616+00:00"
-  ],
-  "tg:hacker_news_feed/135071": [
-   172,
-   "2026-12-22T14:54:29.699616+00:00"
-  ],
-  "tg:hacker_news_feed/135073": [
-   155,
-   "2026-12-22T14:54:29.699616+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
-   161,
    "2026-12-22T14:54:29.699616+00:00"
   ],
   "hn:51001491": [
    149,
    "2026-12-22T14:54:29.699616+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   336,
+   "2026-12-22T15:54:12.226065+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1088,
+   "2026-12-22T15:54:12.226065+00:00"
+  ],
+  "tg:hacker_news_feed/135069": [
+   189,
+   "2026-12-22T15:54:12.226065+00:00"
+  ],
+  "tg:hacker_news_feed/135071": [
+   172,
+   "2026-12-22T15:54:12.226065+00:00"
+  ],
+  "tg:hacker_news_feed/135073": [
+   155,
+   "2026-12-22T15:54:12.226065+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
+   213,
+   "2026-12-22T15:54:12.226065+00:00"
+  ],
   "hn:51002321": [
-   256,
-   "2026-12-22T14:54:29.699616+00:00"
+   285,
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "tg:hacker_news_feed/135080": [
-   164,
-   "2026-12-22T14:54:29.699616+00:00"
+   166,
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "tg:hacker_news_feed/135081": [
    150,
-   "2026-12-22T14:54:29.699616+00:00"
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "gh:NVIDIA/NOCA": [
    2494,
-   "2026-12-22T14:54:29.699616+00:00"
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "gh:hacksider/Deep-Live-Cam": [
    412,
-   "2026-12-22T14:54:29.699616+00:00"
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "hn:51001954": [
-   76,
-   "2026-12-22T14:54:29.699616+00:00"
+   80,
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "lobsters:xplxoo": [
    30,
-   "2026-12-22T14:54:29.699616+00:00"
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "tg:hacker_news_feed/135082": [
    150,
-   "2026-12-22T14:54:29.699616+00:00"
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "lobsters:givqzm": [
-   28,
-   "2026-12-22T14:54:29.699616+00:00"
+   32,
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "tg:hacker_news_feed/135084": [
    153,
-   "2026-12-22T14:54:29.699616+00:00"
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "hn:51006911": [
-   86,
-   "2026-12-22T14:54:29.699616+00:00"
+   253,
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "tg:hacker_news_feed/135085": [
-   156,
-   "2026-12-22T14:54:29.699616+00:00"
+   158,
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bcbu5l3r2c": [
-   90,
-   "2026-12-22T14:54:29.699616+00:00"
+   288,
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bba6crmk2g": [
-   146,
-   "2026-12-22T14:54:29.699616+00:00"
+   235,
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5b7kzk6gc2o": [
-   277,
-   "2026-12-22T14:54:29.699616+00:00"
+   346,
+   "2026-12-22T15:54:12.226065+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5a7rs72d62a": [
-   61,
-   "2026-12-22T14:54:29.699616+00:00"
+   70,
+   "2026-12-22T15:54:12.226065+00:00"
+  ],
+  "lobsters:azcrgi": [
+   26,
+   "2026-12-22T15:54:12.226065+00:00"
+  ],
+  "tg:hacker_news_feed/135089": [
+   171,
+   "2026-12-22T15:54:12.226065+00:00"
+  ],
+  "tg:hacker_news_feed/135090": [
+   165,
+   "2026-12-22T15:54:12.226065+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bdsofyzh2h": [
+   95,
+   "2026-12-22T15:54:12.226065+00:00"
   ]
  },
  "skips": {
@@ -13177,7 +13195,7 @@
   "Wired": 30,
   "TechRadar": 40,
   "Slashdot": 46,
-  "404 Media": 81,
+  "404 Media": 82,
   "Xe Iaso": 6,
   "The Verge": 23,
   "Cloudflare": 3,
@@ -13223,7 +13241,7 @@
   "Wired": "2026-12-21T11:06:52.168685+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
   "Slashdot": "2026-12-22T11:54:01.582499+00:00",
-  "404 Media": "2026-12-19T07:05:09.214910+00:00",
+  "404 Media": "2026-12-22T16:08:47.107699+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
@@ -13264,20 +13282,6 @@
   "Hacker News Feed": "2026-12-22T10:05:08.669828+00:00"
  },
  "posts": {
-  "95": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "اثبات فرضیه ریمان توسط مدل‌های هوش مصنوعی Anthropic",
-   "url": "https://scottaaronson.blog/?p=10344",
-   "at": "2026-11-21T04:54:02.056127+00:00",
-   "votes": {},
-   "message_id": 1673,
-   "chat_id": -1004399820759
-  },
   "96": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18882,8 +18886,23 @@
    "votes": {},
    "message_id": 2103,
    "chat_id": -1004399820759
+  },
+  "495": {
+   "label": "404 Media",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "نفوذ پیام‌های تولیدشده با هوش مصنوعی به پیام‌رسان‌های امن",
+   "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+   "at": "2026-12-22T15:54:17.179559+00:00",
+   "votes": {},
+   "message_id": 2104,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 495,
+ "next_post_id": 496,
  "last_update_id": 276814760
 }
