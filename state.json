@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.engadget.com/2302681/everything-you-need-to-know-about-googlebooks/",
-  "mMbp6jHSp4DLaT5bDmqrTm",
-  "lobsters:1pmuy7",
   "https://thehackernews.com/2026/10/attackers-chain-three-ivanti-connect.html",
   "6ae4df5c8b1b5cec211330c0",
   "6adfbb3349cde4e309050a88",
@@ -2999,18 +2996,21 @@
   "TheNextWeb=f5e9fe6d78bf73228dd1b263395189c4",
   "hn:51000839",
   "tg:hacker_news_feed/135067",
-  "hn:51001448"
+  "hn:51001448",
+  "5t7F9QaTPBbwQNMM23LiKh",
+  "hn:50998128",
+  "tg:hacker_news_feed/135065"
  ],
  "posted": {
   "viral": 1180,
-  "editorial": 1181
+  "editorial": 1182
  },
  "recent_labels": [
-  "Slashdot",
   "Hacker News Feed",
   "Simon Willison RSS",
   "Hacker News Feed",
-  "Hacker News"
+  "Hacker News",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5291,20 +5291,22 @@
     "AI"
    ],
    "at": "2026-12-22T05:05:29.295493+00:00"
+  },
+  {
+   "title": "اتهام متا به مشارکت در بزرگ‌ترین عملیات سرقت ادبی تاریخ",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.23386,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-22T06:04:59.564315+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "chrome",
-    "connections",
-    "https",
-    "keeping",
-    "safe"
-   ],
-   "at": "2026-12-04T08:04:56.171075+00:00",
-   "url": "blog.google/security/keeping-https-connections-safe-in-chrome"
-  },
   {
    "sig": [
     "emergency",
@@ -10545,17 +10547,25 @@
    ],
    "at": "2026-12-22T05:05:29.295493+00:00",
    "url": "kevinnbass.github.io/anthropic-network-money-congress"
+  },
+  {
+   "sig": [
+    "allegedly",
+    "anna",
+    "archive",
+    "books",
+    "known",
+    "largest",
+    "meta",
+    "pirated",
+    "seeded",
+    "via"
+   ],
+   "at": "2026-12-22T06:04:59.564315+00:00",
+   "url": "tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months"
   }
  ],
  "snapshots": {
-  "hn:50899739": [
-   142,
-   "2026-12-15T12:54:06.026947+00:00"
-  ],
-  "tg:hacker_news_feed/134819": [
-   167,
-   "2026-12-15T12:54:06.026947+00:00"
-  ],
   "hn:50899701": [
    142,
    "2026-12-15T12:54:06.026947+00:00"
@@ -12768,185 +12778,193 @@
    168,
    "2026-12-22T03:54:06.521302+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   442,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1134,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "gh:debpalash/VoiceStudio": [
-   1640,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "gh:HuskerMinion/techo5": [
-   159,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "gh:deepseek-ai/3FS": [
-   396,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
   "tg:hacker_news_feed/135045": [
    156,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50999499": [
-   412,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50998128": [
-   335,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50997945": [
-   71,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50997263": [
-   296,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50997088": [
-   790,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50996047": [
-   1029,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50995231": [
-   322,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50994725": [
-   579,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50994523": [
-   260,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50994499": [
-   220,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50994244": [
-   1280,
    "2026-12-22T04:54:35.436086+00:00"
   ],
   "hn:50994007": [
    709,
    "2026-12-22T04:54:35.436086+00:00"
   ],
-  "tg:hacker_news_feed/135048": [
-   154,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "tg:hacker_news_feed/135050": [
-   163,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "tg:hacker_news_feed/135052": [
-   222,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "tg:hacker_news_feed/135053": [
-   175,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "tg:hacker_news_feed/135057": [
-   172,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "tg:hacker_news_feed/135058": [
-   153,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "tg:hacker_news_feed/135060": [
-   186,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "tg:hacker_news_feed/135061": [
-   170,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n573k6vsok2c": [
    196,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n57bv5omi22h": [
-   127,
    "2026-12-22T04:54:35.436086+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n56zzbgtys22": [
    70,
    "2026-12-22T04:54:35.436086+00:00"
   ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n57mpx5cdc2l": [
-   210,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57oqmdfvc2m": [
-   6,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57i245z6n22": [
-   7,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50997969": [
-   58,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50995849": [
-   104,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "tg:hacker_news_feed/135065": [
-   171,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:51000025": [
-   113,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50999149": [
-   145,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50998800": [
-   86,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "hn:50998337": [
-   93,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "tg:hacker_news_feed/135066": [
-   165,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57roi6wzc2w": [
-   6,
-   "2026-12-22T04:54:35.436086+00:00"
-  ],
   "hn:51001448": [
    134,
    "2026-12-22T04:54:35.436086+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   442,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1134,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "gh:debpalash/VoiceStudio": [
+   1640,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "gh:HuskerMinion/techo5": [
+   159,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "gh:deepseek-ai/3FS": [
+   396,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50999499": [
+   481,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50998128": [
+   348,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50997945": [
+   73,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50997263": [
+   314,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50997088": [
+   793,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50996047": [
+   1066,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50995231": [
+   335,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50994725": [
+   579,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50994523": [
+   288,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50994499": [
+   226,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50994244": [
+   1292,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "tg:hacker_news_feed/135048": [
+   154,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "tg:hacker_news_feed/135050": [
+   163,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "tg:hacker_news_feed/135052": [
+   225,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "tg:hacker_news_feed/135053": [
+   175,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "tg:hacker_news_feed/135057": [
+   172,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "tg:hacker_news_feed/135058": [
+   153,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "tg:hacker_news_feed/135060": [
+   191,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "tg:hacker_news_feed/135061": [
+   174,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n57bv5omi22h": [
+   128,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n57mpx5cdc2l": [
+   212,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57oqmdfvc2m": [
+   6,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57i245z6n22": [
+   7,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50997969": [
+   60,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50995849": [
+   118,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "tg:hacker_news_feed/135065": [
+   176,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:51000025": [
+   139,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50999149": [
+   145,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50998800": [
+   100,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "hn:50998337": [
+   94,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "tg:hacker_news_feed/135066": [
+   171,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57roi6wzc2w": [
+   6,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
   "lobsters:raco1t": [
-   25,
-   "2026-12-22T04:54:35.436086+00:00"
+   29,
+   "2026-12-22T05:54:03.358572+00:00"
   ],
   "tg:hacker_news_feed/135069": [
-   169,
-   "2026-12-22T04:54:35.436086+00:00"
+   174,
+   "2026-12-22T05:54:03.358572+00:00"
   ],
   "tg:hacker_news_feed/135071": [
-   155,
-   "2026-12-22T04:54:35.436086+00:00"
+   159,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "tg:hacker_news_feed/135073": [
+   150,
+   "2026-12-22T05:54:03.358572+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
+   20,
+   "2026-12-22T05:54:03.358572+00:00"
   ]
  },
  "skips": {
@@ -12989,7 +13007,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 20,
   "Lobsters": 37,
-  "Tom's Hardware": 49,
+  "Tom's Hardware": 50,
   "ZDNet": 8,
   "9to5Mac": 25,
   "EFF": 3,
@@ -13035,7 +13053,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-13T02:04:41.473262+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-21T14:19:46.010742+00:00",
+  "Tom's Hardware": "2026-12-22T06:04:59.564461+00:00",
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-20T13:05:28.653325+00:00",
   "EFF": "2026-11-14T14:54:55.707235+00:00",
@@ -13070,20 +13088,6 @@
   "Hacker News Feed": "2026-12-22T04:05:02.164596+00:00"
  },
  "posts": {
-  "85": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "title": "عملیات محرمانه برای ایمن‌سازی یخچال‌های صنعتی در بریتانیا",
-   "url": "https://www.bbc.co.uk/news/articles/c6eq49zyx7p4o",
-   "at": "2026-11-20T11:53:56.742068+00:00",
-   "votes": {},
-   "message_id": 1662,
-   "chat_id": -1004399820759
-  },
   "86": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18687,8 +18691,22 @@
    "votes": {},
    "message_id": 2093,
    "chat_id": -1004399820759
+  },
+  "485": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "اتهام متا به مشارکت در بزرگ‌ترین عملیات سرقت ادبی تاریخ",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+   "at": "2026-12-22T05:54:04.841142+00:00",
+   "votes": {},
+   "message_id": 2094,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 485,
+ "next_post_id": 486,
  "last_update_id": 276814760
 }
