@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معرفی سیستم فایل توزیع‌شده 3FS برای بهینه‌سازی آموزش و استنتاج هوش مصنوعی</title>
+<meta name="description" content="یادداشت">
+<meta property="og:type" content="article">
+<meta property="og:title" content="معرفی سیستم فایل توزیع‌شده 3FS برای بهینه‌سازی آموزش و استنتاج هوش مصنوعی">
+<meta property="og:description" content="یادداشت">
+<meta property="og:url" content="https://github.com/deepseek-ai/3FS">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/5359888d116f1ce25d8549b7bb6708675f8cd7574034c4bb1916f8f4ae04359d/deepseek-ai/3FS">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="معرفی سیستم فایل توزیع‌شده 3FS برای بهینه‌سازی آموزش و استنتاج هوش مصنوعی">
+<meta name="twitter:description" content="یادداشت">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/5359888d116f1ce25d8549b7bb6708675f8cd7574034c4bb1916f8f4ae04359d/deepseek-ai/3FS">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/5359888d116f1ce25d8549b7bb6708675f8cd7574034c4bb1916f8f4ae04359d/deepseek-ai/3FS" alt="" loading="lazy">
+<h1>معرفی سیستم فایل توزیع‌شده 3FS برای بهینه‌سازی آموزش و استنتاج هوش مصنوعی</h1>
+<p class="meta">GitHub Trending  ·  2026-12-22</p>
+<p>یادداشت</p>
+<p>در مقایسه با شاخه main، این شاخه vnext پشتیبانی از erasure coding (EC) و یک کلاینت اختصاصی KVCache را اضافه می‌کند. در حالی که KVCache قبلاً به عنوان فایل‌های معمولی ذخیره می‌شد، کلاینت جدید مستقیماً از طریق chunk API به سرویس ذخیره‌سازی دسترسی پیدا می‌کند.</p>
+<p>سیستم فایل Fire-Flyer (3FS) یک سیستم فایل توزیع‌شده با کارایی بالا است که برای پاسخگویی به چالش‌های بارهای کاری آموزش و استنتاج هوش مصنوعی طراحی شده است. این سیستم از SSDهای مدرن و شبکه‌های RDMA بهره می‌برد تا یک لایه ذخیره‌سازی اشتراکی فراهم کند که توسعه برنامه‌های توزیع‌شده را ساده می‌سازد. ویژگی‌ها و مزایای کلیدی 3FS عبارتند از:</p>
+<p>- عملکرد و قابلیت استفاده</p>
+<p>- معماری تفکیک‌شده (Disaggregated): توان عملیاتی هزاران SSD و پهنای باند شبکه صدها گره ذخیره‌سازی را ترکیب می‌کند و به برنامه‌ها امکان می‌دهد بدون در نظر گرفتن موقعیت مکانی، به منابع ذخیره‌سازی دسترسی داشته باشند.</p>
+<p>- سازگاری قوی (Strong Consistency): برای دستیابی به سازگاری قوی، از Chain Replication با Apportioned Queries (CRAQ) استفاده می‌کند که باعث می‌شود کد برنامه ساده و تحلیل آن آسان باشد.</p>
+<p>- رابط‌های فایل: سرویس‌های متادیتای بدون وضعیت (stateless) را توسعه می‌دهد که توسط یک ذخیره‌ساز کلید-مقدار تراکنشی (مانند FoundationDB) پشتیبانی می‌شوند. رابط فایل کاملاً شناخته‌شده است و همه‌جا استفاده می‌شود؛ بنابراین نیازی به یادگیری یک API ذخیره‌سازی جدید نیست.</p>
+<p>- رابط‌های I/O با کارایی بالا: رابط‌های FUSE و USRBIO (I/O مبتنی بر حلقه در فضای کاربری) و همچنین کلاینت‌های بومی سیستم فایل و blob را برای برنامه‌هایی که نیاز به دسترسی مستقیم بدون mount کردن FUSE دارند، فراهم می‌کند.</p>
+<p>- بارهای کاری متنوع</p>
+<p>- آماده‌سازی داده‌ها: خروجی‌های خط‌لوله‌های تحلیل داده را در ساختارهای دایرکتوری سلسله‌مراتبی سازماندهی کرده و حجم زیادی از خروجی‌های میانی را به‌طور کارآمد مدیریت می‌کند.</p>
+<p>- بارگذار داده‌ها (Dataloaders): با فعال کردن دسترسی تصادفی به نمونه‌های آموزشی در گره‌های محاسباتی، نیاز به پیش‌واکشی (prefetching) یا درهم‌ریزی (shuffling) مجموعه‌داده‌ها را از بین می‌برد.</p>
+<p>- چک‌پوینت‌گیری: از چک‌پوینت‌گیری موازی با توان عملیاتی بالا برای آموزش‌های مقیاس بزرگ پشتیبانی می‌کند.</p>
+<p>- KVCache برای استنتاج: جایگزینی مقرون‌به‌صرفه برای کش مبتنی بر DRAM ارائه می‌دهد که توان عملیاتی بالا و ظرفیت به‌مراتب بیشتری دارد.</p>
+<p>مستندات اجزای اضافی را می‌توانید در مسیر src/ بیابید.</p>
+<p>شکل زیر پهنای باند خواندن و نوشتن در سطح کلاستر را در طول یک روز بر روی یک کلاستر عملیاتی 3FS با ۲۴۰ گره، در حالی که کارهای پس از آموزش و ارزیابی به‌طور همزمان اجرا می‌شوند، نشان می‌دهد. هر گره ذخیره‌سازی مجهز به یک CPU با ۹۶ هسته، ۱۲ عدد رم ۹۶ گیگابایتی DDR5 6400 MHz، بیست عدد SSD با ظرفیت ۳۰.۷۲ ترابایت PCIe 5.0×4 و ۲ عدد کارت شبکه RDMA با سرعت ۴۰۰ گیگابیت بر ثانیه است. میانگین پهنای باند خواندن کل ۰.۹۶ ترابایت بر ثانیه و اوج آن ۴.۶۷ ترابایت بر ثانیه است، در حالی که میانگین پهنای باند نوشتن کل ۰.۲۵ ترابایت بر ثانیه و اوج آن ۳.۲۳ ترابایت بر ثانیه است؛ هر ۲۰ دقیقه، پهنای باند نوشتن در طول نوشتن چک‌پوینت‌ها برای حدود ۶ ثانیه به حدود ۳ ترابایت بر ثانیه جهش می‌کند.</p>
+<p>برای بنچمارک کردن یک mount از 3FS با استفاده از fio، به موتور fio در USRBIO مراجعه کنید.</p>
+<p>KVCache تکنیکی است که برای بهینه‌سازی فرآیند استنتاج LLM استفاده می‌شود. این روش با کش کردن بردارهای کلید و مقدار توکن‌های قبلی در لایه‌های دیکودر، از محاسبات تکراری جلوگیری می‌کند.</p>
+<p>در استقرار عملیاتی سرویس‌دهی LLM ما، یک نمونه اختصاصی ۳۰۰ گره‌ای از 3FS حدود ۱۰۰ پتابایت KVCache را ذخیره می‌کند. در طول یک روز، این سیستم میانگین پهنای باند خواندن کل ۶.۳ ترابایت بر ثانیه (با اوج ۱۰.۸ ترابایت بر ثانیه) و میانگین پهنای باند نوشتن ۵۳۰ گیگابایت بر ثانیه (با اوج ۸۵۸ گیگابایت بر ثانیه) را با میانه تأخیر خواندن ۱۴.۷ میلی‌ثانیه به ازای هر درخواست حفظ می‌کند. ظرفیت اختصاصی بزرگ، نرخ موفقیت (hit rate) بالای KVCache (به‌طور میانگین حدود ۹۵.۰٪ برای DeepSeek-V4-Flash و ۹۷.۶٪ برای DeepSeek-V4-Pro) و TTLهای در سطح روز (حداقل ۲.۷ روز برای API و ۷.۷ روز برای چت‌بات) را در طول یک هفته کامل حفظ می‌کند.</p>
+<p>پس از کلون کردن مخزن، زیرماژول‌ها را به‌روزرسانی کنید:</p>
+<p>git submodule update --init --recursive</p>
+<p>میزبان‌های هدف به SSE4.2 و AVX2 در x86_64، یا ARMv8-A با LSE در ARM64 نیاز دارند.</p>
+<p>این مخزن شامل یک محیط ساخت بازتولیدپذیر Ubuntu 24.04 در فایل docker/Dockerfile.build-env است. این محیط شامل clang-18/lld-18، CMake، Ninja، Meson، Rust 1.100.1، uv، nasm و کتابخانه‌های سیستمی مورد نیاز برای 3FS و وابستگی‌های شخص ثالث آن است.</p>
+<p>docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker</p>
+<p>docker run --rm -it -v &quot;$PWD&quot;:/workspace -w /workspace 3fs-build-env:dev bash</p>
+<p>فایل Dockerfile از آرگومان‌های ساخت BASE_IMAGE، RUSTUP_INIT_URL، RUSTUP_DIST_SERVER، RUSTUP_UPDATE_ROOT، RUST_VERSION، UV_RELEASE_URL و UV_VERSION پشتیبانی می‌کند (برای مثال، برای استفاده از یک ایمیج پایه متفاوت یا آینه انتشار). باینری‌های ساخته‌شده در درخت ساخت، ورودی‌های RUNPATH نسبی به $ORIGIN (CMAKE_BUILD_RPATH_USE_ORIGIN) را برای libfdb_c.so و libjemalloc.so.2 بسته‌بندی‌شده تعبیه می‌کنند، اما اجرای مستقیم باینری‌های ساخته‌شده در کانتینر روی میزبان، همچنان نیازمند glibc و کتابخانه‌های سیستمی سازگار (مطابق با Ubuntu 24.04) است؛ در غیر این صورت، آن‌ها را داخل کانتینر اجرا کنید یا به‌صورت بومی بسازید.</p>
+<p>برای ساخت خارج از Docker، بسته‌های ذکر شده در docker/Dockerfile.build-env (یا معادل‌های آن‌ها برای توزیع خود) را نصب کنید. الزامات کلیدی:</p>
+<p>- Clang/LLVM 18 (شامل clang-18، clang++-18، lld-18، g++ برای libstdc++، به‌علاوه clang-format-18، clang-tidy-18، libclang-rt-18-dev و llvm-18 برای فرمت‌بندی، sanitizers و پوشش کد)</p>
+<p>- CMake 3.25+، Ninja یا Unix Makefiles، Meson، make، autotools (autoconf، automake، libtool، m4)، pkg-config، Git، python3-dev و nasm (در x86_64)</p>
+<p>- Rust 1.95+ (ایمیج ساخت از Rust 1.100.1 استفاده می‌کند)</p>
+<p>- کتابخانه‌های سیستمی از docker/Dockerfile.build-env (بسته‌های Boost، gflags و glog توسط CMake از سورس ساخته می‌شوند، بنابراین نیازی به نصب بسته‌های سیستمی آن‌ها نیست)</p>
+<p>در حین پیکربندی، CMake به‌طور خودکار آرشیو Boost 1.83.0 و بسته کلاینت FoundationDB (به‌علاوه fdbserver و fdbcli برای ساخت‌های تستی) را دانلود می‌کند. برای ساخت‌های آفلاین یا آینه‌ای، از -DHF3FS_BOOST_URL برای Boost و -DHF3FS_FDB_ROOT (پیشوند محلی) یا -DHF3FS_FDB_RELEASE_URL (آینه) برای FoundationDB استفاده کنید؛ برای جزئیات به cmake/Boost.cmake و cmake/FoundationDB.cmake مراجعه کنید. libfuse، Apache Arrow و (در صورت نیاز) libpqxx نیز در حین ساخت دانلود و کامپایل می‌شوند.</p>
+<p>برای یک ساخت کامل RelWithDebInfo با تست‌های فعال و ۸ کار موازی، حدود ۳۲ گیگابایت رم و ۶۰ گیگابایت فضای دیسک خالی در نظر بگیرید. منابع موجود را با free -h و df -h بررسی کنید. اگر میزبان یا کانتینر حافظه کمتری دارد، تعداد کارها (jobs) را کاهش دهید. فضای دیسک اضافی برای ایمیج‌های Docker، کش‌ها و پیش‌تنظیمات ساخت در نظر بگیرید.</p>
+<p>jobs=8</p>
+<p>cmake -S . -B build \</p>
+<p>-DCMAKE_CXX_COMPILER=clang++-18 -DCMAKE_C_COMPILER=clang-18 \</p>
+<p>-DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_EXPORT_COMPILE_COMMANDS=ON \</p>
+<p>-DHF3FS_DEPENDENCY_BUILD_JOBS=&quot;$jobs&quot; \</p>
+<p>-DHF3FS_SHUFFLE_METHOD=g++10</p>
+<p>cmake --build build -j &quot;$jobs&quot;</p>
+<p>ساخت اصلی و ساخت‌های وابستگی‌های تو در تو می‌توانند به‌طور همزمان اجرا شوند. اگر با کمبود حافظه مواجه شدید، jobs=4 را تنظیم کرده و هر دو دستور CMake را با همان دایرکتوری build/ دوباره اجرا کنید تا کارهای تکمیل‌شده مجدداً استفاده شوند. اگر به تست‌ها نیاز ندارید، برای صرفه‌جویی در فضای دیسک، -DBUILD_TESTING=OFF را به دستور پیکربندی اضافه کنید.</p>
+<p>باینری‌های اجزای C++ در مسیر build/bin/ (شامل storage_main, meta_main, mgmtd_main, admin_cli, hf3fs_fuse_main, hf3fs_fuse_ro_main, gc_worker_main, ec_worker_main, meta_cache_directory_main, monitor_collector_main) و باینری‌های Rust (شامل hf3fs-webui, trash_cli, trash_cleaner) در مسیر build/cargo-target/&lt;profile&gt;/ ساخته می‌شوند (با استفاده از -DHF3FS_CARGO_TARGET_DIR=&lt;dir&gt; قابل تغییر است).</p>
+<p>دستور cmake --install build --prefix &lt;dir&gt; باینری‌ها، libjemalloc.so.2/libfdb_c.so بسته‌بندی‌شده و تنظیمات پیش‌فرض را در یک پیشوند اختصاصی مانند /opt/hf3fs نصب می‌کند (پیش‌فرض: build/install؛ از /usr یا /usr/local اجتناب کنید تا کتابخانه‌های بسته‌بندی‌شده و fusermount3 با بسته‌های سیستمی تداخل نداشته باشند).</p>
+<p>فایل CMakePresets.json همچنین پیش‌تنظیمات Ninja برای release، dev، asan و tsan را تعریف می‌کند که در مسیر build/&lt;preset&gt; ساخته می‌شوند (برای مثال: cmake --preset release -DHF3FS_DEPENDENCY_BUILD_JOBS=8 &amp;&amp; cmake --build --preset release -j 8). پیش‌تنظیم release مقدار BUILD_TESTING=OFF را تنظیم می‌کند (که تست‌ها و دانلود fdbserver/fdbcli را نادیده می‌گیرد). سایر پیش‌تنظیمات به‌طور پیش‌فرض تست‌ها را فعال می‌کنند.</p>
+<p>فایل cmake/Options.cmake تمام گزینه‌های پروژه را تعریف می‌کند (در زمان پیکربندی به‌عنوان -DNAME=value ارسال کنید). گزینه‌های رایج:</p>
+<p>- BUILD_TESTING=OFF: نادیده گرفتن تست‌ها و وابستگی‌های فقط-تستی (به‌طور پیش‌فرض فعال است).</p>
+<p>- HF3FS_BUILD_BENCHMARKS=ON / HF3FS_BUILD_TOOLS=OFF: تغییر وضعیت بنچمارک‌های کوچک (benchmarks/) و ابزارهای توسعه (tools/).</p>
+<p>- HF3FS_DEPENDENCY_BUILD_JOBS=&lt;n&gt;: موازی‌سازی برای ساخت وابستگی‌های تو در تو (به‌طور پیش‌فرض تعداد CPU با سقف ۴۸؛ Arrow نیز از HF3FS_ARROW_BUILD_JOBS پیروی می‌کند).</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/deepseek-ai/3FS">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
