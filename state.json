@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.engadget.com/2300318/what-is-pdf-reader-do-you-need-on-phone/",
-  "https://www.phoronix.com/news/Linux-Mint-October-2026",
-  "hn:50314243",
   "hn:50315776",
   "lobsters:drwd4j",
   "hn:50316103",
@@ -2999,18 +2996,21 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bcbu5l3r2c",
   "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
   "6b292dac58cb94aeb5a211da",
-  "https://yro.slashdot.org/story/26/12/22/0525233/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+  "https://yro.slashdot.org/story/26/12/22/0525233/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+  "https://www.theverge.com/?p=1060985",
+  "TheNextWeb=b41ff52bb23f75af29f46e146eaa55e9"
  ],
  "posted": {
   "viral": 1186,
-  "editorial": 1187
+  "editorial": 1188
  },
  "recent_labels": [
-  "GitHub Trending",
   "Hacker News",
   "The Next Web",
   "404 Media",
-  "The Hacker News"
+  "The Hacker News",
+  "Engadget"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5447,23 +5447,22 @@
     "SECURITY"
    ],
    "at": "2026-12-22T17:05:43.320217+00:00"
+  },
+  {
+   "title": "شکایت کمیسیون تجارت فدرال از Roblox به دلیل ادعاهای نادرست امنیتی",
+   "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+   "source": "Engadget",
+   "label": "Engadget",
+   "pool": "editorial",
+   "score": 0.42494,
+   "topics": [
+    "TECH",
+    "PRIVACY"
+   ],
+   "at": "2026-12-22T18:06:23.596384+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "curve25519",
-    "ed25519",
-    "find",
-    "keys",
-    "pgp",
-    "ssh",
-    "upgrade",
-    "using"
-   ],
-   "at": "2026-12-05T04:05:10.709455+00:00",
-   "url": "sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
-  },
   {
    "sig": [
     "controls",
@@ -10777,21 +10776,31 @@
    ],
    "at": "2026-12-22T17:05:43.320217+00:00",
    "url": "thehackernews.com/2026/12/shinyhunters-suspect-accused-of"
+  },
+  {
+   "sig": [
+    "accuses",
+    "allegedly",
+    "appeal",
+    "ceo",
+    "child",
+    "claims",
+    "empty",
+    "ftc",
+    "kids",
+    "making",
+    "misleading",
+    "parents",
+    "promises",
+    "roblox",
+    "safety",
+    "sues"
+   ],
+   "at": "2026-12-22T18:06:23.596384+00:00",
+   "url": "engadget.com/2353611/ftc-roblox-lawsuit"
   }
  ],
  "snapshots": {
-  "hn:50906767": [
-   385,
-   "2026-12-16T03:54:10.716353+00:00"
-  ],
-  "hn:50907779": [
-   251,
-   "2026-12-16T04:54:04.489551+00:00"
-  ],
-  "hn:50907738": [
-   174,
-   "2026-12-16T04:54:04.489551+00:00"
-  ],
   "hn:50907564": [
    127,
    "2026-12-16T04:54:04.489551+00:00"
@@ -13072,14 +13081,6 @@
    70,
    "2026-12-22T15:54:12.226065+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   336,
-   "2026-12-22T16:54:12.416002+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1088,
-   "2026-12-22T16:54:12.416002+00:00"
-  ],
   "tg:hacker_news_feed/135073": [
    155,
    "2026-12-22T16:54:12.416002+00:00"
@@ -13092,93 +13093,113 @@
    310,
    "2026-12-22T16:54:12.416002+00:00"
   ],
-  "tg:hacker_news_feed/135080": [
-   166,
-   "2026-12-22T16:54:12.416002+00:00"
-  ],
-  "tg:hacker_news_feed/135081": [
-   150,
-   "2026-12-22T16:54:12.416002+00:00"
-  ],
-  "gh:NVIDIA/NOCA": [
-   2494,
-   "2026-12-22T16:54:12.416002+00:00"
-  ],
-  "gh:hacksider/Deep-Live-Cam": [
-   412,
-   "2026-12-22T16:54:12.416002+00:00"
-  ],
-  "tg:hacker_news_feed/135082": [
-   150,
-   "2026-12-22T16:54:12.416002+00:00"
-  ],
   "lobsters:givqzm": [
    35,
    "2026-12-22T16:54:12.416002+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   336,
+   "2026-12-22T17:54:48.478705+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1088,
+   "2026-12-22T17:54:48.478705+00:00"
+  ],
+  "tg:hacker_news_feed/135080": [
+   166,
+   "2026-12-22T17:54:48.478705+00:00"
+  ],
+  "tg:hacker_news_feed/135081": [
+   150,
+   "2026-12-22T17:54:48.478705+00:00"
+  ],
+  "gh:NVIDIA/NOCA": [
+   2494,
+   "2026-12-22T17:54:48.478705+00:00"
+  ],
+  "gh:hacksider/Deep-Live-Cam": [
+   412,
+   "2026-12-22T17:54:48.478705+00:00"
+  ],
+  "tg:hacker_news_feed/135082": [
+   150,
+   "2026-12-22T17:54:48.478705+00:00"
+  ],
   "tg:hacker_news_feed/135084": [
    153,
-   "2026-12-22T16:54:12.416002+00:00"
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "hn:51006911": [
-   392,
-   "2026-12-22T16:54:12.416002+00:00"
+   495,
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "tg:hacker_news_feed/135085": [
    160,
-   "2026-12-22T16:54:12.416002+00:00"
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bba6crmk2g": [
-   285,
-   "2026-12-22T16:54:12.416002+00:00"
+   308,
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5b7kzk6gc2o": [
-   405,
-   "2026-12-22T16:54:12.416002+00:00"
+   459,
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "lobsters:azcrgi": [
-   36,
-   "2026-12-22T16:54:12.416002+00:00"
+   47,
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "tg:hacker_news_feed/135089": [
-   172,
-   "2026-12-22T16:54:12.416002+00:00"
+   174,
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "tg:hacker_news_feed/135090": [
    165,
-   "2026-12-22T16:54:12.416002+00:00"
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bdsofyzh2h": [
-   153,
-   "2026-12-22T16:54:12.416002+00:00"
+   181,
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "hn:51008586": [
-   185,
-   "2026-12-22T16:54:12.416002+00:00"
+   644,
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "hn:51008187": [
-   212,
-   "2026-12-22T16:54:12.416002+00:00"
+   253,
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "hn:51006467": [
-   106,
-   "2026-12-22T16:54:12.416002+00:00"
+   156,
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "hn:51005458": [
-   81,
-   "2026-12-22T16:54:12.416002+00:00"
+   97,
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "lobsters:efuanp": [
-   28,
-   "2026-12-22T16:54:12.416002+00:00"
+   31,
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "lobsters:pvn3lv": [
-   27,
-   "2026-12-22T16:54:12.416002+00:00"
+   33,
+   "2026-12-22T17:54:48.478705+00:00"
   ],
   "tg:hacker_news_feed/135091": [
    152,
-   "2026-12-22T16:54:12.416002+00:00"
+   "2026-12-22T17:54:48.478705+00:00"
+  ],
+  "tg:hacker_news_feed/135092": [
+   178,
+   "2026-12-22T17:54:48.478705+00:00"
+  ],
+  "tg:hacker_news_feed/135093": [
+   152,
+   "2026-12-22T17:54:48.478705+00:00"
+  ],
+  "tg:hacker_news_feed/135094": [
+   150,
+   "2026-12-22T17:54:48.478705+00:00"
   ]
  },
  "skips": {
@@ -13210,7 +13231,7 @@
   "GitHub Trending": 4
  },
  "posts_by_label": {
-  "Engadget": 53,
+  "Engadget": 54,
   "Neowin": 28,
   "Wired": 30,
   "TechRadar": 40,
@@ -13256,7 +13277,7 @@
   "Hacker News Feed": 134
  },
  "last_post": {
-  "Engadget": "2026-12-17T02:05:00.945808+00:00",
+  "Engadget": "2026-12-22T18:06:23.596524+00:00",
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
   "Wired": "2026-12-21T11:06:52.168685+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
@@ -13302,22 +13323,6 @@
   "Hacker News Feed": "2026-12-22T10:05:08.669828+00:00"
  },
  "posts": {
-  "97": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "title": "معرفی DreamCoder به عنوان یک محیط توسعه و ابزار کمکی هوش مصنوعی",
-   "url": "https://www.masteringemacs.org/article/announcing-dreamcoder",
-   "at": "2026-11-21T06:53:59.951607+00:00",
-   "votes": {},
-   "message_id": 1675,
-   "chat_id": -1004399820759,
-   "reaction_counts": {
-    "👍": 1
-   }
-  },
   "98": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18920,8 +18925,22 @@
    "votes": {},
    "message_id": 2105,
    "chat_id": -1004399820759
+  },
+  "497": {
+   "label": "Engadget",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "PRIVACY"
+   ],
+   "title": "شکایت کمیسیون تجارت فدرال از Roblox به دلیل ادعاهای نادرست امنیتی",
+   "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+   "at": "2026-12-22T17:54:50.025599+00:00",
+   "votes": {},
+   "message_id": 2106,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 497,
+ "next_post_id": 498,
  "last_update_id": 276814760
 }
