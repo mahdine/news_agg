@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.phoronix.com/news/GNOME-Establishes-RFC",
-  "hn:50314654",
   "TheNextWeb=1d50906718dbdc31ad6ebd19ddabb7aa",
   "https://www.theregister.com/a/5306103",
   "3XFZaPvnPsDEawqTkmnJjW",
@@ -2999,18 +2997,20 @@
   "hn:51002442",
   "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
   "1873810460179add10e322f5f5144f80",
-  "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+  "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+  "tg:hacker_news_feed/135078",
+  "hn:51000025"
  ],
  "posted": {
-  "viral": 1181,
+  "viral": 1182,
   "editorial": 1184
  },
  "recent_labels": [
-  "Hacker News",
   "Tom's Hardware",
   "9to5Mac",
   "Hacker News Feed",
-  "The Hacker News"
+  "The Hacker News",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5343,23 +5343,22 @@
     "CRYPTO"
    ],
    "at": "2026-12-22T09:05:10.190753+00:00"
+  },
+  {
+   "title": "تکنولوژی تبدیل متن به گفتار با مدل سبک KokoroTTS در مرورگر",
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "source": "mesmer.tools",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.72273,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-22T10:05:08.669708+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "advisory",
-    "asked",
-    "being",
-    "interpretation",
-    "nsa",
-    "nsa-advisory",
-    "stand",
-    "words.filippo.io"
-   ],
-   "at": "2026-12-04T12:04:58.225163+00:00",
-   "url": "words.filippo.io/nsa-advisory"
-  },
   {
    "sig": [
     "almost",
@@ -10631,21 +10630,22 @@
    ],
    "at": "2026-12-22T09:05:10.190753+00:00",
    "url": "thehackernews.com/2026/12/investment-scam-spreads-android-rooting"
+  },
+  {
+   "sig": [
+    "0.7",
+    "600-1200x",
+    "distilled",
+    "kokorotts",
+    "realtime",
+    "show",
+    "tts"
+   ],
+   "at": "2026-12-22T10:05:08.669708+00:00",
+   "url": "mesmer.tools/free-tools/tts-generator"
   }
  ],
  "snapshots": {
-  "gh:shiyu-coder/Kronos": [
-   321,
-   "2026-12-15T15:54:07.122309+00:00"
-  ],
-  "tg:hacker_news_feed/134815": [
-   156,
-   "2026-12-15T16:54:18.199044+00:00"
-  ],
-  "tg:hacker_news_feed/134818": [
-   151,
-   "2026-12-15T16:54:18.199044+00:00"
-  ],
   "hn:50903585": [
    807,
    "2026-12-15T16:54:18.199044+00:00"
@@ -12926,48 +12926,12 @@
    186,
    "2026-12-22T07:54:07.104190+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   442,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1134,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
-  "gh:debpalash/VoiceStudio": [
-   1640,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
-  "gh:HuskerMinion/techo5": [
-   159,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
-  "gh:deepseek-ai/3FS": [
-   396,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
-  "hn:50999499": [
-   686,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
   "hn:50997945": [
    75,
    "2026-12-22T08:54:08.173163+00:00"
   ],
   "tg:hacker_news_feed/135060": [
    198,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
-  "tg:hacker_news_feed/135061": [
-   180,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n57mpx5cdc2l": [
-   232,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57oqmdfvc2m": [
-   7,
    "2026-12-22T08:54:08.173163+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57i245z6n22": [
@@ -12978,61 +12942,109 @@
    64,
    "2026-12-22T08:54:08.173163+00:00"
   ],
-  "hn:51000025": [
-   206,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
-  "hn:50999149": [
-   153,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
-  "hn:50998800": [
-   120,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
-  "hn:50998337": [
-   104,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
-  "tg:hacker_news_feed/135066": [
-   182,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57roi6wzc2w": [
-   8,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
   "lobsters:raco1t": [
    32,
    "2026-12-22T08:54:08.173163+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   442,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1134,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "gh:debpalash/VoiceStudio": [
+   1640,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "gh:HuskerMinion/techo5": [
+   159,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "gh:deepseek-ai/3FS": [
+   396,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "hn:50999499": [
+   750,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "tg:hacker_news_feed/135061": [
+   182,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n57mpx5cdc2l": [
+   241,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57oqmdfvc2m": [
+   10,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "hn:51000025": [
+   228,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "hn:50999149": [
+   155,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "hn:50998800": [
+   125,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "hn:50998337": [
+   110,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "tg:hacker_news_feed/135066": [
+   186,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57roi6wzc2w": [
+   8,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
   "tg:hacker_news_feed/135069": [
-   181,
-   "2026-12-22T08:54:08.173163+00:00"
+   183,
+   "2026-12-22T09:54:11.226979+00:00"
   ],
   "tg:hacker_news_feed/135071": [
-   165,
-   "2026-12-22T08:54:08.173163+00:00"
+   166,
+   "2026-12-22T09:54:11.226979+00:00"
   ],
   "tg:hacker_news_feed/135073": [
    151,
-   "2026-12-22T08:54:08.173163+00:00"
+   "2026-12-22T09:54:11.226979+00:00"
   ],
   "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
-   66,
-   "2026-12-22T08:54:08.173163+00:00"
+   75,
+   "2026-12-22T09:54:11.226979+00:00"
   ],
   "hn:51001491": [
-   73,
-   "2026-12-22T08:54:08.173163+00:00"
+   88,
+   "2026-12-22T09:54:11.226979+00:00"
   ],
   "lobsters:xl2iuk": [
-   40,
-   "2026-12-22T08:54:08.173163+00:00"
+   47,
+   "2026-12-22T09:54:11.226979+00:00"
   ],
   "hn:51000529": [
-   169,
-   "2026-12-22T08:54:08.173163+00:00"
+   177,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "hn:51002321": [
+   82,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "tg:hacker_news_feed/135078": [
+   155,
+   "2026-12-22T09:54:11.226979+00:00"
+  ],
+  "tg:hacker_news_feed/135080": [
+   157,
+   "2026-12-22T09:54:11.226979+00:00"
   ]
  },
  "skips": {
@@ -13107,7 +13119,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 50,
-  "Hacker News Feed": 133
+  "Hacker News Feed": 134
  },
  "last_post": {
   "Engadget": "2026-12-17T02:05:00.945808+00:00",
@@ -13153,24 +13165,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-21T17:05:32.598139+00:00",
-  "Hacker News Feed": "2026-12-22T07:54:13.102668+00:00"
+  "Hacker News Feed": "2026-12-22T10:05:08.669828+00:00"
  },
  "posts": {
-  "89": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "PRIVACY",
-    "LLM"
-   ],
-   "title": "مقابله سیگنال با دسترسی هوش مصنوعی سیستم‌عامل‌ها به داده‌های کاربران",
-   "url": "https://signal.org/blog/protecting-your-privacy/",
-   "at": "2026-11-20T15:54:08.917944+00:00",
-   "votes": {},
-   "message_id": 1667,
-   "chat_id": -1004399820759
-  },
   "90": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18775,8 +18772,22 @@
    "votes": {},
    "message_id": 2097,
    "chat_id": -1004399820759
+  },
+  "489": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "تکنولوژی تبدیل متن به گفتار با مدل سبک KokoroTTS در مرورگر",
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "at": "2026-12-22T09:54:12.807164+00:00",
+   "votes": {},
+   "message_id": 2098,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 489,
+ "next_post_id": 490,
  "last_update_id": 276814760
 }
