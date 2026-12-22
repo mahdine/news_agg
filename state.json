@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.neowin.net/reviews/call-of-duty-modern-warfare-4-review-absolute-cinema/",
-  "https://www.androidpolice.com/galaxy-pause-point-alternative/",
-  "6ae4e6ac964b916949bd58ed",
-  "6ae10966f409d832a82411e4",
-  "https://www.engadget.com/2303225/google-openai-anthropic-ai-crawling-controls/",
   "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
   "TheNextWeb=eb7cfab03771314c913044bcd9280244",
   "https://www.phoronix.com/news/KDE-Plasma-6.9-More-Performance",
@@ -2999,18 +2994,23 @@
   "hn:51000025",
   "https://www.techspot.com/news/115063-jensen-huang-tells-nvidia-employees-you-down-read.html",
   "TheNextWeb=334f356196d1b22e0178f36a36c44370",
-  "gh:nextlevelbuilder/ui-ux-pro-max-skill"
+  "gh:nextlevelbuilder/ui-ux-pro-max-skill",
+  "https://tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.theverge.com/?p=1060822",
+  "https://slashdot.org/story/26/12/21/1649244/metas-muse-will-use-ai-convos-for-ads?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://9to5mac.com/?p=1091051",
+  "TheNextWeb=a8dff478e17959918c374dc895b51150"
  ],
  "posted": {
   "viral": 1183,
-  "editorial": 1184
+  "editorial": 1185
  },
  "recent_labels": [
-  "9to5Mac",
   "Hacker News Feed",
   "The Hacker News",
   "Hacker News Feed",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Slashdot"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5369,26 +5369,23 @@
     "LLM"
    ],
    "at": "2026-12-22T11:05:11.828616+00:00"
+  },
+  {
+   "title": "قابلیت جدید متا برای ارتباط مستقیم دستیارهای هوش مصنوعی با یکدیگر",
+   "url": "https://tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "label": "Slashdot",
+   "pool": "editorial",
+   "score": 0.46788,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-22T11:54:01.582384+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agents",
-    "directory",
-    "engineers",
-    "mattpocock",
-    "real",
-    "shell",
-    "skills",
-    "stars",
-    "straight",
-    "today",
-    "total"
-   ],
-   "at": "2026-12-04T14:05:00.205753+00:00",
-   "url": "github.com/mattpocock/skills"
-  },
   {
    "sig": [
     "10h",
@@ -10666,6 +10663,30 @@
    ],
    "at": "2026-12-22T11:05:11.828616+00:00",
    "url": "github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+   "sig": [
+    "ads",
+    "agent",
+    "agents",
+    "collaboration",
+    "coming",
+    "convos",
+    "each",
+    "launches",
+    "let",
+    "meta",
+    "muse",
+    "muses",
+    "network",
+    "other",
+    "plan",
+    "support",
+    "talk",
+    "whatsapp"
+   ],
+   "at": "2026-12-22T11:54:01.582384+00:00",
+   "url": "tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other"
   }
  ],
  "snapshots": {
@@ -12982,20 +13003,20 @@
    "2026-12-22T09:54:11.226979+00:00"
   ],
   "gh:1jehuang/jcode": [
-   442,
-   "2026-12-22T10:54:07.041382+00:00"
+   336,
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "gh:openhackai/OpenHack": [
-   1134,
-   "2026-12-22T10:54:07.041382+00:00"
+   1088,
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "gh:deepseek-ai/3FS": [
-   396,
-   "2026-12-22T10:54:07.041382+00:00"
+   568,
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "hn:50999499": [
-   802,
-   "2026-12-22T10:54:07.041382+00:00"
+   838,
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57oqmdfvc2m": [
    10,
@@ -13010,56 +13031,56 @@
    "2026-12-22T10:54:07.041382+00:00"
   ],
   "tg:hacker_news_feed/135066": [
-   191,
-   "2026-12-22T10:54:07.041382+00:00"
+   192,
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57roi6wzc2w": [
    8,
-   "2026-12-22T10:54:07.041382+00:00"
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "tg:hacker_news_feed/135069": [
-   184,
-   "2026-12-22T10:54:07.041382+00:00"
+   185,
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "tg:hacker_news_feed/135071": [
-   166,
-   "2026-12-22T10:54:07.041382+00:00"
+   168,
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "tg:hacker_news_feed/135073": [
-   152,
-   "2026-12-22T10:54:07.041382+00:00"
+   153,
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
-   88,
-   "2026-12-22T10:54:07.041382+00:00"
+   97,
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "hn:51001491": [
-   96,
-   "2026-12-22T10:54:07.041382+00:00"
+   105,
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "lobsters:xl2iuk": [
-   58,
-   "2026-12-22T10:54:07.041382+00:00"
+   63,
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "hn:51000529": [
-   177,
-   "2026-12-22T10:54:07.041382+00:00"
+   178,
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "hn:51002321": [
-   120,
-   "2026-12-22T10:54:07.041382+00:00"
+   154,
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "tg:hacker_news_feed/135080": [
-   158,
-   "2026-12-22T10:54:07.041382+00:00"
+   162,
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "tg:hacker_news_feed/135081": [
    150,
-   "2026-12-22T10:54:07.041382+00:00"
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "gh:NVIDIA/NOCA": [
    3282,
-   "2026-12-22T10:54:07.041382+00:00"
+   "2026-12-22T11:53:59.409714+00:00"
   ],
   "gh:nextlevelbuilder/ui-ux-pro-max-skill": [
    415,
@@ -13067,7 +13088,7 @@
   ],
   "gh:hacksider/Deep-Live-Cam": [
    412,
-   "2026-12-22T10:54:07.041382+00:00"
+   "2026-12-22T11:53:59.409714+00:00"
   ]
  },
  "skips": {
@@ -13103,7 +13124,7 @@
   "Neowin": 28,
   "Wired": 30,
   "TechRadar": 40,
-  "Slashdot": 45,
+  "Slashdot": 46,
   "404 Media": 81,
   "Xe Iaso": 6,
   "The Verge": 23,
@@ -13149,7 +13170,7 @@
   "Neowin": "2026-12-12T04:53:56.943745+00:00",
   "Wired": "2026-12-21T11:06:52.168685+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
-  "Slashdot": "2026-12-21T17:54:40.521628+00:00",
+  "Slashdot": "2026-12-22T11:54:01.582499+00:00",
   "404 Media": "2026-12-19T07:05:09.214910+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
@@ -13191,20 +13212,6 @@
   "Hacker News Feed": "2026-12-22T10:05:08.669828+00:00"
  },
  "posts": {
-  "91": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "HARDWARE"
-   ],
-   "title": "تجربه تلخ پشتیبانی فنی و خرابی سخت‌افزاری لپ‌تاپ Framework",
-   "url": "https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/",
-   "at": "2026-11-20T17:54:19.846959+00:00",
-   "votes": {},
-   "message_id": 1669,
-   "chat_id": -1004399820759
-  },
   "92": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -18808,8 +18815,23 @@
    "votes": {},
    "message_id": 2099,
    "chat_id": -1004399820759
+  },
+  "491": {
+   "label": "Slashdot",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "قابلیت جدید متا برای ارتباط مستقیم دستیارهای هوش مصنوعی با یکدیگر",
+   "url": "https://tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "at": "2026-12-22T11:54:01.174833+00:00",
+   "votes": {},
+   "message_id": 2100,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 491,
+ "next_post_id": 492,
  "last_update_id": 276814760
 }
