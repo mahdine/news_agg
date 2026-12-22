@@ -1,8 +1,5 @@
 {
  "seen": [
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz6bityenn2n",
-  "hn:50315990",
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3mz6g4uyhss2e",
   "https://www.engadget.com/2300318/what-is-pdf-reader-do-you-need-on-phone/",
   "https://www.phoronix.com/news/Linux-Mint-October-2026",
   "hn:50314243",
@@ -2999,18 +2996,21 @@
   "https://www.theregister.com/a/5318126",
   "1486465",
   "https://www.androidpolice.com/google-pushes-another-massive-google-home-update-before-christmas/",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bcbu5l3r2c"
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bcbu5l3r2c",
+  "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+  "6b292dac58cb94aeb5a211da",
+  "https://yro.slashdot.org/story/26/12/22/0525233/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed?utm_source=rss1.0mainlinkanon&utm_medium=feed"
  ],
  "posted": {
   "viral": 1186,
-  "editorial": 1186
+  "editorial": 1187
  },
  "recent_labels": [
-  "Slashdot",
   "GitHub Trending",
   "Hacker News",
   "The Next Web",
-  "404 Media"
+  "404 Media",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5435,21 +5435,21 @@
     "CHATBOT"
    ],
    "at": "2026-12-22T16:08:47.107591+00:00"
+  },
+  {
+   "title": "طرح ترور محقق امنیتی گوگل توسط عضو گروه هکری ShinyHunters",
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 0.47825,
+   "topics": [
+    "SECURITY"
+   ],
+   "at": "2026-12-22T17:05:43.320217+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "broken",
-    "ecc",
-    "heard",
-    "p-256",
-    "reliable",
-    "source"
-   ],
-   "at": "2026-12-05T03:04:37.543439+00:00",
-   "url": "schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography"
-  },
   {
    "sig": [
     "curve25519",
@@ -10757,37 +10757,29 @@
    ],
    "at": "2026-12-22T16:08:47.107591+00:00",
    "url": "404media.co/please-stop-talking-to-me-with-ai"
+  },
+  {
+   "sig": [
+    "accused",
+    "allegedly",
+    "ex-group",
+    "former",
+    "google",
+    "hacker",
+    "kill",
+    "killed",
+    "member",
+    "plotting",
+    "researcher",
+    "shinyhunters",
+    "suspect",
+    "tried"
+   ],
+   "at": "2026-12-22T17:05:43.320217+00:00",
+   "url": "thehackernews.com/2026/12/shinyhunters-suspect-accused-of"
   }
  ],
  "snapshots": {
-  "hn:50905886": [
-   201,
-   "2026-12-16T02:54:30.477845+00:00"
-  ],
-  "tg:hacker_news_feed/134840": [
-   158,
-   "2026-12-16T02:54:30.477845+00:00"
-  ],
-  "hn:50906571": [
-   3813,
-   "2026-12-16T03:54:10.716353+00:00"
-  ],
-  "tg:hacker_news_feed/134823": [
-   249,
-   "2026-12-16T03:54:10.716353+00:00"
-  ],
-  "hn:50907117": [
-   88,
-   "2026-12-16T03:54:10.716353+00:00"
-  ],
-  "hn:50906936": [
-   350,
-   "2026-12-16T03:54:10.716353+00:00"
-  ],
-  "hn:50906896": [
-   341,
-   "2026-12-16T03:54:10.716353+00:00"
-  ],
   "hn:50906767": [
    385,
    "2026-12-16T03:54:10.716353+00:00"
@@ -13056,48 +13048,12 @@
    149,
    "2026-12-22T14:54:29.699616+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   336,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1088,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
   "tg:hacker_news_feed/135069": [
    189,
    "2026-12-22T15:54:12.226065+00:00"
   ],
   "tg:hacker_news_feed/135071": [
    172,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "tg:hacker_news_feed/135073": [
-   155,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
-   213,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "hn:51002321": [
-   285,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "tg:hacker_news_feed/135080": [
-   166,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "tg:hacker_news_feed/135081": [
-   150,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "gh:NVIDIA/NOCA": [
-   2494,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "gh:hacksider/Deep-Live-Cam": [
-   412,
    "2026-12-22T15:54:12.226065+00:00"
   ],
   "hn:51001954": [
@@ -13108,57 +13064,121 @@
    30,
    "2026-12-22T15:54:12.226065+00:00"
   ],
-  "tg:hacker_news_feed/135082": [
-   150,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "lobsters:givqzm": [
-   32,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "tg:hacker_news_feed/135084": [
-   153,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "hn:51006911": [
-   253,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "tg:hacker_news_feed/135085": [
-   158,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bcbu5l3r2c": [
    288,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bba6crmk2g": [
-   235,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5b7kzk6gc2o": [
-   346,
    "2026-12-22T15:54:12.226065+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5a7rs72d62a": [
    70,
    "2026-12-22T15:54:12.226065+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   336,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1088,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "tg:hacker_news_feed/135073": [
+   155,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5adfae2qs2f": [
+   237,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "hn:51002321": [
+   310,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "tg:hacker_news_feed/135080": [
+   166,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "tg:hacker_news_feed/135081": [
+   150,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "gh:NVIDIA/NOCA": [
+   2494,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "gh:hacksider/Deep-Live-Cam": [
+   412,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "tg:hacker_news_feed/135082": [
+   150,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "lobsters:givqzm": [
+   35,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "tg:hacker_news_feed/135084": [
+   153,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "hn:51006911": [
+   392,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "tg:hacker_news_feed/135085": [
+   160,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bba6crmk2g": [
+   285,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5b7kzk6gc2o": [
+   405,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
   "lobsters:azcrgi": [
-   26,
-   "2026-12-22T15:54:12.226065+00:00"
+   36,
+   "2026-12-22T16:54:12.416002+00:00"
   ],
   "tg:hacker_news_feed/135089": [
-   171,
-   "2026-12-22T15:54:12.226065+00:00"
+   172,
+   "2026-12-22T16:54:12.416002+00:00"
   ],
   "tg:hacker_news_feed/135090": [
    165,
-   "2026-12-22T15:54:12.226065+00:00"
+   "2026-12-22T16:54:12.416002+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bdsofyzh2h": [
-   95,
-   "2026-12-22T15:54:12.226065+00:00"
+   153,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "hn:51008586": [
+   185,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "hn:51008187": [
+   212,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "hn:51006467": [
+   106,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "hn:51005458": [
+   81,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "lobsters:efuanp": [
+   28,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "lobsters:pvn3lv": [
+   27,
+   "2026-12-22T16:54:12.416002+00:00"
+  ],
+  "tg:hacker_news_feed/135091": [
+   152,
+   "2026-12-22T16:54:12.416002+00:00"
   ]
  },
  "skips": {
@@ -13207,7 +13227,7 @@
   "EFF": 3,
   "Hacker News": 261,
   "TechSpot": 28,
-  "The Hacker News": 50,
+  "The Hacker News": 51,
   "Latent Space": 8,
   "InfoQ": 20,
   "The Register": 33,
@@ -13253,7 +13273,7 @@
   "EFF": "2026-11-14T14:54:55.707235+00:00",
   "Hacker News": "2026-12-22T14:19:17.071771+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
-  "The Hacker News": "2026-12-22T09:05:10.190877+00:00",
+  "The Hacker News": "2026-12-22T17:05:43.320335+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-19T11:04:56.189520+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
@@ -13282,20 +13302,6 @@
   "Hacker News Feed": "2026-12-22T10:05:08.669828+00:00"
  },
  "posts": {
-  "96": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "PRIVACY"
-   ],
-   "title": "تغییر سیاست حریم خصوصی Backblaze و امکان اشتراک‌گذاری داده‌ها برای تبلیغات",
-   "url": "https://www.backblaze.com/company/policy/privacy",
-   "at": "2026-11-21T05:53:59.593385+00:00",
-   "votes": {},
-   "message_id": 1674,
-   "chat_id": -1004399820759
-  },
   "97": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18901,8 +18907,21 @@
    "votes": {},
    "message_id": 2104,
    "chat_id": -1004399820759
+  },
+  "496": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY"
+   ],
+   "title": "طرح ترور محقق امنیتی گوگل توسط عضو گروه هکری ShinyHunters",
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "at": "2026-12-22T16:54:34.026425+00:00",
+   "votes": {},
+   "message_id": 2105,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 496,
+ "next_post_id": 497,
  "last_update_id": 276814760
 }
