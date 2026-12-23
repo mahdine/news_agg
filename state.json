@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50318871",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz6y7yeefd2n",
   "lobsters:ymqjuj",
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3mz6rowze5c2s",
   "hn:50318182",
@@ -2999,18 +2997,20 @@
   "https://openai.com/index/next-generation-game-development",
   "gh:vitejs/vite",
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5danq6lnk2e",
-  "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches"
+  "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
+  "https://techcrunch.com/?p=3202787",
+  "https://www.theverge.com/?p=1061968"
  ],
  "posted": {
   "viral": 1193,
-  "editorial": 1194
+  "editorial": 1195
  },
  "recent_labels": [
-  "GitHub Trending",
   "9to5Mac",
   "OpenAI",
   "Simon Willison",
-  "Phoronix"
+  "Phoronix",
+  "TechCrunch AI"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5629,19 +5629,22 @@
     "OPENSOURCE"
    ],
    "at": "2026-12-23T14:04:52.453213+00:00"
+  },
+  {
+   "title": "تغییر مدل کسب‌وکار Friend با اشتراک ماهانه ۹۹۹ دلاری",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "source": "TechCrunch AI",
+   "label": "TechCrunch AI",
+   "pool": "editorial",
+   "score": 0.32752,
+   "topics": [
+    "AI",
+    "CHATBOT"
+   ],
+   "at": "2026-12-23T15:06:06.697740+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "browser",
-    "directly",
-    "running",
-    "tinybrowser"
-   ],
-   "at": "2026-12-05T18:04:43.883977+00:00",
-   "url": "tinybrowser.ericc.ch"
-  },
   {
    "sig": [
     "any",
@@ -11004,33 +11007,22 @@
    ],
    "at": "2026-12-23T14:04:52.453213+00:00",
    "url": "phoronix.com/news/amd-bulldozer-ai-gcc-patches"
+  },
+  {
+   "sig": [
+    "does",
+    "errands",
+    "friend",
+    "month",
+    "pendant",
+    "per",
+    "whopping"
+   ],
+   "at": "2026-12-23T15:06:06.697740+00:00",
+   "url": "techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134877": [
-   151,
-   "2026-12-17T01:54:02.434628+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4scfvfz522y": [
-   771,
-   "2026-12-17T02:54:06.576956+00:00"
-  ],
-  "hn:50920909": [
-   673,
-   "2026-12-17T02:54:06.576956+00:00"
-  ],
-  "hn:50927980": [
-   787,
-   "2026-12-17T02:54:06.576956+00:00"
-  ],
-  "hn:50927814": [
-   1946,
-   "2026-12-17T02:54:06.576956+00:00"
-  ],
-  "hn:50922488": [
-   589,
-   "2026-12-17T02:54:06.576956+00:00"
-  ],
   "lobsters:r92lhn": [
    41,
    "2026-12-17T02:54:06.576956+00:00"
@@ -13347,14 +13339,6 @@
    37,
    "2026-12-23T12:54:06.264864+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   269,
-   "2026-12-23T13:53:58.881952+00:00"
-  ],
-  "gh:hacksider/Deep-Live-Cam": [
-   858,
-   "2026-12-23T13:53:58.881952+00:00"
-  ],
   "tg:hacker_news_feed/135113": [
    171,
    "2026-12-23T13:53:58.881952+00:00"
@@ -13363,49 +13347,81 @@
    250,
    "2026-12-23T13:53:58.881952+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   269,
+   "2026-12-23T14:54:21.510805+00:00"
+  ],
+  "gh:hacksider/Deep-Live-Cam": [
+   858,
+   "2026-12-23T14:54:21.510805+00:00"
+  ],
   "tg:hacker_news_feed/135116": [
-   159,
-   "2026-12-23T13:53:58.881952+00:00"
+   161,
+   "2026-12-23T14:54:21.510805+00:00"
   ],
   "hn:51018766": [
-   289,
-   "2026-12-23T13:53:58.881952+00:00"
+   304,
+   "2026-12-23T14:54:21.510805+00:00"
   ],
   "hn:51018319": [
-   190,
-   "2026-12-23T13:53:58.881952+00:00"
+   203,
+   "2026-12-23T14:54:21.510805+00:00"
   ],
   "hn:51018481": [
    79,
-   "2026-12-23T13:53:58.881952+00:00"
+   "2026-12-23T14:54:21.510805+00:00"
   ],
   "hn:51019239": [
-   116,
-   "2026-12-23T13:53:58.881952+00:00"
+   126,
+   "2026-12-23T14:54:21.510805+00:00"
   ],
   "hn:51019090": [
-   152,
-   "2026-12-23T13:53:58.881952+00:00"
+   156,
+   "2026-12-23T14:54:21.510805+00:00"
   ],
   "tg:hacker_news_feed/135121": [
-   163,
-   "2026-12-23T13:53:58.881952+00:00"
+   165,
+   "2026-12-23T14:54:21.510805+00:00"
   ],
   "gh:alibaba/open-code-review": [
    419,
-   "2026-12-23T13:53:58.881952+00:00"
+   "2026-12-23T14:54:21.510805+00:00"
   ],
   "gh:twbs/bootstrap": [
    310,
-   "2026-12-23T13:53:58.881952+00:00"
+   "2026-12-23T14:54:21.510805+00:00"
   ],
   "gh:Jakubantalik/transitions.dev": [
    495,
-   "2026-12-23T13:53:58.881952+00:00"
+   "2026-12-23T14:54:21.510805+00:00"
   ],
   "lobsters:z1mpzo": [
    27,
-   "2026-12-23T13:53:58.881952+00:00"
+   "2026-12-23T14:54:21.510805+00:00"
+  ],
+  "hn:51022760": [
+   255,
+   "2026-12-23T14:54:21.510805+00:00"
+  ],
+  "hn:51022703": [
+   137,
+   "2026-12-23T14:54:21.510805+00:00"
+  ],
+  "hn:51022690": [
+   267,
+   "2026-12-23T14:54:21.510805+00:00"
+  ],
+  "hn:51020168": [
+   145,
+   "2026-12-23T14:54:21.510805+00:00"
+  ],
+  "tg:hacker_news_feed/135125": [
+   152,
+   "2026-12-23T14:54:21.510805+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5dsqsqet222": [
+   86,
+   "2026-12-23T14:54:21.510805+00:00"
   ]
  },
  "skips": {
@@ -13446,7 +13462,7 @@
   "Xe Iaso": 6,
   "The Verge": 23,
   "Cloudflare": 3,
-  "TechCrunch AI": 20,
+  "TechCrunch AI": 21,
   "Lobsters": 37,
   "Tom's Hardware": 51,
   "ZDNet": 8,
@@ -13492,7 +13508,7 @@
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
-  "TechCrunch AI": "2026-12-13T02:04:41.473262+00:00",
+  "TechCrunch AI": "2026-12-23T15:06:06.697859+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
   "Tom's Hardware": "2026-12-23T06:04:54.701616+00:00",
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
@@ -13529,20 +13545,6 @@
   "Hacker News Feed": "2026-12-23T02:04:50.921737+00:00"
  },
  "posts": {
-  "111": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "CLOUD"
-   ],
-   "title": "معماری فنی برای وب‌سایت‌های هنری با استفاده از Cloudflare و Astro",
-   "url": "https://klauria.tech/klauria-art/",
-   "at": "2026-11-22T02:54:09.364265+00:00",
-   "votes": {},
-   "message_id": 1689,
-   "chat_id": -1004399820759
-  },
   "112": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19142,8 +19144,22 @@
    "votes": {},
    "message_id": 2119,
    "chat_id": -1004399820759
+  },
+  "511": {
+   "label": "TechCrunch AI",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "CHATBOT"
+   ],
+   "title": "تغییر مدل کسب‌وکار Friend با اشتراک ماهانه ۹۹۹ دلاری",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "at": "2026-12-23T14:54:24.680545+00:00",
+   "votes": {},
+   "message_id": 2120,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 511,
+ "next_post_id": 512,
  "last_update_id": 276814760
 }
