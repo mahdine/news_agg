@@ -140,15 +140,20 @@ jobs:
       # گاهی match نمی‌کند و هر run بعد از 60 ثانیه fail می‌شد (2026-12-05
       # تا 12-09: 56 اجرای fail پشت‌سر‌هم). در شکست، آخرین خروجی API چاپ
       # می‌شود تا break بعدی پنهان نماند.
+      # درس 2026-12-22 (run 905): چک بدون فیلتر ممکن است زودتر از کوئری
+      # فیلترشده‌ی deploy-pages («؟name=github-pages») visible شود — همان run
+      # در attempt 1 «visible» گزارش داد ولی کوئری فیلترشده هنوز ۰ برمی‌گرداند.
+      # پس دقیقاً همان کوئریِ deploy-pages را poll می‌کنیم.
       - name: wait for pages artifact
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           last=""
           for i in 1 2 3 4 5 6 7 8 9 10; do
-            last=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" 2>&1) || true
-            if printf '%s' "$last" | grep -q '"github-pages"'; then
-              echo "pages artifact visible (attempt $i)"
+            last=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts?name=github-pages" 2>&1) || true
+            n=$(printf '%s' "$last" | grep -o '"total_count":[[:space:]]*[0-9]*' | grep -o '[0-9]\+$' | head -1 || true)
+            if [ -n "$n" ] && [ "$n" -ge 1 ]; then
+              echo "pages artifact visible to the deploy-pages query (attempt $i)"
               exit 0
             fi
             echo "waiting for artifact visibility (attempt $i/10)..."
