@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.androidpolice.com/chrome-flags-faster-browsing/",
-  "Nu9QG6w4CXncThgZhoXyC",
-  "zX5aDh3fRM3LiSpMrdFQdC",
-  "https://www.engadget.com/2301962/bolt-graphics-powers-on-first-zeus-gpu/",
-  "https://www.techspot.com/news/114400-microsoft-directx-update-could-slash-ray-tracing-memory.html",
   "6adf7d1a866c48a82946e7f6",
   "qb7ALLEszypHL8S397ptqP",
   "hn:50314699",
@@ -2999,17 +2994,22 @@
   "https://www.theverge.com/?p=1060930",
   "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/",
   "https://www.techspot.com/news/115074-first-legend-zelda-movie-trailer-brings-hyrule-life.html",
-  "gh:NVIDIA/NOCA"
+  "gh:NVIDIA/NOCA",
+  "tg:hacker_news_feed/135118",
+  "hn:51017768",
+  "https://www.article19.org/?post_type=resources&p=396771",
+  "https://www.cnews.ru/news/line/2026-12-23_stress-test_za_neskolko",
+  "gh:openhackai/OpenHack"
  ],
  "posted": {
-  "viral": 1191,
+  "viral": 1192,
   "editorial": 1191
  },
  "recent_labels": [
-  "404 Media",
   "Tom's Hardware",
   "Hacker News",
   "Hacker News",
+  "GitHub Trending",
   "GitHub Trending"
  ],
  "last_digest": "2026-12-18",
@@ -5564,33 +5564,21 @@
     "LLM"
    ],
    "at": "2026-12-23T09:05:08.694145+00:00"
+  },
+  {
+   "title": "ابزار متن‌باز OpenHack برای اسکن امنیتی و تست نفوذ مبتنی بر هوش مصنوعی",
+   "url": "https://github.com/openhackai/OpenHack",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.19103,
+   "topics": [
+    "SECURITY"
+   ],
+   "at": "2026-12-23T10:05:43.478763+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "256-bit",
-    "attack",
-    "barely",
-    "barely-practical",
-    "because",
-    "bits",
-    "convinced",
-    "days",
-    "difference",
-    "discounting",
-    "ecc",
-    "months",
-    "part",
-    "point",
-    "remember",
-    "security",
-    "taking",
-    "there"
-   ],
-   "at": "2026-12-05T12:53:52.873813+00:00",
-   "url": "bsky.app/profile/filippo.abyssdomain.expert/post/3n3wb2soh5q2j"
-  },
   {
    "sig": [
     "amd",
@@ -10902,13 +10890,25 @@
    ],
    "at": "2026-12-23T09:05:08.694145+00:00",
    "url": "github.com/nvidia/noca"
+  },
+  {
+   "sig": [
+    "harness",
+    "open",
+    "openhack",
+    "openhackai",
+    "pentest",
+    "source",
+    "stars",
+    "today",
+    "total",
+    "typescript"
+   ],
+   "at": "2026-12-23T10:05:43.478763+00:00",
+   "url": "github.com/openhackai/openhack"
   }
  ],
  "snapshots": {
-  "lobsters:bxzaiy": [
-   69,
-   "2026-12-16T17:54:40.139969+00:00"
-  ],
   "tg:hacker_news_feed/134851": [
    154,
    "2026-12-16T17:54:40.139969+00:00"
@@ -13169,28 +13169,8 @@
    100,
    "2026-12-23T07:54:18.262635+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   338,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1089,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
   "gh:NVIDIA/NOCA": [
    2518,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "gh:hacksider/Deep-Live-Cam": [
-   417,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "hn:51015197": [
-   262,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "hn:51014479": [
-   445,
    "2026-12-23T08:54:11.315085+00:00"
   ],
   "hn:51013783": [
@@ -13205,44 +13185,8 @@
    72,
    "2026-12-23T08:54:11.315085+00:00"
   ],
-  "tg:hacker_news_feed/135102": [
-   159,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "tg:hacker_news_feed/135105": [
-   174,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "tg:hacker_news_feed/135106": [
-   175,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "tg:hacker_news_feed/135107": [
-   168,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "tg:hacker_news_feed/135108": [
-   151,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "tg:hacker_news_feed/135112": [
-   163,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5c2iigzka2a": [
-   781,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bxwnseax2p": [
    194,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "hn:51015316": [
-   92,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "hn:51015090": [
-   117,
    "2026-12-23T08:54:11.315085+00:00"
   ],
   "hn:51013961": [
@@ -13253,62 +13197,122 @@
    45,
    "2026-12-23T08:54:11.315085+00:00"
   ],
-  "tg:hacker_news_feed/135113": [
-   169,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "tg:hacker_news_feed/135115": [
-   231,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "hn:51016151": [
-   60,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "hn:51015578": [
-   110,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "hn:51015022": [
-   100,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "tg:hacker_news_feed/135116": [
-   156,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "hn:51016887": [
-   140,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
-  "hn:51016262": [
-   148,
-   "2026-12-23T08:54:11.315085+00:00"
-  ],
   "hn:51013634": [
    79,
    "2026-12-23T08:54:11.315085+00:00"
   ],
+  "gh:1jehuang/jcode": [
+   338,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1089,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "gh:hacksider/Deep-Live-Cam": [
+   417,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "hn:51015197": [
+   275,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "hn:51014479": [
+   491,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "tg:hacker_news_feed/135102": [
+   160,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "tg:hacker_news_feed/135105": [
+   177,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "tg:hacker_news_feed/135106": [
+   175,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "tg:hacker_news_feed/135107": [
+   168,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "tg:hacker_news_feed/135108": [
+   151,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "tg:hacker_news_feed/135112": [
+   165,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5c2iigzka2a": [
+   793,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "hn:51015316": [
+   95,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "hn:51015090": [
+   120,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "tg:hacker_news_feed/135113": [
+   170,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "tg:hacker_news_feed/135115": [
+   235,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "hn:51016151": [
+   62,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "hn:51015578": [
+   110,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "hn:51015022": [
+   101,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "tg:hacker_news_feed/135116": [
+   157,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "hn:51016887": [
+   154,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "hn:51016262": [
+   151,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
   "hn:51018766": [
-   202,
-   "2026-12-23T08:54:11.315085+00:00"
+   233,
+   "2026-12-23T09:54:42.954481+00:00"
   ],
   "hn:51018319": [
-   159,
-   "2026-12-23T08:54:11.315085+00:00"
+   163,
+   "2026-12-23T09:54:42.954481+00:00"
   ],
   "hn:51017768": [
-   293,
-   "2026-12-23T08:54:11.315085+00:00"
+   352,
+   "2026-12-23T09:54:42.954481+00:00"
   ],
   "hn:51018481": [
-   68,
-   "2026-12-23T08:54:11.315085+00:00"
+   71,
+   "2026-12-23T09:54:42.954481+00:00"
+  ],
+  "tg:hacker_news_feed/135118": [
+   155,
+   "2026-12-23T09:54:42.954481+00:00"
   ]
  },
  "skips": {
   "Tom's Hardware": 11,
-  "Article 19": 1,
+  "Article 19": 2,
   "Wired": 36,
   "TechRadar": 11,
   "Lobsters": 11,
@@ -13319,7 +13323,7 @@
   "Simon Willison": 4,
   "Xe Iaso": 10,
   "Simon Willison RSS": 1,
-  "CNews": 22,
+  "CNews": 23,
   "vc.ru": 4,
   "Hi-Tech Mail": 12,
   "Slashdot": 9,
@@ -13377,7 +13381,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 53,
+  "GitHub Trending": 54,
   "Hacker News Feed": 135
  },
  "last_post": {
@@ -13423,25 +13427,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-23T09:05:08.694261+00:00",
+  "GitHub Trending": "2026-12-23T10:05:43.478915+00:00",
   "Hacker News Feed": "2026-12-23T02:04:50.921737+00:00"
  },
  "posts": {
-  "106": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "title": "شکست مدل‌های زبانی در آزمون استدلال انسانی SimpleBench",
-   "url": "https://simple-bench.com/",
-   "at": "2026-11-21T16:55:49.926216+00:00",
-   "votes": {},
-   "message_id": 1684,
-   "chat_id": -1004399820759
-  },
   "107": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -19040,8 +19029,21 @@
    "votes": {},
    "message_id": 2114,
    "chat_id": -1004399820759
+  },
+  "506": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "SECURITY"
+   ],
+   "title": "ابزار متن‌باز OpenHack برای اسکن امنیتی و تست نفوذ مبتنی بر هوش مصنوعی",
+   "url": "https://github.com/openhackai/OpenHack",
+   "at": "2026-12-23T09:54:48.393259+00:00",
+   "votes": {},
+   "message_id": 2115,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 506,
+ "next_post_id": 507,
  "last_update_id": 276814760
 }
