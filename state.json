@@ -1,6 +1,5 @@
 {
  "seen": [
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mz6vmxpth22j",
   "hn:50318871",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz6y7yeefd2n",
   "lobsters:ymqjuj",
@@ -2999,18 +2998,19 @@
   "https://www.engadget.com/2347910/spam-calls-use-your-area-code-why/",
   "https://openai.com/index/next-generation-game-development",
   "gh:vitejs/vite",
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5danq6lnk2e"
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5danq6lnk2e",
+  "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches"
  ],
  "posted": {
   "viral": 1193,
-  "editorial": 1193
+  "editorial": 1194
  },
  "recent_labels": [
   "GitHub Trending",
-  "GitHub Trending",
   "9to5Mac",
   "OpenAI",
-  "Simon Willison"
+  "Simon Willison",
+  "Phoronix"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5616,21 +5616,22 @@
     "DATABASE"
    ],
    "at": "2026-12-23T13:05:43.980546+00:00"
+  },
+  {
+   "title": "بهبود عملکرد پردازنده‌های قدیمی AMD با کمک هوش مصنوعی در GCC",
+   "url": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
+   "source": "Phoronix",
+   "label": "Phoronix",
+   "pool": "editorial",
+   "score": 0.23129,
+   "topics": [
+    "PROGRAMMING",
+    "OPENSOURCE"
+   ],
+   "at": "2026-12-23T14:04:52.453213+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "backdoor",
-    "came",
-    "named",
-    "router",
-    "second-hand",
-    "tailscale"
-   ],
-   "at": "2026-12-05T17:04:59.790484+00:00",
-   "url": "blog.euhe.eu/posts/second-hand-router-backdoor"
-  },
   {
    "sig": [
     "browser",
@@ -10987,13 +10988,25 @@
    ],
    "at": "2026-12-23T13:05:43.980546+00:00",
    "url": "datasette.io/videos/day-22-opentelemetry-traces"
+  },
+  {
+   "sig": [
+    "amd",
+    "assistant",
+    "bulldozer",
+    "compiler",
+    "cpus",
+    "gcc",
+    "helps",
+    "old",
+    "optimizations",
+    "uncover"
+   ],
+   "at": "2026-12-23T14:04:52.453213+00:00",
+   "url": "phoronix.com/news/amd-bulldozer-ai-gcc-patches"
   }
  ],
  "snapshots": {
-  "hn:50919789": [
-   378,
-   "2026-12-17T01:54:02.434628+00:00"
-  ],
   "tg:hacker_news_feed/134877": [
    151,
    "2026-12-17T01:54:02.434628+00:00"
@@ -13318,77 +13331,81 @@
    291,
    "2026-12-23T11:54:17.073097+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   269,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "gh:hacksider/Deep-Live-Cam": [
-   858,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
   "tg:hacker_news_feed/135112": [
    168,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "tg:hacker_news_feed/135113": [
-   171,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "tg:hacker_news_feed/135115": [
-   248,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "tg:hacker_news_feed/135116": [
-   159,
    "2026-12-23T12:54:06.264864+00:00"
   ],
   "hn:51016887": [
    196,
    "2026-12-23T12:54:06.264864+00:00"
   ],
-  "hn:51018766": [
-   274,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "hn:51018319": [
-   184,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "hn:51018481": [
-   78,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "hn:51019239": [
-   105,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "hn:51019090": [
-   145,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
   "hn:51016989": [
    119,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "tg:hacker_news_feed/135121": [
-   163,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "gh:alibaba/open-code-review": [
-   419,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "gh:twbs/bootstrap": [
-   310,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "gh:Jakubantalik/transitions.dev": [
-   495,
    "2026-12-23T12:54:06.264864+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5danq6lnk2e": [
    37,
    "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "gh:1jehuang/jcode": [
+   269,
+   "2026-12-23T13:53:58.881952+00:00"
+  ],
+  "gh:hacksider/Deep-Live-Cam": [
+   858,
+   "2026-12-23T13:53:58.881952+00:00"
+  ],
+  "tg:hacker_news_feed/135113": [
+   171,
+   "2026-12-23T13:53:58.881952+00:00"
+  ],
+  "tg:hacker_news_feed/135115": [
+   250,
+   "2026-12-23T13:53:58.881952+00:00"
+  ],
+  "tg:hacker_news_feed/135116": [
+   159,
+   "2026-12-23T13:53:58.881952+00:00"
+  ],
+  "hn:51018766": [
+   289,
+   "2026-12-23T13:53:58.881952+00:00"
+  ],
+  "hn:51018319": [
+   190,
+   "2026-12-23T13:53:58.881952+00:00"
+  ],
+  "hn:51018481": [
+   79,
+   "2026-12-23T13:53:58.881952+00:00"
+  ],
+  "hn:51019239": [
+   116,
+   "2026-12-23T13:53:58.881952+00:00"
+  ],
+  "hn:51019090": [
+   152,
+   "2026-12-23T13:53:58.881952+00:00"
+  ],
+  "tg:hacker_news_feed/135121": [
+   163,
+   "2026-12-23T13:53:58.881952+00:00"
+  ],
+  "gh:alibaba/open-code-review": [
+   419,
+   "2026-12-23T13:53:58.881952+00:00"
+  ],
+  "gh:twbs/bootstrap": [
+   310,
+   "2026-12-23T13:53:58.881952+00:00"
+  ],
+  "gh:Jakubantalik/transitions.dev": [
+   495,
+   "2026-12-23T13:53:58.881952+00:00"
+  ],
+  "lobsters:z1mpzo": [
+   27,
+   "2026-12-23T13:53:58.881952+00:00"
   ]
  },
  "skips": {
@@ -13441,7 +13458,7 @@
   "Latent Space": 8,
   "InfoQ": 20,
   "The Register": 33,
-  "Phoronix": 31,
+  "Phoronix": 32,
   "The Next Web": 37,
   "Android Police": 21,
   "Ars Technica": 2,
@@ -13487,7 +13504,7 @@
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-19T11:04:56.189520+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
-  "Phoronix": "2026-12-20T11:05:09.417462+00:00",
+  "Phoronix": "2026-12-23T14:04:52.453328+00:00",
   "The Next Web": "2026-12-22T15:05:23.591486+00:00",
   "Android Police": "2026-12-20T05:04:55.453522+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
@@ -13512,20 +13529,6 @@
   "Hacker News Feed": "2026-12-23T02:04:50.921737+00:00"
  },
  "posts": {
-  "110": {
-   "label": "Emily M. Bender",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "انتقاد از تمرکز شرکت‌های هوش مصنوعی بر مسائل ریاضی",
-   "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n2ucwmctac2c",
-   "at": "2026-11-22T01:53:57.579468+00:00",
-   "votes": {},
-   "message_id": 1688,
-   "chat_id": -1004399820759
-  },
   "111": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19125,8 +19128,22 @@
    "votes": {},
    "message_id": 2118,
    "chat_id": -1004399820759
+  },
+  "510": {
+   "label": "Phoronix",
+   "pool": "editorial",
+   "topics": [
+    "PROGRAMMING",
+    "OPENSOURCE"
+   ],
+   "title": "بهبود عملکرد پردازنده‌های قدیمی AMD با کمک هوش مصنوعی در GCC",
+   "url": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
+   "at": "2026-12-23T13:54:00.926284+00:00",
+   "votes": {},
+   "message_id": 2119,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 510,
+ "next_post_id": 511,
  "last_update_id": 276814760
 }
