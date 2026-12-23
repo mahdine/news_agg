@@ -1,7 +1,5 @@
 {
  "seen": [
-  "lobsters:ymqjuj",
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3mz6rowze5c2s",
   "hn:50318182",
   "lobsters:k508we",
   "hn:50319358",
@@ -2999,18 +2997,20 @@
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5danq6lnk2e",
   "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
   "https://techcrunch.com/?p=3202787",
-  "https://www.theverge.com/?p=1061968"
+  "https://www.theverge.com/?p=1061968",
+  "TheNextWeb=4617923164c03d4291042a8844312e38",
+  "lobsters:u6lrzv"
  ],
  "posted": {
   "viral": 1193,
-  "editorial": 1195
+  "editorial": 1196
  },
  "recent_labels": [
-  "9to5Mac",
   "OpenAI",
   "Simon Willison",
   "Phoronix",
-  "TechCrunch AI"
+  "TechCrunch AI",
+  "The Next Web"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5642,39 +5642,21 @@
     "CHATBOT"
    ],
    "at": "2026-12-23T15:06:06.697740+00:00"
+  },
+  {
+   "title": "نگرانی از شکستن رمزنگاری‌های فعلی توسط مدل‌های هوش مصنوعی",
+   "url": "https://thenextweb.com/news/encryption-deadline-six-months-ai-security-leaders-axios",
+   "source": "The Next Web",
+   "label": "The Next Web",
+   "pool": "editorial",
+   "score": 0.42526,
+   "topics": [
+    "SECURITY"
+   ],
+   "at": "2026-12-23T16:05:45.987349+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "any",
-    "apple",
-    "apple-watch",
-    "captured",
-    "conversation",
-    "conversations",
-    "could",
-    "end",
-    "even",
-    "features",
-    "fleeting",
-    "other",
-    "part",
-    "passing",
-    "peoples",
-    "processed",
-    "remark",
-    "someone",
-    "stored",
-    "tests",
-    "wasn",
-    "watch",
-    "wearing",
-    "www.404media.co"
-   ],
-   "at": "2026-12-06T02:04:57.149628+00:00",
-   "url": "404media.co/apple-watch-siri-recap-live-rewind-privacy"
-  },
   {
    "sig": [
     "according",
@@ -11020,41 +11002,27 @@
    ],
    "at": "2026-12-23T15:06:06.697740+00:00",
    "url": "techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month"
+  },
+  {
+   "sig": [
+    "axios",
+    "chiefs",
+    "email",
+    "encryption",
+    "months",
+    "plan",
+    "please",
+    "reports",
+    "security",
+    "six",
+    "swap",
+    "under"
+   ],
+   "at": "2026-12-23T16:05:45.987349+00:00",
+   "url": "thenextweb.com/news/encryption-deadline-six-months-ai-security-leaders-axios"
   }
  ],
  "snapshots": {
-  "lobsters:r92lhn": [
-   41,
-   "2026-12-17T02:54:06.576956+00:00"
-  ],
-  "hn:50921426": [
-   1021,
-   "2026-12-17T03:54:03.581390+00:00"
-  ],
-  "tg:hacker_news_feed/134857": [
-   162,
-   "2026-12-17T03:54:03.581390+00:00"
-  ],
-  "tg:hacker_news_feed/134858": [
-   159,
-   "2026-12-17T03:54:03.581390+00:00"
-  ],
-  "tg:hacker_news_feed/134859": [
-   175,
-   "2026-12-17T03:54:03.581390+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4sf7kuhdh2g": [
-   212,
-   "2026-12-17T03:54:03.581390+00:00"
-  ],
-  "hn:50921838": [
-   583,
-   "2026-12-17T03:54:03.581390+00:00"
-  ],
-  "hn:50921788": [
-   1131,
-   "2026-12-17T03:54:03.581390+00:00"
-  ],
   "tg:hacker_news_feed/134861": [
    179,
    "2026-12-17T03:54:03.581390+00:00"
@@ -13349,79 +13317,111 @@
   ],
   "gh:1jehuang/jcode": [
    269,
-   "2026-12-23T14:54:21.510805+00:00"
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "gh:hacksider/Deep-Live-Cam": [
    858,
-   "2026-12-23T14:54:21.510805+00:00"
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "tg:hacker_news_feed/135116": [
-   161,
-   "2026-12-23T14:54:21.510805+00:00"
+   162,
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "hn:51018766": [
-   304,
-   "2026-12-23T14:54:21.510805+00:00"
+   332,
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "hn:51018319": [
    203,
-   "2026-12-23T14:54:21.510805+00:00"
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "hn:51018481": [
    79,
-   "2026-12-23T14:54:21.510805+00:00"
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "hn:51019239": [
-   126,
-   "2026-12-23T14:54:21.510805+00:00"
+   136,
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "hn:51019090": [
-   156,
-   "2026-12-23T14:54:21.510805+00:00"
+   157,
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "tg:hacker_news_feed/135121": [
    165,
-   "2026-12-23T14:54:21.510805+00:00"
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "gh:alibaba/open-code-review": [
    419,
-   "2026-12-23T14:54:21.510805+00:00"
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "gh:twbs/bootstrap": [
    310,
-   "2026-12-23T14:54:21.510805+00:00"
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "gh:Jakubantalik/transitions.dev": [
    495,
-   "2026-12-23T14:54:21.510805+00:00"
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "lobsters:z1mpzo": [
-   27,
-   "2026-12-23T14:54:21.510805+00:00"
+   28,
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "hn:51022760": [
-   255,
-   "2026-12-23T14:54:21.510805+00:00"
+   418,
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "hn:51022703": [
-   137,
-   "2026-12-23T14:54:21.510805+00:00"
+   284,
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "hn:51022690": [
-   267,
-   "2026-12-23T14:54:21.510805+00:00"
+   430,
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "hn:51020168": [
-   145,
-   "2026-12-23T14:54:21.510805+00:00"
+   148,
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "tg:hacker_news_feed/135125": [
-   152,
-   "2026-12-23T14:54:21.510805+00:00"
+   155,
+   "2026-12-23T15:54:33.430062+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5dsqsqet222": [
-   86,
-   "2026-12-23T14:54:21.510805+00:00"
+   533,
+   "2026-12-23T15:54:33.430062+00:00"
+  ],
+  "hn:51022963": [
+   133,
+   "2026-12-23T15:54:33.430062+00:00"
+  ],
+  "hn:51022452": [
+   87,
+   "2026-12-23T15:54:33.430062+00:00"
+  ],
+  "hn:51022194": [
+   56,
+   "2026-12-23T15:54:33.430062+00:00"
+  ],
+  "hn:51021098": [
+   73,
+   "2026-12-23T15:54:33.430062+00:00"
+  ],
+  "lobsters:u6lrzv": [
+   40,
+   "2026-12-23T15:54:33.430062+00:00"
+  ],
+  "tg:hacker_news_feed/135126": [
+   179,
+   "2026-12-23T15:54:33.430062+00:00"
+  ],
+  "tg:hacker_news_feed/135127": [
+   165,
+   "2026-12-23T15:54:33.430062+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5dtzbbag22h": [
+   227,
+   "2026-12-23T15:54:33.430062+00:00"
   ]
  },
  "skips": {
@@ -13475,7 +13475,7 @@
   "InfoQ": 20,
   "The Register": 33,
   "Phoronix": 32,
-  "The Next Web": 37,
+  "The Next Web": 38,
   "Android Police": 21,
   "Ars Technica": 2,
   "Simon Willison": 9,
@@ -13521,7 +13521,7 @@
   "InfoQ": "2026-12-19T11:04:56.189520+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
   "Phoronix": "2026-12-23T14:04:52.453328+00:00",
-  "The Next Web": "2026-12-22T15:05:23.591486+00:00",
+  "The Next Web": "2026-12-23T16:05:45.987475+00:00",
   "Android Police": "2026-12-20T05:04:55.453522+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-23T13:05:43.980666+00:00",
@@ -13545,20 +13545,6 @@
   "Hacker News Feed": "2026-12-23T02:04:50.921737+00:00"
  },
  "posts": {
-  "112": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "NETWORK",
-    "OPENSOURCE"
-   ],
-   "title": "ابزار متن‌باز برای تحلیل خودکار فایل‌های Pcap و عیب‌یابی شبکه",
-   "url": "https://github.com/sebaandrada-cell/PcapAnalyzer",
-   "at": "2026-11-22T03:54:06.305004+00:00",
-   "votes": {},
-   "message_id": 1690,
-   "chat_id": -1004399820759
-  },
   "113": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19158,8 +19144,21 @@
    "votes": {},
    "message_id": 2120,
    "chat_id": -1004399820759
+  },
+  "512": {
+   "label": "The Next Web",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY"
+   ],
+   "title": "نگرانی از شکستن رمزنگاری‌های فعلی توسط مدل‌های هوش مصنوعی",
+   "url": "https://thenextweb.com/news/encryption-deadline-six-months-ai-security-leaders-axios",
+   "at": "2026-12-23T15:54:35.168334+00:00",
+   "votes": {},
+   "message_id": 2121,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 512,
+ "next_post_id": 513,
  "last_update_id": 276814760
 }
