@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50318401",
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3mz6vmxpth22j",
   "hn:50318871",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz6y7yeefd2n",
@@ -2999,18 +2998,19 @@
   "https://www.theverge.com/?p=1061905",
   "https://www.engadget.com/2347910/spam-calls-use-your-area-code-why/",
   "https://openai.com/index/next-generation-game-development",
-  "gh:vitejs/vite"
+  "gh:vitejs/vite",
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5danq6lnk2e"
  ],
  "posted": {
-  "viral": 1192,
+  "viral": 1193,
   "editorial": 1193
  },
  "recent_labels": [
-  "Hacker News",
   "GitHub Trending",
   "GitHub Trending",
   "9to5Mac",
-  "OpenAI"
+  "OpenAI",
+  "Simon Willison"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5603,21 +5603,22 @@
     "GAMEDEV"
    ],
    "at": "2026-12-23T12:05:15.402666+00:00"
+  },
+  {
+   "title": "بهینه‌سازی کوئری‌های کند در Datasette با استفاده از OpenTelemetry",
+   "url": "https://datasette.io/videos/day-22-opentelemetry-traces",
+   "source": "datasette.io",
+   "label": "Simon Willison",
+   "pool": "viral",
+   "score": 0.15464,
+   "topics": [
+    "PROGRAMMING",
+    "DATABASE"
+   ],
+   "at": "2026-12-23T13:05:43.980546+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "animated",
-    "cat",
-    "generates",
-    "password",
-    "website",
-    "where"
-   ],
-   "at": "2026-12-05T16:04:59.846780+00:00",
-   "url": "catpassword.com"
-  },
   {
    "sig": [
     "backdoor",
@@ -10959,13 +10960,36 @@
    ],
    "at": "2026-12-23T12:05:15.402666+00:00",
    "url": "openai.com/index/next-generation-game-development"
+  },
+  {
+   "sig": [
+    "advent",
+    "alexgarcia.xyz",
+    "calendar",
+    "datasette",
+    "datasette.io",
+    "day-2",
+    "don",
+    "even",
+    "fix",
+    "great",
+    "intro",
+    "opentelemetry",
+    "plan",
+    "slow",
+    "sql",
+    "traces",
+    "tracing",
+    "unfamiliar",
+    "using",
+    "videos",
+    "yourself"
+   ],
+   "at": "2026-12-23T13:05:43.980546+00:00",
+   "url": "datasette.io/videos/day-22-opentelemetry-traces"
   }
  ],
  "snapshots": {
-  "hn:50920167": [
-   818,
-   "2026-12-17T01:54:02.434628+00:00"
-  ],
   "hn:50919789": [
    378,
    "2026-12-17T01:54:02.434628+00:00"
@@ -13282,85 +13306,89 @@
    110,
    "2026-12-23T10:54:18.238698+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   269,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "gh:hacksider/Deep-Live-Cam": [
-   858,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "tg:hacker_news_feed/135112": [
-   167,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "tg:hacker_news_feed/135113": [
-   171,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "tg:hacker_news_feed/135115": [
-   246,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
   "hn:51016151": [
    62,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "tg:hacker_news_feed/135116": [
-   158,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "hn:51016887": [
-   170,
    "2026-12-23T11:54:17.073097+00:00"
   ],
   "hn:51016262": [
    155,
    "2026-12-23T11:54:17.073097+00:00"
   ],
-  "hn:51018766": [
-   264,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "hn:51018319": [
-   173,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "hn:51018481": [
-   77,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "hn:51019239": [
-   85,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "hn:51019090": [
-   124,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "hn:51016989": [
-   117,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "tg:hacker_news_feed/135121": [
-   158,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "gh:alibaba/open-code-review": [
-   419,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "gh:twbs/bootstrap": [
-   310,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "gh:Jakubantalik/transitions.dev": [
-   495,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
   "gh:vitejs/vite": [
    291,
    "2026-12-23T11:54:17.073097+00:00"
+  ],
+  "gh:1jehuang/jcode": [
+   269,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "gh:hacksider/Deep-Live-Cam": [
+   858,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "tg:hacker_news_feed/135112": [
+   168,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "tg:hacker_news_feed/135113": [
+   171,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "tg:hacker_news_feed/135115": [
+   248,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "tg:hacker_news_feed/135116": [
+   159,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "hn:51016887": [
+   196,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "hn:51018766": [
+   274,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "hn:51018319": [
+   184,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "hn:51018481": [
+   78,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "hn:51019239": [
+   105,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "hn:51019090": [
+   145,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "hn:51016989": [
+   119,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "tg:hacker_news_feed/135121": [
+   163,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "gh:alibaba/open-code-review": [
+   419,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "gh:twbs/bootstrap": [
+   310,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "gh:Jakubantalik/transitions.dev": [
+   495,
+   "2026-12-23T12:54:06.264864+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5danq6lnk2e": [
+   37,
+   "2026-12-23T12:54:06.264864+00:00"
   ]
  },
  "skips": {
@@ -13417,7 +13445,7 @@
   "The Next Web": 37,
   "Android Police": 21,
   "Ars Technica": 2,
-  "Simon Willison": 8,
+  "Simon Willison": 9,
   "Simon Willison RSS": 8,
   "vc.ru": 17,
   "SecurityWeek": 18,
@@ -13463,7 +13491,7 @@
   "The Next Web": "2026-12-22T15:05:23.591486+00:00",
   "Android Police": "2026-12-20T05:04:55.453522+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
-  "Simon Willison": "2026-12-21T02:05:47.722919+00:00",
+  "Simon Willison": "2026-12-23T13:05:43.980666+00:00",
   "Simon Willison RSS": "2026-12-22T03:05:06.070938+00:00",
   "vc.ru": "2026-12-18T07:05:05.871290+00:00",
   "SecurityWeek": "2026-11-13T15:54:47.415043+00:00",
@@ -13484,21 +13512,6 @@
   "Hacker News Feed": "2026-12-23T02:04:50.921737+00:00"
  },
  "posts": {
-  "109": {
-   "label": "Simon Willison",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "title": "تفاوت عملکرد و هزینه در مدل Gemini 4 با تنظیمات تفکر متفاوت",
-   "url": "https://bsky.app/profile/simonwillison.net/post/3n2tsb6pguk27",
-   "at": "2026-11-21T21:11:24.345929+00:00",
-   "votes": {},
-   "message_id": 1687,
-   "chat_id": -1004399820759
-  },
   "110": {
    "label": "Emily M. Bender",
    "pool": "viral",
@@ -19098,8 +19111,22 @@
    "votes": {},
    "message_id": 2117,
    "chat_id": -1004399820759
+  },
+  "509": {
+   "label": "Simon Willison",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING",
+    "DATABASE"
+   ],
+   "title": "بهینه‌سازی کوئری‌های کند در Datasette با استفاده از OpenTelemetry",
+   "url": "https://datasette.io/videos/day-22-opentelemetry-traces",
+   "at": "2026-12-23T12:54:08.896008+00:00",
+   "votes": {},
+   "message_id": 2118,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 509,
+ "next_post_id": 510,
  "last_update_id": 276814760
 }
