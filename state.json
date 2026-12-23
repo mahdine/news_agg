@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.engadget.com/2299191/amazon-fire-tv-stick-setting-better-audio/",
-  "https://www.engadget.com/2301241/tsa-electronics-red-flags/",
-  "TheNextWeb=ee1e42b7fa58211bbf1fa0df8214499b",
-  "https://techcrunch.com/?p=3184004",
-  "pnf9zy2ZRNGrXhQ7foxrbi",
-  "https://www.infoq.com/news/2026/10/openbsd-8-released/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "https://www.androidpolice.com/chrome-flags-faster-browsing/",
   "Nu9QG6w4CXncThgZhoXyC",
   "zX5aDh3fRM3LiSpMrdFQdC",
@@ -2999,18 +2993,24 @@
   "SA9XUEC8Gt6d2RYGra9HZJ",
   "https://www.neowin.net/news/samsung-teases-a-new-kind-of-ai-tv-for-ces-2027/",
   "hn:51018472",
-  "hn:51019266"
+  "hn:51019266",
+  "https://games.slashdot.org/story/26/12/22/1847200/nintendo-releases-first-trailer-for-legend-of-zelda-movie?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "d6f59a5572c474be74c5892d34b21537",
+  "https://www.theverge.com/?p=1060930",
+  "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/",
+  "https://www.techspot.com/news/115074-first-legend-zelda-movie-trailer-brings-hyrule-life.html",
+  "gh:NVIDIA/NOCA"
  ],
  "posted": {
-  "viral": 1190,
+  "viral": 1191,
   "editorial": 1191
  },
  "recent_labels": [
-  "CNews",
   "404 Media",
   "Tom's Hardware",
   "Hacker News",
-  "Hacker News"
+  "Hacker News",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5551,20 +5551,22 @@
     "LLM"
    ],
    "at": "2026-12-23T08:05:14.539883+00:00"
+  },
+  {
+   "title": "ابزار NVIDIA NOCA برای تحقیق روی تعامل امن هوش مصنوعی با دسکتاپ",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.37983,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-23T09:05:08.694145+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agent",
-    "back",
-    "hack",
-    "hacking",
-    "honeypots"
-   ],
-   "at": "2026-12-05T12:04:51.703950+00:00",
-   "url": "github.com/nebusec/artexpot"
-  },
   {
    "sig": [
     "256-bit",
@@ -10876,13 +10878,33 @@
    ],
    "at": "2026-12-23T08:05:14.539883+00:00",
    "url": "metr.org/blog/2026-12-22-anthropic-control-assessment"
+  },
+  {
+   "sig": [
+    "agent",
+    "browser",
+    "cli",
+    "computer",
+    "computer-use",
+    "desktop",
+    "isolated",
+    "machines",
+    "noca",
+    "nvidia",
+    "open",
+    "python",
+    "stars",
+    "target",
+    "terminal",
+    "today",
+    "total",
+    "workflows"
+   ],
+   "at": "2026-12-23T09:05:08.694145+00:00",
+   "url": "github.com/nvidia/noca"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134850": [
-   150,
-   "2026-12-16T17:54:40.139969+00:00"
-  ],
   "lobsters:bxzaiy": [
    69,
    "2026-12-16T17:54:40.139969+00:00"
@@ -13131,42 +13153,6 @@
    97,
    "2026-12-23T06:54:00.532138+00:00"
   ],
-  "gh:1jehuang/jcode": [
-   338,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "gh:openhackai/OpenHack": [
-   1089,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "gh:NVIDIA/NOCA": [
-   2518,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "gh:hacksider/Deep-Live-Cam": [
-   417,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51015197": [
-   246,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51014479": [
-   407,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51013783": [
-   89,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51013474": [
-   550,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51013352": [
-   71,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
   "hn:51013015": [
    918,
    "2026-12-23T07:54:18.262635+00:00"
@@ -13179,105 +13165,145 @@
    202,
    "2026-12-23T07:54:18.262635+00:00"
   ],
-  "tg:hacker_news_feed/135102": [
-   159,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "tg:hacker_news_feed/135105": [
-   172,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "tg:hacker_news_feed/135106": [
-   173,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "tg:hacker_news_feed/135107": [
-   167,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "tg:hacker_news_feed/135108": [
-   151,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "tg:hacker_news_feed/135112": [
-   162,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5c2iigzka2a": [
-   761,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bxwnseax2p": [
-   193,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51015316": [
-   91,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51015090": [
-   117,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51013961": [
-   63,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "lobsters:ykqvgb": [
-   37,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "tg:hacker_news_feed/135113": [
-   168,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "tg:hacker_news_feed/135115": [
-   222,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51016151": [
-   60,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51015578": [
-   107,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51015022": [
-   94,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "tg:hacker_news_feed/135116": [
-   153,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51016887": [
-   129,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51016262": [
-   144,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51013634": [
-   79,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51018766": [
-   131,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51018319": [
-   145,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
-  "hn:51017768": [
-   220,
-   "2026-12-23T07:54:18.262635+00:00"
-  ],
   "hn:51019266": [
    100,
    "2026-12-23T07:54:18.262635+00:00"
+  ],
+  "gh:1jehuang/jcode": [
+   338,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "gh:openhackai/OpenHack": [
+   1089,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "gh:NVIDIA/NOCA": [
+   2518,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "gh:hacksider/Deep-Live-Cam": [
+   417,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51015197": [
+   262,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51014479": [
+   445,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51013783": [
+   89,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51013474": [
+   551,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51013352": [
+   72,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "tg:hacker_news_feed/135102": [
+   159,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "tg:hacker_news_feed/135105": [
+   174,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "tg:hacker_news_feed/135106": [
+   175,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "tg:hacker_news_feed/135107": [
+   168,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "tg:hacker_news_feed/135108": [
+   151,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "tg:hacker_news_feed/135112": [
+   163,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5c2iigzka2a": [
+   781,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bxwnseax2p": [
+   194,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51015316": [
+   92,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51015090": [
+   117,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51013961": [
+   63,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "lobsters:ykqvgb": [
+   45,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "tg:hacker_news_feed/135113": [
+   169,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "tg:hacker_news_feed/135115": [
+   231,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51016151": [
+   60,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51015578": [
+   110,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51015022": [
+   100,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "tg:hacker_news_feed/135116": [
+   156,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51016887": [
+   140,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51016262": [
+   148,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51013634": [
+   79,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51018766": [
+   202,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51018319": [
+   159,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51017768": [
+   293,
+   "2026-12-23T08:54:11.315085+00:00"
+  ],
+  "hn:51018481": [
+   68,
+   "2026-12-23T08:54:11.315085+00:00"
   ]
  },
  "skips": {
@@ -13296,7 +13322,7 @@
   "CNews": 22,
   "vc.ru": 4,
   "Hi-Tech Mail": 12,
-  "Slashdot": 8,
+  "Slashdot": 9,
   "The Register": 13,
   "Google AI": 1,
   "Neowin": 1,
@@ -13351,7 +13377,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 52,
+  "GitHub Trending": 53,
   "Hacker News Feed": 135
  },
  "last_post": {
@@ -13397,27 +13423,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-22T13:05:14.143052+00:00",
+  "GitHub Trending": "2026-12-23T09:05:08.694261+00:00",
   "Hacker News Feed": "2026-12-23T02:04:50.921737+00:00"
  },
  "posts": {
-  "105": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "HARDWARE"
-   ],
-   "title": "کاهش سرعت اینترنت به دلیل محدودیت در بافر آداپتور شبکه",
-   "url": "https://blog.tymscar.com/posts/studiodisplayethernet/",
-   "at": "2026-11-21T15:54:07.860134+00:00",
-   "votes": {},
-   "message_id": 1683,
-   "chat_id": -1004399820759,
-   "reaction_counts": {
-    "👎": 1
-   }
-  },
   "106": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19017,8 +19026,22 @@
    "votes": {},
    "message_id": 2113,
    "chat_id": -1004399820759
+  },
+  "505": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "ابزار NVIDIA NOCA برای تحقیق روی تعامل امن هوش مصنوعی با دسکتاپ",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "at": "2026-12-23T08:54:13.977712+00:00",
+   "votes": {},
+   "message_id": 2114,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 505,
+ "next_post_id": 506,
  "last_update_id": 276814760
 }
