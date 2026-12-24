@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50322022",
-  "be55a7ad120ae9a71b43571f93258d54",
   "7wYurojAzGp8eQQPTPyUDT",
   "qS238XSGez5qspdgRej8xX",
   "https://www.infoq.com/news/2026/11/aws-s3-file-transfer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -2999,18 +2997,20 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5gc7oawdp2h",
   "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
   "https://www.neowin.net/news/whatsapp-rolling-out-post-quantum-encryption-for-messages/",
-  "https://www.androidpolice.com/whatsapp-post-quantum-encryption-ai-cyberattacks/"
+  "https://www.androidpolice.com/whatsapp-post-quantum-encryption-ai-cyberattacks/",
+  "6b256a99de91bf915b2366ae",
+  "tg:hacker_news_feed/135170"
  ],
  "posted": {
   "viral": 1203,
-  "editorial": 1204
+  "editorial": 1205
  },
  "recent_labels": [
-  "Hacker News Feed",
   "GitHub Trending",
   "Slashdot",
   "404 Media",
-  "The Hacker News"
+  "The Hacker News",
+  "Wired"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5888,24 +5888,22 @@
     "PRIVACY"
    ],
    "at": "2026-12-24T17:04:57.845710+00:00"
+  },
+  {
+   "title": "استفاده از هوش مصنوعی برای فریب اساتید و دور زدن دانشگاه",
+   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+   "source": "Wired",
+   "label": "Wired",
+   "pool": "editorial",
+   "score": 0.73527,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-24T18:05:03.486086+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "42.8",
-    "5.5",
-    "business",
-    "changed",
-    "enterprise",
-    "instructions",
-    "opus",
-    "prompts",
-    "quietly"
-   ],
-   "at": "2026-12-07T04:04:51.861170+00:00",
-   "url": "x.com/rohanpaul_ai/status/2128994665320079536"
-  },
   {
    "sig": [
     "agent",
@@ -11309,29 +11307,22 @@
    ],
    "at": "2026-12-24T17:04:57.845710+00:00",
    "url": "thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post"
+  },
+  {
+   "sig": [
+    "former",
+    "missed",
+    "nyt",
+    "point",
+    "story",
+    "student",
+    "tricked"
+   ],
+   "at": "2026-12-24T18:05:03.486086+00:00",
+   "url": "wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai"
   }
  ],
  "snapshots": {
-  "hn:50939470": [
-   87,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "hn:50939439": [
-   770,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "hn:50939388": [
-   456,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "hn:50938897": [
-   328,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "lobsters:356p4z": [
-   51,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
   "hn:50938821": [
    67,
    "2026-12-18T04:54:04.967950+00:00"
@@ -13596,14 +13587,6 @@
    561,
    "2026-12-24T15:54:08.673225+00:00"
   ],
-  "gh:hacksider/Deep-Live-Cam": [
-   447,
-   "2026-12-24T16:54:02.321796+00:00"
-  ],
-  "gh:kalil0321/reverse-api-engineer": [
-   851,
-   "2026-12-24T16:54:02.321796+00:00"
-  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fd5rjfi22z": [
    705,
    "2026-12-24T16:54:02.321796+00:00"
@@ -13612,105 +13595,133 @@
    313,
    "2026-12-24T16:54:02.321796+00:00"
   ],
+  "gh:hacksider/Deep-Live-Cam": [
+   447,
+   "2026-12-24T17:54:01.545850+00:00"
+  ],
+  "gh:kalil0321/reverse-api-engineer": [
+   851,
+   "2026-12-24T17:54:01.545850+00:00"
+  ],
   "tg:hacker_news_feed/135154": [
    155,
-   "2026-12-24T16:54:02.321796+00:00"
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "hn:51033885": [
-   1150,
-   "2026-12-24T16:54:02.321796+00:00"
+   1212,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "tg:hacker_news_feed/135155": [
    172,
-   "2026-12-24T16:54:02.321796+00:00"
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "hn:51034855": [
-   162,
-   "2026-12-24T16:54:02.321796+00:00"
+   163,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "hn:51034783": [
-   370,
-   "2026-12-24T16:54:02.321796+00:00"
+   405,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "gh:google-gemini/demolab": [
    550,
-   "2026-12-24T16:54:02.321796+00:00"
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "gh:anthropics/sandbox-runtime": [
    429,
-   "2026-12-24T16:54:02.321796+00:00"
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "hn:51035653": [
-   261,
-   "2026-12-24T16:54:02.321796+00:00"
+   287,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "hn:51034426": [
-   163,
-   "2026-12-24T16:54:02.321796+00:00"
+   183,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "lobsters:w6ry5b": [
-   34,
-   "2026-12-24T16:54:02.321796+00:00"
+   39,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "hn:51035998": [
-   242,
-   "2026-12-24T16:54:02.321796+00:00"
+   266,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "hn:51036911": [
-   532,
-   "2026-12-24T16:54:02.321796+00:00"
+   666,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "lobsters:s0q0jc": [
-   54,
-   "2026-12-24T16:54:02.321796+00:00"
+   64,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "tg:hacker_news_feed/135162": [
    167,
-   "2026-12-24T16:54:02.321796+00:00"
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "tg:hacker_news_feed/135163": [
-   180,
-   "2026-12-24T16:54:02.321796+00:00"
+   183,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "gh:Thysrael/Horizon": [
    360,
-   "2026-12-24T16:54:02.321796+00:00"
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "tg:hacker_news_feed/135164": [
    155,
-   "2026-12-24T16:54:02.321796+00:00"
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "tg:hacker_news_feed/135166": [
-   197,
-   "2026-12-24T16:54:02.321796+00:00"
+   198,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5gd7si5pj2p": [
-   156,
-   "2026-12-24T16:54:02.321796+00:00"
+   166,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5gf45fobkeh": [
-   132,
-   "2026-12-24T16:54:02.321796+00:00"
+   162,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5gcf6p4222z": [
-   61,
-   "2026-12-24T16:54:02.321796+00:00"
+   64,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "hn:51039616": [
-   59,
-   "2026-12-24T16:54:02.321796+00:00"
+   88,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "tg:hacker_news_feed/135167": [
    151,
-   "2026-12-24T16:54:02.321796+00:00"
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "tg:hacker_news_feed/135168": [
-   156,
-   "2026-12-24T16:54:02.321796+00:00"
+   157,
+   "2026-12-24T17:54:01.545850+00:00"
   ],
   "gh:earendil-works/pi": [
    424,
-   "2026-12-24T16:54:02.321796+00:00"
+   "2026-12-24T17:54:01.545850+00:00"
+  ],
+  "hn:51036536": [
+   201,
+   "2026-12-24T17:54:01.545850+00:00"
+  ],
+  "lobsters:wtxxgm": [
+   27,
+   "2026-12-24T17:54:01.545850+00:00"
+  ],
+  "tg:hacker_news_feed/135170": [
+   153,
+   "2026-12-24T17:54:01.545850+00:00"
+  ],
+  "tg:hacker_news_feed/135171": [
+   160,
+   "2026-12-24T17:54:01.545850+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5gmewsax62c": [
+   168,
+   "2026-12-24T17:54:01.545850+00:00"
   ]
  },
  "skips": {
@@ -13744,7 +13755,7 @@
  "posts_by_label": {
   "Engadget": 55,
   "Neowin": 29,
-  "Wired": 30,
+  "Wired": 31,
   "TechRadar": 40,
   "Slashdot": 47,
   "404 Media": 85,
@@ -13790,7 +13801,7 @@
  "last_post": {
   "Engadget": "2026-12-24T09:05:20.212777+00:00",
   "Neowin": "2026-12-24T01:54:53.781309+00:00",
-  "Wired": "2026-12-21T11:06:52.168685+00:00",
+  "Wired": "2026-12-24T18:05:03.486209+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
   "Slashdot": "2026-12-24T14:54:36.072250+00:00",
   "404 Media": "2026-12-24T16:07:06.284837+00:00",
@@ -13834,20 +13845,6 @@
   "Hacker News Feed": "2026-12-24T13:05:00.703203+00:00"
  },
  "posts": {
-  "131": {
-   "label": "Slashdot",
-   "pool": "editorial",
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "title": "خطرات امنیتی در GitHub Actions و سوءاستفاده از تریگرهای مخرب",
-   "url": "https://it.slashdot.org/story/26/11/22/0625233/python-devs-document-de-fanging-dangerous-triggers-in-github-actions?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "at": "2026-11-22T16:54:05.576918+00:00",
-   "votes": {},
-   "message_id": 1737,
-   "chat_id": -1004399820759
-  },
   "132": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19436,8 +19433,22 @@
    "votes": {},
    "message_id": 2139,
    "chat_id": -1004399820759
+  },
+  "531": {
+   "label": "Wired",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "استفاده از هوش مصنوعی برای فریب اساتید و دور زدن دانشگاه",
+   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+   "at": "2026-12-24T17:54:03.411705+00:00",
+   "votes": {},
+   "message_id": 2140,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 531,
+ "next_post_id": 532,
  "last_update_id": 276814760
 }
