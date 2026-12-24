@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ابزار Orca برای مدیریت و اجرای هم‌زمان چندین هوش مصنوعی</title>
+<meta name="description" content="اوپن‌سورس. همه‌چیز را خودتان بیاورید: Claude Code یا Codex خودتان، ماشین‌های محلی یا ریموت شما، ابزارهایتان. از Slack یا گوشی خود بپرسید. هرگاه به شما…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ابزار Orca برای مدیریت و اجرای هم‌زمان چندین هوش مصنوعی">
+<meta property="og:description" content="اوپن‌سورس. همه‌چیز را خودتان بیاورید: Claude Code یا Codex خودتان، ماشین‌های محلی یا ریموت شما، ابزارهایتان. از Slack یا گوشی خود بپرسید. هرگاه به شما…">
+<meta property="og:url" content="https://github.com/stablyai/orca">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/7d752009eddc44848a02c213ca3f0058148e89f19dde0821a7894a9d264373a2/stablyai/orca">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ابزار Orca برای مدیریت و اجرای هم‌زمان چندین هوش مصنوعی">
+<meta name="twitter:description" content="اوپن‌سورس. همه‌چیز را خودتان بیاورید: Claude Code یا Codex خودتان، ماشین‌های محلی یا ریموت شما، ابزارهایتان. از Slack یا گوشی خود بپرسید. هرگاه به شما…">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/7d752009eddc44848a02c213ca3f0058148e89f19dde0821a7894a9d264373a2/stablyai/orca">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/7d752009eddc44848a02c213ca3f0058148e89f19dde0821a7894a9d264373a2/stablyai/orca" alt="" loading="lazy">
+<h1>ابزار Orca برای مدیریت و اجرای هم‌زمان چندین هوش مصنوعی</h1>
+<p class="meta">GitHub Trending  ·  2026-12-24</p>
+<p>اوپن‌سورس. همه‌چیز را خودتان بیاورید: Claude Code یا Codex خودتان، ماشین‌های محلی یا ریموت شما، ابزارهایتان. از Slack یا گوشی خود بپرسید. هرگاه به شما نیاز داشته باشد، تنها یک تب با شما فاصله دارد.</p>
+<p>همچنین در این نسخه:</p>
+<p>- زمان‌بندی‌ها و محرک‌های بات (Bot Schedules &amp; Triggers): اجرای یک بات در هر روز کاری ساعت ۹، یا هنگام باز شدن یک پول ریکوئست (pull request)، شکست خوردن یک بررسی، یا فعال شدن یک وب‌هوک (webhook).</p>
+<p>- حافظه بات در قالب Markdown: روح و حافظه یک بات فایل‌های ساده Markdown (فایل‌های SOUL.md و MEMORY.md) هستند که می‌توانید آن‌ها را بخوانید و ویرایش کنید.</p>
+<p>- رها کردن فایل‌ها روی ایجنت‌ها (Drag Files to Agents): کشیدن فایل‌ها از بخش مرورگر فایل، یا تصاویر از دسکتاپ، مستقیماً به داخل پرامپت یک ایجنت.</p>
+<p>- پرش به هر جایی (Jump Anywhere): یک میانبر برای پرش به هر فضای کاری (workspace) یا تب در تمامی ریپو میزبان‌ها.</p>
+<p>- پیش‌نمایش‌های غنی (Rich Previews): باز کردن تصاویر، PDFها و فایل‌های Markdown دقیقاً در فضای کاری، در کنار ایجنتی که آن‌ها را ایجاد کرده است.</p>
+<p>- شبیه‌ساز موبایل (Mobile Emulator): اجرای یک iOS Simulator یا شبیه‌ساز اندروید در کنار ایجنت خود، و اجازه دادن به آن برای لمس کردن، تایپ کردن و بررسی کار خودش.</p>
+<p>- دیکته صوتی (Dictation): فشردن یک میانبر و صحبت کردن. Orca آنچه را که می‌گویید در پرامپت یا ترمینال ایجنت تایپ می‌کند.</p>
+<p>- میزان مصرف و حساب‌ها (Usage &amp; Accounts): مشاهده میزان استفاده از محدودیت‌های ایجنت و زمان بازنشانی آن‌ها، و جابجایی بین حساب‌ها بدون نیاز به خروج از حساب (Log out).</p>
+<p>- خودکارسازی‌ها (Automations): زمان‌بندی پرامپت‌ها برای اجرا روی هر ریپو: به‌روزرسانی‌های شبانه وابستگی‌ها، تریاژ هفتگی، بررسی تست‌های ناپایدار.</p>
+<p>- استفاده کامپیوتری (Computer Use): هنگامی که هیچ CLI یا API وجود ندارد، ایجنت‌ها می‌توانند برنامه‌های دسکتاپ و مرورگرهای خارجی را ببینند و کنترل کنند.</p>
+<p>- و موارد بسیار بسیار دیگر: ما روزانه آپدیت می‌دهیم، بنابراین این فهرست همیشه عقب‌تر از واقعیت است. چنج‌لاگ (changelog) فهرست واقعی ویژگی‌ها است.</p>
+<p>سازگار با هر ایجنت CLI — اگر در ترمینال اجرا شود، در Orca نیز اجرا می‌شود.</p>
+<p>Claude Code Codex Grok Cursor GitHub Copilot Muse DeepSeek Harness ZCode OpenCode MiMo Code MiniMax Code Amp OpenClaude Antigravity Pi oh-my-pi Hermes Agent Devin Goose Auggie Autohand Code Charm Cline CodeBuddy Codebuff Freebuff Command Code Continue Droid Kilocode Kimi Kiro Mistral Vibe Qoder Qwen Code Rovo Dev + هر ایجنت CLI دیگر</p>
+<p>- دانلود از orca.dev</p>
+<p>- یا دریافت مستقیم بیلد: macOS Apple Silicon · macOS Intel · Windows (.exe) · Linux AppImage · همه بیلدها</p>
+<p>یا از طریق پکیج منیجر:</p>
+<p># سیستم‌عامل macOS (با استفاده از Homebrew)</p>
+<p># همیشه از نام کامل استفاده کنید؛ کلمه ساده `orca` مربوط به پکیج دیگری در Plotly است که ارتباطی با این ابزار ندارد.</p>
+<p>brew install --cask stablyai/orca/orca</p>
+<p># ارتقای یک نسخه نصب‌شده موجود</p>
+<p>brew upgrade --cask stablyai/orca/orca</p>
+<p># نسخه‌های نامزد انتشار (release candidates) (با نسخه پایدار تداخل دارد؛ ابتدا آن را حذف کنید)</p>
+<p>brew install --cask stablyai/orca/orca@rc</p>
+<p># سیستم‌عامل Arch Linux (AUR) — یا استفاده از stably-orca-git برای بیلد از سورس</p>
+<p>yay -S stably-orca-bin</p>
+<p>آن را با اپلیکیشن دسکتاپ خود جفت کنید تا ایجنت‌های خود را از روی گوشی مانیتور و هدایت کنید.</p>
+<p>- سیستم‌عامل iOS: دانلود از App Store</p>
+<p>- سیستم‌عامل اندروید: Google Play · دانلود فایل APK نسخه 0.0.82 · راهنمای نصب</p>
+<p>- دیسکورد: به جامعه کاربری ما در Discord بپیوندید.</p>
+<p>- توییتر / X: برای دریافت به‌روزرسانی‌ها و اطلاعیه‌ها، صفحه @orca_build را دنبال کنید.</p>
+<p>- وی‌چت: به جامعه Orca در WeChat بپیوندید. اگر گروه پر بود، پس از ۲۴ ساعت دوباره بررسی کنید.</p>
+<p>- بازخوردها و ایدهan: ما با سرعت بالا توسعه می‌دهیم. چیزی کم است؟ یک ویژگی جدید درخواست کنید.</p>
+<p>- حریم خصوصی: اسناد حریم خصوصی و تله‌متری را بررسی کنید تا بدانید Orca چه داده‌های استفاده ناشناسی را جمع‌آوری می‌کند و چگونه می‌توانید انصراف دهید.</p>
+<p>- حمایت از پروژه: به این ریپو ستاره بدهید تا همراه با به‌روزرسانی‌های روزانه ما پیش بروید.</p>
+<p>آیا می‌خواهید مشارکت کنید یا پروژه را به‌صورت محلی اجرا کنید؟ راهنمای CONTRIBUTING.md ما را مطالعه کنید و برای نقشه‌ای از کدهای برنامه، فایل ARCHITECTURE.md را ببینید.</p>
+<p>امضای دیجیتال کدهای ویندوز توسط SignPath.io حمایت/تأمین شده و گواهی آن توسط SignPath Foundation صادر شده است.</p>
+<p>پروژه Orca رایگان و متن‌باز است و تحت مجوز MIT ارائه می‌شود.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/stablyai/orca">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
