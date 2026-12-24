@@ -1,7 +1,5 @@
 {
  "seen": [
-  "uVQzaVYgpCw7WkL6ruR3bb",
-  "hn:50319110",
   "https://www.theverge.com/?p=1024096",
   "https://simonwillison.net/2026/Oct/31/datasette-llm/",
   "hn:50321130",
@@ -2999,18 +2997,20 @@
   "https://www.cnews.ru/news/top/2026-12-24_pokupajte_bolshe_ssdsoft",
   "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
   "https://www.theverge.com/?p=1062395",
-  "hn:51034665"
+  "hn:51034665",
+  "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+  "https://www.neowin.net/news/microsoft-confirms-unpatched-smb-flaw-impacting-windows-11-and-server-fix-in-development/"
  ],
  "posted": {
   "viral": 1199,
-  "editorial": 1201
+  "editorial": 1202
  },
  "recent_labels": [
-  "Hacker News Feed",
   "9to5Mac",
   "Tom's Hardware",
   "Engadget",
-  "Hacker News"
+  "Hacker News",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5796,20 +5796,23 @@
     "LLM"
    ],
    "at": "2026-12-24T10:05:08.576618+00:00"
+  },
+  {
+   "title": "آسیب‌پذیری جدی در پروتکل SMB ویندوز ۱۱ و سرور",
+   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 0.50396,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY",
+    "MICROSOFT"
+   ],
+   "at": "2026-12-24T11:05:00.820834+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "least",
-    "mobile",
-    "need",
-    "option",
-    "third"
-   ],
-   "at": "2026-12-06T14:04:51.191457+00:00",
-   "url": "blog.ovalerio.net/archives/3359"
-  },
   {
    "sig": [
     "enough",
@@ -11164,17 +11167,28 @@
    ],
    "at": "2026-12-24T10:05:08.576618+00:00",
    "url": "martinfowler.com/fragments/2026-12-21"
+  },
+  {
+   "sig": [
+    "confirms",
+    "defeats",
+    "development",
+    "fix",
+    "flaw",
+    "impacting",
+    "microsoft",
+    "server",
+    "signing",
+    "smb",
+    "unpatched",
+    "warns",
+    "windows"
+   ],
+   "at": "2026-12-24T11:05:00.820834+00:00",
+   "url": "thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134899": [
-   150,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
-  "tg:hacker_news_feed/134900": [
-   173,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
   "tg:hacker_news_feed/134888": [
    151,
    "2026-12-17T17:54:10.108419+00:00"
@@ -13499,73 +13513,81 @@
    87,
    "2026-12-24T08:54:27.367102+00:00"
   ],
-  "hn:51030873": [
-   924,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
   "tg:hacker_news_feed/135142": [
    150,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "tg:hacker_news_feed/135143": [
-   199,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "tg:hacker_news_feed/135144": [
-   158,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "tg:hacker_news_feed/135146": [
-   175,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "gh:ruvnet/RuView": [
-   649,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "gh:kalil0321/reverse-api-engineer": [
-   851,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "hn:51031390": [
-   161,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "tg:hacker_news_feed/135149": [
-   157,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "tg:hacker_news_feed/135150": [
-   177,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "tg:hacker_news_feed/135152": [
-   156,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fd5rjfi22z": [
-   284,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "hn:51033607": [
-   182,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "tg:hacker_news_feed/135154": [
-   152,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "hn:51033885": [
-   506,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "tg:hacker_news_feed/135155": [
-   159,
    "2026-12-24T09:54:09.168180+00:00"
   ],
   "hn:51034665": [
    166,
    "2026-12-24T09:54:09.168180+00:00"
+  ],
+  "hn:51030873": [
+   978,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "tg:hacker_news_feed/135143": [
+   203,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "tg:hacker_news_feed/135144": [
+   159,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "tg:hacker_news_feed/135146": [
+   178,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "gh:ruvnet/RuView": [
+   649,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "gh:kalil0321/reverse-api-engineer": [
+   851,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "hn:51031390": [
+   163,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "tg:hacker_news_feed/135149": [
+   158,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "tg:hacker_news_feed/135150": [
+   178,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "tg:hacker_news_feed/135152": [
+   157,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fd5rjfi22z": [
+   332,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "hn:51033607": [
+   191,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "tg:hacker_news_feed/135154": [
+   153,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "hn:51033885": [
+   674,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "tg:hacker_news_feed/135155": [
+   166,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "hn:51034855": [
+   139,
+   "2026-12-24T10:54:06.109498+00:00"
+  ],
+  "tg:hacker_news_feed/135156": [
+   152,
+   "2026-12-24T10:54:06.109498+00:00"
   ]
  },
  "skips": {
@@ -13614,7 +13636,7 @@
   "EFF": 4,
   "Hacker News": 265,
   "TechSpot": 28,
-  "The Hacker News": 51,
+  "The Hacker News": 52,
   "Latent Space": 8,
   "InfoQ": 20,
   "The Register": 33,
@@ -13660,7 +13682,7 @@
   "EFF": "2026-12-23T03:10:21.961365+00:00",
   "Hacker News": "2026-12-24T10:05:08.576742+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
-  "The Hacker News": "2026-12-22T17:05:43.320335+00:00",
+  "The Hacker News": "2026-12-24T11:05:00.820969+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-19T11:04:56.189520+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
@@ -13689,22 +13711,6 @@
   "Hacker News Feed": "2026-12-24T06:05:30.155011+00:00"
  },
  "posts": {
-  "124": {
-   "label": "The Register",
-   "pool": "editorial",
-   "topics": [
-    "SECURITY",
-    "PHISHING",
-    "IRAN"
-   ],
-   "title": "حملات فیشینگ با جعل هویت پشتیبانی Signal و مسدودسازی سایت‌های تبلیغاتی ایران",
-   "url": "https://www.theregister.com/offbeat/2026/11/22/passive-ghost-radar-can-detect-airborne-threats-without-revealing-its-own-position/5311023",
-   "at": "2026-11-22T09:54:06.462420+00:00",
-   "votes": {},
-   "message_id": 1721,
-   "chat_id": -1004399820759,
-   "iv_message_id": 1722
-  },
   "125": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19297,8 +19303,23 @@
    "votes": {},
    "message_id": 2132,
    "chat_id": -1004399820759
+  },
+  "524": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY",
+    "MICROSOFT"
+   ],
+   "title": "آسیب‌پذیری جدی در پروتکل SMB ویندوز ۱۱ و سرور",
+   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "at": "2026-12-24T10:54:07.706391+00:00",
+   "votes": {},
+   "message_id": 2133,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 524,
+ "next_post_id": 525,
  "last_update_id": 276814760
 }
