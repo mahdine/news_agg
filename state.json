@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://simonwillison.net/2026/Oct/31/datasette-llm/",
-  "hn:50321130",
-  "https://www.phoronix.com/news/OpenShot-4.1-Released",
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3mz7tozvdiclm",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mz7x53ho7z2a",
-  "https://games.slashdot.org/story/26/11/01/0431200/xbox-manager-ai-already-being-used-in-xbox-game-development---and-throughout-the-game-industry?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.engadget.com/2302431/brandon-stirrup-xbox-manager-says-ai-used-game-development/",
   "https://techcrunch.com/?p=3184013",
   "hn:50320588",
@@ -2999,17 +2993,23 @@
   "hn:51034665",
   "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
   "https://www.neowin.net/news/microsoft-confirms-unpatched-smb-flaw-impacting-windows-11-and-server-fix-in-development/",
-  "tg:hacker_news_feed/135156"
+  "tg:hacker_news_feed/135156",
+  "https://www.neowin.net/news/nvidia-to-hire-compliance-officer-ceo-jensen-huang-apologizes-over-personal-failings/",
+  "hn:51036170",
+  "tg:hacker_news_feed/135158",
+  "tg:hacker_news_feed/135159",
+  "hn:51036267",
+  "hn:51036197"
  ],
  "posted": {
-  "viral": 1200,
+  "viral": 1201,
   "editorial": 1202
  },
  "recent_labels": [
-  "Tom's Hardware",
   "Engadget",
   "Hacker News",
   "The Hacker News",
+  "Hacker News Feed",
   "Hacker News Feed"
  ],
  "last_digest": "2026-12-18",
@@ -5823,18 +5823,22 @@
     "MOBILE"
    ],
    "at": "2026-12-24T11:54:01.051497+00:00"
+  },
+  {
+   "title": "ممنوعیت فروش عینک‌های هوشمند Meta در هلند به دلیل نقض حریم خصوصی",
+   "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+   "source": "The Firewall",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 2.03404,
+   "topics": [
+    "TECH",
+    "PRIVACY"
+   ],
+   "at": "2026-12-24T13:05:00.703071+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "embedded",
-    "rust",
-    "scratch"
-   ],
-   "at": "2026-12-06T16:04:54.571637+00:00",
-   "url": "rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch"
-  },
   {
    "sig": [
     "ago",
@@ -11201,45 +11205,23 @@
    ],
    "at": "2026-12-24T11:54:01.051497+00:00",
    "url": "fastcompany.com/91648185/palmpilot-apps"
+  },
+  {
+   "sig": [
+    "banned",
+    "bans",
+    "effective",
+    "glasses",
+    "immediately",
+    "judge",
+    "meta",
+    "netherlands"
+   ],
+   "at": "2026-12-24T13:05:00.703071+00:00",
+   "url": "thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
   }
  ],
  "snapshots": {
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4umimzzocgj": [
-   99,
-   "2026-12-17T17:54:10.108419+00:00"
-  ],
-  "hn:50935726": [
-   300,
-   "2026-12-17T17:54:10.108419+00:00"
-  ],
-  "hn:50932698": [
-   170,
-   "2026-12-17T17:54:10.108419+00:00"
-  ],
-  "lobsters:epyska": [
-   28,
-   "2026-12-17T17:54:10.108419+00:00"
-  ],
-  "tg:hacker_news_feed/134901": [
-   185,
-   "2026-12-17T17:54:10.108419+00:00"
-  ],
-  "hn:50936183": [
-   1986,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "hn:50936130": [
-   406,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4upxdpjyu22": [
-   83,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4upppj3jr2r": [
-   206,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
   "hn:50936494": [
    195,
    "2026-12-18T01:54:35.714236+00:00"
@@ -13528,81 +13510,117 @@
    649,
    "2026-12-24T10:54:06.109498+00:00"
   ],
-  "gh:hacksider/Deep-Live-Cam": [
-   447,
-   "2026-12-24T11:53:59.398536+00:00"
-  ],
-  "tg:hacker_news_feed/135146": [
-   178,
-   "2026-12-24T11:53:59.398536+00:00"
-  ],
-  "gh:kalil0321/reverse-api-engineer": [
-   851,
-   "2026-12-24T11:53:59.398536+00:00"
-  ],
   "hn:51031390": [
    163,
-   "2026-12-24T11:53:59.398536+00:00"
-  ],
-  "tg:hacker_news_feed/135149": [
-   159,
-   "2026-12-24T11:53:59.398536+00:00"
-  ],
-  "tg:hacker_news_feed/135150": [
-   179,
-   "2026-12-24T11:53:59.398536+00:00"
-  ],
-  "tg:hacker_news_feed/135152": [
-   157,
-   "2026-12-24T11:53:59.398536+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fd5rjfi22z": [
-   379,
-   "2026-12-24T11:53:59.398536+00:00"
-  ],
-  "hn:51033607": [
-   221,
-   "2026-12-24T11:53:59.398536+00:00"
-  ],
-  "tg:hacker_news_feed/135154": [
-   153,
-   "2026-12-24T11:53:59.398536+00:00"
-  ],
-  "hn:51033885": [
-   811,
-   "2026-12-24T11:53:59.398536+00:00"
-  ],
-  "tg:hacker_news_feed/135155": [
-   167,
-   "2026-12-24T11:53:59.398536+00:00"
-  ],
-  "hn:51034855": [
-   145,
    "2026-12-24T11:53:59.398536+00:00"
   ],
   "tg:hacker_news_feed/135156": [
    153,
    "2026-12-24T11:53:59.398536+00:00"
   ],
+  "gh:hacksider/Deep-Live-Cam": [
+   447,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "tg:hacker_news_feed/135146": [
+   178,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "gh:kalil0321/reverse-api-engineer": [
+   851,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "tg:hacker_news_feed/135149": [
+   159,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "tg:hacker_news_feed/135150": [
+   179,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "tg:hacker_news_feed/135152": [
+   157,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fd5rjfi22z": [
+   408,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "hn:51033607": [
+   234,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "tg:hacker_news_feed/135154": [
+   154,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "hn:51033885": [
+   864,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "tg:hacker_news_feed/135155": [
+   168,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "hn:51034855": [
+   148,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
   "hn:51034783": [
-   128,
-   "2026-12-24T11:53:59.398536+00:00"
+   169,
+   "2026-12-24T12:54:01.395541+00:00"
   ],
   "gh:google-gemini/demolab": [
    550,
-   "2026-12-24T11:53:59.398536+00:00"
+   "2026-12-24T12:54:01.395541+00:00"
   ],
   "gh:stablyai/orca": [
    3007,
-   "2026-12-24T11:53:59.398536+00:00"
+   "2026-12-24T12:54:01.395541+00:00"
   ],
   "gh:pingdotgg/t3code": [
    1050,
-   "2026-12-24T11:53:59.398536+00:00"
+   "2026-12-24T12:54:01.395541+00:00"
   ],
   "gh:anthropics/sandbox-runtime": [
    429,
-   "2026-12-24T11:53:59.398536+00:00"
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "hn:51036267": [
+   171,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "hn:51036197": [
+   263,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "hn:51036170": [
+   454,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "hn:51036098": [
+   220,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "hn:51035653": [
+   115,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "hn:51034426": [
+   94,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "lobsters:w6ry5b": [
+   26,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "tg:hacker_news_feed/135158": [
+   158,
+   "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "tg:hacker_news_feed/135159": [
+   164,
+   "2026-12-24T12:54:01.395541+00:00"
   ]
  },
  "skips": {
@@ -13624,7 +13642,7 @@
   "Slashdot": 9,
   "The Register": 13,
   "Google AI": 1,
-  "Neowin": 1,
+  "Neowin": 2,
   "TechSpot": 2,
   "9to5Mac": 9,
   "Engadget": 4,
@@ -13677,7 +13695,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 54,
-  "Hacker News Feed": 139
+  "Hacker News Feed": 140
  },
  "last_post": {
   "Engadget": "2026-12-24T09:05:20.212777+00:00",
@@ -13723,24 +13741,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-23T10:05:43.478915+00:00",
-  "Hacker News Feed": "2026-12-24T11:54:01.051623+00:00"
+  "Hacker News Feed": "2026-12-24T13:05:00.703203+00:00"
  },
  "posts": {
-  "126": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "DATABASE"
-   ],
-   "title": "توسعه افزونه‌های PostgreSQL با استفاده از زبان Go",
-   "url": "https://jespino.github.io/gopgext/",
-   "at": "2026-11-22T11:53:59.259520+00:00",
-   "votes": {},
-   "message_id": 1726,
-   "chat_id": -1004399820759,
-   "iv_message_id": 1727
-  },
   "127": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19333,8 +19336,22 @@
    "votes": {},
    "message_id": 2134,
    "chat_id": -1004399820759
+  },
+  "526": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "PRIVACY"
+   ],
+   "title": "ممنوعیت فروش عینک‌های هوشمند Meta در هلند به دلیل نقض حریم خصوصی",
+   "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+   "at": "2026-12-24T12:54:05.038339+00:00",
+   "votes": {},
+   "message_id": 2135,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 526,
+ "next_post_id": 527,
  "last_update_id": 276814760
 }
