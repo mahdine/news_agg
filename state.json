@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.engadget.com/2300227/how-big-powerful-spacex-starship-rocket/",
-  "https://www.engadget.com/2300219/amazon-made-alexa-devices-aux-port-less-useful/",
   "Gt9o6DkbwKerAGKsvXKpN",
   "BfDVGRQMvAxmN6aMy7VsAk",
   "RE5YQKobRnTsEPKxQ9t99n",
@@ -2999,18 +2997,20 @@
   "hn:51026488",
   "https://9to5mac.com/?p=1091637",
   "33790623198c9520ef9870586b048410",
-  "https://www.neowin.net/news/apple-publishes-new-support-document-explaining-how-to-take-care-of-your-iphone-duo/"
+  "https://www.neowin.net/news/apple-publishes-new-support-document-explaining-how-to-take-care-of-your-iphone-duo/",
+  "7B8wWa4nM9gXk2BxttBwUX",
+  "https://www.cnews.ru/news/top/2026-12-24_pokupajte_bolshe_ssdsoft"
  ],
  "posted": {
   "viral": 1198,
-  "editorial": 1199
+  "editorial": 1200
  },
  "recent_labels": [
-  "404 Media",
   "Hacker News Feed",
   "The Next Web",
   "Hacker News Feed",
-  "9to5Mac"
+  "9to5Mac",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5758,22 +5758,22 @@
     "APPLE"
    ],
    "at": "2026-12-24T07:05:24.307635+00:00"
+  },
+  {
+   "title": "باگ نرم‌افزار Nvidia App و نوشتن بیش از حد داده روی حافظه",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.26562,
+   "topics": [
+    "TECH",
+    "WINDOWS"
+   ],
+   "at": "2026-12-24T08:06:34.849579+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "adds",
-    "composite",
-    "ecdsa",
-    "ml-dsa",
-    "openssh",
-    "p384",
-    "support"
-   ],
-   "at": "2026-12-06T11:04:52.322114+00:00",
-   "url": "github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
-  },
   {
    "sig": [
     "arnasdon",
@@ -11127,13 +11127,33 @@
    ],
    "at": "2026-12-24T07:05:24.307635+00:00",
    "url": "9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes"
+  },
+  {
+   "sig": [
+    "5.3mb",
+    "app",
+    "file",
+    "logged",
+    "nearly",
+    "nvidia",
+    "overlay",
+    "reportedly",
+    "rewrites",
+    "screenshot",
+    "seven",
+    "single",
+    "ssd",
+    "terabytes",
+    "times",
+    "weeks",
+    "windows",
+    "writes"
+   ],
+   "at": "2026-12-24T08:06:34.849579+00:00",
+   "url": "tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks"
   }
  ],
  "snapshots": {
-  "hn:50936753": [
-   577,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4urie5ws62j": [
    236,
    "2026-12-17T16:54:15.433379+00:00"
@@ -13398,48 +13418,12 @@
    150,
    "2026-12-24T05:54:34.246042+00:00"
   ],
-  "hn:51030873": [
-   791,
-   "2026-12-24T06:54:31.918094+00:00"
-  ],
-  "hn:51029028": [
-   385,
-   "2026-12-24T06:54:31.918094+00:00"
-  ],
-  "hn:51028871": [
-   187,
-   "2026-12-24T06:54:31.918094+00:00"
-  ],
-  "hn:51028795": [
-   267,
-   "2026-12-24T06:54:31.918094+00:00"
-  ],
-  "hn:51028661": [
-   130,
-   "2026-12-24T06:54:31.918094+00:00"
-  ],
-  "hn:51028154": [
-   247,
-   "2026-12-24T06:54:31.918094+00:00"
-  ],
-  "hn:51028083": [
-   306,
-   "2026-12-24T06:54:31.918094+00:00"
-  ],
   "hn:51027798": [
    252,
    "2026-12-24T06:54:31.918094+00:00"
   ],
   "hn:51027369": [
    402,
-   "2026-12-24T06:54:31.918094+00:00"
-  ],
-  "lobsters:s1pwtn": [
-   77,
-   "2026-12-24T06:54:31.918094+00:00"
-  ],
-  "lobsters:xmh070": [
-   35,
    "2026-12-24T06:54:31.918094+00:00"
   ],
   "tg:hacker_news_feed/135134": [
@@ -13450,85 +13434,125 @@
    150,
    "2026-12-24T06:54:31.918094+00:00"
   ],
+  "hn:51030873": [
+   845,
+   "2026-12-24T07:54:07.509698+00:00"
+  ],
+  "hn:51029028": [
+   408,
+   "2026-12-24T07:54:07.509698+00:00"
+  ],
+  "hn:51028871": [
+   197,
+   "2026-12-24T07:54:07.509698+00:00"
+  ],
+  "hn:51028795": [
+   270,
+   "2026-12-24T07:54:07.509698+00:00"
+  ],
+  "hn:51028661": [
+   137,
+   "2026-12-24T07:54:07.509698+00:00"
+  ],
+  "hn:51028154": [
+   249,
+   "2026-12-24T07:54:07.509698+00:00"
+  ],
+  "hn:51028083": [
+   314,
+   "2026-12-24T07:54:07.509698+00:00"
+  ],
+  "lobsters:s1pwtn": [
+   83,
+   "2026-12-24T07:54:07.509698+00:00"
+  ],
+  "lobsters:xmh070": [
+   35,
+   "2026-12-24T07:54:07.509698+00:00"
+  ],
   "tg:hacker_news_feed/135138": [
    159,
-   "2026-12-24T06:54:31.918094+00:00"
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "tg:hacker_news_feed/135139": [
-   158,
-   "2026-12-24T06:54:31.918094+00:00"
+   159,
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "tg:hacker_news_feed/135140": [
-   157,
-   "2026-12-24T06:54:31.918094+00:00"
+   158,
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "tg:hacker_news_feed/135142": [
    150,
-   "2026-12-24T06:54:31.918094+00:00"
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "tg:hacker_news_feed/135143": [
-   193,
-   "2026-12-24T06:54:31.918094+00:00"
+   197,
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "tg:hacker_news_feed/135144": [
    158,
-   "2026-12-24T06:54:31.918094+00:00"
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "tg:hacker_news_feed/135146": [
-   169,
-   "2026-12-24T06:54:31.918094+00:00"
+   172,
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "gh:ruvnet/RuView": [
    649,
-   "2026-12-24T06:54:31.918094+00:00"
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "gh:kalil0321/reverse-api-engineer": [
    851,
-   "2026-12-24T06:54:31.918094+00:00"
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ek3o4ucc2h": [
-   92,
-   "2026-12-24T06:54:31.918094+00:00"
+   93,
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5ehmufp6k2z": [
-   495,
-   "2026-12-24T06:54:31.918094+00:00"
+   503,
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "hn:51031390": [
-   158,
-   "2026-12-24T06:54:31.918094+00:00"
+   159,
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "hn:51029408": [
-   84,
-   "2026-12-24T06:54:31.918094+00:00"
+   86,
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "lobsters:e22jbw": [
-   31,
-   "2026-12-24T06:54:31.918094+00:00"
+   32,
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "tg:hacker_news_feed/135149": [
-   155,
-   "2026-12-24T06:54:31.918094+00:00"
+   156,
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "tg:hacker_news_feed/135150": [
-   173,
-   "2026-12-24T06:54:31.918094+00:00"
+   175,
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "tg:hacker_news_feed/135152": [
-   154,
-   "2026-12-24T06:54:31.918094+00:00"
+   155,
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fd5rjfi22z": [
-   226,
-   "2026-12-24T06:54:31.918094+00:00"
+   246,
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "hn:51033607": [
-   116,
-   "2026-12-24T06:54:31.918094+00:00"
+   151,
+   "2026-12-24T07:54:07.509698+00:00"
   ],
   "tg:hacker_news_feed/135154": [
-   150,
-   "2026-12-24T06:54:31.918094+00:00"
+   151,
+   "2026-12-24T07:54:07.509698+00:00"
+  ],
+  "hn:51033885": [
+   173,
+   "2026-12-24T07:54:07.509698+00:00"
   ]
  },
  "skips": {
@@ -13571,7 +13595,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 21,
   "Lobsters": 37,
-  "Tom's Hardware": 51,
+  "Tom's Hardware": 52,
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
@@ -13617,7 +13641,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-23T15:06:06.697859+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-23T06:04:54.701616+00:00",
+  "Tom's Hardware": "2026-12-24T08:06:34.849687+00:00",
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
@@ -13652,21 +13676,6 @@
   "Hacker News Feed": "2026-12-24T06:05:30.155011+00:00"
  },
  "posts": {
-  "121": {
-   "label": "vc.ru",
-   "pool": "editorial",
-   "topics": [
-    "TECH",
-    "APPLE"
-   ],
-   "title": "شکایت جدید VK از اپل برای بازپس‌گیری درآمدهای مسدود شده",
-   "url": "https://vc.ru/legal/3268620-vk-podala-isk-k-apple-na-vozvrat-sredstv?from=rss",
-   "at": "2026-11-22T08:54:32.190830+00:00",
-   "votes": {},
-   "message_id": 1710,
-   "chat_id": -1004399820759,
-   "iv_message_id": 1711
-  },
   "122": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19264,8 +19273,22 @@
    "votes": {},
    "message_id": 2129,
    "chat_id": -1004399820759
+  },
+  "521": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "WINDOWS"
+   ],
+   "title": "باگ نرم‌افزار Nvidia App و نوشتن بیش از حد داده روی حافظه",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+   "at": "2026-12-24T07:55:41.207671+00:00",
+   "votes": {},
+   "message_id": 2130,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 521,
+ "next_post_id": 522,
  "last_update_id": 276814760
 }
