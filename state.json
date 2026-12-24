@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.engadget.com/2302431/brandon-stirrup-xbox-manager-says-ai-used-game-development/",
-  "https://techcrunch.com/?p=3184013",
-  "hn:50320588",
-  "https://www.engadget.com/2300249/netflix-download-speeds-offline-tricks-wish-knew-sooner/",
-  "TheNextWeb=2d9ef67c6236f1e7685eda889f0ca66f",
   "TheNextWeb=185461e5418a5231d99e7dbf314aa1dd",
   "https://www.engadget.com/2300248/reason-most-electrical-plug-prongs-have-holes/",
   "https://www.engadget.com/2300238/slate-vs-ford-fathom-android-auto-carplay-support/",
@@ -2999,18 +2994,23 @@
   "tg:hacker_news_feed/135158",
   "tg:hacker_news_feed/135159",
   "hn:51036267",
-  "hn:51036197"
+  "hn:51036197",
+  "TheNextWeb=e354b208415ee85121a8dedb78833e96",
+  "hn:51036098",
+  "tg:hacker_news_feed/135161",
+  "gh:stablyai/orca",
+  "gh:pingdotgg/t3code"
  ],
  "posted": {
-  "viral": 1201,
+  "viral": 1202,
   "editorial": 1202
  },
  "recent_labels": [
-  "Engadget",
   "Hacker News",
   "The Hacker News",
   "Hacker News Feed",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5836,23 +5836,21 @@
     "PRIVACY"
    ],
    "at": "2026-12-24T13:05:00.703071+00:00"
+  },
+  {
+   "title": "ابزار Orca برای مدیریت و اجرای هم‌زمان چندین هوش مصنوعی",
+   "url": "https://github.com/stablyai/orca",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.38671,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-24T14:05:33.743465+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "ago",
-    "almost",
-    "first",
-    "here",
-    "minisign",
-    "released",
-    "version",
-    "years"
-   ],
-   "at": "2026-12-06T17:05:18.814319+00:00",
-   "url": "00f.net/2026/12/04/minisign2"
-  },
   {
    "sig": [
     "annualized",
@@ -11219,21 +11217,46 @@
    ],
    "at": "2026-12-24T13:05:00.703071+00:00",
    "url": "thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+  },
+  {
+   "sig": [
+    "agy",
+    "any",
+    "available",
+    "best",
+    "bots",
+    "claude",
+    "code",
+    "codex",
+    "computer",
+    "control",
+    "desktop",
+    "e.g",
+    "fleet",
+    "grok",
+    "lets",
+    "mobile",
+    "orca",
+    "own",
+    "phone",
+    "pingdotgg",
+    "remote",
+    "run",
+    "runtime",
+    "stablyai",
+    "stars",
+    "subscription",
+    "t3code",
+    "today",
+    "total",
+    "typescript",
+    "way"
+   ],
+   "at": "2026-12-24T14:05:33.743465+00:00",
+   "url": "github.com/stablyai/orca"
   }
  ],
  "snapshots": {
-  "hn:50936494": [
-   195,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "hn:50942178": [
-   199,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "hn:50935927": [
-   202,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
   "hn:50935913": [
    135,
    "2026-12-18T01:54:35.714236+00:00"
@@ -13518,72 +13541,8 @@
    153,
    "2026-12-24T11:53:59.398536+00:00"
   ],
-  "gh:hacksider/Deep-Live-Cam": [
-   447,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
   "tg:hacker_news_feed/135146": [
    178,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "gh:kalil0321/reverse-api-engineer": [
-   851,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "tg:hacker_news_feed/135149": [
-   159,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "tg:hacker_news_feed/135150": [
-   179,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "tg:hacker_news_feed/135152": [
-   157,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fd5rjfi22z": [
-   408,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "hn:51033607": [
-   234,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "tg:hacker_news_feed/135154": [
-   154,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "hn:51033885": [
-   864,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "tg:hacker_news_feed/135155": [
-   168,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "hn:51034855": [
-   148,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "hn:51034783": [
-   169,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "gh:google-gemini/demolab": [
-   550,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "gh:stablyai/orca": [
-   3007,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "gh:pingdotgg/t3code": [
-   1050,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "gh:anthropics/sandbox-runtime": [
-   429,
    "2026-12-24T12:54:01.395541+00:00"
   ],
   "hn:51036267": [
@@ -13598,22 +13557,6 @@
    454,
    "2026-12-24T12:54:01.395541+00:00"
   ],
-  "hn:51036098": [
-   220,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "hn:51035653": [
-   115,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "hn:51034426": [
-   94,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "lobsters:w6ry5b": [
-   26,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
   "tg:hacker_news_feed/135158": [
    158,
    "2026-12-24T12:54:01.395541+00:00"
@@ -13621,6 +13564,98 @@
   "tg:hacker_news_feed/135159": [
    164,
    "2026-12-24T12:54:01.395541+00:00"
+  ],
+  "gh:hacksider/Deep-Live-Cam": [
+   447,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "gh:kalil0321/reverse-api-engineer": [
+   851,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "tg:hacker_news_feed/135149": [
+   160,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "tg:hacker_news_feed/135150": [
+   179,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "tg:hacker_news_feed/135152": [
+   157,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fd5rjfi22z": [
+   468,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "hn:51033607": [
+   251,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "tg:hacker_news_feed/135154": [
+   154,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "hn:51033885": [
+   922,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "tg:hacker_news_feed/135155": [
+   168,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "hn:51034855": [
+   150,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "hn:51034783": [
+   210,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "gh:google-gemini/demolab": [
+   550,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "gh:stablyai/orca": [
+   3007,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "gh:pingdotgg/t3code": [
+   1050,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "gh:anthropics/sandbox-runtime": [
+   429,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "hn:51036098": [
+   302,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "hn:51035653": [
+   149,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "hn:51034426": [
+   104,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "lobsters:w6ry5b": [
+   28,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "hn:51035998": [
+   138,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "tg:hacker_news_feed/135161": [
+   162,
+   "2026-12-24T13:54:11.433073+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fawgmpwkeh": [
+   50,
+   "2026-12-24T13:54:11.433073+00:00"
   ]
  },
  "skips": {
@@ -13694,7 +13729,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 54,
+  "GitHub Trending": 55,
   "Hacker News Feed": 140
  },
  "last_post": {
@@ -13740,25 +13775,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-23T10:05:43.478915+00:00",
+  "GitHub Trending": "2026-12-24T14:05:33.743582+00:00",
   "Hacker News Feed": "2026-12-24T13:05:00.703203+00:00"
  },
  "posts": {
-  "127": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "RUST"
-   ],
-   "title": "ابزار Fast-Anything برای بهینه‌سازی عملکرد با بازنویسی انتخابی کد به Rust",
-   "url": "https://github.com/EL4CTEO/fast-anything",
-   "at": "2026-11-22T12:54:00.744551+00:00",
-   "votes": {},
-   "message_id": 1728,
-   "chat_id": -1004399820759,
-   "iv_message_id": 1729
-  },
   "128": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19350,8 +19370,21 @@
    "votes": {},
    "message_id": 2135,
    "chat_id": -1004399820759
+  },
+  "527": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI"
+   ],
+   "title": "ابزار Orca برای مدیریت و اجرای هم‌زمان چندین هوش مصنوعی",
+   "url": "https://github.com/stablyai/orca",
+   "at": "2026-12-24T13:54:16.484287+00:00",
+   "votes": {},
+   "message_id": 2136,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 527,
+ "next_post_id": 528,
  "last_update_id": 276814760
 }
