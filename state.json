@@ -1,9 +1,5 @@
 {
  "seen": [
-  "TheNextWeb=185461e5418a5231d99e7dbf314aa1dd",
-  "https://www.engadget.com/2300248/reason-most-electrical-plug-prongs-have-holes/",
-  "https://www.engadget.com/2300238/slate-vs-ford-fathom-android-auto-carplay-support/",
-  "hn:50322173",
   "https://www.theverge.com/?p=1017979",
   "https://games.slashdot.org/story/26/10/31/2038237/recycling-ansi-art-tracing-the-origins-of-bbs-logon-screens?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://science.slashdot.org/story/26/10/31/2142240/computer-simulations-suggest-building-blocks-of-life-didnt-arrive-on-prehistoric-comets?utm_source=rss1.0mainlinkanon&utm_medium=feed",
@@ -2999,18 +2995,22 @@
   "hn:51036098",
   "tg:hacker_news_feed/135161",
   "gh:stablyai/orca",
-  "gh:pingdotgg/t3code"
+  "gh:pingdotgg/t3code",
+  "https://yro.slashdot.org/story/26/12/23/1758255/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
+  "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
+  "TheNextWeb=2f2eb679582e0e64b57a1dccdcf0d8d3"
  ],
  "posted": {
   "viral": 1202,
-  "editorial": 1202
+  "editorial": 1203
  },
  "recent_labels": [
-  "Hacker News",
   "The Hacker News",
   "Hacker News Feed",
   "Hacker News Feed",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Slashdot"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5848,22 +5848,22 @@
     "AI"
    ],
    "at": "2026-12-24T14:05:33.743465+00:00"
+  },
+  {
+   "title": "توافق ۳.۵ میلیون دلاری Grammarly بر سر استفاده غیرمجاز از نام نویسندگان",
+   "url": "https://yro.slashdot.org/story/26/12/23/1758255/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "label": "Slashdot",
+   "pool": "editorial",
+   "score": 0.40531,
+   "topics": [
+    "AI",
+    "PRIVACY"
+   ],
+   "at": "2026-12-24T14:54:36.072119+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "annualized",
-    "cfo",
-    "day",
-    "openai",
-    "rate",
-    "reveals",
-    "run"
-   ],
-   "at": "2026-12-06T17:53:59.079348+00:00",
-   "url": "x.com/ns123abc/status/2128911006709457268"
-  },
   {
    "sig": [
     "ads",
@@ -11254,33 +11254,35 @@
    ],
    "at": "2026-12-24T14:05:33.743465+00:00",
    "url": "github.com/stablyai/orca"
+  },
+  {
+   "sig": [
+    "3.5",
+    "75m",
+    "agrees",
+    "authors",
+    "child",
+    "expert",
+    "feature",
+    "grammarly",
+    "ken",
+    "lawsuit",
+    "million",
+    "paxton",
+    "pay",
+    "review",
+    "roblox",
+    "safety",
+    "settle",
+    "settles",
+    "texas",
+    "tool"
+   ],
+   "at": "2026-12-24T14:54:36.072119+00:00",
+   "url": "yro.slashdot.org/story/26/12/23/1758255/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature"
   }
  ],
  "snapshots": {
-  "hn:50935913": [
-   135,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "lobsters:bkiyn5": [
-   112,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134920": [
-   158,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vcnlfths2a": [
-   739,
-   "2026-12-18T01:54:35.714236+00:00"
-  ],
-  "tg:hacker_news_feed/134896": [
-   187,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
-  "hn:50943084": [
-   468,
-   "2026-12-18T02:54:19.165286+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4usgyz5ec2w": [
    61,
    "2026-12-18T02:54:19.165286+00:00"
@@ -13565,58 +13567,6 @@
    164,
    "2026-12-24T12:54:01.395541+00:00"
   ],
-  "gh:hacksider/Deep-Live-Cam": [
-   447,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "gh:kalil0321/reverse-api-engineer": [
-   851,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "tg:hacker_news_feed/135149": [
-   160,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "tg:hacker_news_feed/135150": [
-   179,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "tg:hacker_news_feed/135152": [
-   157,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fd5rjfi22z": [
-   468,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "hn:51033607": [
-   251,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "tg:hacker_news_feed/135154": [
-   154,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "hn:51033885": [
-   922,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "tg:hacker_news_feed/135155": [
-   168,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "hn:51034855": [
-   150,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "hn:51034783": [
-   210,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "gh:google-gemini/demolab": [
-   550,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
   "gh:stablyai/orca": [
    3007,
    "2026-12-24T13:54:11.433073+00:00"
@@ -13625,37 +13575,113 @@
    1050,
    "2026-12-24T13:54:11.433073+00:00"
   ],
-  "gh:anthropics/sandbox-runtime": [
-   429,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
   "hn:51036098": [
    302,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "hn:51035653": [
-   149,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "hn:51034426": [
-   104,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "lobsters:w6ry5b": [
-   28,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "hn:51035998": [
-   138,
    "2026-12-24T13:54:11.433073+00:00"
   ],
   "tg:hacker_news_feed/135161": [
    162,
    "2026-12-24T13:54:11.433073+00:00"
   ],
+  "gh:hacksider/Deep-Live-Cam": [
+   447,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "gh:kalil0321/reverse-api-engineer": [
+   851,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "tg:hacker_news_feed/135149": [
+   160,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "tg:hacker_news_feed/135150": [
+   181,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "tg:hacker_news_feed/135152": [
+   157,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fd5rjfi22z": [
+   572,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "hn:51033607": [
+   269,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "tg:hacker_news_feed/135154": [
+   154,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "hn:51033885": [
+   1013,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "tg:hacker_news_feed/135155": [
+   170,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "hn:51034855": [
+   154,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "hn:51034783": [
+   260,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "gh:google-gemini/demolab": [
+   550,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "gh:anthropics/sandbox-runtime": [
+   429,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "hn:51035653": [
+   182,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "hn:51034426": [
+   115,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "lobsters:w6ry5b": [
+   30,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "hn:51035998": [
+   172,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fawgmpwkeh": [
-   50,
-   "2026-12-24T13:54:11.433073+00:00"
+   60,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "hn:51036911": [
+   154,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "lobsters:s0q0jc": [
+   32,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "tg:hacker_news_feed/135162": [
+   159,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "tg:hacker_news_feed/135163": [
+   166,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "gh:Thysrael/Horizon": [
+   360,
+   "2026-12-24T14:54:33.497499+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5gc7oawdp2h": [
+   265,
+   "2026-12-24T14:54:33.497499+00:00"
   ]
  },
  "skips": {
@@ -13691,7 +13717,7 @@
   "Neowin": 29,
   "Wired": 30,
   "TechRadar": 40,
-  "Slashdot": 46,
+  "Slashdot": 47,
   "404 Media": 84,
   "Xe Iaso": 6,
   "The Verge": 23,
@@ -13737,7 +13763,7 @@
   "Neowin": "2026-12-24T01:54:53.781309+00:00",
   "Wired": "2026-12-21T11:06:52.168685+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
-  "Slashdot": "2026-12-22T11:54:01.582499+00:00",
+  "Slashdot": "2026-12-24T14:54:36.072250+00:00",
   "404 Media": "2026-12-24T03:19:27.984953+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
@@ -13779,20 +13805,6 @@
   "Hacker News Feed": "2026-12-24T13:05:00.703203+00:00"
  },
  "posts": {
-  "128": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "سوگیری جنسیتی مدل‌های زبانی در قضاوت‌های اخلاقی",
-   "url": "https://arxiv.org/abs/2606.14068",
-   "at": "2026-11-22T13:53:53.478599+00:00",
-   "votes": {},
-   "message_id": 1732,
-   "chat_id": -1004399820759
-  },
   "129": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19383,8 +19395,22 @@
    "votes": {},
    "message_id": 2136,
    "chat_id": -1004399820759
+  },
+  "528": {
+   "label": "Slashdot",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "PRIVACY"
+   ],
+   "title": "توافق ۳.۵ میلیون دلاری Grammarly بر سر استفاده غیرمجاز از نام نویسندگان",
+   "url": "https://yro.slashdot.org/story/26/12/23/1758255/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "at": "2026-12-24T14:54:35.592496+00:00",
+   "votes": {},
+   "message_id": 2137,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 528,
+ "next_post_id": 529,
  "last_update_id": 276814760
 }
