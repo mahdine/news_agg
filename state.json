@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1024096",
   "https://simonwillison.net/2026/Oct/31/datasette-llm/",
   "hn:50321130",
   "https://www.phoronix.com/news/OpenShot-4.1-Released",
@@ -2999,18 +2998,19 @@
   "https://www.theverge.com/?p=1062395",
   "hn:51034665",
   "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-  "https://www.neowin.net/news/microsoft-confirms-unpatched-smb-flaw-impacting-windows-11-and-server-fix-in-development/"
+  "https://www.neowin.net/news/microsoft-confirms-unpatched-smb-flaw-impacting-windows-11-and-server-fix-in-development/",
+  "tg:hacker_news_feed/135156"
  ],
  "posted": {
-  "viral": 1199,
+  "viral": 1200,
   "editorial": 1202
  },
  "recent_labels": [
-  "9to5Mac",
   "Tom's Hardware",
   "Engadget",
   "Hacker News",
-  "The Hacker News"
+  "The Hacker News",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5810,19 +5810,22 @@
     "MICROSOFT"
    ],
    "at": "2026-12-24T11:05:00.820834+00:00"
+  },
+  {
+   "title": "نگاهی به دوران طلایی نرم‌افزارهای آزاد در دستگاه‌های PalmPilot",
+   "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+   "source": "Fast Company",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.42076,
+   "topics": [
+    "TECH",
+    "MOBILE"
+   ],
+   "at": "2026-12-24T11:54:01.051497+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "enough",
-    "good",
-    "local",
-    "models"
-   ],
-   "at": "2026-12-06T14:54:01.031183+00:00",
-   "url": "potluria.com/blog/local-models-are-good-enough-now"
-  },
   {
    "sig": [
     "embedded",
@@ -11186,29 +11189,21 @@
    ],
    "at": "2026-12-24T11:05:00.820834+00:00",
    "url": "thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw"
+  },
+  {
+   "sig": [
+    "app",
+    "palmpilot",
+    "required",
+    "software",
+    "store",
+    "wonderland"
+   ],
+   "at": "2026-12-24T11:54:01.051497+00:00",
+   "url": "fastcompany.com/91648185/palmpilot-apps"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134888": [
-   151,
-   "2026-12-17T17:54:10.108419+00:00"
-  ],
-  "hn:50931374": [
-   522,
-   "2026-12-17T17:54:10.108419+00:00"
-  ],
-  "hn:50932572": [
-   342,
-   "2026-12-17T17:54:10.108419+00:00"
-  ],
-  "tg:hacker_news_feed/134891": [
-   165,
-   "2026-12-17T17:54:10.108419+00:00"
-  ],
-  "hn:50934184": [
-   471,
-   "2026-12-17T17:54:10.108419+00:00"
-  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4umimzzocgj": [
    99,
    "2026-12-17T17:54:10.108419+00:00"
@@ -13273,10 +13268,6 @@
    269,
    "2026-12-23T17:53:59.213919+00:00"
   ],
-  "gh:hacksider/Deep-Live-Cam": [
-   858,
-   "2026-12-23T17:53:59.213919+00:00"
-  ],
   "hn:51019239": [
    162,
    "2026-12-23T17:53:59.213919+00:00"
@@ -13533,61 +13524,85 @@
    159,
    "2026-12-24T10:54:06.109498+00:00"
   ],
-  "tg:hacker_news_feed/135146": [
-   178,
-   "2026-12-24T10:54:06.109498+00:00"
-  ],
   "gh:ruvnet/RuView": [
    649,
    "2026-12-24T10:54:06.109498+00:00"
   ],
+  "gh:hacksider/Deep-Live-Cam": [
+   447,
+   "2026-12-24T11:53:59.398536+00:00"
+  ],
+  "tg:hacker_news_feed/135146": [
+   178,
+   "2026-12-24T11:53:59.398536+00:00"
+  ],
   "gh:kalil0321/reverse-api-engineer": [
    851,
-   "2026-12-24T10:54:06.109498+00:00"
+   "2026-12-24T11:53:59.398536+00:00"
   ],
   "hn:51031390": [
    163,
-   "2026-12-24T10:54:06.109498+00:00"
+   "2026-12-24T11:53:59.398536+00:00"
   ],
   "tg:hacker_news_feed/135149": [
-   158,
-   "2026-12-24T10:54:06.109498+00:00"
+   159,
+   "2026-12-24T11:53:59.398536+00:00"
   ],
   "tg:hacker_news_feed/135150": [
-   178,
-   "2026-12-24T10:54:06.109498+00:00"
+   179,
+   "2026-12-24T11:53:59.398536+00:00"
   ],
   "tg:hacker_news_feed/135152": [
    157,
-   "2026-12-24T10:54:06.109498+00:00"
+   "2026-12-24T11:53:59.398536+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fd5rjfi22z": [
-   332,
-   "2026-12-24T10:54:06.109498+00:00"
+   379,
+   "2026-12-24T11:53:59.398536+00:00"
   ],
   "hn:51033607": [
-   191,
-   "2026-12-24T10:54:06.109498+00:00"
+   221,
+   "2026-12-24T11:53:59.398536+00:00"
   ],
   "tg:hacker_news_feed/135154": [
    153,
-   "2026-12-24T10:54:06.109498+00:00"
+   "2026-12-24T11:53:59.398536+00:00"
   ],
   "hn:51033885": [
-   674,
-   "2026-12-24T10:54:06.109498+00:00"
+   811,
+   "2026-12-24T11:53:59.398536+00:00"
   ],
   "tg:hacker_news_feed/135155": [
-   166,
-   "2026-12-24T10:54:06.109498+00:00"
+   167,
+   "2026-12-24T11:53:59.398536+00:00"
   ],
   "hn:51034855": [
-   139,
-   "2026-12-24T10:54:06.109498+00:00"
+   145,
+   "2026-12-24T11:53:59.398536+00:00"
   ],
   "tg:hacker_news_feed/135156": [
-   152,
-   "2026-12-24T10:54:06.109498+00:00"
+   153,
+   "2026-12-24T11:53:59.398536+00:00"
+  ],
+  "hn:51034783": [
+   128,
+   "2026-12-24T11:53:59.398536+00:00"
+  ],
+  "gh:google-gemini/demolab": [
+   550,
+   "2026-12-24T11:53:59.398536+00:00"
+  ],
+  "gh:stablyai/orca": [
+   3007,
+   "2026-12-24T11:53:59.398536+00:00"
+  ],
+  "gh:pingdotgg/t3code": [
+   1050,
+   "2026-12-24T11:53:59.398536+00:00"
+  ],
+  "gh:anthropics/sandbox-runtime": [
+   429,
+   "2026-12-24T11:53:59.398536+00:00"
   ]
  },
  "skips": {
@@ -13662,7 +13677,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 54,
-  "Hacker News Feed": 138
+  "Hacker News Feed": 139
  },
  "last_post": {
   "Engadget": "2026-12-24T09:05:20.212777+00:00",
@@ -13708,23 +13723,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-23T10:05:43.478915+00:00",
-  "Hacker News Feed": "2026-12-24T06:05:30.155011+00:00"
+  "Hacker News Feed": "2026-12-24T11:54:01.051623+00:00"
  },
  "posts": {
-  "125": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI"
-   ],
-   "title": "وابستگی شدید دیتاسنترهای Anthropic به سوخت‌های فسیلی و پیامدهای زیست‌محیطی آن",
-   "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-   "at": "2026-11-22T10:54:00.391608+00:00",
-   "votes": {},
-   "message_id": 1723,
-   "chat_id": -1004399820759,
-   "iv_message_id": 1724
-  },
   "126": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19318,8 +19319,22 @@
    "votes": {},
    "message_id": 2133,
    "chat_id": -1004399820759
+  },
+  "525": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "MOBILE"
+   ],
+   "title": "نگاهی به دوران طلایی نرم‌افزارهای آزاد در دستگاه‌های PalmPilot",
+   "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+   "at": "2026-12-24T11:54:00.674870+00:00",
+   "votes": {},
+   "message_id": 2134,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 525,
+ "next_post_id": 526,
  "last_update_id": 276814760
 }
