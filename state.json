@@ -1,6 +1,5 @@
 {
  "seen": [
-  "RE5YQKobRnTsEPKxQ9t99n",
   "uVQzaVYgpCw7WkL6ruR3bb",
   "hn:50319110",
   "https://www.theverge.com/?p=1024096",
@@ -2999,18 +2998,19 @@
   "7B8wWa4nM9gXk2BxttBwUX",
   "https://www.cnews.ru/news/top/2026-12-24_pokupajte_bolshe_ssdsoft",
   "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
-  "https://www.theverge.com/?p=1062395"
+  "https://www.theverge.com/?p=1062395",
+  "hn:51034665"
  ],
  "posted": {
-  "viral": 1198,
+  "viral": 1199,
   "editorial": 1201
  },
  "recent_labels": [
-  "The Next Web",
   "Hacker News Feed",
   "9to5Mac",
   "Tom's Hardware",
-  "Engadget"
+  "Engadget",
+  "Hacker News"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5783,24 +5783,22 @@
     "NETWORK"
    ],
    "at": "2026-12-24T09:05:20.212660+00:00"
+  },
+  {
+   "title": "تغییرات ساختار نیروی کار و مهندسی نرم‌افزار در عصر هوش مصنوعی",
+   "url": "https://martinfowler.com/fragments/2026-12-21.html",
+   "source": "martinfowler.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.41143,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-24T10:05:08.576618+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "global",
-    "key-a",
-    "let",
-    "llm",
-    "other",
-    "plato",
-    "representations",
-    "rotation",
-    "scale"
-   ],
-   "at": "2026-12-06T13:04:46.382700+00:00",
-   "url": "hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
-  },
   {
    "sig": [
     "least",
@@ -11154,13 +11152,21 @@
    ],
    "at": "2026-12-24T09:05:20.212660+00:00",
    "url": "engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use"
+  },
+  {
+   "sig": [
+    "development",
+    "future",
+    "notes",
+    "retreat",
+    "software",
+    "thoughtworks"
+   ],
+   "at": "2026-12-24T10:05:08.576618+00:00",
+   "url": "martinfowler.com/fragments/2026-12-21"
   }
  ],
  "snapshots": {
-  "hn:50937717": [
-   97,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
   "tg:hacker_news_feed/134899": [
    150,
    "2026-12-17T16:54:15.433379+00:00"
@@ -13457,10 +13463,6 @@
    32,
    "2026-12-24T07:54:07.509698+00:00"
   ],
-  "hn:51030873": [
-   896,
-   "2026-12-24T08:54:27.367102+00:00"
-  ],
   "hn:51029028": [
    416,
    "2026-12-24T08:54:27.367102+00:00"
@@ -13485,30 +13487,6 @@
    158,
    "2026-12-24T08:54:27.367102+00:00"
   ],
-  "tg:hacker_news_feed/135142": [
-   150,
-   "2026-12-24T08:54:27.367102+00:00"
-  ],
-  "tg:hacker_news_feed/135143": [
-   198,
-   "2026-12-24T08:54:27.367102+00:00"
-  ],
-  "tg:hacker_news_feed/135144": [
-   158,
-   "2026-12-24T08:54:27.367102+00:00"
-  ],
-  "tg:hacker_news_feed/135146": [
-   174,
-   "2026-12-24T08:54:27.367102+00:00"
-  ],
-  "gh:ruvnet/RuView": [
-   649,
-   "2026-12-24T08:54:27.367102+00:00"
-  ],
-  "gh:kalil0321/reverse-api-engineer": [
-   851,
-   "2026-12-24T08:54:27.367102+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ek3o4ucc2h": [
    93,
    "2026-12-24T08:54:27.367102+00:00"
@@ -13517,45 +13495,77 @@
    511,
    "2026-12-24T08:54:27.367102+00:00"
   ],
-  "hn:51031390": [
-   161,
-   "2026-12-24T08:54:27.367102+00:00"
-  ],
   "hn:51029408": [
    87,
    "2026-12-24T08:54:27.367102+00:00"
   ],
+  "hn:51030873": [
+   924,
+   "2026-12-24T09:54:09.168180+00:00"
+  ],
+  "tg:hacker_news_feed/135142": [
+   150,
+   "2026-12-24T09:54:09.168180+00:00"
+  ],
+  "tg:hacker_news_feed/135143": [
+   199,
+   "2026-12-24T09:54:09.168180+00:00"
+  ],
+  "tg:hacker_news_feed/135144": [
+   158,
+   "2026-12-24T09:54:09.168180+00:00"
+  ],
+  "tg:hacker_news_feed/135146": [
+   175,
+   "2026-12-24T09:54:09.168180+00:00"
+  ],
+  "gh:ruvnet/RuView": [
+   649,
+   "2026-12-24T09:54:09.168180+00:00"
+  ],
+  "gh:kalil0321/reverse-api-engineer": [
+   851,
+   "2026-12-24T09:54:09.168180+00:00"
+  ],
+  "hn:51031390": [
+   161,
+   "2026-12-24T09:54:09.168180+00:00"
+  ],
   "tg:hacker_news_feed/135149": [
    157,
-   "2026-12-24T08:54:27.367102+00:00"
+   "2026-12-24T09:54:09.168180+00:00"
   ],
   "tg:hacker_news_feed/135150": [
-   176,
-   "2026-12-24T08:54:27.367102+00:00"
+   177,
+   "2026-12-24T09:54:09.168180+00:00"
   ],
   "tg:hacker_news_feed/135152": [
    156,
-   "2026-12-24T08:54:27.367102+00:00"
+   "2026-12-24T09:54:09.168180+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fd5rjfi22z": [
-   267,
-   "2026-12-24T08:54:27.367102+00:00"
+   284,
+   "2026-12-24T09:54:09.168180+00:00"
   ],
   "hn:51033607": [
-   163,
-   "2026-12-24T08:54:27.367102+00:00"
+   182,
+   "2026-12-24T09:54:09.168180+00:00"
   ],
   "tg:hacker_news_feed/135154": [
    152,
-   "2026-12-24T08:54:27.367102+00:00"
+   "2026-12-24T09:54:09.168180+00:00"
   ],
   "hn:51033885": [
-   357,
-   "2026-12-24T08:54:27.367102+00:00"
+   506,
+   "2026-12-24T09:54:09.168180+00:00"
   ],
   "tg:hacker_news_feed/135155": [
-   156,
-   "2026-12-24T08:54:27.367102+00:00"
+   159,
+   "2026-12-24T09:54:09.168180+00:00"
+  ],
+  "hn:51034665": [
+   166,
+   "2026-12-24T09:54:09.168180+00:00"
   ]
  },
  "skips": {
@@ -13602,7 +13612,7 @@
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
-  "Hacker News": 264,
+  "Hacker News": 265,
   "TechSpot": 28,
   "The Hacker News": 51,
   "Latent Space": 8,
@@ -13648,7 +13658,7 @@
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
-  "Hacker News": "2026-12-23T18:04:52.853875+00:00",
+  "Hacker News": "2026-12-24T10:05:08.576742+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
   "The Hacker News": "2026-12-22T17:05:43.320335+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -13679,22 +13689,6 @@
   "Hacker News Feed": "2026-12-24T06:05:30.155011+00:00"
  },
  "posts": {
-  "123": {
-   "label": "Hi-Tech Mail",
-   "pool": "editorial",
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "title": "عرضه اولیه‌ی سهام Anthropic و ارزش‌گذاری میلیاردی سرمایه‌گذاری‌های Sound Ventures",
-   "url": "https://hi-tech.mail.ru/news/161258-sound-ventures-otsenili-v-7-mlrd-dolyu-v-anthropic/",
-   "at": "2026-11-22T09:42:13.304083+00:00",
-   "votes": {},
-   "message_id": 1719,
-   "chat_id": -1004399820759,
-   "iv_message_id": 1720
-  },
   "124": {
    "label": "The Register",
    "pool": "editorial",
@@ -19289,8 +19283,22 @@
    "votes": {},
    "message_id": 2131,
    "chat_id": -1004399820759
+  },
+  "523": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "تغییرات ساختار نیروی کار و مهندسی نرم‌افزار در عصر هوش مصنوعی",
+   "url": "https://martinfowler.com/fragments/2026-12-21.html",
+   "at": "2026-12-24T09:54:12.859191+00:00",
+   "votes": {},
+   "message_id": 2132,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 523,
+ "next_post_id": 524,
  "last_update_id": 276814760
 }
