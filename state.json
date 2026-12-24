@@ -1,7 +1,5 @@
 {
  "seen": [
-  "Gt9o6DkbwKerAGKsvXKpN",
-  "BfDVGRQMvAxmN6aMy7VsAk",
   "RE5YQKobRnTsEPKxQ9t99n",
   "uVQzaVYgpCw7WkL6ruR3bb",
   "hn:50319110",
@@ -2999,18 +2997,20 @@
   "33790623198c9520ef9870586b048410",
   "https://www.neowin.net/news/apple-publishes-new-support-document-explaining-how-to-take-care-of-your-iphone-duo/",
   "7B8wWa4nM9gXk2BxttBwUX",
-  "https://www.cnews.ru/news/top/2026-12-24_pokupajte_bolshe_ssdsoft"
+  "https://www.cnews.ru/news/top/2026-12-24_pokupajte_bolshe_ssdsoft",
+  "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+  "https://www.theverge.com/?p=1062395"
  ],
  "posted": {
   "viral": 1198,
-  "editorial": 1200
+  "editorial": 1201
  },
  "recent_labels": [
-  "Hacker News Feed",
   "The Next Web",
   "Hacker News Feed",
   "9to5Mac",
-  "Tom's Hardware"
+  "Tom's Hardware",
+  "Engadget"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5771,36 +5771,21 @@
     "WINDOWS"
    ],
    "at": "2026-12-24T08:06:34.849579+00:00"
+  },
+  {
+   "title": "محدودیت سرعت اینترنت ماهواره‌ای Starlink برای ارتش اوکراین",
+   "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+   "source": "Engadget",
+   "label": "Engadget",
+   "pool": "editorial",
+   "score": 0.28574,
+   "topics": [
+    "NETWORK"
+   ],
+   "at": "2026-12-24T09:05:20.212660+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "arnasdon",
-    "automations",
-    "brand",
-    "broadcasts",
-    "contacts",
-    "crm",
-    "fork",
-    "host",
-    "inbox",
-    "no-code",
-    "pipelines",
-    "sales",
-    "self-hostable",
-    "shared",
-    "stars",
-    "template",
-    "today",
-    "total",
-    "typescript",
-    "wacrm",
-    "whatsapp"
-   ],
-   "at": "2026-12-06T12:04:56.915002+00:00",
-   "url": "github.com/arnasdon/wacrm"
-  },
   {
    "sig": [
     "global",
@@ -11151,13 +11136,27 @@
    ],
    "at": "2026-12-24T08:06:34.849579+00:00",
    "url": "tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks"
+  },
+  {
+   "sig": [
+    "connection",
+    "deliberately",
+    "drone",
+    "due",
+    "misuse",
+    "prevent",
+    "slowed",
+    "spacex",
+    "starlink",
+    "throttled",
+    "ukraine",
+    "unauthorized"
+   ],
+   "at": "2026-12-24T09:05:20.212660+00:00",
+   "url": "engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4urie5ws62j": [
-   236,
-   "2026-12-17T16:54:15.433379+00:00"
-  ],
   "hn:50937717": [
    97,
    "2026-12-17T16:54:15.433379+00:00"
@@ -13434,22 +13433,6 @@
    150,
    "2026-12-24T06:54:31.918094+00:00"
   ],
-  "hn:51030873": [
-   845,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "hn:51029028": [
-   408,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "hn:51028871": [
-   197,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "hn:51028795": [
-   270,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
   "hn:51028661": [
    137,
    "2026-12-24T07:54:07.509698+00:00"
@@ -13466,93 +13449,113 @@
    83,
    "2026-12-24T07:54:07.509698+00:00"
   ],
-  "lobsters:xmh070": [
-   35,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
   "tg:hacker_news_feed/135138": [
    159,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "tg:hacker_news_feed/135139": [
-   159,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "tg:hacker_news_feed/135140": [
-   158,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "tg:hacker_news_feed/135142": [
-   150,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "tg:hacker_news_feed/135143": [
-   197,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "tg:hacker_news_feed/135144": [
-   158,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "tg:hacker_news_feed/135146": [
-   172,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "gh:ruvnet/RuView": [
-   649,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "gh:kalil0321/reverse-api-engineer": [
-   851,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ek3o4ucc2h": [
-   93,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5ehmufp6k2z": [
-   503,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "hn:51031390": [
-   159,
-   "2026-12-24T07:54:07.509698+00:00"
-  ],
-  "hn:51029408": [
-   86,
    "2026-12-24T07:54:07.509698+00:00"
   ],
   "lobsters:e22jbw": [
    32,
    "2026-12-24T07:54:07.509698+00:00"
   ],
+  "hn:51030873": [
+   896,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "hn:51029028": [
+   416,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "hn:51028871": [
+   206,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "hn:51028795": [
+   273,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "lobsters:xmh070": [
+   35,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "tg:hacker_news_feed/135139": [
+   159,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "tg:hacker_news_feed/135140": [
+   158,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "tg:hacker_news_feed/135142": [
+   150,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "tg:hacker_news_feed/135143": [
+   198,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "tg:hacker_news_feed/135144": [
+   158,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "tg:hacker_news_feed/135146": [
+   174,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "gh:ruvnet/RuView": [
+   649,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "gh:kalil0321/reverse-api-engineer": [
+   851,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ek3o4ucc2h": [
+   93,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5ehmufp6k2z": [
+   511,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "hn:51031390": [
+   161,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "hn:51029408": [
+   87,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
   "tg:hacker_news_feed/135149": [
-   156,
-   "2026-12-24T07:54:07.509698+00:00"
+   157,
+   "2026-12-24T08:54:27.367102+00:00"
   ],
   "tg:hacker_news_feed/135150": [
-   175,
-   "2026-12-24T07:54:07.509698+00:00"
+   176,
+   "2026-12-24T08:54:27.367102+00:00"
   ],
   "tg:hacker_news_feed/135152": [
-   155,
-   "2026-12-24T07:54:07.509698+00:00"
+   156,
+   "2026-12-24T08:54:27.367102+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fd5rjfi22z": [
-   246,
-   "2026-12-24T07:54:07.509698+00:00"
+   267,
+   "2026-12-24T08:54:27.367102+00:00"
   ],
   "hn:51033607": [
-   151,
-   "2026-12-24T07:54:07.509698+00:00"
+   163,
+   "2026-12-24T08:54:27.367102+00:00"
   ],
   "tg:hacker_news_feed/135154": [
-   151,
-   "2026-12-24T07:54:07.509698+00:00"
+   152,
+   "2026-12-24T08:54:27.367102+00:00"
   ],
   "hn:51033885": [
-   173,
-   "2026-12-24T07:54:07.509698+00:00"
+   357,
+   "2026-12-24T08:54:27.367102+00:00"
+  ],
+  "tg:hacker_news_feed/135155": [
+   156,
+   "2026-12-24T08:54:27.367102+00:00"
   ]
  },
  "skips": {
@@ -13584,7 +13587,7 @@
   "GitHub Trending": 4
  },
  "posts_by_label": {
-  "Engadget": 54,
+  "Engadget": 55,
   "Neowin": 29,
   "Wired": 30,
   "TechRadar": 40,
@@ -13630,7 +13633,7 @@
   "Hacker News Feed": 138
  },
  "last_post": {
-  "Engadget": "2026-12-22T18:06:23.596524+00:00",
+  "Engadget": "2026-12-24T09:05:20.212777+00:00",
   "Neowin": "2026-12-24T01:54:53.781309+00:00",
   "Wired": "2026-12-21T11:06:52.168685+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
@@ -13676,20 +13679,6 @@
   "Hacker News Feed": "2026-12-24T06:05:30.155011+00:00"
  },
  "posts": {
-  "122": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "title": "تولید برنامه‌های بومی C# بدون نیاز به دات‌نت و زباله‌روب",
-   "url": "https://onurgumus.github.io/zero-csharp/index.html",
-   "at": "2026-11-22T09:02:12.845263+00:00",
-   "votes": {},
-   "message_id": 1712,
-   "chat_id": -1004399820759,
-   "iv_message_id": 1713
-  },
   "123": {
    "label": "Hi-Tech Mail",
    "pool": "editorial",
@@ -19287,8 +19276,21 @@
    "votes": {},
    "message_id": 2130,
    "chat_id": -1004399820759
+  },
+  "522": {
+   "label": "Engadget",
+   "pool": "editorial",
+   "topics": [
+    "NETWORK"
+   ],
+   "title": "محدودیت سرعت اینترنت ماهواره‌ای Starlink برای ارتش اوکراین",
+   "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+   "at": "2026-12-24T08:54:28.569090+00:00",
+   "votes": {},
+   "message_id": 2131,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 522,
+ "next_post_id": 523,
  "last_update_id": 276814760
 }
