@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://thehackernews.com/2026/11/critical-lxd-and-microcloud-flaw-cvss.html",
-  "https://www.theregister.com/a/5306673",
   "hn:50321462",
   "69e2b832dde1a21de922217d",
   "6ae377e17dd0104326133a38",
@@ -2999,18 +2997,20 @@
   "https://www.cnews.ru/news/line/2026-12-25_okko_zaklyuchil_novyj_kontrakt",
   "gh:armanlife/arman-vpn-client",
   "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
-  "https://www.cnews.ru/news/line/2026-12-25_v_rossii_startovali_prodazhi"
+  "https://www.cnews.ru/news/line/2026-12-25_v_rossii_startovali_prodazhi",
+  "https://yro.slashdot.org/story/26/12/23/214231/trump-warns-bill-restricting-chip-exports-to-china-risks-large-scale-trade-war?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "TheNextWeb=5b9e2083efca3c0c0fe5e093e6ca4320"
  ],
  "posted": {
   "viral": 1210,
-  "editorial": 1209
+  "editorial": 1210
  },
  "recent_labels": [
-  "InfoQ",
   "Hacker News Feed",
   "Hacker News Feed",
   "GitHub Trending",
-  "Phoronix"
+  "Phoronix",
+  "Slashdot"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -6045,22 +6045,22 @@
     "WINDOWS"
    ],
    "at": "2026-12-25T12:05:04.903802+00:00"
+  },
+  {
+   "title": "هشدار ترامپ درباره پیامدهای محدودیت صادرات تراشه به چین",
+   "url": "https://yro.slashdot.org/story/26/12/23/214231/trump-warns-bill-restricting-chip-exports-to-china-risks-large-scale-trade-war?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "label": "Slashdot",
+   "pool": "editorial",
+   "score": 0.25121,
+   "topics": [
+    "TECH",
+    "CHIP"
+   ],
+   "at": "2026-12-25T12:54:01.683412+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "274m-account",
-    "ask",
-    "breach",
-    "data",
-    "doordash",
-    "notified",
-    "were"
-   ],
-   "at": "2026-12-07T16:05:59.719934+00:00",
-   "url": "news.ycombinator.com/item"
-  },
   {
    "sig": [
     "component",
@@ -11434,29 +11434,30 @@
    ],
    "at": "2026-12-25T12:05:04.903802+00:00",
    "url": "phoronix.com/review/windows-linux-arm64-snapdragon-x2"
+  },
+  {
+   "sig": [
+    "bill",
+    "china",
+    "chip",
+    "could",
+    "exports",
+    "large-scale",
+    "restricting",
+    "risks",
+    "sign",
+    "start",
+    "trade",
+    "trump",
+    "war",
+    "warned",
+    "warns"
+   ],
+   "at": "2026-12-25T12:54:01.683412+00:00",
+   "url": "yro.slashdot.org/story/26/12/23/214231/trump-warns-bill-restricting-chip-exports-to-china-risks-large-scale-trade-war"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134926": [
-   163,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
-  "hn:50948647": [
-   632,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
-  "lobsters:xqvw36": [
-   50,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
-  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n4wmrppu522i": [
-   19,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
-  "hn:50950000": [
-   957,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
   "hn:50948271": [
    169,
    "2026-12-18T17:54:23.120754+00:00"
@@ -13797,10 +13798,6 @@
    31,
    "2026-12-25T10:54:03.542309+00:00"
   ],
-  "gh:google-gemini/demolab": [
-   882,
-   "2026-12-25T11:54:02.910274+00:00"
-  ],
   "gh:Thysrael/Horizon": [
    361,
    "2026-12-25T11:54:02.910274+00:00"
@@ -13809,33 +13806,57 @@
    527,
    "2026-12-25T11:54:02.910274+00:00"
   ],
+  "gh:google-gemini/demolab": [
+   882,
+   "2026-12-25T12:53:59.553273+00:00"
+  ],
   "hn:51044928": [
-   137,
-   "2026-12-25T11:54:02.910274+00:00"
+   139,
+   "2026-12-25T12:53:59.553273+00:00"
   ],
   "hn:51046210": [
-   150,
-   "2026-12-25T11:54:02.910274+00:00"
+   174,
+   "2026-12-25T12:53:59.553273+00:00"
   ],
   "tg:hacker_news_feed/135188": [
    150,
-   "2026-12-25T11:54:02.910274+00:00"
+   "2026-12-25T12:53:59.553273+00:00"
   ],
   "hn:51045657": [
-   241,
-   "2026-12-25T11:54:02.910274+00:00"
+   279,
+   "2026-12-25T12:53:59.553273+00:00"
   ],
   "gh:Gamer92000/echo-dot-assist": [
    308,
-   "2026-12-25T11:54:02.910274+00:00"
+   "2026-12-25T12:53:59.553273+00:00"
   ],
   "tg:hacker_news_feed/135190": [
    150,
-   "2026-12-25T11:54:02.910274+00:00"
+   "2026-12-25T12:53:59.553273+00:00"
   ],
   "gh:BerriAI/litellm": [
    267,
-   "2026-12-25T11:54:02.910274+00:00"
+   "2026-12-25T12:53:59.553273+00:00"
+  ],
+  "hn:51048515": [
+   361,
+   "2026-12-25T12:53:59.553273+00:00"
+  ],
+  "hn:51046821": [
+   110,
+   "2026-12-25T12:53:59.553273+00:00"
+  ],
+  "lobsters:zkkjzg": [
+   25,
+   "2026-12-25T12:53:59.553273+00:00"
+  ],
+  "lobsters:7vpva4": [
+   26,
+   "2026-12-25T12:53:59.553273+00:00"
+  ],
+  "tg:hacker_news_feed/135191": [
+   155,
+   "2026-12-25T12:53:59.553273+00:00"
   ]
  },
  "skips": {
@@ -13871,7 +13892,7 @@
   "Neowin": 30,
   "Wired": 31,
   "TechRadar": 40,
-  "Slashdot": 47,
+  "Slashdot": 48,
   "404 Media": 85,
   "Xe Iaso": 6,
   "The Verge": 23,
@@ -13917,7 +13938,7 @@
   "Neowin": "2026-12-25T01:54:40.437179+00:00",
   "Wired": "2026-12-24T18:05:03.486209+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
-  "Slashdot": "2026-12-24T14:54:36.072250+00:00",
+  "Slashdot": "2026-12-25T12:54:01.683487+00:00",
   "404 Media": "2026-12-24T16:07:06.284837+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
@@ -13959,20 +13980,6 @@
   "Hacker News Feed": "2026-12-25T10:05:06.218546+00:00"
  },
  "posts": {
-  "143": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "PRIVACY"
-   ],
-   "title": "جمع‌آوری پروفایل رفتاری بازیکنان GTA 6 توسط سیستم Lens",
-   "url": "https://huijzer.xyz/posts/174/gta-6-building-personal-behavioral-profile-for-eve",
-   "at": "2026-11-23T11:54:01.210425+00:00",
-   "votes": {},
-   "message_id": 1749,
-   "chat_id": -1004399820759
-  },
   "144": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19564,8 +19571,22 @@
    "votes": {},
    "message_id": 2151,
    "chat_id": -1004399820759
+  },
+  "543": {
+   "label": "Slashdot",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "CHIP"
+   ],
+   "title": "هشدار ترامپ درباره پیامدهای محدودیت صادرات تراشه به چین",
+   "url": "https://yro.slashdot.org/story/26/12/23/214231/trump-warns-bill-restricting-chip-exports-to-china-risks-large-scale-trade-war?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "at": "2026-12-25T12:54:01.305300+00:00",
+   "votes": {},
+   "message_id": 2152,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 543,
+ "next_post_id": 544,
  "last_update_id": 276814760
 }
