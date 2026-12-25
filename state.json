@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50324388",
   "gDaSNJWnRARgGroPLX8Cei",
   "https://www.securityweek.com/?p=50438",
   "Qid7tvkU5axEN7byyiUbNm",
@@ -2999,18 +2998,19 @@
   "hn:51048515",
   "tg:hacker_news_feed/135193",
   "hn:51048937",
-  "Pc5V9VmCMu7W2ABDmgE47S"
+  "Pc5V9VmCMu7W2ABDmgE47S",
+  "hn:51048325"
  ],
  "posted": {
-  "viral": 1210,
+  "viral": 1211,
   "editorial": 1212
  },
  "recent_labels": [
-  "GitHub Trending",
   "Phoronix",
   "Slashdot",
   "The Register",
-  "Tom's Hardware"
+  "Tom's Hardware",
+  "Hacker News"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4572,24 +4572,22 @@
     "CLOUD"
    ],
    "at": "2026-12-25T15:05:13.620315+00:00"
+  },
+  {
+   "title": "نشت اطلاعات بیش از ۱۷ میلیون کاربر اپلیکیشن KFC ژاپن",
+   "url": "https://japan.kfc.co.jp/news_release/8208",
+   "source": "japan.kfc.co.jp",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.18675,
+   "topics": [
+    "SECURITY",
+    "BREACH"
+   ],
+   "at": "2026-12-25T16:04:58.926472+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "4.11",
-    "hijack",
-    "kernels",
-    "linux",
-    "ports",
-    "since",
-    "tcp",
-    "unprivileged",
-    "users"
-   ],
-   "at": "2026-12-08T02:05:10.437844+00:00",
-   "url": "openwall.com/lists/oss-security/2026/12/07/3"
-  },
   {
    "sig": [
     "21-year-old",
@@ -9971,17 +9969,22 @@
    ],
    "at": "2026-12-25T15:05:13.620315+00:00",
    "url": "tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others"
+  },
+  {
+   "sig": [
+    "17.45m",
+    "accounts",
+    "app",
+    "breach",
+    "exposes",
+    "japan",
+    "kfc"
+   ],
+   "at": "2026-12-25T16:04:58.926472+00:00",
+   "url": "japan.kfc.co.jp/news_release/8208"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134932": [
-   160,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
-  "tg:hacker_news_feed/134933": [
-   163,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
   "tg:hacker_news_feed/134934": [
    163,
    "2026-12-18T17:54:23.120754+00:00"
@@ -12314,44 +12317,12 @@
    27,
    "2026-12-25T13:54:03.988322+00:00"
   ],
-  "gh:google-gemini/demolab": [
-   882,
-   "2026-12-25T14:53:59.288979+00:00"
-  ],
-  "hn:51046210": [
-   204,
-   "2026-12-25T14:53:59.288979+00:00"
-  ],
-  "tg:hacker_news_feed/135188": [
-   151,
-   "2026-12-25T14:53:59.288979+00:00"
-  ],
   "hn:51045657": [
    363,
    "2026-12-25T14:53:59.288979+00:00"
   ],
-  "gh:Gamer92000/echo-dot-assist": [
-   308,
-   "2026-12-25T14:53:59.288979+00:00"
-  ],
-  "tg:hacker_news_feed/135190": [
-   151,
-   "2026-12-25T14:53:59.288979+00:00"
-  ],
-  "gh:BerriAI/litellm": [
-   267,
-   "2026-12-25T14:53:59.288979+00:00"
-  ],
   "hn:51048515": [
    1017,
-   "2026-12-25T14:53:59.288979+00:00"
-  ],
-  "hn:51046821": [
-   149,
-   "2026-12-25T14:53:59.288979+00:00"
-  ],
-  "lobsters:zkkjzg": [
-   27,
    "2026-12-25T14:53:59.288979+00:00"
   ],
   "tg:hacker_news_feed/135191": [
@@ -12362,17 +12333,57 @@
    446,
    "2026-12-25T14:53:59.288979+00:00"
   ],
-  "hn:51048325": [
-   131,
-   "2026-12-25T14:53:59.288979+00:00"
-  ],
   "tg:hacker_news_feed/135193": [
    180,
    "2026-12-25T14:53:59.288979+00:00"
   ],
+  "gh:google-gemini/demolab": [
+   882,
+   "2026-12-25T15:53:54.191451+00:00"
+  ],
+  "hn:51046210": [
+   216,
+   "2026-12-25T15:53:54.191451+00:00"
+  ],
+  "tg:hacker_news_feed/135188": [
+   153,
+   "2026-12-25T15:53:54.191451+00:00"
+  ],
+  "gh:Gamer92000/echo-dot-assist": [
+   293,
+   "2026-12-25T15:53:54.191451+00:00"
+  ],
+  "tg:hacker_news_feed/135190": [
+   152,
+   "2026-12-25T15:53:54.191451+00:00"
+  ],
+  "gh:BerriAI/litellm": [
+   267,
+   "2026-12-25T15:53:54.191451+00:00"
+  ],
+  "hn:51046821": [
+   155,
+   "2026-12-25T15:53:54.191451+00:00"
+  ],
+  "lobsters:zkkjzg": [
+   28,
+   "2026-12-25T15:53:54.191451+00:00"
+  ],
+  "hn:51048325": [
+   232,
+   "2026-12-25T15:53:54.191451+00:00"
+  ],
   "tg:hacker_news_feed/135195": [
-   150,
-   "2026-12-25T14:53:59.288979+00:00"
+   152,
+   "2026-12-25T15:53:54.191451+00:00"
+  ],
+  "hn:51050196": [
+   142,
+   "2026-12-25T15:53:54.191451+00:00"
+  ],
+  "hn:51048456": [
+   142,
+   "2026-12-25T15:53:54.191451+00:00"
   ]
  },
  "skips": {
@@ -12419,7 +12430,7 @@
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
-  "Hacker News": 267,
+  "Hacker News": 268,
   "TechSpot": 28,
   "The Hacker News": 53,
   "Latent Space": 8,
@@ -12465,7 +12476,7 @@
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
-  "Hacker News": "2026-12-25T06:54:35.358802+00:00",
+  "Hacker News": "2026-12-25T16:04:58.926584+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
   "The Hacker News": "2026-12-24T17:04:57.845829+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -12496,21 +12507,6 @@
   "Hacker News Feed": "2026-12-25T10:05:06.218546+00:00"
  },
  "posts": {
-  "146": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM",
-    "STARTUP"
-   ],
-   "title": "پیشنهاد مدیر Anthropic برای آرام کردن جوامع پس از بیکاری ناشی از هوش مصنوعی",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1039745/dario-amodei-video-games-ai-joblessness",
-   "at": "2026-11-23T14:54:16.351633+00:00",
-   "votes": {},
-   "message_id": 1752,
-   "chat_id": -1004399820759
-  },
   "147": {
    "label": "404 Media",
    "pool": "viral",
@@ -18101,8 +18097,22 @@
    "votes": {},
    "message_id": 2155,
    "chat_id": -1004399820759
+  },
+  "546": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "BREACH"
+   ],
+   "title": "نشت اطلاعات بیش از ۱۷ میلیون کاربر اپلیکیشن KFC ژاپن",
+   "url": "https://japan.kfc.co.jp/news_release/8208",
+   "at": "2026-12-25T15:54:00.426455+00:00",
+   "votes": {},
+   "message_id": 2156,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 546,
+ "next_post_id": 547,
  "last_update_id": 276814760
 }
