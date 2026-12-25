@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عملکرد Windows 11 Arm64 در برابر Linux بر روی Qualcomm Snapdragon X2 Elite Extreme</title>
+<meta name="description" content="از زمانی که اخیراً یک نمونه بررسی از ASUS Zenbook A16 مجهز به Snapdragon X2 Elite Extreme دریافت کرده‌ام، تجربه تست لینوکس بسیار بهتر از تست‌های سال گ…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="عملکرد Windows 11 Arm64 در برابر Linux بر روی Qualcomm Snapdragon X2 Elite Extreme">
+<meta property="og:description" content="از زمانی که اخیراً یک نمونه بررسی از ASUS Zenbook A16 مجهز به Snapdragon X2 Elite Extreme دریافت کرده‌ام، تجربه تست لینوکس بسیار بهتر از تست‌های سال گ…">
+<meta property="og:url" content="https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://www.phoronix.net/image.php?id=windows-linux-arm64-snapdragon-x2&amp;image=windows11_arm64_3">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="عملکرد Windows 11 Arm64 در برابر Linux بر روی Qualcomm Snapdragon X2 Elite Extreme">
+<meta name="twitter:description" content="از زمانی که اخیراً یک نمونه بررسی از ASUS Zenbook A16 مجهز به Snapdragon X2 Elite Extreme دریافت کرده‌ام، تجربه تست لینوکس بسیار بهتر از تست‌های سال گ…">
+<meta name="twitter:image" content="https://www.phoronix.net/image.php?id=windows-linux-arm64-snapdragon-x2&amp;image=windows11_arm64_3">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://www.phoronix.net/image.php?id=windows-linux-arm64-snapdragon-x2&amp;image=windows11_arm64_3" alt="" loading="lazy">
+<h1>عملکرد Windows 11 Arm64 در برابر Linux بر روی Qualcomm Snapdragon X2 Elite Extreme</h1>
+<p class="meta">Phoronix  ·  2026-12-25</p>
+<p>از زمانی که اخیراً یک نمونه بررسی از ASUS Zenbook A16 مجهز به Snapdragon X2 Elite Extreme دریافت کرده‌ام، تجربه تست لینوکس بسیار بهتر از تست‌های سال گذشته روی لپ‌تاپ Acer با Snapdragon X Elite بوده و بسیار جالب توجه است. عملکرد X2 Elite Extreme در وضعیت مطلوبی قرار دارد و همان‌طور که نشان داده شده، با وصله‌های (patches) آینده هسته لینوکس، حتی بهتر هم خواهد شد. اما یکی از سوالات پرتکرار خوانندگان این بوده است که Snapdragon X2 تحت Windows 11 Arm64 در مقایسه با لینوکس چه عملکردی دارد؟ در اینجا برخی از بنچمارک‌هایی که به این پرسش پاسخ می‌دهند، آورده شده است.</p>
+<p>با توجه به اینکه شرکای Qualcomm تاکنون لپ‌تاپ‌های Snapdragon X2 را با سیستم‌عامل Windows 11 Arm64 عرضه کرده‌اند، کنجکاوی زیادی در مورد عملکرد لینوکس نسبت به آن وجود دارد. با استفاده از ASUS Zenbook A16 که دارای نصب پیش‌فرض Windows 11 Arm64 و تمامی به‌روزرسانی‌های پایدار تا تاریخ ۱۷ دسامبر است، بنچمارک‌هایی را بین Windows 11 و Ubuntu 26.10 اجرا کردم. پیکربندی Ubuntu 26.10 هم با هسته پیش‌فرض Linux 7.3 مخصوص فروشنده Qualcomm و هم با نسخه هسته Linux 7.4-Next از پروژه zenbook-a16-linux مورد آزمایش قرار گرفت.</p>
+<p>بنچمارک‌های این مقاله محدود به برنامه‌های بومی (Native) ویندوز و لینوکس و بسته‌های بومی ARM64 بود. در این مقایسه از هیچ باینری x86_64 استفاده نشد تا از هرگونه سربار ترجمه نرم‌افزاری جلوگیری شود و صرفاً عملکرد Snapdragon X2 در ویندوز در برابر لینوکس با استفاده از باینری‌های بومی بررسی گردد. ارزیابی عملکرد ترجمه نرم‌افزاری x86_64 روی ARM64 ممکن است در مقاله جداگانه‌ای در آینده ارائه شود.</p>
+<p>هر سیستم‌عامل با تنظیمات پیش‌فرض خود اجرا شد و سپس یک اجرای اضافی از Ubuntu 26.10 با نسخه آزمایشی هسته انجام گرفت. از Qualcomm برای تأمین ASUS Zenbook A16 جهت بررسی لینوکس و انجام بنچمارک‌ها در Phoronix سپاسگزارم.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
