@@ -1,8 +1,5 @@
 {
  "seen": [
-  "3228651",
-  "TheNextWeb=634878d8b0507eb79bb13a7a0ec6bd9d",
-  "hn:50323088",
   "https://thehackernews.com/2026/11/hackers-steal-about-27-million-from.html",
   "b819b3a481e04d5d7be0b7bcd8b8837e",
   "https://thehackernews.com/2026/11/critical-lxd-and-microcloud-flaw-cvss.html",
@@ -2999,18 +2996,21 @@
   "i54e5bGzMGJGjhBbrcyk85",
   "40228cb8f772063fd1a52ce67aed0130",
   "https://9to5mac.com/?p=1091650",
-  "tg:hacker_news_feed/135187"
+  "tg:hacker_news_feed/135187",
+  "602fdcf4ff6e0ab6e8be9319",
+  "https://www.cnews.ru/news/line/2026-12-25_okko_zaklyuchil_novyj_kontrakt",
+  "gh:armanlife/arman-vpn-client"
  ],
  "posted": {
-  "viral": 1209,
+  "viral": 1210,
   "editorial": 1208
  },
  "recent_labels": [
   "Hacker News",
-  "Hacker News",
   "InfoQ",
   "Hacker News Feed",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -6018,32 +6018,22 @@
     "TECH"
    ],
    "at": "2026-12-25T10:05:06.218436+00:00"
+  },
+  {
+   "title": "معرفی Arman VPN، کلاینت متن‌باز برای استفاده از زیرساخت Mozilla",
+   "url": "https://github.com/armanlife/arman-vpn-client",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.4365,
+   "topics": [
+    "NETWORK",
+    "VPN"
+   ],
+   "at": "2026-12-25T11:05:02.401149+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "built",
-    "delivers",
-    "flectar",
-    "ground",
-    "idle",
-    "instant",
-    "mail",
-    "memory",
-    "native",
-    "performance",
-    "private",
-    "rust",
-    "speed",
-    "stars",
-    "startup",
-    "today",
-    "total"
-   ],
-   "at": "2026-12-07T14:09:32.973958+00:00",
-   "url": "github.com/flectar/mail"
-  },
   {
    "sig": [
     "cooked",
@@ -11403,21 +11393,31 @@
    ],
    "at": "2026-12-25T10:05:06.218436+00:00",
    "url": "simedw.com/2026/12/23/tinyrink-ice-hockey"
+  },
+  {
+   "sig": [
+    "account",
+    "android",
+    "arman-vpn-client",
+    "armanlife",
+    "client",
+    "firefox",
+    "linux",
+    "macos",
+    "mozilla",
+    "stars",
+    "today",
+    "total",
+    "unofficial",
+    "vpn",
+    "windows",
+    "works"
+   ],
+   "at": "2026-12-25T11:05:02.401149+00:00",
+   "url": "github.com/armanlife/arman-vpn-client"
   }
  ],
  "snapshots": {
-  "hn:50950460": [
-   1163,
-   "2026-12-18T14:53:55.675355+00:00"
-  ],
-  "hn:50946994": [
-   202,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcfr7hms2y": [
-   177,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xarh2sgk2y": [
    276,
    "2026-12-18T15:54:02.119809+00:00"
@@ -13734,16 +13734,8 @@
    450,
    "2026-12-25T09:54:07.603310+00:00"
   ],
-  "gh:google-gemini/demolab": [
-   560,
-   "2026-12-25T09:54:07.603310+00:00"
-  ],
   "gh:anthropics/sandbox-runtime": [
    435,
-   "2026-12-25T09:54:07.603310+00:00"
-  ],
-  "gh:Thysrael/Horizon": [
-   361,
    "2026-12-25T09:54:07.603310+00:00"
   ],
   "gh:earendil-works/pi": [
@@ -13762,22 +13754,6 @@
    155,
    "2026-12-25T09:54:07.603310+00:00"
   ],
-  "tg:hacker_news_feed/135179": [
-   171,
-   "2026-12-25T09:54:07.603310+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
-   509,
-   "2026-12-25T09:54:07.603310+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5h7kihhtk22": [
-   286,
-   "2026-12-25T09:54:07.603310+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h7c2kvxk2u": [
-   143,
-   "2026-12-25T09:54:07.603310+00:00"
-  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5h5ux2ols2g": [
    163,
    "2026-12-25T09:54:07.603310+00:00"
@@ -13786,31 +13762,67 @@
    35,
    "2026-12-25T09:54:07.603310+00:00"
   ],
-  "hn:51044928": [
-   117,
-   "2026-12-25T09:54:07.603310+00:00"
-  ],
-  "hn:51046210": [
-   97,
-   "2026-12-25T09:54:07.603310+00:00"
-  ],
   "tg:hacker_news_feed/135187": [
    152,
    "2026-12-25T09:54:07.603310+00:00"
   ],
+  "gh:google-gemini/demolab": [
+   560,
+   "2026-12-25T10:54:03.542309+00:00"
+  ],
+  "gh:Thysrael/Horizon": [
+   361,
+   "2026-12-25T10:54:03.542309+00:00"
+  ],
+  "tg:hacker_news_feed/135179": [
+   171,
+   "2026-12-25T10:54:03.542309+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
+   515,
+   "2026-12-25T10:54:03.542309+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5h7kihhtk22": [
+   292,
+   "2026-12-25T10:54:03.542309+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h7c2kvxk2u": [
+   146,
+   "2026-12-25T10:54:03.542309+00:00"
+  ],
+  "hn:51044928": [
+   128,
+   "2026-12-25T10:54:03.542309+00:00"
+  ],
+  "hn:51046210": [
+   117,
+   "2026-12-25T10:54:03.542309+00:00"
+  ],
   "tg:hacker_news_feed/135188": [
    150,
-   "2026-12-25T09:54:07.603310+00:00"
+   "2026-12-25T10:54:03.542309+00:00"
   ],
   "hn:51045657": [
-   133,
-   "2026-12-25T09:54:07.603310+00:00"
+   182,
+   "2026-12-25T10:54:03.542309+00:00"
+  ],
+  "gh:Gamer92000/echo-dot-assist": [
+   308,
+   "2026-12-25T10:54:03.542309+00:00"
+  ],
+  "gh:armanlife/arman-vpn-client": [
+   396,
+   "2026-12-25T10:54:03.542309+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h6zeiyks2u": [
+   31,
+   "2026-12-25T10:54:03.542309+00:00"
   ]
  },
  "skips": {
   "Tom's Hardware": 12,
   "Article 19": 2,
-  "Wired": 37,
+  "Wired": 38,
   "TechRadar": 11,
   "Lobsters": 11,
   "Hacker News": 97,
@@ -13820,7 +13832,7 @@
   "Simon Willison": 4,
   "Xe Iaso": 10,
   "Simon Willison RSS": 1,
-  "CNews": 23,
+  "CNews": 24,
   "vc.ru": 4,
   "Hi-Tech Mail": 12,
   "Slashdot": 9,
@@ -13878,7 +13890,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 56,
+  "GitHub Trending": 57,
   "Hacker News Feed": 143
  },
  "last_post": {
@@ -13924,23 +13936,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-25T05:05:21.096009+00:00",
+  "GitHub Trending": "2026-12-25T11:05:02.401259+00:00",
   "Hacker News Feed": "2026-12-25T10:05:06.218546+00:00"
  },
  "posts": {
-  "141": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "NETWORK"
-   ],
-   "title": "راه‌اندازی سرور زمان عمومی در استخر NTP با استفاده از Raspberry Pi",
-   "url": "https://www.jeffgeerling.com/blog/2026/i-joined-the-ntp-pool/",
-   "at": "2026-11-23T09:53:58.553149+00:00",
-   "votes": {},
-   "message_id": 1747,
-   "chat_id": -1004399820759
-  },
   "142": {
    "label": "404 Media",
    "pool": "viral",
@@ -19531,8 +19530,22 @@
    "votes": {},
    "message_id": 2149,
    "chat_id": -1004399820759
+  },
+  "541": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "NETWORK",
+    "VPN"
+   ],
+   "title": "معرفی Arman VPN، کلاینت متن‌باز برای استفاده از زیرساخت Mozilla",
+   "url": "https://github.com/armanlife/arman-vpn-client",
+   "at": "2026-12-25T10:54:10.509890+00:00",
+   "votes": {},
+   "message_id": 2150,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 541,
+ "next_post_id": 542,
  "last_update_id": 276814760
 }
