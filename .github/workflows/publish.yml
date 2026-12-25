@@ -141,9 +141,13 @@ jobs:
       # تا 12-09: 56 اجرای fail پشت‌سر‌هم). در شکست، آخرین خروجی API چاپ
       # می‌شود تا break بعدی پنهان نماند.
       # درس 2026-12-22 (run 905): چک بدون فیلتر ممکن است زودتر از کوئری
-      # فیلترشده‌ی deploy-pages («؟name=github-pages») visible شود — همان run
-      # در attempt 1 «visible» گزارش داد ولی کوئری فیلترشده هنوز ۰ برمی‌گرداند.
-      # پس دقیقاً همان کوئریِ deploy-pages را poll می‌کنیم.
+      # فیلترشده visible شود — پس کوئری فیلترشده («؟name=github-pages») را poll می‌کنیم.
+      # ⚠️ درس 2026-12-25 (run 51549745459): این REST poll تنها یک heuristic است،
+      # نه ضمانت — deploy-pages v4 این endpoint را نمی‌خواند؛ metadata آرتیفکت را
+      # از سرویس Twirp نتایج می‌گیرد (listArtifactsInternal در @actions/artifact)
+      # که یک store جداگانه با propagation مستقل از REST است. در آن run، REST در
+      # T+0.5s «visible» گزارش داد ولی کوئری Twirp‌ی deploy-pages در T+0.8s مقدار ۰
+      # برگرداند. راه‌حل واقعی این race، retry کردن خودِ step deploy در پایین است.
       - name: wait for pages artifact
         env:
           GH_TOKEN: ${{ github.token }}
@@ -163,5 +167,24 @@ jobs:
           printf '%s\n' "$last" | head -40
           exit 1
 
-      - uses: actions/deploy-pages@v4
+      # deploy-pages خودِ lookup آرتیفکت را retry نمی‌کند (loop تلاشِ مجددش فقط
+      # برای polling وضعیتِ deployment پس از ساخت است) و سرویس Twirp را هم نمی‌توان
+      # از یک step از نوع run poll کرد (protobuf + توکن runtime). پس خودِ step deploy
+      # را retry می‌کنیم: اگر تلاش اول به race بخورد، کمی صبر می‌کنیم تا propagation
+      # کامل شود و دوباره اجرا می‌کنیم. اگر retry هم شکست بخورد job شکست‌خورده می‌ماند
+      # — خطای واقعی هرگز پنهان نمی‌شود. پست و state پیش از این step ثبت شده‌اند و
+      # run ساعتیِ بعد خودکار redeploy می‌کند؛ این race خودترمیم است و این retry
+      # فقط نرخ شکست را کاهش می‌دهد (درس 2026-12-25).
+      - name: deploy pages
+        id: pages_deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: settle for artifact propagation
+        if: steps.pages_deploy.outcome == 'failure'
+        run: sleep 20
+
+      - name: retry deploy pages
+        if: steps.pages_deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
 
