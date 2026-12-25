@@ -1,10 +1,5 @@
 {
  "seen": [
-  "6ae377e17dd0104326133a38",
-  "https://www.phoronix.com/news/Linux-7.4-Merge-Window",
-  "6ae100238620da29e32c576d",
-  "6abd503baa33d1078558869a",
-  "https://www.phoronix.com/news/Linux-7.4-Perf-Tools",
   "hn:50324388",
   "gDaSNJWnRARgGroPLX8Cei",
   "https://www.securityweek.com/?p=50438",
@@ -2999,18 +2994,23 @@
   "https://yro.slashdot.org/story/26/12/23/214231/trump-warns-bill-restricting-chip-exports-to-china-risks-large-scale-trade-war?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "TheNextWeb=5b9e2083efca3c0c0fe5e093e6ca4320",
   "https://www.theregister.com/a/5318429",
-  "TheNextWeb=c307d71b41fcbe10d06630b63d24a071"
+  "TheNextWeb=c307d71b41fcbe10d06630b63d24a071",
+  "tg:hacker_news_feed/135191",
+  "hn:51048515",
+  "tg:hacker_news_feed/135193",
+  "hn:51048937",
+  "Pc5V9VmCMu7W2ABDmgE47S"
  ],
  "posted": {
   "viral": 1210,
-  "editorial": 1211
+  "editorial": 1212
  },
  "recent_labels": [
-  "Hacker News Feed",
   "GitHub Trending",
   "Phoronix",
   "Slashdot",
-  "The Register"
+  "The Register",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4559,39 +4559,22 @@
     "SECURITY"
    ],
    "at": "2026-12-25T14:06:02.651710+00:00"
+  },
+  {
+   "title": "شکایت ساکنان شهر Inzai ژاپن از ساخت دیتاسنتر در مناطق مسکونی",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.20185,
+   "topics": [
+    "NETWORK",
+    "CLOUD"
+   ],
+   "at": "2026-12-25T15:05:13.620315+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "apple",
-    "around",
-    "cafe",
-    "captured",
-    "come",
-    "comments",
-    "consent",
-    "constantly",
-    "conversations",
-    "features",
-    "listen",
-    "live",
-    "media",
-    "people",
-    "peoples",
-    "recap",
-    "rewind",
-    "siri",
-    "tested",
-    "tests",
-    "watch",
-    "wearer",
-    "which",
-    "without"
-   ],
-   "at": "2026-12-07T18:07:44.020324+00:00",
-   "url": "404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features"
-  },
   {
    "sig": [
     "4.11",
@@ -9962,21 +9945,35 @@
    ],
    "at": "2026-12-25T14:06:02.651710+00:00",
    "url": "theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+  },
+  {
+   "sig": [
+    "170-foot-tall",
+    "black",
+    "call",
+    "center",
+    "classified",
+    "complain",
+    "data",
+    "demand",
+    "developers",
+    "factory",
+    "gov",
+    "heat",
+    "japanese",
+    "judgment",
+    "leaves",
+    "neighborhood",
+    "others",
+    "residents",
+    "smoke",
+    "sue"
+   ],
+   "at": "2026-12-25T15:05:13.620315+00:00",
+   "url": "tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134929": [
-   156,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
-  "tg:hacker_news_feed/134930": [
-   179,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
-  "tg:hacker_news_feed/134931": [
-   169,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
   "tg:hacker_news_feed/134932": [
    160,
    "2026-12-18T17:54:23.120754+00:00"
@@ -12313,57 +12310,69 @@
    139,
    "2026-12-25T12:53:59.553273+00:00"
   ],
-  "gh:google-gemini/demolab": [
-   882,
-   "2026-12-25T13:54:03.988322+00:00"
-  ],
-  "hn:51046210": [
-   197,
-   "2026-12-25T13:54:03.988322+00:00"
-  ],
-  "tg:hacker_news_feed/135188": [
-   150,
-   "2026-12-25T13:54:03.988322+00:00"
-  ],
-  "hn:51045657": [
-   321,
-   "2026-12-25T13:54:03.988322+00:00"
-  ],
-  "gh:Gamer92000/echo-dot-assist": [
-   308,
-   "2026-12-25T13:54:03.988322+00:00"
-  ],
-  "tg:hacker_news_feed/135190": [
-   150,
-   "2026-12-25T13:54:03.988322+00:00"
-  ],
-  "gh:BerriAI/litellm": [
-   267,
-   "2026-12-25T13:54:03.988322+00:00"
-  ],
-  "hn:51048515": [
-   790,
-   "2026-12-25T13:54:03.988322+00:00"
-  ],
-  "hn:51046821": [
-   142,
-   "2026-12-25T13:54:03.988322+00:00"
-  ],
-  "lobsters:zkkjzg": [
-   25,
-   "2026-12-25T13:54:03.988322+00:00"
-  ],
   "lobsters:7vpva4": [
    27,
    "2026-12-25T13:54:03.988322+00:00"
   ],
+  "gh:google-gemini/demolab": [
+   882,
+   "2026-12-25T14:53:59.288979+00:00"
+  ],
+  "hn:51046210": [
+   204,
+   "2026-12-25T14:53:59.288979+00:00"
+  ],
+  "tg:hacker_news_feed/135188": [
+   151,
+   "2026-12-25T14:53:59.288979+00:00"
+  ],
+  "hn:51045657": [
+   363,
+   "2026-12-25T14:53:59.288979+00:00"
+  ],
+  "gh:Gamer92000/echo-dot-assist": [
+   308,
+   "2026-12-25T14:53:59.288979+00:00"
+  ],
+  "tg:hacker_news_feed/135190": [
+   151,
+   "2026-12-25T14:53:59.288979+00:00"
+  ],
+  "gh:BerriAI/litellm": [
+   267,
+   "2026-12-25T14:53:59.288979+00:00"
+  ],
+  "hn:51048515": [
+   1017,
+   "2026-12-25T14:53:59.288979+00:00"
+  ],
+  "hn:51046821": [
+   149,
+   "2026-12-25T14:53:59.288979+00:00"
+  ],
+  "lobsters:zkkjzg": [
+   27,
+   "2026-12-25T14:53:59.288979+00:00"
+  ],
   "tg:hacker_news_feed/135191": [
-   177,
-   "2026-12-25T13:54:03.988322+00:00"
+   184,
+   "2026-12-25T14:53:59.288979+00:00"
   ],
   "hn:51048937": [
-   224,
-   "2026-12-25T13:54:03.988322+00:00"
+   446,
+   "2026-12-25T14:53:59.288979+00:00"
+  ],
+  "hn:51048325": [
+   131,
+   "2026-12-25T14:53:59.288979+00:00"
+  ],
+  "tg:hacker_news_feed/135193": [
+   180,
+   "2026-12-25T14:53:59.288979+00:00"
+  ],
+  "tg:hacker_news_feed/135195": [
+   150,
+   "2026-12-25T14:53:59.288979+00:00"
   ]
  },
  "skips": {
@@ -12391,7 +12400,7 @@
   "Engadget": 4,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 67,
+  "Hacker News Feed": 69,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -12406,7 +12415,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 21,
   "Lobsters": 37,
-  "Tom's Hardware": 52,
+  "Tom's Hardware": 53,
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
@@ -12452,7 +12461,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-23T15:06:06.697859+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-24T08:06:34.849687+00:00",
+  "Tom's Hardware": "2026-12-25T15:05:13.620449+00:00",
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
@@ -12487,19 +12496,6 @@
   "Hacker News Feed": "2026-12-25T10:05:06.218546+00:00"
  },
  "posts": {
-  "145": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "AI"
-   ],
-   "title": "معرفی مدل زبانی GLM-5.4 با قابلیت‌های پیشرفته در کدنویسی",
-   "url": "https://z.ai/blog/glm-5.4",
-   "at": "2026-11-23T13:57:55.111289+00:00",
-   "votes": {},
-   "message_id": 1751,
-   "chat_id": -1004399820759
-  },
   "146": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18091,8 +18087,22 @@
    "votes": {},
    "message_id": 2153,
    "chat_id": -1004399820759
+  },
+  "545": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "NETWORK",
+    "CLOUD"
+   ],
+   "title": "شکایت ساکنان شهر Inzai ژاپن از ساخت دیتاسنتر در مناطق مسکونی",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
+   "at": "2026-12-25T14:54:16.293793+00:00",
+   "votes": {},
+   "message_id": 2155,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 545,
+ "next_post_id": 546,
  "last_update_id": 276814760
 }
