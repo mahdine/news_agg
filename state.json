@@ -1,10 +1,5 @@
 {
  "seen": [
-  "7wYurojAzGp8eQQPTPyUDT",
-  "qS238XSGez5qspdgRej8xX",
-  "https://www.infoq.com/news/2026/11/aws-s3-file-transfer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "https://techcrunch.com/?p=3183526",
-  "https://techcrunch.com/?p=3184015",
   "https://techcrunch.com/?p=3183510",
   "63efffd590cfa58f7330f7961989ef77",
   "73318236c2983dd3493f1ee49ad5d087",
@@ -2999,18 +2994,23 @@
   "https://www.neowin.net/news/whatsapp-rolling-out-post-quantum-encryption-for-messages/",
   "https://www.androidpolice.com/whatsapp-post-quantum-encryption-ai-cyberattacks/",
   "6b256a99de91bf915b2366ae",
-  "tg:hacker_news_feed/135170"
+  "tg:hacker_news_feed/135170",
+  "tg:hacker_news_feed/135180",
+  "tg:hacker_news_feed/135181",
+  "tg:hacker_news_feed/135182",
+  "hn:51043296",
+  "https://www.neowin.net/news/trucking-firms-targeted-with-android-spyware-that-can-hijack-calls-to-enable-cargo-theft/"
  ],
  "posted": {
   "viral": 1203,
-  "editorial": 1205
+  "editorial": 1206
  },
  "recent_labels": [
-  "GitHub Trending",
   "Slashdot",
   "404 Media",
   "The Hacker News",
-  "Wired"
+  "Wired",
+  "Neowin"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5901,35 +5901,23 @@
     "LLM"
    ],
    "at": "2026-12-24T18:05:03.486086+00:00"
+  },
+  {
+   "title": "حمله بدافزاری به شرکت‌های حمل‌ونقل با هدف سرقت محموله",
+   "url": "https://www.neowin.net/news/trucking-firms-targeted-with-android-spyware-that-can-hijack-calls-to-enable-cargo-theft/?utm_source=rss",
+   "source": "Neowin",
+   "label": "Neowin",
+   "pool": "editorial",
+   "score": 0.21443,
+   "topics": [
+    "SECURITY",
+    "ANDROID",
+    "MOBILE"
+   ],
+   "at": "2026-12-25T01:54:40.437050+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agent",
-    "any",
-    "architecture",
-    "design",
-    "existing",
-    "folder",
-    "icm",
-    "icm-architect",
-    "idea",
-    "problem",
-    "process",
-    "python",
-    "restructure",
-    "rindig",
-    "skill",
-    "stars",
-    "structure",
-    "today",
-    "total",
-    "workspace"
-   ],
-   "at": "2026-12-07T05:04:56.274639+00:00",
-   "url": "github.com/rindig/icm-architect"
-  },
   {
    "sig": [
     "cards",
@@ -11320,121 +11308,25 @@
    ],
    "at": "2026-12-24T18:05:03.486086+00:00",
    "url": "wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai"
+  },
+  {
+   "sig": [
+    "android",
+    "calls",
+    "cargo",
+    "enable",
+    "firms",
+    "hijack",
+    "spyware",
+    "targeted",
+    "theft",
+    "trucking"
+   ],
+   "at": "2026-12-25T01:54:40.437050+00:00",
+   "url": "neowin.net/news/trucking-firms-targeted-with-android-spyware-that-can-hijack-calls-to-enable-cargo-theft"
   }
  ],
  "snapshots": {
-  "hn:50938821": [
-   67,
-   "2026-12-18T04:54:04.967950+00:00"
-  ],
-  "hn:50940265": [
-   189,
-   "2026-12-18T05:54:09.071618+00:00"
-  ],
-  "tg:hacker_news_feed/134905": [
-   164,
-   "2026-12-18T05:54:09.071618+00:00"
-  ],
-  "tg:hacker_news_feed/134906": [
-   160,
-   "2026-12-18T05:54:09.071618+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4v3kc2xbo2j": [
-   237,
-   "2026-12-18T05:54:09.071618+00:00"
-  ],
-  "tg:hacker_news_feed/134921": [
-   167,
-   "2026-12-18T05:54:09.071618+00:00"
-  ],
-  "tg:hacker_news_feed/134922": [
-   153,
-   "2026-12-18T05:54:09.071618+00:00"
-  ],
-  "tg:hacker_news_feed/134909": [
-   161,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "hn:50947153": [
-   215,
-   "2026-12-18T06:54:10.393949+00:00"
-  ],
-  "gh:commaai/openpilot": [
-   218,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "hn:50942394": [
-   554,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "tg:hacker_news_feed/134910": [
-   172,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4vdwembaa2g": [
-   153,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "lobsters:q7ksw3": [
-   33,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "tg:hacker_news_feed/134924": [
-   151,
-   "2026-12-18T07:54:29.298592+00:00"
-  ],
-  "tg:hacker_news_feed/134911": [
-   153,
-   "2026-12-18T08:54:15.961035+00:00"
-  ],
-  "tg:hacker_news_feed/134913": [
-   151,
-   "2026-12-18T08:54:15.961035+00:00"
-  ],
-  "tg:hacker_news_feed/134914": [
-   225,
-   "2026-12-18T08:54:15.961035+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4veonakcc2e": [
-   170,
-   "2026-12-18T08:54:15.961035+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vgb3towk2a": [
-   138,
-   "2026-12-18T08:54:15.961035+00:00"
-  ],
-  "hn:50942882": [
-   161,
-   "2026-12-18T08:54:15.961035+00:00"
-  ],
-  "hn:50943225": [
-   91,
-   "2026-12-18T08:54:15.961035+00:00"
-  ],
-  "hn:50947359": [
-   146,
-   "2026-12-18T08:54:15.961035+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vgfdnmbc2r": [
-   30,
-   "2026-12-18T08:54:15.961035+00:00"
-  ],
-  "gh:gofiber/fiber": [
-   385,
-   "2026-12-18T09:54:18.133747+00:00"
-  ],
-  "tg:hacker_news_feed/134915": [
-   181,
-   "2026-12-18T09:54:18.133747+00:00"
-  ],
-  "tg:hacker_news_feed/134916": [
-   157,
-   "2026-12-18T09:54:18.133747+00:00"
-  ],
-  "hn:50944081": [
-   107,
-   "2026-12-18T09:54:18.133747+00:00"
-  ],
   "hn:50943885": [
    90,
    "2026-12-18T09:54:18.133747+00:00"
@@ -13595,14 +13487,6 @@
    313,
    "2026-12-24T16:54:02.321796+00:00"
   ],
-  "gh:hacksider/Deep-Live-Cam": [
-   447,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "gh:kalil0321/reverse-api-engineer": [
-   851,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
   "tg:hacker_news_feed/135154": [
    155,
    "2026-12-24T17:54:01.545850+00:00"
@@ -13621,14 +13505,6 @@
   ],
   "hn:51034783": [
    405,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "gh:google-gemini/demolab": [
-   550,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "gh:anthropics/sandbox-runtime": [
-   429,
    "2026-12-24T17:54:01.545850+00:00"
   ],
   "hn:51035653": [
@@ -13655,54 +13531,6 @@
    64,
    "2026-12-24T17:54:01.545850+00:00"
   ],
-  "tg:hacker_news_feed/135162": [
-   167,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "tg:hacker_news_feed/135163": [
-   183,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "gh:Thysrael/Horizon": [
-   360,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "tg:hacker_news_feed/135164": [
-   155,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "tg:hacker_news_feed/135166": [
-   198,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5gd7si5pj2p": [
-   166,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5gf45fobkeh": [
-   162,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5gcf6p4222z": [
-   64,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "hn:51039616": [
-   88,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "tg:hacker_news_feed/135167": [
-   151,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "tg:hacker_news_feed/135168": [
-   157,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "gh:earendil-works/pi": [
-   424,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
   "hn:51036536": [
    201,
    "2026-12-24T17:54:01.545850+00:00"
@@ -13715,13 +13543,189 @@
    153,
    "2026-12-24T17:54:01.545850+00:00"
   ],
+  "gh:hacksider/Deep-Live-Cam": [
+   450,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "gh:kalil0321/reverse-api-engineer": [
+   986,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "gh:google-gemini/demolab": [
+   560,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "gh:anthropics/sandbox-runtime": [
+   435,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135162": [
+   169,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135163": [
+   191,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "gh:Thysrael/Horizon": [
+   361,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135164": [
+   156,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135166": [
+   205,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5gd7si5pj2p": [
+   191,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5gf45fobkeh": [
+   236,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5gcf6p4222z": [
+   66,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "hn:51039616": [
+   107,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135167": [
+   153,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135168": [
+   161,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "gh:earendil-works/pi": [
+   422,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
   "tg:hacker_news_feed/135171": [
-   160,
-   "2026-12-24T17:54:01.545850+00:00"
+   173,
+   "2026-12-25T01:54:13.483418+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5gmewsax62c": [
-   168,
-   "2026-12-24T17:54:01.545850+00:00"
+   555,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "hn:51043687": [
+   125,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "hn:51043481": [
+   160,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "hn:51043296": [
+   244,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "hn:51043148": [
+   196,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "hn:51042539": [
+   158,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "hn:51042083": [
+   834,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "hn:51041924": [
+   451,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "hn:51040075": [
+   362,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "hn:51039008": [
+   808,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "lobsters:4fbd1w": [
+   101,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "lobsters:rnxsrv": [
+   141,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "lobsters:ccll5t": [
+   55,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135172": [
+   163,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135173": [
+   167,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135174": [
+   166,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135175": [
+   185,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135176": [
+   180,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135177": [
+   178,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135178": [
+   152,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135179": [
+   161,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135180": [
+   153,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135181": [
+   158,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "tg:hacker_news_feed/135182": [
+   155,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
+   239,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5h7kihhtk22": [
+   214,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h7c2kvxk2u": [
+   52,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5h5ux2ols2g": [
+   144,
+   "2026-12-25T01:54:13.483418+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5gcm53hoc2z": [
+   53,
+   "2026-12-25T01:54:13.483418+00:00"
   ]
  },
  "skips": {
@@ -13749,12 +13753,12 @@
   "Engadget": 4,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 63,
+  "Hacker News Feed": 66,
   "GitHub Trending": 4
  },
  "posts_by_label": {
   "Engadget": 55,
-  "Neowin": 29,
+  "Neowin": 30,
   "Wired": 31,
   "TechRadar": 40,
   "Slashdot": 47,
@@ -13800,7 +13804,7 @@
  },
  "last_post": {
   "Engadget": "2026-12-24T09:05:20.212777+00:00",
-  "Neowin": "2026-12-24T01:54:53.781309+00:00",
+  "Neowin": "2026-12-25T01:54:40.437179+00:00",
   "Wired": "2026-12-24T18:05:03.486209+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
   "Slashdot": "2026-12-24T14:54:36.072250+00:00",
@@ -13845,20 +13849,6 @@
   "Hacker News Feed": "2026-12-24T13:05:00.703203+00:00"
  },
  "posts": {
-  "132": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "تأثیر مخرب مراکز داده هوش مصنوعی بر تغییرات اقلیمی و محیط‌زیست",
-   "url": "https://www.bloodinthemachine.com/p/ai-is-becoming-a-disaster-for-the",
-   "at": "2026-11-22T17:53:54.916645+00:00",
-   "votes": {},
-   "message_id": 1738,
-   "chat_id": -1004399820759
-  },
   "133": {
    "label": "404 Media",
    "pool": "viral",
@@ -19447,8 +19437,23 @@
    "votes": {},
    "message_id": 2140,
    "chat_id": -1004399820759
+  },
+  "532": {
+   "label": "Neowin",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "ANDROID",
+    "MOBILE"
+   ],
+   "title": "حمله بدافزاری به شرکت‌های حمل‌ونقل با هدف سرقت محموله",
+   "url": "https://www.neowin.net/news/trucking-firms-targeted-with-android-spyware-that-can-hijack-calls-to-enable-cargo-theft/?utm_source=rss",
+   "at": "2026-12-25T01:54:39.999571+00:00",
+   "votes": {},
+   "message_id": 2141,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 532,
+ "next_post_id": 533,
  "last_update_id": 276814760
 }
