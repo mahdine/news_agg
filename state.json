@@ -1,6 +1,5 @@
 {
  "seen": [
-  "NSF7csDmjCVPgmFWPpeVZF",
   "https://yro.slashdot.org/story/26/10/31/2356208/americas-clocks-are-still-falling-back-tonight-despite-trumps-daylight-saving-push?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "hn:50320599",
   "lobsters:lt44rt",
@@ -2999,17 +2998,18 @@
   "https://www.cnews.ru/news/line/2026-12-25_mts_vdvoe_uskorila_internet",
   "tg:hacker_news_feed/135184",
   "gh:kalil0321/reverse-api-engineer",
-  "hn:51045551"
+  "hn:51045551",
+  "hn:51046440"
  ],
  "posted": {
-  "viral": 1206,
+  "viral": 1207,
   "editorial": 1207
  },
  "recent_labels": [
-  "Neowin",
   "Hacker News Feed",
   "CNews",
   "GitHub Trending",
+  "Hacker News",
   "Hacker News"
  ],
  "last_digest": "2026-12-18",
@@ -5967,21 +5967,21 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-25T05:54:23.056313+00:00"
+  },
+  {
+   "title": "تغییر در داده‌های آموزشی مدل Opus",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "source": "twitter.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.49972,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-25T06:54:35.358679+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agents",
-    "control",
-    "irreversible",
-    "loss",
-    "pathway",
-    "sovereign"
-   ],
-   "at": "2026-12-07T10:04:48.683831+00:00",
-   "url": "cnas.org/publications/reports/sovereign-agents"
-  },
   {
    "sig": [
     "break",
@@ -11351,17 +11351,25 @@
    ],
    "at": "2026-12-25T05:54:23.056313+00:00",
    "url": "status.zerotier.com/posts/details/peauztb"
+  },
+  {
+   "sig": [
+    "data",
+    "full",
+    "had",
+    "mutation",
+    "opus",
+    "protein",
+    "removed",
+    "sequences",
+    "sft",
+    "silently"
+   ],
+   "at": "2026-12-25T06:54:35.358679+00:00",
+   "url": "twitter.com/wufang40615703/status/2136311263143874671"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134919": [
-   161,
-   "2026-12-18T12:54:01.380475+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4vstwwcpc2n": [
-   56,
-   "2026-12-18T12:54:01.380475+00:00"
-  ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4wxaw272v2c": [
    74,
    "2026-12-18T12:54:01.380475+00:00"
@@ -13642,50 +13650,6 @@
    152,
    "2026-12-25T04:54:18.848358+00:00"
   ],
-  "gh:hacksider/Deep-Live-Cam": [
-   450,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "gh:google-gemini/demolab": [
-   560,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "gh:anthropics/sandbox-runtime": [
-   435,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "gh:Thysrael/Horizon": [
-   361,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "gh:earendil-works/pi": [
-   422,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "hn:51043687": [
-   182,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "hn:51043481": [
-   170,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "hn:51042539": [
-   177,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "hn:51042083": [
-   885,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "hn:51041924": [
-   672,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "lobsters:4fbd1w": [
-   137,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
   "tg:hacker_news_feed/135172": [
    164,
    "2026-12-25T05:54:19.966785+00:00"
@@ -13694,65 +13658,117 @@
    170,
    "2026-12-25T05:54:19.966785+00:00"
   ],
-  "tg:hacker_news_feed/135174": [
-   170,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "tg:hacker_news_feed/135175": [
-   187,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "tg:hacker_news_feed/135176": [
-   185,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "tg:hacker_news_feed/135177": [
-   184,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "tg:hacker_news_feed/135178": [
-   154,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "tg:hacker_news_feed/135179": [
-   169,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
-   457,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5h7kihhtk22": [
-   264,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h7c2kvxk2u": [
-   105,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5h5ux2ols2g": [
-   156,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
   "hn:51041036": [
    137,
-   "2026-12-25T05:54:19.966785+00:00"
-  ],
-  "lobsters:tb7z1m": [
-   27,
    "2026-12-25T05:54:19.966785+00:00"
   ],
   "hn:51045551": [
    111,
    "2026-12-25T05:54:19.966785+00:00"
   ],
+  "gh:hacksider/Deep-Live-Cam": [
+   450,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "gh:google-gemini/demolab": [
+   560,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "gh:anthropics/sandbox-runtime": [
+   435,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "gh:Thysrael/Horizon": [
+   361,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "gh:earendil-works/pi": [
+   422,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "hn:51043687": [
+   184,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "hn:51043481": [
+   170,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "hn:51042539": [
+   177,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "hn:51042083": [
+   893,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "hn:51041924": [
+   726,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "lobsters:4fbd1w": [
+   140,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "tg:hacker_news_feed/135174": [
+   170,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "tg:hacker_news_feed/135175": [
+   187,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "tg:hacker_news_feed/135176": [
+   185,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "tg:hacker_news_feed/135177": [
+   185,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "tg:hacker_news_feed/135178": [
+   154,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "tg:hacker_news_feed/135179": [
+   169,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
+   480,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5h7kihhtk22": [
+   264,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h7c2kvxk2u": [
+   115,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5h5ux2ols2g": [
+   159,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "lobsters:tb7z1m": [
+   29,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
   "hn:51042957": [
-   67,
-   "2026-12-25T05:54:19.966785+00:00"
+   72,
+   "2026-12-25T06:54:29.984933+00:00"
   ],
   "tg:hacker_news_feed/135185": [
-   150,
-   "2026-12-25T05:54:19.966785+00:00"
+   151,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "hn:51046440": [
+   246,
+   "2026-12-25T06:54:29.984933+00:00"
+  ],
+  "hn:51044928": [
+   69,
+   "2026-12-25T06:54:29.984933+00:00"
   ]
  },
  "skips": {
@@ -13799,7 +13815,7 @@
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
-  "Hacker News": 266,
+  "Hacker News": 267,
   "TechSpot": 28,
   "The Hacker News": 53,
   "Latent Space": 8,
@@ -13845,7 +13861,7 @@
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
-  "Hacker News": "2026-12-25T05:54:23.056372+00:00",
+  "Hacker News": "2026-12-25T06:54:35.358802+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
   "The Hacker News": "2026-12-24T17:04:57.845829+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -13876,21 +13892,6 @@
   "Hacker News Feed": "2026-12-25T03:05:09.817252+00:00"
  },
  "posts": {
-  "137": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY",
-    "MALWARE"
-   ],
-   "title": "هشدار امنیتی GL.iNet برای روترها و دستگاه‌های KVM",
-   "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
-   "at": "2026-11-23T05:54:05.208139+00:00",
-   "votes": {},
-   "message_id": 1743,
-   "chat_id": -1004399820759
-  },
   "138": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19481,8 +19482,21 @@
    "votes": {},
    "message_id": 2145,
    "chat_id": -1004399820759
+  },
+  "537": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "AI"
+   ],
+   "title": "تغییر در داده‌های آموزشی مدل Opus",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "at": "2026-12-25T06:54:34.911562+00:00",
+   "votes": {},
+   "message_id": 2146,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 537,
+ "next_post_id": 538,
  "last_update_id": 276814760
 }
