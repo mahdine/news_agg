@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://thehackernews.com/2026/11/hackers-steal-about-27-million-from.html",
-  "b819b3a481e04d5d7be0b7bcd8b8837e",
   "https://thehackernews.com/2026/11/critical-lxd-and-microcloud-flaw-cvss.html",
   "https://www.theregister.com/a/5306673",
   "hn:50321462",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/135187",
   "602fdcf4ff6e0ab6e8be9319",
   "https://www.cnews.ru/news/line/2026-12-25_okko_zaklyuchil_novyj_kontrakt",
-  "gh:armanlife/arman-vpn-client"
+  "gh:armanlife/arman-vpn-client",
+  "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
+  "https://www.cnews.ru/news/line/2026-12-25_v_rossii_startovali_prodazhi"
  ],
  "posted": {
   "viral": 1210,
-  "editorial": 1208
+  "editorial": 1209
  },
  "recent_labels": [
-  "Hacker News",
   "InfoQ",
   "Hacker News Feed",
   "Hacker News Feed",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Phoronix"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -6031,19 +6031,23 @@
     "VPN"
    ],
    "at": "2026-12-25T11:05:02.401149+00:00"
+  },
+  {
+   "title": "مقایسه عملکرد ویندوز ۱۱ و لینوکس روی تراشه Snapdragon X2 Elite",
+   "url": "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
+   "source": "Phoronix",
+   "label": "Phoronix",
+   "pool": "editorial",
+   "score": 0.24419,
+   "topics": [
+    "TECH",
+    "LINUX",
+    "WINDOWS"
+   ],
+   "at": "2026-12-25T12:05:04.903802+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "cooked",
-    "p-256",
-    "probably",
-    "yes"
-   ],
-   "at": "2026-12-07T15:05:05.994519+00:00",
-   "url": "int08h.com/post/how-cooked-are-your-keys"
-  },
   {
    "sig": [
     "274m-account",
@@ -11415,17 +11419,24 @@
    ],
    "at": "2026-12-25T11:05:02.401149+00:00",
    "url": "github.com/armanlife/arman-vpn-client"
+  },
+  {
+   "sig": [
+    "arm64",
+    "elite",
+    "extreme",
+    "iqoo",
+    "linux",
+    "performance",
+    "qualcomm",
+    "snapdragon",
+    "windows"
+   ],
+   "at": "2026-12-25T12:05:04.903802+00:00",
+   "url": "phoronix.com/review/windows-linux-arm64-snapdragon-x2"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xarh2sgk2y": [
-   276,
-   "2026-12-18T15:54:02.119809+00:00"
-  ],
-  "hn:50953208": [
-   178,
-   "2026-12-18T16:54:19.115208+00:00"
-  ],
   "tg:hacker_news_feed/134926": [
    163,
    "2026-12-18T17:54:23.120754+00:00"
@@ -13766,20 +13777,8 @@
    152,
    "2026-12-25T09:54:07.603310+00:00"
   ],
-  "gh:google-gemini/demolab": [
-   560,
-   "2026-12-25T10:54:03.542309+00:00"
-  ],
-  "gh:Thysrael/Horizon": [
-   361,
-   "2026-12-25T10:54:03.542309+00:00"
-  ],
   "tg:hacker_news_feed/135179": [
    171,
-   "2026-12-25T10:54:03.542309+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
-   515,
    "2026-12-25T10:54:03.542309+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5h7kihhtk22": [
@@ -13790,26 +13789,6 @@
    146,
    "2026-12-25T10:54:03.542309+00:00"
   ],
-  "hn:51044928": [
-   128,
-   "2026-12-25T10:54:03.542309+00:00"
-  ],
-  "hn:51046210": [
-   117,
-   "2026-12-25T10:54:03.542309+00:00"
-  ],
-  "tg:hacker_news_feed/135188": [
-   150,
-   "2026-12-25T10:54:03.542309+00:00"
-  ],
-  "hn:51045657": [
-   182,
-   "2026-12-25T10:54:03.542309+00:00"
-  ],
-  "gh:Gamer92000/echo-dot-assist": [
-   308,
-   "2026-12-25T10:54:03.542309+00:00"
-  ],
   "gh:armanlife/arman-vpn-client": [
    396,
    "2026-12-25T10:54:03.542309+00:00"
@@ -13817,6 +13796,46 @@
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h6zeiyks2u": [
    31,
    "2026-12-25T10:54:03.542309+00:00"
+  ],
+  "gh:google-gemini/demolab": [
+   882,
+   "2026-12-25T11:54:02.910274+00:00"
+  ],
+  "gh:Thysrael/Horizon": [
+   361,
+   "2026-12-25T11:54:02.910274+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
+   527,
+   "2026-12-25T11:54:02.910274+00:00"
+  ],
+  "hn:51044928": [
+   137,
+   "2026-12-25T11:54:02.910274+00:00"
+  ],
+  "hn:51046210": [
+   150,
+   "2026-12-25T11:54:02.910274+00:00"
+  ],
+  "tg:hacker_news_feed/135188": [
+   150,
+   "2026-12-25T11:54:02.910274+00:00"
+  ],
+  "hn:51045657": [
+   241,
+   "2026-12-25T11:54:02.910274+00:00"
+  ],
+  "gh:Gamer92000/echo-dot-assist": [
+   308,
+   "2026-12-25T11:54:02.910274+00:00"
+  ],
+  "tg:hacker_news_feed/135190": [
+   150,
+   "2026-12-25T11:54:02.910274+00:00"
+  ],
+  "gh:BerriAI/litellm": [
+   267,
+   "2026-12-25T11:54:02.910274+00:00"
   ]
  },
  "skips": {
@@ -13869,7 +13888,7 @@
   "Latent Space": 8,
   "InfoQ": 21,
   "The Register": 33,
-  "Phoronix": 32,
+  "Phoronix": 33,
   "The Next Web": 39,
   "Android Police": 21,
   "Ars Technica": 2,
@@ -13915,7 +13934,7 @@
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-25T08:05:04.865364+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
-  "Phoronix": "2026-12-23T14:04:52.453328+00:00",
+  "Phoronix": "2026-12-25T12:05:04.903910+00:00",
   "The Next Web": "2026-12-24T05:04:55.783173+00:00",
   "Android Police": "2026-12-20T05:04:55.453522+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
@@ -13940,20 +13959,6 @@
   "Hacker News Feed": "2026-12-25T10:05:06.218546+00:00"
  },
  "posts": {
-  "142": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "CHATBOT"
-   ],
-   "title": "شکایت یک کاربر از Meta با کمک عامل هوش مصنوعی خود",
-   "url": "https://www.404media.co/a-man-and-his-muse-ai-agent-sue-meta/",
-   "at": "2026-11-23T10:53:58.985159+00:00",
-   "votes": {},
-   "message_id": 1748,
-   "chat_id": -1004399820759
-  },
   "143": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19544,8 +19549,23 @@
    "votes": {},
    "message_id": 2150,
    "chat_id": -1004399820759
+  },
+  "542": {
+   "label": "Phoronix",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "LINUX",
+    "WINDOWS"
+   ],
+   "title": "مقایسه عملکرد ویندوز ۱۱ و لینوکس روی تراشه Snapdragon X2 Elite",
+   "url": "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
+   "at": "2026-12-25T11:54:14.188775+00:00",
+   "votes": {},
+   "message_id": 2151,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 542,
+ "next_post_id": 543,
  "last_update_id": 276814760
 }
