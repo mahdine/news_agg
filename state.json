@@ -1,6 +1,5 @@
 {
  "seen": [
-  "gDaSNJWnRARgGroPLX8Cei",
   "https://www.securityweek.com/?p=50438",
   "Qid7tvkU5axEN7byyiUbNm",
   "https://www.androidpolice.com/i-gave-gemini-cluttered-mac-downloads-folder-sorted-files-i-search/",
@@ -2999,18 +2998,19 @@
   "tg:hacker_news_feed/135193",
   "hn:51048937",
   "Pc5V9VmCMu7W2ABDmgE47S",
-  "hn:51048325"
+  "hn:51048325",
+  "tg:hacker_news_feed/135195"
  ],
  "posted": {
-  "viral": 1211,
+  "viral": 1212,
   "editorial": 1212
  },
  "recent_labels": [
-  "Phoronix",
   "Slashdot",
   "The Register",
   "Tom's Hardware",
-  "Hacker News"
+  "Hacker News",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4585,26 +4585,23 @@
     "BREACH"
    ],
    "at": "2026-12-25T16:04:58.926472+00:00"
+  },
+  {
+   "title": "کشف بک‌دور در ابزار Anacron و چالش‌های بازبینی کدهای منبع",
+   "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+   "source": "Matthew Garrett&#39;s Blog",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.43042,
+   "topics": [
+    "SECURITY",
+    "LINUX",
+    "VULNERABILITY"
+   ],
+   "at": "2026-12-25T17:19:17.230345+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "21-year-old",
-    "bypass",
-    "crafted",
-    "enables",
-    "firewall",
-    "flaw",
-    "ipv6",
-    "kernel",
-    "linux",
-    "packets",
-    "via"
-   ],
-   "at": "2026-12-08T03:07:04.914725+00:00",
-   "url": "orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets"
-  },
   {
    "sig": [
     "assembly",
@@ -9982,33 +9979,34 @@
    ],
    "at": "2026-12-25T16:04:58.926472+00:00",
    "url": "japan.kfc.co.jp/news_release/8208"
+  },
+  {
+   "sig": [
+    "anacron",
+    "backdoor",
+    "backdoored",
+    "case",
+    "debian",
+    "effective",
+    "embedded",
+    "flagged",
+    "maintainer",
+    "nobody",
+    "noticed",
+    "obviously",
+    "review",
+    "sufficiently",
+    "there",
+    "upstream",
+    "weirdly",
+    "wouldn",
+    "year"
+   ],
+   "at": "2026-12-25T17:19:17.230345+00:00",
+   "url": "codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134934": [
-   163,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
-  "hn:50950493": [
-   330,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
-  "hn:50951711": [
-   295,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
-  "lobsters:iqgmqg": [
-   81,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
-  "hn:50951473": [
-   87,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
-  "hn:50949205": [
-   127,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
   "tg:hacker_news_feed/134939": [
    155,
    "2026-12-18T17:54:23.120754+00:00"
@@ -12337,53 +12335,77 @@
    180,
    "2026-12-25T14:53:59.288979+00:00"
   ],
-  "gh:google-gemini/demolab": [
-   882,
-   "2026-12-25T15:53:54.191451+00:00"
-  ],
   "hn:51046210": [
    216,
-   "2026-12-25T15:53:54.191451+00:00"
-  ],
-  "tg:hacker_news_feed/135188": [
-   153,
-   "2026-12-25T15:53:54.191451+00:00"
-  ],
-  "gh:Gamer92000/echo-dot-assist": [
-   293,
-   "2026-12-25T15:53:54.191451+00:00"
-  ],
-  "tg:hacker_news_feed/135190": [
-   152,
-   "2026-12-25T15:53:54.191451+00:00"
-  ],
-  "gh:BerriAI/litellm": [
-   267,
-   "2026-12-25T15:53:54.191451+00:00"
-  ],
-  "hn:51046821": [
-   155,
-   "2026-12-25T15:53:54.191451+00:00"
-  ],
-  "lobsters:zkkjzg": [
-   28,
    "2026-12-25T15:53:54.191451+00:00"
   ],
   "hn:51048325": [
    232,
    "2026-12-25T15:53:54.191451+00:00"
   ],
-  "tg:hacker_news_feed/135195": [
+  "gh:google-gemini/demolab": [
+   882,
+   "2026-12-25T16:53:59.171883+00:00"
+  ],
+  "tg:hacker_news_feed/135188": [
+   153,
+   "2026-12-25T16:53:59.171883+00:00"
+  ],
+  "gh:Gamer92000/echo-dot-assist": [
+   293,
+   "2026-12-25T16:53:59.171883+00:00"
+  ],
+  "tg:hacker_news_feed/135190": [
    152,
-   "2026-12-25T15:53:54.191451+00:00"
+   "2026-12-25T16:53:59.171883+00:00"
+  ],
+  "gh:BerriAI/litellm": [
+   267,
+   "2026-12-25T16:53:59.171883+00:00"
+  ],
+  "hn:51046821": [
+   160,
+   "2026-12-25T16:53:59.171883+00:00"
+  ],
+  "lobsters:zkkjzg": [
+   29,
+   "2026-12-25T16:53:59.171883+00:00"
+  ],
+  "tg:hacker_news_feed/135195": [
+   153,
+   "2026-12-25T16:53:59.171883+00:00"
   ],
   "hn:51050196": [
-   142,
-   "2026-12-25T15:53:54.191451+00:00"
+   352,
+   "2026-12-25T16:53:59.171883+00:00"
   ],
   "hn:51048456": [
-   142,
-   "2026-12-25T15:53:54.191451+00:00"
+   147,
+   "2026-12-25T16:53:59.171883+00:00"
+  ],
+  "hn:51049398": [
+   567,
+   "2026-12-25T16:53:59.171883+00:00"
+  ],
+  "hn:51048999": [
+   83,
+   "2026-12-25T16:53:59.171883+00:00"
+  ],
+  "hn:51048870": [
+   76,
+   "2026-12-25T16:53:59.171883+00:00"
+  ],
+  "tg:hacker_news_feed/135197": [
+   161,
+   "2026-12-25T16:53:59.171883+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5izhl3j5s24": [
+   157,
+   "2026-12-25T16:53:59.171883+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5ix7jc7622i": [
+   41,
+   "2026-12-25T16:53:59.171883+00:00"
   ]
  },
  "skips": {
@@ -12458,7 +12480,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 57,
-  "Hacker News Feed": 143
+  "Hacker News Feed": 144
  },
  "last_post": {
   "Engadget": "2026-12-24T09:05:20.212777+00:00",
@@ -12504,23 +12526,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-25T11:05:02.401259+00:00",
-  "Hacker News Feed": "2026-12-25T10:05:06.218546+00:00"
+  "Hacker News Feed": "2026-12-25T17:19:17.230451+00:00"
  },
  "posts": {
-  "147": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "OPENSOURCE"
-   ],
-   "title": "گسترش ابزار متن‌باز ARTEX برای حملات سایبری خودکار با استفاده از هوش مصنوعی",
-   "url": "https://www.404media.co/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world-artex-github/",
-   "at": "2026-11-23T15:55:32.319075+00:00",
-   "votes": {},
-   "message_id": 1753,
-   "chat_id": -1004399820759
-  },
   "148": {
    "label": "404 Media",
    "pool": "viral",
@@ -18111,8 +18119,23 @@
    "votes": {},
    "message_id": 2156,
    "chat_id": -1004399820759
+  },
+  "547": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "LINUX",
+    "VULNERABILITY"
+   ],
+   "title": "کشف بک‌دور در ابزار Anacron و چالش‌های بازبینی کدهای منبع",
+   "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+   "at": "2026-12-25T16:54:05.384373+00:00",
+   "votes": {},
+   "message_id": 2157,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 547,
+ "next_post_id": 548,
  "last_update_id": 276814760
 }
