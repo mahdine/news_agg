@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://yro.slashdot.org/story/26/10/31/2356208/americas-clocks-are-still-falling-back-tonight-despite-trumps-daylight-saving-push?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "hn:50320599",
   "lobsters:lt44rt",
   "6843b8b096ebf6a12c58642d18d2c089",
   "https://thehackernews.com/2026/11/netamloader-malware-targets-government.html",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/135184",
   "gh:kalil0321/reverse-api-engineer",
   "hn:51045551",
-  "hn:51046440"
+  "hn:51046440",
+  "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+  "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
  ],
  "posted": {
   "viral": 1207,
-  "editorial": 1207
+  "editorial": 1208
  },
  "recent_labels": [
-  "Hacker News Feed",
   "CNews",
   "GitHub Trending",
   "Hacker News",
-  "Hacker News"
+  "Hacker News",
+  "InfoQ"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5979,21 +5979,23 @@
     "AI"
    ],
    "at": "2026-12-25T06:54:35.358679+00:00"
+  },
+  {
+   "title": "قابلیت جدید AWS برای مدیریت یکپارچه خوشه‌های دیتابیس Aurora",
+   "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "label": "InfoQ",
+   "pool": "editorial",
+   "score": 0.15811,
+   "topics": [
+    "TECH",
+    "CLOUD",
+    "DATABASE"
+   ],
+   "at": "2026-12-25T08:05:04.865245+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "break",
-    "design",
-    "hardware",
-    "never",
-    "rules",
-    "should"
-   ],
-   "at": "2026-12-07T11:04:49.273704+00:00",
-   "url": "predictabledesigns.com/hardware-design-rules-never-break"
-  },
   {
    "sig": [
     "book",
@@ -11367,6 +11369,20 @@
    ],
    "at": "2026-12-25T06:54:35.358679+00:00",
    "url": "twitter.com/wufang40615703/status/2136311263143874671"
+  },
+  {
+   "sig": [
+    "aurora",
+    "aws",
+    "cluster",
+    "database",
+    "groups",
+    "mysql",
+    "postgresql",
+    "previews"
+   ],
+   "at": "2026-12-25T08:05:04.865245+00:00",
+   "url": "infoq.com/news/2026/12/aurora-database-cluster-groups"
   }
  ],
  "snapshots": {
@@ -13668,47 +13684,47 @@
   ],
   "gh:hacksider/Deep-Live-Cam": [
    450,
-   "2026-12-25T06:54:29.984933+00:00"
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "gh:google-gemini/demolab": [
    560,
-   "2026-12-25T06:54:29.984933+00:00"
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "gh:anthropics/sandbox-runtime": [
    435,
-   "2026-12-25T06:54:29.984933+00:00"
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "gh:Thysrael/Horizon": [
    361,
-   "2026-12-25T06:54:29.984933+00:00"
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "gh:earendil-works/pi": [
    422,
-   "2026-12-25T06:54:29.984933+00:00"
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "hn:51043687": [
-   184,
-   "2026-12-25T06:54:29.984933+00:00"
+   195,
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "hn:51043481": [
-   170,
-   "2026-12-25T06:54:29.984933+00:00"
+   171,
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "hn:51042539": [
-   177,
-   "2026-12-25T06:54:29.984933+00:00"
+   179,
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "hn:51042083": [
-   893,
-   "2026-12-25T06:54:29.984933+00:00"
+   897,
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "hn:51041924": [
    726,
    "2026-12-25T06:54:29.984933+00:00"
   ],
   "lobsters:4fbd1w": [
-   140,
-   "2026-12-25T06:54:29.984933+00:00"
+   144,
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "tg:hacker_news_feed/135174": [
    170,
@@ -13720,55 +13736,55 @@
   ],
   "tg:hacker_news_feed/135176": [
    185,
-   "2026-12-25T06:54:29.984933+00:00"
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "tg:hacker_news_feed/135177": [
    185,
-   "2026-12-25T06:54:29.984933+00:00"
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "tg:hacker_news_feed/135178": [
    154,
-   "2026-12-25T06:54:29.984933+00:00"
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "tg:hacker_news_feed/135179": [
-   169,
-   "2026-12-25T06:54:29.984933+00:00"
+   170,
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
-   480,
-   "2026-12-25T06:54:29.984933+00:00"
+   496,
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5h7kihhtk22": [
-   264,
-   "2026-12-25T06:54:29.984933+00:00"
+   272,
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h7c2kvxk2u": [
-   115,
-   "2026-12-25T06:54:29.984933+00:00"
+   129,
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5h5ux2ols2g": [
-   159,
-   "2026-12-25T06:54:29.984933+00:00"
+   160,
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "lobsters:tb7z1m": [
    29,
-   "2026-12-25T06:54:29.984933+00:00"
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "hn:51042957": [
-   72,
-   "2026-12-25T06:54:29.984933+00:00"
+   74,
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "tg:hacker_news_feed/135185": [
-   151,
-   "2026-12-25T06:54:29.984933+00:00"
+   154,
+   "2026-12-25T07:53:54.830680+00:00"
   ],
   "hn:51046440": [
    246,
    "2026-12-25T06:54:29.984933+00:00"
   ],
   "hn:51044928": [
-   69,
-   "2026-12-25T06:54:29.984933+00:00"
+   87,
+   "2026-12-25T07:53:54.830680+00:00"
   ]
  },
  "skips": {
@@ -13819,7 +13835,7 @@
   "TechSpot": 28,
   "The Hacker News": 53,
   "Latent Space": 8,
-  "InfoQ": 20,
+  "InfoQ": 21,
   "The Register": 33,
   "Phoronix": 32,
   "The Next Web": 39,
@@ -13865,7 +13881,7 @@
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
   "The Hacker News": "2026-12-24T17:04:57.845829+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
-  "InfoQ": "2026-12-19T11:04:56.189520+00:00",
+  "InfoQ": "2026-12-25T08:05:04.865364+00:00",
   "The Register": "2026-12-19T06:05:35.520658+00:00",
   "Phoronix": "2026-12-23T14:04:52.453328+00:00",
   "The Next Web": "2026-12-24T05:04:55.783173+00:00",
@@ -13892,21 +13908,6 @@
   "Hacker News Feed": "2026-12-25T03:05:09.817252+00:00"
  },
  "posts": {
-  "138": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "LINUX",
-    "APPLE"
-   ],
-   "title": "اجرای هسته و محیط کاربری macOS روی لینوکس بدون نیاز به هایپروایزر",
-   "url": "https://github.com/AFK-surf/xnulinux",
-   "at": "2026-11-23T06:55:49.268689+00:00",
-   "votes": {},
-   "message_id": 1744,
-   "chat_id": -1004399820759
-  },
   "139": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19495,8 +19496,23 @@
    "votes": {},
    "message_id": 2146,
    "chat_id": -1004399820759
+  },
+  "538": {
+   "label": "InfoQ",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "CLOUD",
+    "DATABASE"
+   ],
+   "title": "قابلیت جدید AWS برای مدیریت یکپارچه خوشه‌های دیتابیس Aurora",
+   "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "at": "2026-12-25T07:53:58.131207+00:00",
+   "votes": {},
+   "message_id": 2147,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 538,
+ "next_post_id": 539,
  "last_update_id": 276814760
 }
