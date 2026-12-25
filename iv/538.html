@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معرفی گروه‌های کلاستر دیتابیس برای Aurora توسط AWS</title>
+<meta name="description" content="AWS اخیراً «گروه‌های کلاستر دیتابیس» (Database Cluster Groups) را در حالت پیش‌نمایش برای Aurora MySQL و PostgreSQL معرفی کرده است که امکان مدیریت چندی…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="معرفی گروه‌های کلاستر دیتابیس برای Aurora توسط AWS">
+<meta property="og:description" content="AWS اخیراً «گروه‌های کلاستر دیتابیس» (Database Cluster Groups) را در حالت پیش‌نمایش برای Aurora MySQL و PostgreSQL معرفی کرده است که امکان مدیریت چندی…">
+<meta property="og:url" content="https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://res.infoq.com/news/2026/12/aurora-database-cluster-groups/en/headerimage/generatedHeaderImage-1797707525184.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="معرفی گروه‌های کلاستر دیتابیس برای Aurora توسط AWS">
+<meta name="twitter:description" content="AWS اخیراً «گروه‌های کلاستر دیتابیس» (Database Cluster Groups) را در حالت پیش‌نمایش برای Aurora MySQL و PostgreSQL معرفی کرده است که امکان مدیریت چندی…">
+<meta name="twitter:image" content="https://res.infoq.com/news/2026/12/aurora-database-cluster-groups/en/headerimage/generatedHeaderImage-1797707525184.jpg">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://res.infoq.com/news/2026/12/aurora-database-cluster-groups/en/headerimage/generatedHeaderImage-1797707525184.jpg" alt="" loading="lazy">
+<h1>معرفی گروه‌های کلاستر دیتابیس برای Aurora توسط AWS</h1>
+<p class="meta">InfoQ  ·  2026-12-25</p>
+<p>AWS اخیراً «گروه‌های کلاستر دیتابیس» (Database Cluster Groups) را در حالت پیش‌نمایش برای Aurora MySQL و PostgreSQL معرفی کرده است که امکان مدیریت چندین کلاستر دیتابیس مستقل را به عنوان یک گروه واحد فراهم می‌کند. این قابلیت، ارتقاها، نگهداری، تله‌متری و پشتیبان‌گیری، از جمله بازیابی در لحظه (point-in-time recovery) را در میان کلاسترها هماهنگ می‌کند.</p>
+<p>یک گروه کلاستر دیتابیس به صورت اختیاری شامل یک روتر مدیریت‌شده است که یک نقطه پایانی (endpoint) واحد ارائه می‌دهد و پرس‌وجوها را بر اساس متادیتای مکان داده‌ها به کلاستر مناسب هدایت می‌کند. همچنین شامل یک انتقال‌دهنده داده (data mover) است که از مهاجرت آنلاین جداول و اسکیماها بین کلاسترها با قابلیت جابجایی اتمیک (atomic cutover) پشتیبانی می‌کند. Abhinav Dhandh، مدیر محصول در AWS، توضیح می‌دهد:</p>
+<p>شما می‌توانید این قابلیت‌ها را به صورت تدریجی به کار بگیرید: ابتدا کلاسترها را برای عملیات هماهنگ و بازیابی منسجم گروه‌بندی کنید، سپس در صورت نیاز، روتر و انتقال‌دهنده داده را برای برنامه‌هایی که به آن‌ها نیاز دارند، فعال کنید.</p>
+<p>برنامه‌ها از درایورهای استاندارد دیتابیس برای اتصال به روتر استفاده می‌کنند، همان‌طور که با یک نقطه پایانی Aurora MySQL یا PostgreSQL کار می‌کنند. پذیرش این قابلیت تنها نیازمند تغییر رشته اتصال (connection string) است و نیازی به بازنویسی برنامه ندارد، در حالی که کلاسترهای عضو همچنان به طور مستقیم در دسترس هستند. Dhandh می‌افزاید:</p>
+<p>به عنوان یک پروکسی اتصال، روتر کاری را انجام می‌دهد که تیم‌ها معمولاً برای دستیابی به آن، یک لایه پروکسی جداگانه راه‌اندازی می‌کنند. این روتر تعداد زیادی از اتصالات کلاینت را تجمیع و مالتی‌پلکس کرده و به تعداد بسیار کمتری از اتصالات دیتابیس تبدیل می‌کند که باعث می‌شود سربار اتصال از روی کلاسترهای عضو برداشته شود.</p>
+<p>طبق مستندات، روتر بر روی ظرفیت مستقلِ بدون سرور (serverless) اجرا می‌شود که به طور خودکار با حجم اتصالات و پرس‌وجوها مقیاس‌پذیر است و جهش‌های ترافیکی را بدون مصرف منابع دیتابیس جذب می‌کند. این روتر از قوانین پارتیشن‌بندی تعریف‌شده با SQL برای هدایت درخواست‌ها بر اساس نام دیتابیس یا اسکیما، یا بر اساس کلیدهای مسیریابی که از طریق توابع داخلی hash، modulo، array یا column پردازش می‌شوند، استفاده می‌کند.</p>
+<p>Vinish Kapoor، مشاور و معمار Oracle APEX، این قابلیت جدید را بررسی کرده و نتیجه‌گیری می‌کند:</p>
+<p>گروه‌های کلاستر دیتابیس به کاربران Aurora روشی مدیریت‌شده برای اجرای بسیاری از کلاسترها به عنوان یک سیستم واحد ارائه می‌دهند، در حالی که هر کلاستر مستقل باقی می‌ماند. فقدان تراکنش‌های بین‌کلاستری به این معناست که این قابلیت برای بارهای کاری که به خوبی پارتیشن‌بندی شده‌اند مناسب‌تر است و دوره پیش‌نمایش، زمان مناسبی برای تست این تناسب است.</p>
+<p>انتقال‌دهنده داده، جداول، دیتابیس‌ها یا اسکیماها را بین کلاسترها با کپی کردن داده‌های موجود و استفاده از قابلیت Change Data Capture (CDC) برای همانندسازی تغییرات در حال انجام، منتقل می‌کند. هنگامی که مقصد همگام‌سازی شد، مالکیت را تغییر می‌دهد و در حین جابجایی، نوشتن‌ها را برای مدت کوتاهی متوقف می‌کند. منبع در طول کل فرآیند مهاجرت در دسترس باقی می‌ماند و برنامه‌هایی که از نقطه پایانی مسیریابی استفاده می‌کنند، نیازی به تغییر پیکربندی ندارند.</p>
+<p>گروه‌های کلاستر دیتابیس تنها اعلامیه اخیر Aurora نبودند. در طول رویداد re:Invent، این ارائه‌دهنده ابری همچنین گروه‌های داده Aurora PostgreSQL را معرفی کرد که چند‌مستاجری (multi-tenancy) را ساده می‌کند، و همچنین قابلیت شاخه‌بندی دیتابیس Aurora PostgreSQL که به توسعه‌دهندگان و ایجنت‌های هوش مصنوعی اجازه می‌دهد شاخه‌های ایزوله‌ای از یک دیتابیس تولیدی (production) ایجاد کنند. هر توسعه‌دهنده، ایجنت یا درخواست ادغام (pull request) می‌تواند روی شاخه مخصوص خود کار کند تا مهاجرت‌ها را به صورت موازی و بدون تکیه بر محیط استیجینگ مشترک، تست و اعتبارسنجی کند.</p>
+<p>AWS تنها ارائه‌دهنده ابری نیست که به چالش‌های شاردینگ دیتابیس و مدیریت چند‌کلاستری می‌پردازد. مایکروسافت Azure قابلیت Elastic Clusters را برای PostgreSQL ارائه می‌دهد، در حالی که Google Cloud Spanner توزیع و توازن مجدد خودکار داده‌ها را فراهم می‌کند. قابلیت‌های مشابهی نیز از طریق فناوری‌هایی مانند Vitess در دسترس هستند که سرویس مدیریت‌شده MySQL در PlanetScale را قدرت می‌بخشد.</p>
+<p>یک گروه کلاستر دیتابیس Aurora یک منبع منطقه‌ای (regional) است که در محدوده یک حساب AWS تعریف می‌شود. این قابلیت از هر دو نوع کلاسترهای Provisioned و Aurora Serverless پشتیبانی می‌کند، اما نمی‌تواند چندین حساب یا منطقه (Region) را پوشش دهد و محدودیت‌ها و ملاحظات فعلی دیگری نیز دارد که به طور جداگانه مستند شده‌اند. این پیش‌نمایش بدون هزینه اضافی در دسترس است، اما گروه‌های کلاستری که در طول دوره پیش‌نمایش ایجاد می‌شوند، قابل ارتقا به نسخه عمومی (general availability) نیستند.</p>
+<p>این تیم یک «Agent Skill» منتشر کرده است تا به ایجنت‌های کدنویسی هوش مصنوعی کمک کند با این قابلیت جدید کار کنند.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
