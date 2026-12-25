@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.securityweek.com/?p=50438",
-  "Qid7tvkU5axEN7byyiUbNm",
-  "https://www.androidpolice.com/i-gave-gemini-cluttered-mac-downloads-folder-sorted-files-i-search/",
-  "baa596d4b7cad0cee65e2e8331430df4",
   "https://www.techspot.com/news/114396-europe-canada-team-up-ai-computing-alliance-doesnt.html",
   "https://www.theregister.com/a/5306727",
   "hn:50324118",
@@ -2999,18 +2995,22 @@
   "hn:51048937",
   "Pc5V9VmCMu7W2ABDmgE47S",
   "hn:51048325",
-  "tg:hacker_news_feed/135195"
+  "tg:hacker_news_feed/135195",
+  "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5ix7jc7622i",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5izhl3j5s24",
+  "https://techcrunch.com/?p=3203041"
  ],
  "posted": {
-  "viral": 1212,
+  "viral": 1213,
   "editorial": 1212
  },
  "recent_labels": [
-  "Slashdot",
   "The Register",
   "Tom's Hardware",
   "Hacker News",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "404 Media"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4599,21 +4599,23 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-25T17:19:17.230345+00:00"
+  },
+  {
+   "title": "دسترسی غیرمجاز کارکنان شرکت Flock به دوربین‌های نظارتی اماکن حساس",
+   "url": "https://www.404media.co/city-learns-flock-accessed-cameras-in-childrens-gymnastics-room-as-a-sales-pitch-demo-renews-contract-anyway/",
+   "source": "404media.co",
+   "label": "404 Media",
+   "pool": "viral",
+   "score": 0.57239,
+   "topics": [
+    "SECURITY",
+    "SURVEILLANCE",
+    "PRIVACY"
+   ],
+   "at": "2026-12-25T18:05:30.595536+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "assembly",
-    "continuing",
-    "cryptography",
-    "excuse",
-    "fast",
-    "modern"
-   ],
-   "at": "2026-12-08T03:54:17.662094+00:00",
-   "url": "kerkour.com/rust-fast-cryptography"
-  },
   {
    "sig": [
     "bubble",
@@ -10004,21 +10006,34 @@
    ],
    "at": "2026-12-25T17:19:17.230345+00:00",
    "url": "codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now"
+  },
+  {
+   "sig": [
+    "accessed",
+    "cameras",
+    "center",
+    "children",
+    "community",
+    "earlier",
+    "feel",
+    "gymnastics",
+    "included",
+    "insane",
+    "jewish",
+    "playground",
+    "pool",
+    "reporting",
+    "room",
+    "school",
+    "surveillance",
+    "tech",
+    "year"
+   ],
+   "at": "2026-12-25T18:05:30.595536+00:00",
+   "url": "404media.co/city-learns-flock-accessed-cameras-in-childrens-gymnastics-room-as-a-sales-pitch-demo-renews-contract-anyway"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134939": [
-   155,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
-  "lobsters:rdx7ps": [
-   30,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
-  "tg:hacker_news_feed/134935": [
-   153,
-   "2026-12-19T01:54:08.573224+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xaagqpjk2y": [
    253,
    "2026-12-19T01:54:08.573224+00:00"
@@ -12343,30 +12358,6 @@
    232,
    "2026-12-25T15:53:54.191451+00:00"
   ],
-  "gh:google-gemini/demolab": [
-   882,
-   "2026-12-25T16:53:59.171883+00:00"
-  ],
-  "tg:hacker_news_feed/135188": [
-   153,
-   "2026-12-25T16:53:59.171883+00:00"
-  ],
-  "gh:Gamer92000/echo-dot-assist": [
-   293,
-   "2026-12-25T16:53:59.171883+00:00"
-  ],
-  "tg:hacker_news_feed/135190": [
-   152,
-   "2026-12-25T16:53:59.171883+00:00"
-  ],
-  "gh:BerriAI/litellm": [
-   267,
-   "2026-12-25T16:53:59.171883+00:00"
-  ],
-  "hn:51046821": [
-   160,
-   "2026-12-25T16:53:59.171883+00:00"
-  ],
   "lobsters:zkkjzg": [
    29,
    "2026-12-25T16:53:59.171883+00:00"
@@ -12375,37 +12366,73 @@
    153,
    "2026-12-25T16:53:59.171883+00:00"
   ],
+  "gh:google-gemini/demolab": [
+   882,
+   "2026-12-25T17:54:21.300134+00:00"
+  ],
+  "tg:hacker_news_feed/135188": [
+   154,
+   "2026-12-25T17:54:21.300134+00:00"
+  ],
+  "gh:Gamer92000/echo-dot-assist": [
+   293,
+   "2026-12-25T17:54:21.300134+00:00"
+  ],
+  "tg:hacker_news_feed/135190": [
+   152,
+   "2026-12-25T17:54:21.300134+00:00"
+  ],
+  "gh:BerriAI/litellm": [
+   267,
+   "2026-12-25T17:54:21.300134+00:00"
+  ],
+  "hn:51046821": [
+   163,
+   "2026-12-25T17:54:21.300134+00:00"
+  ],
   "hn:51050196": [
-   352,
-   "2026-12-25T16:53:59.171883+00:00"
+   635,
+   "2026-12-25T17:54:21.300134+00:00"
   ],
   "hn:51048456": [
-   147,
-   "2026-12-25T16:53:59.171883+00:00"
+   149,
+   "2026-12-25T17:54:21.300134+00:00"
   ],
   "hn:51049398": [
-   567,
-   "2026-12-25T16:53:59.171883+00:00"
+   659,
+   "2026-12-25T17:54:21.300134+00:00"
   ],
   "hn:51048999": [
-   83,
-   "2026-12-25T16:53:59.171883+00:00"
+   127,
+   "2026-12-25T17:54:21.300134+00:00"
   ],
   "hn:51048870": [
-   76,
-   "2026-12-25T16:53:59.171883+00:00"
+   103,
+   "2026-12-25T17:54:21.300134+00:00"
   ],
   "tg:hacker_news_feed/135197": [
-   161,
-   "2026-12-25T16:53:59.171883+00:00"
+   164,
+   "2026-12-25T17:54:21.300134+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5izhl3j5s24": [
-   157,
-   "2026-12-25T16:53:59.171883+00:00"
+   370,
+   "2026-12-25T17:54:21.300134+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5ix7jc7622i": [
-   41,
-   "2026-12-25T16:53:59.171883+00:00"
+   56,
+   "2026-12-25T17:54:21.300134+00:00"
+  ],
+  "hn:51050669": [
+   113,
+   "2026-12-25T17:54:21.300134+00:00"
+  ],
+  "hn:51050198": [
+   76,
+   "2026-12-25T17:54:21.300134+00:00"
+  ],
+  "tg:hacker_news_feed/135199": [
+   153,
+   "2026-12-25T17:54:21.300134+00:00"
   ]
  },
  "skips": {
@@ -12420,7 +12447,7 @@
   "Emily M. Bender": 13,
   "Simon Willison": 4,
   "Xe Iaso": 10,
-  "Simon Willison RSS": 1,
+  "Simon Willison RSS": 2,
   "CNews": 24,
   "vc.ru": 4,
   "Hi-Tech Mail": 12,
@@ -12442,7 +12469,7 @@
   "Wired": 31,
   "TechRadar": 40,
   "Slashdot": 48,
-  "404 Media": 85,
+  "404 Media": 86,
   "Xe Iaso": 6,
   "The Verge": 23,
   "Cloudflare": 3,
@@ -12488,7 +12515,7 @@
   "Wired": "2026-12-24T18:05:03.486209+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
   "Slashdot": "2026-12-25T12:54:01.683487+00:00",
-  "404 Media": "2026-12-24T16:07:06.284837+00:00",
+  "404 Media": "2026-12-25T18:05:30.595661+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
@@ -12529,20 +12556,6 @@
   "Hacker News Feed": "2026-12-25T17:19:17.230451+00:00"
  },
  "posts": {
-  "148": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "BREACH"
-   ],
-   "title": "نقش عام های هوش مصنوعی در نقض داده های بزرگ",
-   "url": "https://bsky.app/profile/404media.co/post/3n2yffbacvk2g",
-   "at": "2026-11-23T16:54:09.796646+00:00",
-   "votes": {},
-   "message_id": 1754,
-   "chat_id": -1004399820759
-  },
   "149": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18134,8 +18147,23 @@
    "votes": {},
    "message_id": 2157,
    "chat_id": -1004399820759
+  },
+  "548": {
+   "label": "404 Media",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "SURVEILLANCE",
+    "PRIVACY"
+   ],
+   "title": "دسترسی غیرمجاز کارکنان شرکت Flock به دوربین‌های نظارتی اماکن حساس",
+   "url": "https://www.404media.co/city-learns-flock-accessed-cameras-in-childrens-gymnastics-room-as-a-sales-pitch-demo-renews-contract-anyway/",
+   "at": "2026-12-25T17:54:38.035420+00:00",
+   "votes": {},
+   "message_id": 2158,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 548,
+ "next_post_id": 549,
  "last_update_id": 276814760
 }
