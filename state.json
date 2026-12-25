@@ -1,9 +1,5 @@
 {
  "seen": [
-  "6843b8b096ebf6a12c58642d18d2c089",
-  "https://thehackernews.com/2026/11/netamloader-malware-targets-government.html",
-  "https://www.infoq.com/news/2026/11/aws-capacity-sold-out/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "3822ad5841c50d142cc69e1b273974b4",
   "3228651",
   "TheNextWeb=634878d8b0507eb79bb13a7a0ec6bd9d",
   "hn:50323088",
@@ -2999,17 +2995,21 @@
   "hn:51046440",
   "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
   "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "tg:hacker_news_feed/135185"
+  "tg:hacker_news_feed/135185",
+  "i54e5bGzMGJGjhBbrcyk85",
+  "40228cb8f772063fd1a52ce67aed0130",
+  "https://9to5mac.com/?p=1091650",
+  "tg:hacker_news_feed/135187"
  ],
  "posted": {
-  "viral": 1208,
+  "viral": 1209,
   "editorial": 1208
  },
  "recent_labels": [
-  "GitHub Trending",
   "Hacker News",
   "Hacker News",
   "InfoQ",
+  "Hacker News Feed",
   "Hacker News Feed"
  ],
  "last_digest": "2026-12-18",
@@ -6006,21 +6006,21 @@
     "HARDWARE"
    ],
    "at": "2026-12-25T09:04:52.425526+00:00"
+  },
+  {
+   "title": "ساخت گزارشگر هوشمند برای بازی هاکی روی میز با آیفون",
+   "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+   "source": "SimEdw&#39;s Blog",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.19039,
+   "topics": [
+    "TECH"
+   ],
+   "at": "2026-12-25T10:05:06.218436+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "alpine",
-    "hut",
-    "internet",
-    "lora",
-    "off-grid",
-    "problem"
-   ],
-   "at": "2026-12-07T13:05:08.022871+00:00",
-   "url": "jakobmaier.at/posts/off-grid-lora-in-the-alps"
-  },
   {
    "sig": [
     "built",
@@ -11390,13 +11390,22 @@
    ],
    "at": "2026-12-25T09:04:52.425526+00:00",
    "url": "arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives"
+  },
+  {
+   "sig": [
+    "built",
+    "commentator",
+    "game",
+    "hockey",
+    "kids",
+    "live",
+    "table"
+   ],
+   "at": "2026-12-25T10:05:06.218436+00:00",
+   "url": "simedw.com/2026/12/23/tinyrink-ice-hockey"
   }
  ],
  "snapshots": {
-  "hn:50946561": [
-   319,
-   "2026-12-18T14:53:55.675355+00:00"
-  ],
   "hn:50950460": [
    1163,
    "2026-12-18T14:53:55.675355+00:00"
@@ -13709,64 +13718,8 @@
    185,
    "2026-12-25T07:53:54.830680+00:00"
   ],
-  "gh:hacksider/Deep-Live-Cam": [
-   450,
-   "2026-12-25T08:53:56.595530+00:00"
-  ],
-  "gh:google-gemini/demolab": [
-   560,
-   "2026-12-25T08:53:56.595530+00:00"
-  ],
-  "gh:anthropics/sandbox-runtime": [
-   435,
-   "2026-12-25T08:53:56.595530+00:00"
-  ],
-  "gh:Thysrael/Horizon": [
-   361,
-   "2026-12-25T08:53:56.595530+00:00"
-  ],
-  "gh:earendil-works/pi": [
-   422,
-   "2026-12-25T08:53:56.595530+00:00"
-  ],
-  "hn:51043687": [
-   200,
-   "2026-12-25T08:53:56.595530+00:00"
-  ],
-  "hn:51043481": [
-   173,
-   "2026-12-25T08:53:56.595530+00:00"
-  ],
   "tg:hacker_news_feed/135177": [
    185,
-   "2026-12-25T08:53:56.595530+00:00"
-  ],
-  "tg:hacker_news_feed/135178": [
-   155,
-   "2026-12-25T08:53:56.595530+00:00"
-  ],
-  "tg:hacker_news_feed/135179": [
-   170,
-   "2026-12-25T08:53:56.595530+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
-   501,
-   "2026-12-25T08:53:56.595530+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5h7kihhtk22": [
-   280,
-   "2026-12-25T08:53:56.595530+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h7c2kvxk2u": [
-   138,
-   "2026-12-25T08:53:56.595530+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5h5ux2ols2g": [
-   161,
-   "2026-12-25T08:53:56.595530+00:00"
-  ],
-  "lobsters:tb7z1m": [
-   31,
    "2026-12-25T08:53:56.595530+00:00"
   ],
   "hn:51042957": [
@@ -13777,25 +13730,85 @@
    157,
    "2026-12-25T08:53:56.595530+00:00"
   ],
+  "gh:hacksider/Deep-Live-Cam": [
+   450,
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
+  "gh:google-gemini/demolab": [
+   560,
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
+  "gh:anthropics/sandbox-runtime": [
+   435,
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
+  "gh:Thysrael/Horizon": [
+   361,
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
+  "gh:earendil-works/pi": [
+   422,
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
+  "hn:51043687": [
+   207,
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
+  "hn:51043481": [
+   174,
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
+  "tg:hacker_news_feed/135178": [
+   155,
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
+  "tg:hacker_news_feed/135179": [
+   171,
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
+   509,
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5h7kihhtk22": [
+   286,
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h7c2kvxk2u": [
+   143,
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5h5ux2ols2g": [
+   163,
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
+  "lobsters:tb7z1m": [
+   35,
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
   "hn:51044928": [
-   109,
-   "2026-12-25T08:53:56.595530+00:00"
+   117,
+   "2026-12-25T09:54:07.603310+00:00"
   ],
   "hn:51046210": [
-   80,
-   "2026-12-25T08:53:56.595530+00:00"
+   97,
+   "2026-12-25T09:54:07.603310+00:00"
   ],
   "tg:hacker_news_feed/135187": [
    152,
-   "2026-12-25T08:53:56.595530+00:00"
+   "2026-12-25T09:54:07.603310+00:00"
   ],
   "tg:hacker_news_feed/135188": [
    150,
-   "2026-12-25T08:53:56.595530+00:00"
+   "2026-12-25T09:54:07.603310+00:00"
+  ],
+  "hn:51045657": [
+   133,
+   "2026-12-25T09:54:07.603310+00:00"
   ]
  },
  "skips": {
-  "Tom's Hardware": 11,
+  "Tom's Hardware": 12,
   "Article 19": 2,
   "Wired": 37,
   "TechRadar": 11,
@@ -13866,7 +13879,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 56,
-  "Hacker News Feed": 142
+  "Hacker News Feed": 143
  },
  "last_post": {
   "Engadget": "2026-12-24T09:05:20.212777+00:00",
@@ -13912,23 +13925,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-25T05:05:21.096009+00:00",
-  "Hacker News Feed": "2026-12-25T09:04:52.425642+00:00"
+  "Hacker News Feed": "2026-12-25T10:05:06.218546+00:00"
  },
  "posts": {
-  "140": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "استفاده وزارت دادگستری آمریکا از ابزار تشخیص هوش مصنوعی علیه وکلا",
-   "url": "https://www.404media.co/the-department-of-justice-is-using-ai-detector-pangram-against-defense-attorneys/",
-   "at": "2026-11-23T08:54:02.542583+00:00",
-   "votes": {},
-   "message_id": 1746,
-   "chat_id": -1004399820759
-  },
   "141": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19519,8 +19518,21 @@
    "votes": {},
    "message_id": 2148,
    "chat_id": -1004399820759
+  },
+  "540": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH"
+   ],
+   "title": "ساخت گزارشگر هوشمند برای بازی هاکی روی میز با آیفون",
+   "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+   "at": "2026-12-25T09:54:09.930154+00:00",
+   "votes": {},
+   "message_id": 2149,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 540,
+ "next_post_id": 541,
  "last_update_id": 276814760
 }
