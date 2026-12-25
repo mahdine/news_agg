@@ -1,6 +1,5 @@
 {
  "seen": [
-  "XZvVDuMVDmEUUjj9raLbLg",
   "NSF7csDmjCVPgmFWPpeVZF",
   "https://yro.slashdot.org/story/26/10/31/2356208/americas-clocks-are-still-falling-back-tonight-despite-trumps-daylight-saving-push?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "hn:50320599",
@@ -2999,18 +2998,19 @@
   "hn:51043148",
   "https://www.cnews.ru/news/line/2026-12-25_mts_vdvoe_uskorila_internet",
   "tg:hacker_news_feed/135184",
-  "gh:kalil0321/reverse-api-engineer"
+  "gh:kalil0321/reverse-api-engineer",
+  "hn:51045551"
  ],
  "posted": {
-  "viral": 1205,
+  "viral": 1206,
   "editorial": 1207
  },
  "recent_labels": [
-  "Wired",
   "Neowin",
   "Hacker News Feed",
   "CNews",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Hacker News"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5954,33 +5954,22 @@
     "PYTHON"
    ],
    "at": "2026-12-25T05:05:21.095894+00:00"
+  },
+  {
+   "title": "نشت اطلاعات کاربران در سرویس ZeroTier",
+   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+   "source": "status.zerotier.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.27475,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "at": "2026-12-25T05:54:23.056313+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "ago",
-    "anyone",
-    "bsky",
-    "context",
-    "feel",
-    "few",
-    "hallucination",
-    "like",
-    "looking",
-    "months",
-    "nlg",
-    "nlproc",
-    "origin",
-    "question",
-    "someone",
-    "systems",
-    "term",
-    "traced"
-   ],
-   "at": "2026-12-07T08:54:03.041246+00:00",
-   "url": "bsky.app/profile/emilymbender.bsky.social/post/3n423p4awpk2e"
-  },
   {
    "sig": [
     "agents",
@@ -11352,21 +11341,19 @@
    ],
    "at": "2026-12-25T05:05:21.095894+00:00",
    "url": "github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+   "sig": [
+    "data",
+    "incident",
+    "security",
+    "zerotier"
+   ],
+   "at": "2026-12-25T05:54:23.056313+00:00",
+   "url": "status.zerotier.com/posts/details/peauztb"
   }
  ],
  "snapshots": {
-  "hn:50945268": [
-   216,
-   "2026-12-18T11:54:19.162090+00:00"
-  ],
-  "hn:50947421": [
-   469,
-   "2026-12-18T11:54:19.162090+00:00"
-  ],
-  "tg:hacker_news_feed/134925": [
-   167,
-   "2026-12-18T11:54:19.162090+00:00"
-  ],
   "tg:hacker_news_feed/134919": [
    161,
    "2026-12-18T12:54:01.380475+00:00"
@@ -13635,28 +13622,8 @@
    165,
    "2026-12-25T03:54:37.780306+00:00"
   ],
-  "gh:hacksider/Deep-Live-Cam": [
-   450,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
   "gh:kalil0321/reverse-api-engineer": [
    986,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "gh:google-gemini/demolab": [
-   560,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "gh:anthropics/sandbox-runtime": [
-   435,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "gh:Thysrael/Horizon": [
-   361,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "gh:earendil-works/pi": [
-   422,
    "2026-12-25T04:54:18.848358+00:00"
   ],
   "tg:hacker_news_feed/135171": [
@@ -13667,93 +13634,125 @@
    594,
    "2026-12-25T04:54:18.848358+00:00"
   ],
-  "hn:51043687": [
-   173,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "hn:51043481": [
-   168,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "hn:51042539": [
-   170,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "hn:51042083": [
-   878,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "hn:51041924": [
-   638,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
   "hn:51040075": [
    422,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "lobsters:4fbd1w": [
-   124,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "tg:hacker_news_feed/135172": [
-   164,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "tg:hacker_news_feed/135173": [
-   170,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "tg:hacker_news_feed/135174": [
-   168,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "tg:hacker_news_feed/135175": [
-   186,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "tg:hacker_news_feed/135176": [
-   183,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "tg:hacker_news_feed/135177": [
-   183,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "tg:hacker_news_feed/135178": [
-   154,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "tg:hacker_news_feed/135179": [
-   167,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
-   432,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5h7kihhtk22": [
-   254,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h7c2kvxk2u": [
-   101,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5h5ux2ols2g": [
-   149,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "hn:51041036": [
-   128,
-   "2026-12-25T04:54:18.848358+00:00"
-  ],
-  "lobsters:tb7z1m": [
-   26,
    "2026-12-25T04:54:18.848358+00:00"
   ],
   "tg:hacker_news_feed/135184": [
    152,
    "2026-12-25T04:54:18.848358+00:00"
+  ],
+  "gh:hacksider/Deep-Live-Cam": [
+   450,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "gh:google-gemini/demolab": [
+   560,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "gh:anthropics/sandbox-runtime": [
+   435,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "gh:Thysrael/Horizon": [
+   361,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "gh:earendil-works/pi": [
+   422,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "hn:51043687": [
+   182,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "hn:51043481": [
+   170,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "hn:51042539": [
+   177,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "hn:51042083": [
+   885,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "hn:51041924": [
+   672,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "lobsters:4fbd1w": [
+   137,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "tg:hacker_news_feed/135172": [
+   164,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "tg:hacker_news_feed/135173": [
+   170,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "tg:hacker_news_feed/135174": [
+   170,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "tg:hacker_news_feed/135175": [
+   187,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "tg:hacker_news_feed/135176": [
+   185,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "tg:hacker_news_feed/135177": [
+   184,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "tg:hacker_news_feed/135178": [
+   154,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "tg:hacker_news_feed/135179": [
+   169,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
+   457,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5h7kihhtk22": [
+   264,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h7c2kvxk2u": [
+   105,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5h5ux2ols2g": [
+   156,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "hn:51041036": [
+   137,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "lobsters:tb7z1m": [
+   27,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "hn:51045551": [
+   111,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "hn:51042957": [
+   67,
+   "2026-12-25T05:54:19.966785+00:00"
+  ],
+  "tg:hacker_news_feed/135185": [
+   150,
+   "2026-12-25T05:54:19.966785+00:00"
   ]
  },
  "skips": {
@@ -13800,7 +13799,7 @@
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
-  "Hacker News": 265,
+  "Hacker News": 266,
   "TechSpot": 28,
   "The Hacker News": 53,
   "Latent Space": 8,
@@ -13846,7 +13845,7 @@
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
-  "Hacker News": "2026-12-24T10:05:08.576742+00:00",
+  "Hacker News": "2026-12-25T05:54:23.056372+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
   "The Hacker News": "2026-12-24T17:04:57.845829+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -13877,19 +13876,6 @@
   "Hacker News Feed": "2026-12-25T03:05:09.817252+00:00"
  },
  "posts": {
-  "136": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "TECH"
-   ],
-   "title": "شبکه‌ی تلویزیونی جدید با استفاده از ویدیوهای آرشیو اینترنت",
-   "url": "https://spelunkr.tv/",
-   "at": "2026-11-23T04:54:00.814504+00:00",
-   "votes": {},
-   "message_id": 1742,
-   "chat_id": -1004399820759
-  },
   "137": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19481,8 +19467,22 @@
    "votes": {},
    "message_id": 2144,
    "chat_id": -1004399820759
+  },
+  "536": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "title": "نشت اطلاعات کاربران در سرویس ZeroTier",
+   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+   "at": "2026-12-25T05:54:22.669263+00:00",
+   "votes": {},
+   "message_id": 2145,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 536,
+ "next_post_id": 537,
  "last_update_id": 276814760
 }
