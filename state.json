@@ -1,6 +1,5 @@
 {
  "seen": [
-  "lobsters:lt44rt",
   "6843b8b096ebf6a12c58642d18d2c089",
   "https://thehackernews.com/2026/11/netamloader-malware-targets-government.html",
   "https://www.infoq.com/news/2026/11/aws-capacity-sold-out/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -2999,18 +2998,19 @@
   "hn:51045551",
   "hn:51046440",
   "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-  "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "tg:hacker_news_feed/135185"
  ],
  "posted": {
-  "viral": 1207,
+  "viral": 1208,
   "editorial": 1208
  },
  "recent_labels": [
-  "CNews",
   "GitHub Trending",
   "Hacker News",
   "Hacker News",
-  "InfoQ"
+  "InfoQ",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5993,25 +5993,22 @@
     "DATABASE"
    ],
    "at": "2026-12-25T08:05:04.865245+00:00"
+  },
+  {
+   "title": "بررسی ماندگاری و عملکرد مین‌فریم‌های IBM در دنیای مدرن",
+   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+   "source": "Ars Technica",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.26294,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-25T09:04:52.425526+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "book",
-    "farm",
-    "gutenberg",
-    "link",
-    "offline",
-    "pages",
-    "project",
-    "stuck",
-    "turns",
-    "vandal"
-   ],
-   "at": "2026-12-07T12:05:10.235149+00:00",
-   "url": "theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
-  },
   {
    "sig": [
     "alpine",
@@ -11383,21 +11380,19 @@
    ],
    "at": "2026-12-25T08:05:04.865245+00:00",
    "url": "infoq.com/news/2026/12/aurora-database-cluster-groups"
+  },
+  {
+   "sig": [
+    "ibm",
+    "mainframe",
+    "runs",
+    "survives"
+   ],
+   "at": "2026-12-25T09:04:52.425526+00:00",
+   "url": "arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives"
   }
  ],
  "snapshots": {
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4wxaw272v2c": [
-   74,
-   "2026-12-18T12:54:01.380475+00:00"
-  ],
-  "hn:50946331": [
-   208,
-   "2026-12-18T13:54:03.341190+00:00"
-  ],
-  "hn:50946046": [
-   176,
-   "2026-12-18T13:54:03.341190+00:00"
-  ],
   "hn:50946561": [
    319,
    "2026-12-18T14:53:55.675355+00:00"
@@ -13682,49 +13677,9 @@
    111,
    "2026-12-25T05:54:19.966785+00:00"
   ],
-  "gh:hacksider/Deep-Live-Cam": [
-   450,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "gh:google-gemini/demolab": [
-   560,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "gh:anthropics/sandbox-runtime": [
-   435,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "gh:Thysrael/Horizon": [
-   361,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "gh:earendil-works/pi": [
-   422,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "hn:51043687": [
-   195,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "hn:51043481": [
-   171,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "hn:51042539": [
-   179,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "hn:51042083": [
-   897,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
   "hn:51041924": [
    726,
    "2026-12-25T06:54:29.984933+00:00"
-  ],
-  "lobsters:4fbd1w": [
-   144,
-   "2026-12-25T07:53:54.830680+00:00"
   ],
   "tg:hacker_news_feed/135174": [
    170,
@@ -13734,57 +13689,109 @@
    187,
    "2026-12-25T06:54:29.984933+00:00"
   ],
-  "tg:hacker_news_feed/135176": [
-   185,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "tg:hacker_news_feed/135177": [
-   185,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "tg:hacker_news_feed/135178": [
-   154,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "tg:hacker_news_feed/135179": [
-   170,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
-   496,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5h7kihhtk22": [
-   272,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h7c2kvxk2u": [
-   129,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5h5ux2ols2g": [
-   160,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "lobsters:tb7z1m": [
-   29,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "hn:51042957": [
-   74,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
-  "tg:hacker_news_feed/135185": [
-   154,
-   "2026-12-25T07:53:54.830680+00:00"
-  ],
   "hn:51046440": [
    246,
    "2026-12-25T06:54:29.984933+00:00"
   ],
-  "hn:51044928": [
-   87,
+  "hn:51042539": [
+   179,
    "2026-12-25T07:53:54.830680+00:00"
+  ],
+  "hn:51042083": [
+   897,
+   "2026-12-25T07:53:54.830680+00:00"
+  ],
+  "lobsters:4fbd1w": [
+   144,
+   "2026-12-25T07:53:54.830680+00:00"
+  ],
+  "tg:hacker_news_feed/135176": [
+   185,
+   "2026-12-25T07:53:54.830680+00:00"
+  ],
+  "gh:hacksider/Deep-Live-Cam": [
+   450,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "gh:google-gemini/demolab": [
+   560,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "gh:anthropics/sandbox-runtime": [
+   435,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "gh:Thysrael/Horizon": [
+   361,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "gh:earendil-works/pi": [
+   422,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "hn:51043687": [
+   200,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "hn:51043481": [
+   173,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "tg:hacker_news_feed/135177": [
+   185,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "tg:hacker_news_feed/135178": [
+   155,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "tg:hacker_news_feed/135179": [
+   170,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
+   501,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5h7kihhtk22": [
+   280,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h7c2kvxk2u": [
+   138,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5h5ux2ols2g": [
+   161,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "lobsters:tb7z1m": [
+   31,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "hn:51042957": [
+   77,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "tg:hacker_news_feed/135185": [
+   157,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "hn:51044928": [
+   109,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "hn:51046210": [
+   80,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "tg:hacker_news_feed/135187": [
+   152,
+   "2026-12-25T08:53:56.595530+00:00"
+  ],
+  "tg:hacker_news_feed/135188": [
+   150,
+   "2026-12-25T08:53:56.595530+00:00"
   ]
  },
  "skips": {
@@ -13859,7 +13866,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 56,
-  "Hacker News Feed": 141
+  "Hacker News Feed": 142
  },
  "last_post": {
   "Engadget": "2026-12-24T09:05:20.212777+00:00",
@@ -13905,22 +13912,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-25T05:05:21.096009+00:00",
-  "Hacker News Feed": "2026-12-25T03:05:09.817252+00:00"
+  "Hacker News Feed": "2026-12-25T09:04:52.425642+00:00"
  },
  "posts": {
-  "139": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY"
-   ],
-   "title": "تعلیق گروه فیس‌بوکی DeFlock به اتهام سازمان خطرناک",
-   "url": "https://www.facebook.com/shugvermonte/posts/the-deflock-america-group-with-over-840k-members-has-been-suspended-by-meta-what/10165140280736049/",
-   "at": "2026-11-23T07:53:54.899005+00:00",
-   "votes": {},
-   "message_id": 1745,
-   "chat_id": -1004399820759
-  },
   "140": {
    "label": "404 Media",
    "pool": "viral",
@@ -19511,8 +19505,22 @@
    "votes": {},
    "message_id": 2147,
    "chat_id": -1004399820759
+  },
+  "539": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "بررسی ماندگاری و عملکرد مین‌فریم‌های IBM در دنیای مدرن",
+   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+   "at": "2026-12-25T08:53:58.114979+00:00",
+   "votes": {},
+   "message_id": 2148,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 539,
+ "next_post_id": 540,
  "last_update_id": 276814760
 }
