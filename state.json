@@ -1,7 +1,5 @@
 {
  "seen": [
-  "22b0e259558c76bcaccc65d16992c339",
-  "56855ac872455f8d23ff8b9c139f8226",
   "XZvVDuMVDmEUUjj9raLbLg",
   "NSF7csDmjCVPgmFWPpeVZF",
   "https://yro.slashdot.org/story/26/10/31/2356208/americas-clocks-are-still-falling-back-tonight-despite-trumps-daylight-saving-push?utm_source=rss1.0mainlinkanon&utm_medium=feed",
@@ -2999,18 +2997,20 @@
   "https://www.neowin.net/news/trucking-firms-targeted-with-android-spyware-that-can-hijack-calls-to-enable-cargo-theft/",
   "tg:hacker_news_feed/135183",
   "hn:51043148",
-  "https://www.cnews.ru/news/line/2026-12-25_mts_vdvoe_uskorila_internet"
+  "https://www.cnews.ru/news/line/2026-12-25_mts_vdvoe_uskorila_internet",
+  "tg:hacker_news_feed/135184",
+  "gh:kalil0321/reverse-api-engineer"
  ],
  "posted": {
-  "viral": 1204,
+  "viral": 1205,
   "editorial": 1207
  },
  "recent_labels": [
-  "The Hacker News",
   "Wired",
   "Neowin",
   "Hacker News Feed",
-  "CNews"
+  "CNews",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -5941,34 +5941,22 @@
     "NETWORK"
    ],
    "at": "2026-12-25T04:05:35.070762+00:00"
+  },
+  {
+   "title": "ابزار reverse-api-engineer برای تبدیل وب‌سایت‌ها به کلاینت‌های API تایپ‌شده",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.34347,
+   "topics": [
+    "PROGRAMMING",
+    "PYTHON"
+   ],
+   "at": "2026-12-25T05:05:21.095894+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "apple",
-    "bar",
-    "batching",
-    "caching",
-    "continuous",
-    "inference",
-    "jundot",
-    "llm",
-    "macos",
-    "managed",
-    "menu",
-    "omlx",
-    "python",
-    "server",
-    "silicon",
-    "ssd",
-    "stars",
-    "today",
-    "total"
-   ],
-   "at": "2026-12-07T08:05:00.244364+00:00",
-   "url": "github.com/jundot/omlx"
-  },
   {
    "sig": [
     "ago",
@@ -11339,17 +11327,34 @@
    "sig": [],
    "at": "2026-12-25T04:05:35.070762+00:00",
    "url": "cnews.ru/news/line/2026-12-25_mts_vdvoe_uskorila_internet"
+  },
+  {
+   "sig": [
+    "any",
+    "api",
+    "claude",
+    "client",
+    "code",
+    "codex",
+    "cursor",
+    "engineer",
+    "kalil0321",
+    "opencode",
+    "python",
+    "reverse",
+    "reverse-api-engineer",
+    "stars",
+    "today",
+    "total",
+    "typed",
+    "website",
+    "works"
+   ],
+   "at": "2026-12-25T05:05:21.095894+00:00",
+   "url": "github.com/kalil0321/reverse-api-engineer"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134918": [
-   163,
-   "2026-12-18T10:54:04.561527+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4vmblpymc2m": [
-   59,
-   "2026-12-18T10:54:04.561527+00:00"
-  ],
   "hn:50945268": [
    216,
    "2026-12-18T11:54:19.162090+00:00"
@@ -13586,26 +13591,6 @@
    53,
    "2026-12-25T01:54:13.483418+00:00"
   ],
-  "gh:hacksider/Deep-Live-Cam": [
-   450,
-   "2026-12-25T03:54:37.780306+00:00"
-  ],
-  "gh:kalil0321/reverse-api-engineer": [
-   986,
-   "2026-12-25T03:54:37.780306+00:00"
-  ],
-  "gh:google-gemini/demolab": [
-   560,
-   "2026-12-25T03:54:37.780306+00:00"
-  ],
-  "gh:anthropics/sandbox-runtime": [
-   435,
-   "2026-12-25T03:54:37.780306+00:00"
-  ],
-  "gh:Thysrael/Horizon": [
-   361,
-   "2026-12-25T03:54:37.780306+00:00"
-  ],
   "tg:hacker_news_feed/135164": [
    156,
    "2026-12-25T02:54:12.703094+00:00"
@@ -13616,6 +13601,26 @@
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5gf45fobkeh": [
    238,
+   "2026-12-25T02:54:12.703094+00:00"
+  ],
+  "hn:51043148": [
+   243,
+   "2026-12-25T02:54:12.703094+00:00"
+  ],
+  "hn:51039008": [
+   840,
+   "2026-12-25T02:54:12.703094+00:00"
+  ],
+  "lobsters:rnxsrv": [
+   142,
+   "2026-12-25T02:54:12.703094+00:00"
+  ],
+  "lobsters:ccll5t": [
+   55,
+   "2026-12-25T02:54:12.703094+00:00"
+  ],
+  "tg:hacker_news_feed/135183": [
+   152,
    "2026-12-25T02:54:12.703094+00:00"
   ],
   "hn:51039616": [
@@ -13630,117 +13635,125 @@
    165,
    "2026-12-25T03:54:37.780306+00:00"
   ],
+  "gh:hacksider/Deep-Live-Cam": [
+   450,
+   "2026-12-25T04:54:18.848358+00:00"
+  ],
+  "gh:kalil0321/reverse-api-engineer": [
+   986,
+   "2026-12-25T04:54:18.848358+00:00"
+  ],
+  "gh:google-gemini/demolab": [
+   560,
+   "2026-12-25T04:54:18.848358+00:00"
+  ],
+  "gh:anthropics/sandbox-runtime": [
+   435,
+   "2026-12-25T04:54:18.848358+00:00"
+  ],
+  "gh:Thysrael/Horizon": [
+   361,
+   "2026-12-25T04:54:18.848358+00:00"
+  ],
   "gh:earendil-works/pi": [
    422,
-   "2026-12-25T03:54:37.780306+00:00"
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "tg:hacker_news_feed/135171": [
    174,
-   "2026-12-25T03:54:37.780306+00:00"
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5gmewsax62c": [
-   590,
-   "2026-12-25T03:54:37.780306+00:00"
+   594,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "hn:51043687": [
-   171,
-   "2026-12-25T03:54:37.780306+00:00"
+   173,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "hn:51043481": [
-   166,
-   "2026-12-25T03:54:37.780306+00:00"
-  ],
-  "hn:51043148": [
-   243,
-   "2026-12-25T02:54:12.703094+00:00"
+   168,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "hn:51042539": [
-   168,
-   "2026-12-25T03:54:37.780306+00:00"
+   170,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "hn:51042083": [
-   858,
-   "2026-12-25T03:54:37.780306+00:00"
+   878,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "hn:51041924": [
-   577,
-   "2026-12-25T03:54:37.780306+00:00"
+   638,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "hn:51040075": [
-   406,
-   "2026-12-25T03:54:37.780306+00:00"
-  ],
-  "hn:51039008": [
-   840,
-   "2026-12-25T02:54:12.703094+00:00"
+   422,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "lobsters:4fbd1w": [
-   120,
-   "2026-12-25T03:54:37.780306+00:00"
-  ],
-  "lobsters:rnxsrv": [
-   142,
-   "2026-12-25T02:54:12.703094+00:00"
-  ],
-  "lobsters:ccll5t": [
-   55,
-   "2026-12-25T02:54:12.703094+00:00"
+   124,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "tg:hacker_news_feed/135172": [
    164,
-   "2026-12-25T03:54:37.780306+00:00"
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "tg:hacker_news_feed/135173": [
-   167,
-   "2026-12-25T03:54:37.780306+00:00"
+   170,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "tg:hacker_news_feed/135174": [
-   167,
-   "2026-12-25T03:54:37.780306+00:00"
+   168,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "tg:hacker_news_feed/135175": [
-   185,
-   "2026-12-25T03:54:37.780306+00:00"
+   186,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "tg:hacker_news_feed/135176": [
-   181,
-   "2026-12-25T03:54:37.780306+00:00"
+   183,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "tg:hacker_news_feed/135177": [
-   182,
-   "2026-12-25T03:54:37.780306+00:00"
+   183,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "tg:hacker_news_feed/135178": [
    154,
-   "2026-12-25T03:54:37.780306+00:00"
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "tg:hacker_news_feed/135179": [
-   165,
-   "2026-12-25T03:54:37.780306+00:00"
+   167,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5helcnppt2t": [
-   394,
-   "2026-12-25T03:54:37.780306+00:00"
+   432,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5h7kihhtk22": [
-   249,
-   "2026-12-25T03:54:37.780306+00:00"
+   254,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5h7c2kvxk2u": [
-   76,
-   "2026-12-25T03:54:37.780306+00:00"
+   101,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5h5ux2ols2g": [
-   147,
-   "2026-12-25T03:54:37.780306+00:00"
+   149,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
   "hn:51041036": [
-   122,
-   "2026-12-25T03:54:37.780306+00:00"
+   128,
+   "2026-12-25T04:54:18.848358+00:00"
   ],
-  "tg:hacker_news_feed/135183": [
+  "lobsters:tb7z1m": [
+   26,
+   "2026-12-25T04:54:18.848358+00:00"
+  ],
+  "tg:hacker_news_feed/135184": [
    152,
-   "2026-12-25T02:54:12.703094+00:00"
+   "2026-12-25T04:54:18.848358+00:00"
   ]
  },
  "skips": {
@@ -13768,7 +13781,7 @@
   "Engadget": 4,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 66,
+  "Hacker News Feed": 67,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -13814,7 +13827,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 55,
+  "GitHub Trending": 56,
   "Hacker News Feed": 141
  },
  "last_post": {
@@ -13860,23 +13873,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-24T14:05:33.743582+00:00",
+  "GitHub Trending": "2026-12-25T05:05:21.096009+00:00",
   "Hacker News Feed": "2026-12-25T03:05:09.817252+00:00"
  },
  "posts": {
-  "135": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "TECH"
-   ],
-   "title": "اختلالات گسترده در زیرساخت‌های دیجیتال و افزایش نگرانی‌های عمومی",
-   "url": "https://www.404media.co/breaking-everything/",
-   "at": "2026-11-23T03:54:13.232022+00:00",
-   "votes": {},
-   "message_id": 1741,
-   "chat_id": -1004399820759
-  },
   "136": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19467,8 +19467,22 @@
    "votes": {},
    "message_id": 2143,
    "chat_id": -1004399820759
+  },
+  "535": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING",
+    "PYTHON"
+   ],
+   "title": "ابزار reverse-api-engineer برای تبدیل وب‌سایت‌ها به کلاینت‌های API تایپ‌شده",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "at": "2026-12-25T04:54:24.667676+00:00",
+   "votes": {},
+   "message_id": 2144,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 535,
+ "next_post_id": 536,
  "last_update_id": 276814760
 }
