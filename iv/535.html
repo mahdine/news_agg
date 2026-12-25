@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تبدیل وب‌سایت‌ها به API</title>
+<meta name="description" content="وب‌سایت‌ها را به API تبدیل کنید. در سایت مرور کنید (یا اجازه دهید یک ایجنت این کار را انجام دهد) و یک کلاینت تمیز و تایپ‌شده برای اندپوینت‌هایی که سای…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="تبدیل وب‌سایت‌ها به API">
+<meta property="og:description" content="وب‌سایت‌ها را به API تبدیل کنید. در سایت مرور کنید (یا اجازه دهید یک ایجنت این کار را انجام دهد) و یک کلاینت تمیز و تایپ‌شده برای اندپوینت‌هایی که سای…">
+<meta property="og:url" content="https://github.com/kalil0321/reverse-api-engineer">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تبدیل وب‌سایت‌ها به API">
+<meta name="twitter:description" content="وب‌سایت‌ها را به API تبدیل کنید. در سایت مرور کنید (یا اجازه دهید یک ایجنت این کار را انجام دهد) و یک کلاینت تمیز و تایپ‌شده برای اندپوینت‌هایی که سای…">
+<meta name="twitter:image" content="https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959" alt="" loading="lazy">
+<h1>تبدیل وب‌سایت‌ها به API</h1>
+<p class="meta">GitHub Trending  ·  2026-12-25</p>
+<p>وب‌سایت‌ها را به API تبدیل کنید. در سایت مرور کنید (یا اجازه دهید یک ایجنت این کار را انجام دهد) و یک کلاینت تمیز و تایپ‌شده برای اندپوینت‌هایی که سایت واقعاً از آن‌ها استفاده می‌کند، دریافت کنید.</p>
+<p>- شما یک وب‌سایت و یک هدف (مثلاً «دریافت تمام فرصت‌های شغلی Apple») به آن می‌دهید.</p>
+<p>- یک مرورگر از سایت بازدید می‌کند؛ یا توسط شما هدایت می‌شود یا توسط یک ایجنت هوش مصنوعی.</p>
+<p>- ترافیک شبکه در یک فایل HAR ثبت می‌شود.</p>
+<p>- مدل پیکربندی‌شده شما ترافیک را می‌خواند و یک کلاینت API کاربردی به زبان‌های Python، JavaScript، TypeScript، Go، Java، C#، PHP، Ruby، C یا PowerShell می‌نویسد.</p>
+<p>دیگر نیازی به باز کردن دستی DevTools، کپی کردن دستورات cURL و سرهم‌بندی دستی یک کلاینت نیست.</p>
+<p>مشاهده کنید که چگونه RAE Desktop یک جستجوی Airbnb را به یک کلاینت Python تبدیل می‌کند که ۱۸ اقامتگاه در نیویورک را به همراه قیمت و امتیازات بازمی‌گرداند.</p>
+<p>مشاهده دموی با کیفیت کامل (۴۶ ثانیه، ۴.۸ مگابایت)</p>
+<p>```bash</p>
+<p>uv tool install reverse-api-engineer   # یا: pip install reverse-api-engineer</p>
+<p>```</p>
+<p>وابستگی رمزنگاری (cryptography) ایمن‌شده دیگر از Intel macOS یا ویندوز ۳۲ بیتی پشتیبانی نمی‌کند. از لینوکس (شامل سخت‌افزار Intel)، Apple Silicon macOS یا ویندوز ۶۴ بیتی استفاده کنید. نصب بر روی پلتفرم‌های بازنشسته ممکن است باعث تلاش برای ساخت از منبع (source build) شود که پشتیبانی نمی‌شود و نیازمند ابزارهای توسعه Rust و OpenSSL است؛ این یک مسیر نصب پشتیبانی‌شده نیست. برای بازیابی نسخه‌های قدیمی، cryptography را دانگرید نکنید. تغییرات پلتفرم بالادستی را مشاهده کنید.</p>
+<p>حالت ایجنت (حالت پیش‌فرض) از طریق ابزارهای مرورگر Node.js ضبط می‌کند: سرورهای MCP مرورگر (Playwright یا Chrome DevTools) که rae آن‌ها را یک‌بار برای هر نسخه پین‌شده در مسیر ~/.reverse-api/node نصب می‌کند، یا CLI ایجنت-مرورگر Vercel. این حالت به هیچ بسته اضافی Python نیاز ندارد. حالت دستی، Google Chrome نصب‌شده روی سیستم شما را باز می‌کند. در سیستمی که فاقد آن است، گزینه اضافی [manual] مرورگر Playwright را به همراه می‌آورد:</p>
+<p>```bash</p>
+<p>uv tool install &quot;reverse-api-engineer[manual]&quot;   # یا: pip install &quot;reverse-api-engineer[manual]&quot;</p>
+<p>playwright install chromium</p>
+<p>```</p>
+<p>این مهارت (skill) را نصب کنید تا Claude Code، Codex، Cursor، OpenCode و سایر ایجنت‌ها بدانند چگونه با CLI کار کنند:</p>
+<p>```bash</p>
+<p>npx skills add kalil0321/reverse-api-engineer</p>
+<p>```</p>
+<p>سپس از ایجنت خود آنچه نیاز دارید را بخواهید، برای مثال: «یک کلاینت تایپ‌شده برای جستجوی شغل در این صفحه کاریابی برایم بگیر». این مهارت در مسیر skills/reverse-api-engineer قرار دارد.</p>
+<p>```bash</p>
+<p>reverse-api-engineer</p>
+<p>&gt; fetch all apple jobs from their careers page</p>
+<p># مرورگر باز می‌شود. پیمایش کنید، تعامل داشته باشید، پس از اتمام ببندید.</p>
+<p># → ./scripts/apple_jobs_api/  (api_client.py, README.md, example_usage.py)</p>
+<p>```</p>
+<p>با استفاده از Shift+Tab بین حالت‌ها جابه‌جا شوید:</p>
+<p>حالت دستی، تمام تب‌ها و پنجره‌های باز شده در مرورگری که در اولین بار انتخاب کرده‌اید را ضبط می‌کند (manual_browser در تنظیمات یا /settings):</p>
+<p>- rae: یک کروم مجزا با پروفایل اختصاصی خود در ~/.reverse-api/chrome. سایت‌هایی که در آن‌ها وارد شده‌اید، برای ضبط بعدی همچنان واردشده باقی می‌مانند.</p>
+<p>- mine: پنجره جدیدی از کروم خودتان که از قبل در آن وارد شده‌اید. rae به تب‌های آن پنجره و پاپ‌آپ‌هایی که باز می‌کنند متصل می‌شود، نه به سایر پنجره‌های شما. یک‌بار دیباگ از راه دور را در chrome://inspect/#remote-debugging فعال کنید و وقتی کروم پرسید، روی Allow کلیک کنید. تبی که توسط یک لینک در آنجا باز می‌شود ممکن است قبل از اینکه rae آن را دنبال کند بارگذاری شود: در این صورت rae اعلام می‌کند و بارگذاری مجدد آن، تمام محتوا را ضبط می‌کند.</p>
+<p>ضبط انجام‌شده شامل کوکی‌ها و توکن‌های سایت‌هایی است که در آن پنجره بازدید می‌کنید.</p>
+<p>ارائه‌دهندگان حالت ایجنت:</p>
+<p>- chrome-mcp (پیش‌فرض برای تنظیمات جدید؛ یک config.json موجود، ارائه‌دهنده خود را حفظ می‌کند): کروم واقعی شما را هدایت می‌کند تا نشست‌ها/کوکی‌های موجود را حفظ کنید. به Node.js 20.19+ نیاز دارد؛ اجراهای دارای رابط کاربری (headed) همچنین نیاز دارند که کروم 146+ با قابلیت اتصال خودکار در chrome://inspect/#remote-debugging باز باشد و شخصی پشت سیستم باشد تا در شروع اجرا، درخواست اتصال کروم را تأیید کند. برای اجراهای headed، rae قبل از راه‌اندازی بررسی می‌کند که پورت دیباگ از راه دور کروم در دسترس باشد (نه نسخه کروم یا Node) و اگر نباشد با مراحل تنظیم متوقف می‌شود؛ agent --dry-run همین بررسی را نشان می‌دهد. اجراهای بدون رابط کاربری (headless) از این مرحله صرف‌نظر می‌کنند. --headless یک کروم headless جداگانه بدون نشست‌های شما را شروع می‌کند. برای کرومی که روی دستگاه دیگری یا در یک کانتینر است، chrome_browser_url (یا RAE_CHROME_BROWSER_URL، یا /settings) را روی آدرس DevTools آن تنظیم کنید، مثلاً http://172.17.0.1:9222؛ rae به جای اتصال خودکار، به آنجا متصل می‌شود. هیچ فایل HAR ذخیره نمی‌شود، بنابراین engineer &lt;run_id&gt; نمی‌تواند این اجراها را بازسازی کند؛ به جای آن دوباره agent را اجرا کنید.</p>
+<p>- auto: Playwright MCP، یک فایل HAR ضبط می‌کند و نیازی به تنظیمات کروم ندارد.</p>
+<p>- agent-browser: CLI ایجنت-مرورگر Vercel (نه یک سرور MCP مرورگر Reverse API Engineer). در شروع نشست، RAE از هر agent-browser که در PATH باشد استفاده می‌کند، در غیر این صورت npm install -g &lt;pin&gt; را اجرا می‌کند (همان پین موجود در config / RAE_AGENT_BROWSER_PACKAGE)، یک اعلان زرد چاپ می‌کند، با --help اعتبارسنجی می‌کند و تنها در صورتی که npm نتواند نصب کند، به npx -y &lt;pin&gt; بازمی‌گردد. اعلان‌ها پیشوند شل حل‌شده را در کنار skills get core --full، skills list، فازهای HAR و یادداشت‌های ابری از agent_browser_notes جاسازی می‌کنند. با agent_browser_npx_package (اختیاری) و env RAE_AGENT_BROWSER_* تنظیم کنید. اولین دریافت Chromium: agent-browser install (در لینوکس‌های سبک، --with-deps را اضافه کنید).</p>
+<p>بررسی‌های سلامت اختیاری:</p>
+<p>```bash</p>
+<p>agent-browser doctor --offline --quick || true</p>
+<p>agent-browser skills list &gt;/dev/null</p>
+<p>```</p>
+<p>تنظیمات در ~/.reverse-api/config.json قرار دارند و می‌توانند از طریق /settings در CLI ویرایش شوند:</p>
+<p>```json</p>
+<p>{</p>
+<p>&quot;agent_provider&quot;: &quot;chrome-mcp&quot;,</p>
+<p>&quot;agent_browser_npx_package&quot;: &quot;agent-browser@0.45.1&quot;,</p>
+<p>&quot;agent_browser_notes&quot;: &quot;&quot;,</p>
+<p>&quot;antigravity_model&quot;: &quot;gemini-4-hydrogen&quot;,</p>
+<p>&quot;antigravity_thinking_level&quot;: null,</p>
+<p>&quot;claude_code_model&quot;: &quot;claude-sonnet-5-6&quot;,</p>
+<p>&quot;claude_setting_sources&quot;: [],</p>
+<p>&quot;manual_browser&quot;: null,</p>
+<p>&quot;ollama_auto_start&quot;: true,</p>
+<p>&quot;ollama_base_url&quot;: &quot;http://127.0.0.1:11434&quot;,</p>
+<p>&quot;opencode_auto_start&quot;: true,</p>
+<p>&quot;opencode_base_url&quot;: &quot;http://127.0.0.1:4096&quot;,</p>
+<p>&quot;opencode_model&quot;: &quot;big-pickle&quot;,</p>
+<p>&quot;agy_model&quot;: null,</p>
+<p>&quot;hermes_max_turns&quot;: null,</p>
+<p>&quot;hermes_model&quot;: null,</p>
+<p>&quot;hermes_provider&quot;: null,</p>
+<p>&quot;opencode_npx_package&quot;: &quot;@opencode/cli@2.6.6&quot;,</p>
+<p>&quot;opencode_provider&quot;: &quot;opencode&quot;,</p>
+<p>&quot;opencode_silence_limit&quot;: null,</p>
+<p>&quot;copilot_model&quot;: &quot;gpt-5&quot;,</p>
+<p>&quot;copilot_silence_limit&quot;: null,</p>
+<p>&quot;codex_model&quot;: null,</p>
+<p>&quot;codex_effort&quot;: null,</p>
+<p>&quot;codex_home&quot;: null,</p>
+<p>&quot;cursor_model&quot;: &quot;composer-2.5&quot;,</p>
+<p>&quot;output_dir&quot;: null,</p>
+<p>&quot;output_language&quot;: &quot;python&quot;,</p>
+<p>&quot;real_time_sync&quot;: true,</p>
+<p>&quot;generate_cli&quot;: false,</p>
+<p>&quot;generate_mcp&quot;: false,</p>
+<p>&quot;sandbox&quot;: false,</p>
+<p>&quot;sdk&quot;: &quot;claude&quot;</p>
+<p>}</p>
+<p>```</p>
+<p>- مدل‌ها: Sonnet 5.6 (پیش‌فرض)، Sonnet 5.5، Opus 5.6 (توانمندترین)، Opus 5.5، Opus 4.6 و Haiku 5.5 (سریع‌ترین). Sonnet 4.6 و Haiku 4.5 همچنان در تنظیمات و توسط --model پذیرفته می‌شوند. برای OpenCode به models.dev مراجعه کنید.</p>
+<p>- SDK: claude (پیش‌فرض)، opencode، codex (OpenAI Codex)، cursor، copilot (GitHub Copilot)، hermes، agy (Antigravity CLI، با ورود به سیستم agy خودتان)، یا antigravity (Antigravity SDK، با یک کلید API Gemini).</p>
+<p>- Copilot: یک نشست تا زمانی که Copilot به ارسال رویدادها ادامه دهد، اجرا می‌شود. copilot_silence_limit (به ثانیه، یا RAE_COPILOT_SILENCE_LIMIT) تعیین می‌کند که چه مدت می‌تواند چیزی ارسال نکند قبل از اینکه نشست متوقف شود؛ null مقدار ۶۰۰ ثانیه را حفظ می‌کند.</p>
+<p>- Hermes: یک ضبط ذخیره‌شده را از طریق Hermes CLI به جای SDK مهندسی می‌کند. این به Hermes Agent v2026.9.21 یا جدیدتر از نصب‌کننده رسمی نیاز دارد (بسته PyPI قدیمی‌تر است): curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash در macOS، لینوکس و WSL2، و iex (irm https://hermes-agent.nousresearch.com/install.ps1) در PowerShell در ویندوز. در rae به هیچ کلید API نیاز ندارد: مدل، ارائه‌دهنده و احراز هویت، پیکربندی Hermes خودتان است. hermes_model و hermes_provider تعیین می‌کنند که آن پیکربندی با چه مدلی اجرا شود؛ رها کردن آن‌ها به صورت null از هر آنچه Hermes از قبل انتخاب کرده استفاده می‌کند. hermes_max_turns سقف نوبت از پیکربندی Hermes شما را بازنویسی می‌کند. اجراها با --ignore-rules شروع می‌شوند، بنابراین یک AGENTS.md یا CLAUDE.md در فضای کاری نمی‌تواند اجرا را هدایت کند. هزینه از تعداد توکن‌هایی که CLI گزارش می‌دهد تخمین زده می‌شود و برای مدلی بدون قیمت مشخص، روی ۰ باقی می‌ماند. این فقط engineer را پوشش می‌دهد: در حالی که sdk برابر با hermes است، دستور agent قبل از باز کردن مرورگر متوقف می‌شود، بنابراین با claude، opencode، copilot یا cursor ضبط کنید، سپس sdk را به hermes تغییر دهید تا آن اجرا را مهندسی کنید. agent --dry-run همین موضوع را گزارش می‌دهد.</p>
+<p>- agy (Antigravity CLI): از طریق Google&#x27;s agy CLI و با ورود به سیستم agy خودتان (agy login) اجرا می‌شود: rae به هیچ کلید API نیاز ندارد و اجرا از طرح Antigravity شما کسر می‌شود، بنابراین هزینه آن ۰ نشان داده می‌شود. agy_model مدل دیگری را که حساب شما ارائه می‌دهد انتخاب می‌کند (agy models)؛ null پیش‌فرض آن را حفظ می‌کند. مانند سایر بک‌اندها، اجرا ابزارهای agy را تأیید می‌کند.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/kalil0321/reverse-api-engineer">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
