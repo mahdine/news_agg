@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50321462",
-  "69e2b832dde1a21de922217d",
   "6ae377e17dd0104326133a38",
   "https://www.phoronix.com/news/Linux-7.4-Merge-Window",
   "6ae100238620da29e32c576d",
@@ -2999,1532 +2997,23 @@
   "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
   "https://www.cnews.ru/news/line/2026-12-25_v_rossii_startovali_prodazhi",
   "https://yro.slashdot.org/story/26/12/23/214231/trump-warns-bill-restricting-chip-exports-to-china-risks-large-scale-trade-war?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "TheNextWeb=5b9e2083efca3c0c0fe5e093e6ca4320"
+  "TheNextWeb=5b9e2083efca3c0c0fe5e093e6ca4320",
+  "https://www.theregister.com/a/5318429",
+  "TheNextWeb=c307d71b41fcbe10d06630b63d24a071"
  ],
  "posted": {
   "viral": 1210,
-  "editorial": 1210
+  "editorial": 1211
  },
  "recent_labels": [
   "Hacker News Feed",
-  "Hacker News Feed",
   "GitHub Trending",
   "Phoronix",
-  "Slashdot"
+  "Slashdot",
+  "The Register"
  ],
- "last_digest": "2026-12-18",
+ "last_digest": "2026-12-25",
  "history": [
-  {
-   "title": "معرفی ابزار Cloud Workload Security برای پیشگیری از پیکربندی‌های اشتباه ابری",
-   "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-   "source": "Cloudflare",
-   "label": "Cloudflare",
-   "pool": "editorial",
-   "score": 1.20703,
-   "topics": [
-    "SECURITY",
-    "CLOUD"
-   ],
-   "at": "2026-12-11T15:05:05.262151+00:00"
-  },
-  {
-   "title": "تلاش Anthropic برای محدودسازی مدل‌های هوش مصنوعی متن‌باز از طریق قانون TRACE",
-   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "source": "Substack",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.78141,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-11T15:54:09.019976+00:00"
-  },
-  {
-   "title": "ابهام در وضعیت امنیتی HashiCorp پس از نفوذ به زیرساخت‌ها",
-   "url": "https://x.com/GergelyOrosz/status/2131369752366821563",
-   "source": "X (formerly Twitter)",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 1.42502,
-   "topics": [
-    "SECURITY",
-    "BREACH"
-   ],
-   "at": "2026-12-11T17:04:45.134364+00:00"
-  },
-  {
-   "title": "عرضه‌ی سرویس اشتراکی Radius برای دسترسی به مدل‌های هوش مصنوعی در Pi",
-   "url": "https://earendil.com/posts/radius/",
-   "source": "Earendil",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.49606,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-11T18:05:02.672662+00:00"
-  },
-  {
-   "title": "جذب سرمایه ۳۰۰ میلیون دلاری LangChain برای توسعه هوش مصنوعی",
-   "url": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
-   "source": "LangChain Blog",
-   "label": "LangChain Blog",
-   "pool": "editorial",
-   "score": 0.12907,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-12T02:05:05.938878+00:00"
-  },
-  {
-   "title": "عرضه‌ی مدل جدید GPT-6.3 Astra توسط OpenAI برای بهبود عملکرد حرفه‌ای",
-   "url": "https://slashdot.org/story/26/12/11/1959239/openai-announces-gpt-63-astra-after-lukewarm-reception-to-previous-model?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 0.08006,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-12T02:53:58.652805+00:00"
-  },
-  {
-   "title": "ابزار جدید کلودفلر برای بررسی خودکار امنیت کدهای برنامه‌نویسی",
-   "url": "https://github.com/cloudflare/security-audit-skill",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 1.2564,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-12T04:05:13.322201+00:00"
-  },
-  {
-   "title": "عرضه‌ی مدل GPT-6.3 Astra توسط OpenAI برای رقابت با مدل‌های جدید",
-   "url": "https://www.neowin.net/news/openai-releases-gpt-63-astra-to-challenge-gemini-4-neon-and-claude-fable-52/?utm_source=rss",
-   "source": "Neowin",
-   "label": "Neowin",
-   "pool": "editorial",
-   "score": 0.26725,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-12T04:53:56.943599+00:00"
-  },
-  {
-   "title": "ساخت کنسول بازی رترو با استفاده از رزبری پای و پرینتر سه‌بعدی",
-   "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-   "source": "SimEdw&#39;s Blog",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.23267,
-   "topics": [
-    "TECH",
-    "RUST"
-   ],
-   "at": "2026-12-12T06:04:53.161041+00:00"
-  },
-  {
-   "title": "ابزار Ponytail برای بهینه‌سازی کدهای تولید شده توسط هوش مصنوعی",
-   "url": "https://github.com/DietrichGebert/ponytail",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.75063,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-12T07:05:11.669772+00:00"
-  },
-  {
-   "title": "عرضه‌ی لپ‌تاپ فوق‌سبک Epoch Air 14 SE با قابلیت‌های هوش مصنوعی",
-   "url": "https://www.techradar.com/pro/colorful-launches-lightest-chinese-laptop-ever-with-12gb-ram-core-5-315-cpu-and-yes-it-weighs-only-888g-for-good-luck-of-course",
-   "source": "TechRadar",
-   "label": "TechRadar",
-   "pool": "editorial",
-   "score": 0.11559,
-   "topics": [
-    "TECH",
-    "HARDWARE"
-   ],
-   "at": "2026-12-12T08:05:02.444761+00:00"
-  },
-  {
-   "title": "چالش حقوقی شرکت‌های هوش مصنوعی برای فرار از مسئولیت قانونی",
-   "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-   "source": "spectrum.ieee.org",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.74191,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-12T09:05:01.042675+00:00"
-  },
-  {
-   "title": "مدیریت و کنترل مهارت‌های عامل‌های هوش مصنوعی با Cloudsmith",
-   "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "label": "InfoQ",
-   "pool": "editorial",
-   "score": 0.217,
-   "topics": [
-    "AI",
-    "CLOUD"
-   ],
-   "at": "2026-12-12T10:05:13.279613+00:00"
-  },
-  {
-   "title": "تلاش Canonical برای افزودن رمزنگاری پساکوانتومی به Ubuntu 24.04 LTS",
-   "url": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
-   "source": "Phoronix",
-   "label": "Phoronix",
-   "pool": "editorial",
-   "score": 0.23079,
-   "topics": [
-    "SECURITY",
-    "LINUX"
-   ],
-   "at": "2026-12-12T11:04:55.863913+00:00"
-  },
-  {
-   "title": "سوگیری در جستجوی هوش مصنوعی با روش قاچاق داده",
-   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "source": "danshapiro.com",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.88499,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-12T12:04:56.394118+00:00"
-  },
-  {
-   "title": "طرح پوتین برای تبدیل معادن زغال‌سنگ قطبی به مراکز داده هوش مصنوعی",
-   "url": "https://news.slashdot.org/story/26/12/10/2357232/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 0.43626,
-   "topics": [
-    "AI",
-    "CLOUD"
-   ],
-   "at": "2026-12-12T12:53:54.696488+00:00"
-  },
-  {
-   "title": "راهکارهای رفع خطای بحرانی و صفحه‌ی سیاه در ویندوز",
-   "url": "https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/",
-   "source": "Engadget",
-   "label": "Engadget",
-   "pool": "editorial",
-   "score": 0.22948,
-   "topics": [
-    "TECH",
-    "WINDOWS"
-   ],
-   "at": "2026-12-12T14:04:59.284670+00:00"
-  },
-  {
-   "title": "معرفی OpenBot به عنوان جایگزین متن‌باز و خودمیزبان برای ربات‌های هوش مصنوعی",
-   "url": "https://github.com/CopilotKit/OpenBot",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 1.23663,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-12T15:04:59.533080+00:00"
-  },
-  {
-   "title": "ثبت‌نام اجباری مشتریان در سرویس‌های اشتراکی اپل بدون رضایت آگاهانه",
-   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-   "source": "Consumer Rights Wiki",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.42157,
-   "topics": [
-    "TECH",
-    "APPLE"
-   ],
-   "at": "2026-12-12T16:04:47.012018+00:00"
-  },
-  {
-   "title": "ابزار Weave Router برای مدیریت هوشمند و کاهش هزینه‌های مدل‌های زبانی",
-   "url": "https://github.com/weave-os/router",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.65225,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-12T17:04:45.127234+00:00"
-  },
-  {
-   "title": "تغییر ماهیت اینترنت از فضای باز به پلتفرم‌های متمرکز و الگوریتمی",
-   "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
-   "source": "plainmeaning.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.11798,
-   "topics": [
-    "TECH"
-   ],
-   "at": "2026-12-12T18:04:59.131604+00:00"
-  },
-  {
-   "title": "کاهش سرعت رشد درآمد و چالش‌های تجاری OpenAI",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "source": "TechCrunch AI",
-   "label": "TechCrunch AI",
-   "pool": "editorial",
-   "score": 0.16203,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-13T02:04:41.473156+00:00"
-  },
-  {
-   "title": "افشای نقش مدیرعامل Anthropic در استفاده غیرقانونی از داده‌های سرقتی برای آموزش هوش مصنوعی",
-   "url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
-   "source": "404media.co",
-   "label": "404 Media",
-   "pool": "viral",
-   "score": 0.30507,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-13T03:05:02.739005+00:00"
-  },
-  {
-   "title": "افزایش بی‌سابقه‌ی قیمت و فروش کامل ظرفیت تولید هارد دیسک‌های Seagate",
-   "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-   "source": "Tom's Hardware",
-   "label": "Tom's Hardware",
-   "pool": "editorial",
-   "score": 0.24922,
-   "topics": [
-    "TECH",
-    "HARDWARE"
-   ],
-   "at": "2026-12-13T04:05:04.255836+00:00"
-  },
-  {
-   "title": "معرفی مدل هوش مصنوعی GPT-6.3 Astra با قابلیت‌های چندوجهی پیشرفته",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "source": "OpenAI",
-   "label": "OpenAI",
-   "pool": "editorial",
-   "score": 0.05562,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-13T05:04:53.496635+00:00"
-  },
-  {
-   "title": "هشدار امنیتی Ledger برای کاربران کیف پول‌های سخت‌افزاری به دلیل نقص فنی",
-   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-   "source": "The Hacker News",
-   "label": "The Hacker News",
-   "pool": "editorial",
-   "score": 0.64457,
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY",
-    "CRYPTO"
-   ],
-   "at": "2026-12-13T06:05:01.122497+00:00"
-  },
-  {
-   "title": "ابزار No Slop UI برای بهبود خروجی رابط کاربری در هوش مصنوعی",
-   "url": "https://no-slop-ui.dev/",
-   "source": "No Slop UI",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.47194,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-13T07:04:34.807548+00:00"
-  },
-  {
-   "title": "معرفی Safe C و Safe C++ برای حذف خطاهای حافظه در زمان کامپایل",
-   "url": "https://safe-c-project.github.io/",
-   "source": "safe-c-project.github.io",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.37902,
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "at": "2026-12-13T08:04:51.674709+00:00"
-  },
-  {
-   "title": "افزایش کارایی ایجنت‌های برنامه‌نویسی با پلاگین متن‌باز Context Mode",
-   "url": "https://github.com/mksglu/context-mode",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.37251,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-13T09:05:06.632536+00:00"
-  },
-  {
-   "title": "توسعه مراکز داده در ویرجینیای غربی با قانون جدید ایالتی",
-   "url": "https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/",
-   "source": "404media.co",
-   "label": "404 Media",
-   "pool": "viral",
-   "score": 0.15186,
-   "topics": [
-    "TECH",
-    "CLOUD"
-   ],
-   "at": "2026-12-13T10:04:52.619710+00:00"
-  },
-  {
-   "title": "فریم‌ورک متن‌باز PraisonAI برای اجرای ایجنت‌های هوش مصنوعی به‌صورت آفلاین",
-   "url": "https://github.com/MervinPraison/PraisonAI",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.78483,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-13T11:05:14.084995+00:00"
-  },
-  {
-   "title": "استفاده از بازی‌های کلاسیک برای منحرف کردن عوامل هوش مصنوعی در حملات سایبری",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
-   "source": "Tom's Hardware",
-   "label": "Tom's Hardware",
-   "pool": "editorial",
-   "score": 0.30926,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-13T12:04:40.265198+00:00"
-  },
-  {
-   "title": "دستور ترامپ برای استفاده از هوش مصنوعی در دفاع سایبری دولت آمریکا",
-   "url": "https://yro.slashdot.org/story/26/12/12/0248239/trump-orders-us-agencies-to-use-ai-for-cyber-defense?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 0.41541,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-13T12:53:57.798972+00:00"
-  },
-  {
-   "title": "تغییر در قابلیت چندوظیفگی سیستم‌عامل iPadOS 27.2",
-   "url": "https://www.engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update/",
-   "source": "Engadget",
-   "label": "Engadget",
-   "pool": "editorial",
-   "score": 0.18845,
-   "topics": [
-    "TECH",
-    "APPLE"
-   ],
-   "at": "2026-12-13T14:04:53.537236+00:00"
-  },
-  {
-   "title": "واکنش مدیر هوش مصنوعی مایکروسافت به انتقادات مدیرعامل Anthropic",
-   "url": "https://thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes",
-   "source": "The Next Web",
-   "label": "The Next Web",
-   "pool": "editorial",
-   "score": 0.20957,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-13T15:04:51.696931+00:00"
-  },
-  {
-   "title": "اختلال در سرویس بازیابی رمز عبور اپل",
-   "url": "https://iforgot.apple.com/",
-   "source": "iforgot.apple.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.28683,
-   "topics": [
-    "SECURITY",
-    "APPLE"
-   ],
-   "at": "2026-12-13T15:54:03.053001+00:00"
-  },
-  {
-   "title": "رایگان شدن نرم‌افزار VMware Workstation Pro برای تمامی کاربران",
-   "url": "https://www.techspot.com/downloads/189-vmware-workstation-for-windows.html",
-   "source": "TechSpot",
-   "label": "TechSpot",
-   "pool": "editorial",
-   "score": 0.20482,
-   "topics": [
-    "TECH"
-   ],
-   "at": "2026-12-13T17:04:55.224182+00:00"
-  },
-  {
-   "title": "بازی‌های ویدیویی به عنوان ابزاری برای مقابله با حملات هوش مصنوعی",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "source": "The Verge",
-   "label": "The Verge",
-   "pool": "editorial",
-   "score": 0.12772,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-13T18:04:46.455175+00:00"
-  },
-  {
-   "title": "انتقاد از تمرکزگرایی و کندی روند توسعه در زبان Rust",
-   "url": "https://jyn.dev/rust-needs-to-decentralize/",
-   "source": "jyn.dev",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.43443,
-   "topics": [
-    "PROGRAMMING",
-    "RUST"
-   ],
-   "at": "2026-12-14T02:05:17.973778+00:00"
-  },
-  {
-   "title": "شناسایی آسیب‌پذیری بحرانی در سرویس IIS مایکروسافت",
-   "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
-   "source": "The Register",
-   "label": "The Register",
-   "pool": "editorial",
-   "score": 0.14684,
-   "topics": [
-    "SECURITY",
-    "MICROSOFT",
-    "VULNERABILITY"
-   ],
-   "at": "2026-12-14T03:05:08.385986+00:00"
-  },
-  {
-   "title": "انتشار اسناد نیروی هوایی آمریکا درباره ادعای جنجالی یک پهپاد هوش مصنوعی",
-   "url": "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
-   "source": "404media.co",
-   "label": "404 Media",
-   "pool": "viral",
-   "score": 0.32083,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-14T04:05:00.795773+00:00"
-  },
-  {
-   "title": "نشت گسترده اطلاعات مسافران در پی حملات سایبری به شرکت‌های هواپیمایی",
-   "url": "https://thenextweb.com/news/apexx-breach-exposes-575000-ryanair-and-jet2-passengers-wizz-air-also-hit",
-   "source": "The Next Web",
-   "label": "The Next Web",
-   "pool": "editorial",
-   "score": 0.49601,
-   "topics": [
-    "SECURITY",
-    "BREACH"
-   ],
-   "at": "2026-12-14T05:04:57.277802+00:00"
-  },
-  {
-   "title": "کاهش تمایل نسل‌های جوان به تماشای محتوای تولیدشده با هوش مصنوعی",
-   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-   "source": "kidscreen",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.42767,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-14T06:05:01.296761+00:00"
-  },
-  {
-   "title": "گزارش اختلالات گسترده در دسترسی به اینترنت و سرویس‌های آنلاین در روسیه",
-   "url": "https://hi-tech.mail.ru/news/145610-sboi-interneta-v-rossii/",
-   "source": "Hi-Tech Mail",
-   "label": "Hi-Tech Mail",
-   "pool": "editorial",
-   "score": 1.16401,
-   "topics": [
-    "NETWORK",
-    "CENSORSHIP",
-    "SHUTDOWN"
-   ],
-   "at": "2026-12-14T08:04:20.209274+00:00"
-  },
-  {
-   "title": "ابزار llmfit برای بهینه‌سازی اجرای مدل‌های هوش مصنوعی روی سخت‌افزار شخصی",
-   "url": "https://github.com/AlexsJones/llmfit",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.27351,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-14T09:05:17.290208+00:00"
-  },
-  {
-   "title": "کره جنوبی سرویس هوش مصنوعی ملی خود را برای رقابت با ChatGPT راه‌اندازی کرد",
-   "url": "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch",
-   "source": "The Next Web",
-   "label": "The Next Web",
-   "pool": "editorial",
-   "score": 0.25663,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-14T10:05:19.992112+00:00"
-  },
-  {
-   "title": "ابزار متن‌باز HyperFrames برای ساخت و ویرایش ویدیو با هوش مصنوعی",
-   "url": "https://github.com/heygen-com/hyperframes",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.3536,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-14T11:05:03.500665+00:00"
-  },
-  {
-   "title": "حملات سایبری گسترده به سرورهای ویندوز با بهره‌برداری از آسیب‌پذیری‌های IIS",
-   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-   "source": "The Hacker News",
-   "label": "The Hacker News",
-   "pool": "editorial",
-   "score": 0.32704,
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY",
-    "MICROSOFT"
-   ],
-   "at": "2026-12-14T12:04:56.642638+00:00"
-  },
-  {
-   "title": "چالش‌های امنیتی و ابهام در عملکرد مدل‌های هوش مصنوعی Anthropic",
-   "url": "https://slashdot.org/story/26/12/14/0657203/anthropic-ceo-dario-amodei-says-we-dont-know-how-ai-models-work-but-believes-its-safer-than-predicted?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 0.40943,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-14T12:54:00.171930+00:00"
-  },
-  {
-   "title": "تأخیر و عدم پرداخت درآمدهای توسعه‌دهندگان در پلتفرم GitHub Sponsors",
-   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-   "source": "tadhglewis.dev",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 1.02144,
-   "topics": [
-    "PROGRAMMING",
-    "OPENSOURCE"
-   ],
-   "at": "2026-12-14T14:06:09.226767+00:00"
-  },
-  {
-   "title": "نقص فنی در ابزار Antigravity CLI باعث استهلاک شدید حافظه SSD می‌شود",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-   "source": "github.com",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.73567,
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "at": "2026-12-14T15:05:26.174737+00:00"
-  },
-  {
-   "title": "ساخت مرکز داده ۵۰ میلیارد دلاری SpaceX در آریزونا",
-   "url": "https://bsky.app/profile/404media.co/post/3n4n6ij4twc2h",
-   "source": "404 Media",
-   "label": "404 Media",
-   "pool": "viral",
-   "score": 0.78277,
-   "topics": [
-    "TECH"
-   ],
-   "at": "2026-12-14T16:05:57.521219+00:00"
-  },
-  {
-   "title": "خطرات قطع ناگهانی کامپیوتر هنگام به‌روزرسانی ویندوز",
-   "url": "https://www.engadget.com/2339503/why-you-should-never-turn-off-pc-during-windows-update/",
-   "source": "Engadget",
-   "label": "Engadget",
-   "pool": "editorial",
-   "score": 0.229,
-   "topics": [
-    "TECH",
-    "WINDOWS"
-   ],
-   "at": "2026-12-14T17:05:07.523235+00:00"
-  },
-  {
-   "title": "رویکرد اپل در توسعه هوش مصنوعی و کاربردهای شخصی Siri",
-   "url": "https://9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for/",
-   "source": "9to5Mac",
-   "label": "9to5Mac",
-   "pool": "editorial",
-   "score": 0.54014,
-   "topics": [
-    "AI",
-    "APPLE"
-   ],
-   "at": "2026-12-14T18:04:58.406921+00:00"
-  },
-  {
-   "title": "قابلیت جدید OpenAI برای کنترل خودکار کامپیوتر با سرعت بسیار بالا",
-   "url": "https://www.techspot.com/news/114962-openai-skydive-chatgpt-operate-computer-but-time-20x.html",
-   "source": "TechSpot",
-   "label": "TechSpot",
-   "pool": "editorial",
-   "score": 0.45123,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-15T02:05:13.933974+00:00"
-  },
-  {
-   "title": "قابلیت جدید Datasette برای ساده‌سازی و نرمال‌سازی جداول داده",
-   "url": "https://datasette.io/videos/day-14-extract-columns",
-   "source": "datasette.io",
-   "label": "Simon Willison",
-   "pool": "viral",
-   "score": 0.33964,
-   "topics": [
-    "PROGRAMMING",
-    "DATABASE"
-   ],
-   "at": "2026-12-15T03:05:09.120921+00:00"
-  },
-  {
-   "title": "سوءاستفاده از سیستم گزارش‌دهی Xbox برای مسدودسازی کاربران",
-   "url": "https://games.slashdot.org/story/26/12/14/230212/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 0.36722,
-   "topics": [
-    "SECURITY",
-    "MICROSOFT"
-   ],
-   "at": "2026-12-15T03:54:10.245128+00:00"
-  },
-  {
-   "title": "حمله سایبری به سیستم‌های وزارت اقتصاد فرانسه",
-   "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-   "source": "presse.economie.gouv.fr",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.668,
-   "topics": [
-    "SECURITY",
-    "MICROSOFT",
-    "BREACH"
-   ],
-   "at": "2026-12-15T05:05:09.640569+00:00"
-  },
-  {
-   "title": "قابلیت ساخت ویجت‌های شخصی‌سازی‌شده توسط هوش مصنوعی Claude",
-   "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
-   "source": "Engadget",
-   "label": "Engadget",
-   "pool": "editorial",
-   "score": 0.68543,
-   "topics": [
-    "AI",
-    "CHATBOT",
-    "MOBILE"
-   ],
-   "at": "2026-12-15T06:05:19.216015+00:00"
-  },
-  {
-   "title": "شکایت حقوقی از OpenAI به دلیل توصیه‌های پزشکی مرگبار",
-   "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4ol6sjzu22b",
-   "source": "Emily M. Bender",
-   "label": "Emily M. Bender",
-   "pool": "viral",
-   "score": 0.34425,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-15T06:54:02.895456+00:00"
-  },
-  {
-   "title": "هوش مصنوعی و چالش اعتبارسنجی مقالات علوم انسانی",
-   "url": "https://x.com/paulg/status/2132515722815316160",
-   "source": "X (formerly Twitter)",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.92736,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-15T08:05:31.243771+00:00"
-  },
-  {
-   "title": "آلودگی نسخه‌های رسمی نرم‌افزار Mailbird به بدافزار",
-   "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-   "source": "The Hacker News",
-   "label": "The Hacker News",
-   "pool": "editorial",
-   "score": 0.45318,
-   "topics": [
-    "SECURITY",
-    "MALWARE",
-    "WINDOWS"
-   ],
-   "at": "2026-12-15T09:05:07.736191+00:00"
-  },
-  {
-   "title": "برنامه‌های گسترده اپل برای بیستمین سالگرد عرضه آیفون در سال ۲۰۲۷",
-   "url": "https://www.techspot.com/news/114956-apple-preparing-massive-product-blitz-iphone-20th-anniversary.html",
-   "source": "TechSpot",
-   "label": "TechSpot",
-   "pool": "editorial",
-   "score": 0.38394,
-   "topics": [
-    "TECH",
-    "APPLE"
-   ],
-   "at": "2026-12-15T10:04:49.066005+00:00"
-  },
-  {
-   "title": "مهاجرت به گواهی‌های امنیتی P-384 در سرویس Let's Encrypt",
-   "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-   "source": "sslboard.com",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.92071,
-   "topics": [
-    "SECURITY"
-   ],
-   "at": "2026-12-15T11:05:08.891559+00:00"
-  },
-  {
-   "title": "تاخیر اپل در عرضه قابلیت‌های هوش مصنوعی برای اپل واچ",
-   "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
-   "source": "9to5Mac",
-   "label": "9to5Mac",
-   "pool": "editorial",
-   "score": 0.67455,
-   "topics": [
-    "TECH",
-    "APPLE"
-   ],
-   "at": "2026-12-15T12:05:39.473948+00:00"
-  },
-  {
-   "title": "انتقاد از اولویت‌دهی به سرعت تولید کد با هوش مصنوعی",
-   "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
-   "source": "Slissner",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.1996,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-15T13:05:01.954467+00:00"
-  },
-  {
-   "title": "تغییر استراتژی دفاعی شبکه در برابر حملات خودکار و آسیب‌پذیری‌های لبه",
-   "url": "https://taggart-tech.com/edge/",
-   "source": "Taggart-Tech",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.1336,
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "at": "2026-12-15T14:05:28.386861+00:00"
-  },
-  {
-   "title": "بازگشت باگ نشت آی‌پی در سرویس iCloud Private Relay اپل",
-   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "source": "The Hacker News",
-   "label": "The Hacker News",
-   "pool": "editorial",
-   "score": 0.56338,
-   "topics": [
-    "SECURITY",
-    "APPLE",
-    "PRIVACY"
-   ],
-   "at": "2026-12-15T15:04:55.466775+00:00"
-  },
-  {
-   "title": "توقف عرضه تراشه‌های هوش مصنوعی Nvidia به چین در پی محدودیت‌های صادراتی",
-   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
-   "source": "Tom's Hardware",
-   "label": "Tom's Hardware",
-   "pool": "editorial",
-   "score": 0.75181,
-   "topics": [
-    "TECH",
-    "CHIP"
-   ],
-   "at": "2026-12-15T16:05:05.086940+00:00"
-  },
-  {
-   "title": "تفاوت مهندسی نرم‌افزار و کدنویسی با هوش مصنوعی",
-   "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
-   "source": "blog.404oops.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.43038,
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "at": "2026-12-15T17:05:24.772964+00:00"
-  },
-  {
-   "title": "معرفی مدل جدید Gemini Decision 2 برای پردازش سریع و دقیق داده‌ها",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "source": "Google",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.35392,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-16T02:04:20.856565+00:00"
-  },
-  {
-   "title": "تقلب تولیدکنندگان تلویزیون در تست‌های عملکردی با شناسایی ابزارهای آزمایش",
-   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-   "source": "YouTube",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.54483,
-   "topics": [
-    "TECH",
-    "HARDWARE"
-   ],
-   "at": "2026-12-16T02:54:40.482334+00:00"
-  },
-  {
-   "title": "دسترسی کاربران رایگان به قابلیت اتوماسیون Gemini در سیستم‌عامل macOS",
-   "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
-   "source": "Engadget",
-   "label": "Engadget",
-   "pool": "editorial",
-   "score": 0.33598,
-   "topics": [
-    "AI",
-    "APPLE"
-   ],
-   "at": "2026-12-16T04:05:06.143322+00:00"
-  },
-  {
-   "title": "افزایش حملات سایبری خودکار با ابزارهای مبتنی بر هوش مصنوعی",
-   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "source": "krebsonsecurity.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.32811,
-   "topics": [
-    "SECURITY"
-   ],
-   "at": "2026-12-16T05:05:01.934356+00:00"
-  },
-  {
-   "title": "پیشرفت‌های تازه در مدل‌های هوش مصنوعی و توانمندی‌های پردازشی جدید",
-   "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-   "source": "Latent Space",
-   "label": "Latent Space",
-   "pool": "editorial",
-   "score": 0.18451,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-16T06:05:13.728084+00:00"
-  },
-  {
-   "title": "معرفی کلاینت بومی و سریع برای Microsoft Teams با زبان Rust",
-   "url": "https://github.com/danieldaeschle/rusty-teams",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.32555,
-   "topics": [
-    "PROGRAMMING",
-    "RUST"
-   ],
-   "at": "2026-12-16T07:05:20.781584+00:00"
-  },
-  {
-   "title": "همکاری نیویورک‌تایمز با گوگل برای آموزش مدل‌های هوش مصنوعی",
-   "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
-   "source": "Engadget",
-   "label": "Engadget",
-   "pool": "editorial",
-   "score": 0.34504,
-   "topics": [
-    "AI",
-    "GOOGLE"
-   ],
-   "at": "2026-12-16T08:05:12.038589+00:00"
-  },
-  {
-   "title": "افزایش هزینه‌ها و محدودیت‌های استفاده از ابزارهای هوش مصنوعی",
-   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "source": "ThePricer.org",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.27822,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-16T09:06:01.401863+00:00"
-  },
-  {
-   "title": "احتمال توقف توسعه و پایان کار نرم‌افزار VirtualBox توسط Oracle",
-   "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
-   "source": "Phoronix",
-   "label": "Phoronix",
-   "pool": "editorial",
-   "score": 0.42235,
-   "topics": [
-    "TECH",
-    "OPENSOURCE"
-   ],
-   "at": "2026-12-16T10:05:28.669467+00:00"
-  },
-  {
-   "title": "حمله سایبری به آژانس گداخت هسته‌ای بریتانیا و قطع دسترسی به سرویس‌های مایکروسافت",
-   "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
-   "source": "The Register",
-   "label": "The Register",
-   "pool": "editorial",
-   "score": 0.34341,
-   "topics": [
-    "SECURITY",
-    "BREACH"
-   ],
-   "at": "2026-12-16T11:04:47.027665+00:00"
-  },
-  {
-   "title": "آلودگی بدافزاری در پکیج پایتونی zotero-mcp-server برای ویندوز و مک",
-   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-   "source": "The Hacker News",
-   "label": "The Hacker News",
-   "pool": "editorial",
-   "score": 1.37491,
-   "topics": [
-    "SECURITY",
-    "MALWARE",
-    "PYTHON"
-   ],
-   "at": "2026-12-16T12:05:21.692260+00:00"
-  },
-  {
-   "title": "عملکرد ضعیف مدل‌های هوش مصنوعی در گزارش‌نویسی دقیق رادیولوژی",
-   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "source": "radaibench.org",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 1.22665,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-16T13:05:02.414122+00:00"
-  },
-  {
-   "title": "ابزار MailAccess برای شناسایی هویت فرستنده ایمیل در Gmail",
-   "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
-   "source": "chromewebstore.google.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.71866,
-   "topics": [
-    "SECURITY"
-   ],
-   "at": "2026-12-16T14:05:12.271454+00:00"
-  },
-  {
-   "title": "تغییر سیاست سهمیه‌بندی OpenAI و اعتراض کاربران به محدودیت‌های جدید ChatGPT",
-   "url": "https://www.techradar.com/ai-platforms-assistants/theyve-ruined-the-very-thing-that-made-me-use-and-pay-for-chatgpt-for-years-chatgpts-new-usage-limits-have-left-some-paying-subscribers-feeling-shortchanged",
-   "source": "TechRadar",
-   "label": "TechRadar",
-   "pool": "editorial",
-   "score": 0.98094,
-   "topics": [
-    "AI",
-    "CHATBOT"
-   ],
-   "at": "2026-12-16T15:05:06.554611+00:00"
-  },
-  {
-   "title": "نقش کره شمالی در ۸۳ درصد از سرقت‌های رمزارز جهان در سال ۲۰۲۶",
-   "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-   "source": "upi.com",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.37957,
-   "topics": [
-    "SECURITY",
-    "CRYPTO"
-   ],
-   "at": "2026-12-16T15:54:18.822722+00:00"
-  },
-  {
-   "title": "بازگشت Kodak به تولید میکروفیلم برای مقابله با حملات سایبری",
-   "url": "https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/",
-   "source": "404media.co",
-   "label": "404 Media",
-   "pool": "viral",
-   "score": 0.79049,
-   "topics": [
-    "SECURITY"
-   ],
-   "at": "2026-12-16T17:05:54.384300+00:00"
-  },
-  {
-   "title": "معرفی مدل هوش مصنوعی Gemini Titanium برای تقویت امنیت سایبری",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "source": "Google AI",
-   "label": "Google AI",
-   "pool": "editorial",
-   "score": 1.64463,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-16T18:05:37.560450+00:00"
-  },
-  {
-   "title": "حمله سایبری مبتنی بر هوش مصنوعی به وزارت دادگستری آمریکا",
-   "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
-   "source": "Engadget",
-   "label": "Engadget",
-   "pool": "editorial",
-   "score": 0.22145,
-   "topics": [
-    "SECURITY",
-    "MICROSOFT"
-   ],
-   "at": "2026-12-17T02:05:00.945750+00:00"
-  },
-  {
-   "title": "تصویب لایحه جنجالی نظارت بر کاربران در کانادا",
-   "url": "https://news.ycombinator.com/item?id=50927980",
-   "source": "Hacker News",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.56115,
-   "topics": [
-    "SECURITY",
-    "PRIVACY",
-    "SURVEILLANCE"
-   ],
-   "at": "2026-12-17T03:05:16.730567+00:00"
-  },
-  {
-   "title": "گوگل در پی توافق یک میلیارد دلاری با نهادهای نظارتی آمریکا",
-   "url": "https://yro.slashdot.org/story/26/12/16/1710234/google-to-let-schools-opt-out-of-ai-mode?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 2.80181,
-   "topics": [
-    "AI",
-    "PRIVACY",
-    "GOOGLE"
-   ],
-   "at": "2026-12-17T03:54:06.948032+00:00"
-  },
-  {
-   "title": "ساخت یک محیط تعاملی برای اشتراک‌گذاری تجربیات با استفاده از هوش مصنوعی",
-   "url": "https://wisdomtable.ai/",
-   "source": "wisdomtable.ai",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.69564,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-17T04:54:04.319958+00:00"
-  },
-  {
-   "title": "سرمایه‌گذاری ۳۲۰ میلیون دلاری برای خنک‌سازی دیتاسنترهای هوش مصنوعی",
-   "url": "https://www.techradar.com/pro/spacex-is-backing-a-new-startup-launching-new-heat-pumps-to-cool-ai-data-centers-using-much-less-power",
-   "source": "TechRadar",
-   "label": "TechRadar",
-   "pool": "editorial",
-   "score": 0.7238,
-   "topics": [
-    "TECH"
-   ],
-   "at": "2026-12-17T06:05:02.193439+00:00"
-  },
-  {
-   "title": "کاهش عرضه و افت تقاضا برای هدست Vision Pro اپل",
-   "url": "https://hardware.slashdot.org/story/26/12/16/2331221/apple-scales-back-vision-pro-availability-as-employees-say-it-feels-like-a-dead-product?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 0.38297,
-   "topics": [
-    "TECH",
-    "APPLE"
-   ],
-   "at": "2026-12-17T06:54:03.553238+00:00"
-  },
-  {
-   "title": "انتقاد جامعه ریاضی از رفتارهای غیرعلمی کارمند Anthropic",
-   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-   "source": "Proofs and Prompts",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.64502,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-17T08:05:48.681601+00:00"
-  },
-  {
-   "title": "قرارداد ۸.۵ میلیارد دلاری اپل و میکرون برای تولید حافظه در آمریکا",
-   "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
-   "source": "Tom's Hardware",
-   "label": "Tom's Hardware",
-   "pool": "editorial",
-   "score": 0.41425,
-   "topics": [
-    "TECH",
-    "APPLE",
-    "CHIP"
-   ],
-   "at": "2026-12-17T09:05:07.617007+00:00"
-  },
-  {
-   "title": "رفع ده آسیب‌پذیری امنیتی در نسخه جدید PgBouncer",
-   "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-   "source": "pgbouncer.org",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.14471,
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "at": "2026-12-17T10:05:11.693436+00:00"
-  },
-  {
-   "title": "شناسایی بهره‌برداری فعال از آسیب‌پذیری بحرانی در فایروال‌های Cisco",
-   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "source": "The Hacker News",
-   "label": "The Hacker News",
-   "pool": "editorial",
-   "score": 0.4969,
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "at": "2026-12-17T11:20:01.959277+00:00"
-  },
-  {
-   "title": "ابزار متن‌باز Trivy برای اسکن جامع امنیتی در محیط‌های ابری و کانتینرها",
-   "url": "https://github.com/aquasecurity/trivy",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 1.55967,
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "at": "2026-12-17T12:04:56.595138+00:00"
-  },
-  {
-   "title": "تعطیلی کتابخانه‌ی دیجیتال Anna's Archive به دلیل از دست دادن دسترسی به سرورها",
-   "url": "https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 0.76622,
-   "topics": [
-    "TECH",
-    "CENSORSHIP"
-   ],
-   "at": "2026-12-17T12:54:04.776097+00:00"
-  },
-  {
-   "title": "ابزار متن‌باز Decepticon برای تست نفوذ خودکار و عملیات Red Team",
-   "url": "https://github.com/BitterSecurity/Decepticon",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.78746,
-   "topics": [
-    "SECURITY"
-   ],
-   "at": "2026-12-17T14:05:37.505606+00:00"
-  },
-  {
-   "title": "به‌روزرسانی اپلیکیشن Halide با بهبود سرعت عکاسی و قابلیت‌های جدید",
-   "url": "https://9to5mac.com/2026/12/16/halide-3-5-iphone-camera-star-ratings/",
-   "source": "9to5Mac",
-   "label": "9to5Mac",
-   "pool": "editorial",
-   "score": 0.52638,
-   "topics": [
-    "TECH",
-    "APPLE"
-   ],
-   "at": "2026-12-17T16:05:45.546737+00:00"
-  },
-  {
-   "title": "مهاجرت OpenCode از Electron به Rust برای افزایش کارایی و سرعت",
-   "url": "https://opencode.ai/changelog/v2.6.0",
-   "source": "OpenCode",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 1.71205,
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "at": "2026-12-17T17:19:41.828931+00:00"
-  },
-  {
-   "title": "جریمه سنگین ۲ میلیارد دلاری تیک‌تاک توسط اتحادیه اروپا به دلیل طراحی اعتیادآور",
-   "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
-   "source": "Wired",
-   "label": "Wired",
-   "pool": "editorial",
-   "score": 0.94937,
-   "topics": [
-    "TECH",
-    "PRIVACY"
-   ],
-   "at": "2026-12-17T18:05:06.037751+00:00"
-  },
-  {
-   "title": "راه‌اندازی Magnolia برای گذار به گواهی‌های امنیتی پساکوانتومی",
-   "url": "https://blog.magnolia-ca.eu/hello/",
-   "source": "blog.magnolia-ca.eu",
-   "label": "Filippo Valsorda",
-   "pool": "viral",
-   "score": 1.58866,
-   "topics": [
-    "SECURITY",
-    "CRYPTO"
-   ],
-   "at": "2026-12-18T02:05:47.107405+00:00"
-  },
-  {
-   "title": "تردید در ادعاهای اغراق‌آمیز مدیران شرکت‌های هوش مصنوعی",
-   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-   "source": "coryalthoff.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.21004,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-18T03:05:18.144936+00:00"
-  },
-  {
-   "title": "سرمایه‌گذاری ۱۰۰ میلیون دلاری Anthropic برای آزمایش اکتشافات زیستی Claude",
-   "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants",
-   "source": "The Next Web",
-   "label": "The Next Web",
-   "pool": "editorial",
-   "score": 1.41798,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-18T04:04:58.992051+00:00"
-  },
-  {
-   "title": "عرضه‌ی اپلیکیشن ChatGPT برای Apple Watch و قابلیت‌های جدید دستیار هوشمند",
-   "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
-   "source": "9to5Mac",
-   "label": "9to5Mac",
-   "pool": "editorial",
-   "score": 0.29881,
-   "topics": [
-    "AI",
-    "APPLE",
-    "CHATBOT"
-   ],
-   "at": "2026-12-18T05:04:57.239005+00:00"
-  },
-  {
-   "title": "تداوم پشتیبانی از قابلیت Send as در سرویس جیمیل",
-   "url": "https://support.google.com/mail/answer/17101213?hl=en",
-   "source": "Google",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 1.37193,
-   "topics": [
-    "TECH",
-    "GOOGLE"
-   ],
-   "at": "2026-12-18T06:05:05.173011+00:00"
-  },
-  {
-   "title": "برداشت غیرمجاز از حساب کاربران توسط سرویس‌های Yandex",
-   "url": "https://vc.ru/services/3331781-yandeks-spisaniya-za-podpiski-yuristy-o-narusheniyakh-prav-potrebitel?from=rss",
-   "source": "vc.ru",
-   "label": "vc.ru",
-   "pool": "editorial",
-   "score": 0.20871,
-   "topics": [
-    "SECURITY",
-    "PRIVACY"
-   ],
-   "at": "2026-12-18T07:05:05.871166+00:00"
-  },
-  {
-   "title": "ارتقای سیستم‌های کمک‌راننده خودرو با پلتفرم متن‌باز openpilot",
-   "url": "https://github.com/commaai/openpilot",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 1.1402,
-   "topics": [
-    "TECH",
-    "OPENSOURCE"
-   ],
-   "at": "2026-12-18T08:05:23.214804+00:00"
-  },
-  {
-   "title": "معرفی Dive Makeup به عنوان جایگزین متن‌باز برای ابزار OpenAI Skydive",
-   "url": "https://github.com/web-casa/divemakeup",
-   "source": "github.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.27718,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-18T09:05:11.992069+00:00"
-  },
-  {
-   "title": "هشدار امنیتی SonicWall برای آسیب‌پذیری بحرانی در سری SMA 1000",
-   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "source": "The Hacker News",
-   "label": "The Hacker News",
-   "pool": "editorial",
-   "score": 0.38257,
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "at": "2026-12-18T10:05:11.103895+00:00"
-  },
-  {
-   "title": "اخراج کارکنان فاکس‌کان به دلیل سرقت تراشه‌های هوش مصنوعی انویدیا",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
-   "source": "Tom's Hardware",
-   "label": "Tom's Hardware",
-   "pool": "editorial",
-   "score": 0.32233,
-   "topics": [
-    "SECURITY",
-    "CHIP"
-   ],
-   "at": "2026-12-18T11:04:59.183453+00:00"
-  },
-  {
-   "title": "اجرای شبکه LTE روی میکروکنترلر ارزان‌قیمت ESP32-S3 بدون مودم اختصاصی",
-   "url": "https://github.com/jonathanmuller/NoModem",
-   "source": "GitHub",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.29705,
-   "topics": [
-    "TECH",
-    "HARDWARE"
-   ],
-   "at": "2026-12-18T12:05:17.438720+00:00"
-  },
-  {
-   "title": "ارتقای امنیت زبان Go با پشتیبانی از رمزنگاری پساکوانتومی",
-   "url": "https://go.dev/blog/go-256ecc-pqc",
-   "source": "go.dev",
-   "label": "Filippo Valsorda",
-   "pool": "viral",
-   "score": 0.57185,
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "at": "2026-12-18T13:05:00.390562+00:00"
-  },
-  {
-   "title": "طرح جدید روسیه برای محدودسازی ترافیک بین‌المللی اینترنت کاربران",
-   "url": "https://www.techspot.com/news/115030-russia-latest-plan-fight-vpns-50gb-foreign-mobile.html",
-   "source": "TechSpot",
-   "label": "TechSpot",
-   "pool": "editorial",
-   "score": 0.26908,
-   "topics": [
-    "SECURITY",
-    "CENSORSHIP",
-    "VPN"
-   ],
-   "at": "2026-12-18T14:04:56.816373+00:00"
-  },
   {
    "title": "تغییر نام شرکت TP-Link Systems به Arqorem برای تفکیک از برند چینی",
    "url": "https://thenextweb.com/news/tp-link-systems-arqorem-name-change-fcc-routers",
@@ -6058,21 +4547,21 @@
     "CHIP"
    ],
    "at": "2026-12-25T12:54:01.683412+00:00"
+  },
+  {
+   "title": "سوءاستفاده از فریم‌ورک هوش مصنوعی ARTEX برای حملات سایبری به نهادهای دولتی",
+   "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+   "source": "The Register",
+   "label": "The Register",
+   "pool": "editorial",
+   "score": 0.22034,
+   "topics": [
+    "SECURITY"
+   ],
+   "at": "2026-12-25T14:06:02.651710+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "component",
-    "fantasy",
-    "final",
-    "library",
-    "materia-ui",
-    "vii"
-   ],
-   "at": "2026-12-07T16:54:47.243540+00:00",
-   "url": "materia-ui.com"
-  },
   {
    "sig": [
     "apple",
@@ -11455,13 +9944,27 @@
    ],
    "at": "2026-12-25T12:54:01.683412+00:00",
    "url": "yro.slashdot.org/story/26/12/23/214231/trump-warns-bill-restricting-chip-exports-to-china-risks-large-scale-trade-war"
+  },
+  {
+   "sig": [
+    "agents",
+    "air",
+    "artex",
+    "colonel",
+    "dod",
+    "force",
+    "pentagon",
+    "platform",
+    "posed",
+    "self-register",
+    "site",
+    "socradar"
+   ],
+   "at": "2026-12-25T14:06:02.651710+00:00",
+   "url": "theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
   }
  ],
  "snapshots": {
-  "hn:50948271": [
-   169,
-   "2026-12-18T17:54:23.120754+00:00"
-  ],
   "tg:hacker_news_feed/134929": [
    156,
    "2026-12-18T17:54:23.120754+00:00"
@@ -13806,57 +12309,61 @@
    527,
    "2026-12-25T11:54:02.910274+00:00"
   ],
-  "gh:google-gemini/demolab": [
-   882,
-   "2026-12-25T12:53:59.553273+00:00"
-  ],
   "hn:51044928": [
    139,
    "2026-12-25T12:53:59.553273+00:00"
   ],
+  "gh:google-gemini/demolab": [
+   882,
+   "2026-12-25T13:54:03.988322+00:00"
+  ],
   "hn:51046210": [
-   174,
-   "2026-12-25T12:53:59.553273+00:00"
+   197,
+   "2026-12-25T13:54:03.988322+00:00"
   ],
   "tg:hacker_news_feed/135188": [
    150,
-   "2026-12-25T12:53:59.553273+00:00"
+   "2026-12-25T13:54:03.988322+00:00"
   ],
   "hn:51045657": [
-   279,
-   "2026-12-25T12:53:59.553273+00:00"
+   321,
+   "2026-12-25T13:54:03.988322+00:00"
   ],
   "gh:Gamer92000/echo-dot-assist": [
    308,
-   "2026-12-25T12:53:59.553273+00:00"
+   "2026-12-25T13:54:03.988322+00:00"
   ],
   "tg:hacker_news_feed/135190": [
    150,
-   "2026-12-25T12:53:59.553273+00:00"
+   "2026-12-25T13:54:03.988322+00:00"
   ],
   "gh:BerriAI/litellm": [
    267,
-   "2026-12-25T12:53:59.553273+00:00"
+   "2026-12-25T13:54:03.988322+00:00"
   ],
   "hn:51048515": [
-   361,
-   "2026-12-25T12:53:59.553273+00:00"
+   790,
+   "2026-12-25T13:54:03.988322+00:00"
   ],
   "hn:51046821": [
-   110,
-   "2026-12-25T12:53:59.553273+00:00"
+   142,
+   "2026-12-25T13:54:03.988322+00:00"
   ],
   "lobsters:zkkjzg": [
    25,
-   "2026-12-25T12:53:59.553273+00:00"
+   "2026-12-25T13:54:03.988322+00:00"
   ],
   "lobsters:7vpva4": [
-   26,
-   "2026-12-25T12:53:59.553273+00:00"
+   27,
+   "2026-12-25T13:54:03.988322+00:00"
   ],
   "tg:hacker_news_feed/135191": [
-   155,
-   "2026-12-25T12:53:59.553273+00:00"
+   177,
+   "2026-12-25T13:54:03.988322+00:00"
+  ],
+  "hn:51048937": [
+   224,
+   "2026-12-25T13:54:03.988322+00:00"
   ]
  },
  "skips": {
@@ -13908,7 +12415,7 @@
   "The Hacker News": 53,
   "Latent Space": 8,
   "InfoQ": 21,
-  "The Register": 33,
+  "The Register": 34,
   "Phoronix": 33,
   "The Next Web": 39,
   "Android Police": 21,
@@ -13954,7 +12461,7 @@
   "The Hacker News": "2026-12-24T17:04:57.845829+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-25T08:05:04.865364+00:00",
-  "The Register": "2026-12-19T06:05:35.520658+00:00",
+  "The Register": "2026-12-25T14:06:02.651860+00:00",
   "Phoronix": "2026-12-25T12:05:04.903910+00:00",
   "The Next Web": "2026-12-24T05:04:55.783173+00:00",
   "Android Police": "2026-12-20T05:04:55.453522+00:00",
@@ -13980,20 +12487,6 @@
   "Hacker News Feed": "2026-12-25T10:05:06.218546+00:00"
  },
  "posts": {
-  "144": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "تلاش جمعی هوش مصنوعی برای حل مسئله پیچیده P در برابر NP",
-   "url": "https://pequalnp.com/",
-   "at": "2026-11-23T12:54:13.995057+00:00",
-   "votes": {},
-   "message_id": 1750,
-   "chat_id": -1004399820759
-  },
   "145": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19585,8 +18078,21 @@
    "votes": {},
    "message_id": 2152,
    "chat_id": -1004399820759
+  },
+  "544": {
+   "label": "The Register",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY"
+   ],
+   "title": "سوءاستفاده از فریم‌ورک هوش مصنوعی ARTEX برای حملات سایبری به نهادهای دولتی",
+   "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+   "at": "2026-12-25T13:54:09.697211+00:00",
+   "votes": {},
+   "message_id": 2153,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 544,
+ "next_post_id": 545,
  "last_update_id": 276814760
 }
