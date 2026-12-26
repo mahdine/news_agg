@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.engadget.com/2300277/which-android-closest-to-iphone-18-pro-max/",
   "dW4RYtyCGt5E6nmd6qJ4KN",
   "Ek4r3jt56uATcdLLPiRxXc",
   "https://www.engadget.com/2302442/spotify-settings-worth-changing/",
@@ -2999,18 +2998,19 @@
   "https://hardware.slashdot.org/story/26/12/23/1744222/former-acorn-bigwig-on-taking-the-bbc-micro-to-market?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "DfuEdXHxRCsCPVL47LoLBe",
   "tg:hacker_news_feed/135211",
-  "hn:51052301"
+  "hn:51052301",
+  "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
  ],
  "posted": {
   "viral": 1215,
-  "editorial": 1214
+  "editorial": 1215
  },
  "recent_labels": [
-  "404 Media",
   "Phoronix",
   "Hi-Tech Mail",
   "Hacker News Feed",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "InfoQ"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4665,23 +4665,22 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-26T05:07:00.495361+00:00"
+  },
+  {
+   "title": "معرفی قابلیت‌های جدید ذخیره‌سازی در سرویس Amazon EBS توسط AWS",
+   "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "label": "InfoQ",
+   "pool": "editorial",
+   "score": 0.15759,
+   "topics": [
+    "TECH",
+    "CLOUD"
+   ],
+   "at": "2026-12-26T06:05:09.634961+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "building",
-    "prover",
-    "proving",
-    "pure",
-    "riemann",
-    "theorem",
-    "types",
-    "typescript"
-   ],
-   "at": "2026-12-08T09:04:53.703684+00:00",
-   "url": "github.com/frickhazard/typescript-riemann-hypothesis"
-  },
   {
    "sig": [
     "allstate",
@@ -10083,21 +10082,22 @@
    ],
    "at": "2026-12-26T05:07:00.495361+00:00",
    "url": "austinhenley.com/blog/challengingprojects"
+  },
+  {
+   "sig": [
+    "aws",
+    "ebs",
+    "introduces",
+    "multi-az",
+    "storage",
+    "usage-based",
+    "volumes"
+   ],
+   "at": "2026-12-26T06:05:09.634961+00:00",
+   "url": "infoq.com/news/2026/12/aws-ebs-adaptive-volumes"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134948": [
-   165,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xlz4vsio2b": [
-   63,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
-  "hn:50956133": [
-   99,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
   "tg:hacker_news_feed/134946": [
    154,
    "2026-12-19T06:54:10.723787+00:00"
@@ -12390,40 +12390,12 @@
    950,
    "2026-12-26T04:54:28.957140+00:00"
   ],
-  "gh:google-gemini/demolab": [
-   870,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "gh:Gamer92000/echo-dot-assist": [
-   281,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "gh:BerriAI/litellm": [
-   271,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
   "tg:hacker_news_feed/135199": [
    169,
    "2026-12-26T04:54:28.957140+00:00"
   ],
-  "hn:51053961": [
-   101,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "hn:51052363": [
-   173,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
   "hn:51052301": [
    314,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "hn:51051998": [
-   178,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "hn:51051982": [
-   96,
    "2026-12-26T04:54:28.957140+00:00"
   ],
   "hn:51051890": [
@@ -12438,53 +12410,93 @@
    152,
    "2026-12-26T04:54:28.957140+00:00"
   ],
-  "tg:hacker_news_feed/135200": [
-   174,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "tg:hacker_news_feed/135202": [
-   161,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "tg:hacker_news_feed/135206": [
-   154,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
-   472,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5j4qknqza2p": [
    92,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5j7yzanpc2c": [
-   230,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "hn:51055600": [
-   255,
    "2026-12-26T04:54:28.957140+00:00"
   ],
   "hn:51051727": [
    61,
    "2026-12-26T04:54:28.957140+00:00"
   ],
-  "tg:hacker_news_feed/135208": [
-   155,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "hn:51056347": [
-   255,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "hn:51052017": [
-   72,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
   "tg:hacker_news_feed/135211": [
    150,
    "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "gh:google-gemini/demolab": [
+   870,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "gh:Gamer92000/echo-dot-assist": [
+   281,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "gh:BerriAI/litellm": [
+   271,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "hn:51053961": [
+   103,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "hn:51052363": [
+   181,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "hn:51051998": [
+   184,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "hn:51051982": [
+   96,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "tg:hacker_news_feed/135200": [
+   174,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "tg:hacker_news_feed/135202": [
+   161,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "tg:hacker_news_feed/135206": [
+   154,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
+   496,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5j7yzanpc2c": [
+   230,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "hn:51055600": [
+   264,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "tg:hacker_news_feed/135208": [
+   156,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "hn:51056347": [
+   262,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "hn:51052017": [
+   72,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "tg:hacker_news_feed/135212": [
+   150,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "tg:hacker_news_feed/135213": [
+   152,
+   "2026-12-26T05:54:12.819437+00:00"
+  ],
+  "tg:hacker_news_feed/135214": [
+   154,
+   "2026-12-26T05:54:12.819437+00:00"
   ]
  },
  "skips": {
@@ -12535,7 +12547,7 @@
   "TechSpot": 28,
   "The Hacker News": 53,
   "Latent Space": 8,
-  "InfoQ": 21,
+  "InfoQ": 22,
   "The Register": 34,
   "Phoronix": 34,
   "The Next Web": 39,
@@ -12581,7 +12593,7 @@
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
   "The Hacker News": "2026-12-24T17:04:57.845829+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
-  "InfoQ": "2026-12-25T08:05:04.865364+00:00",
+  "InfoQ": "2026-12-26T06:05:09.635077+00:00",
   "The Register": "2026-12-25T14:06:02.651860+00:00",
   "Phoronix": "2026-12-26T02:05:03.110839+00:00",
   "The Next Web": "2026-12-24T05:04:55.783173+00:00",
@@ -12608,20 +12620,6 @@
   "Hacker News Feed": "2026-12-26T05:07:00.495502+00:00"
  },
  "posts": {
-  "153": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "CHIP"
-   ],
-   "title": "واکنش تند کنگره آمریکا به بازگشت جِنسن هوانگ به مدیرعاملی Nvidia",
-   "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-congress-trump.html",
-   "at": "2026-11-24T04:54:09.858716+00:00",
-   "votes": {},
-   "message_id": 1759,
-   "chat_id": -1004399820759
-  },
   "154": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18213,8 +18211,22 @@
    "votes": {},
    "message_id": 2162,
    "chat_id": -1004399820759
+  },
+  "553": {
+   "label": "InfoQ",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "CLOUD"
+   ],
+   "title": "معرفی قابلیت‌های جدید ذخیره‌سازی در سرویس Amazon EBS توسط AWS",
+   "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "at": "2026-12-26T05:54:14.554279+00:00",
+   "votes": {},
+   "message_id": 2163,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 553,
+ "next_post_id": 554,
  "last_update_id": 276814760
 }
