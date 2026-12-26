@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://yro.slashdot.org/story/26/10/31/0250246/college-students-are-pushing-colleges-to-de-flock?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "https://simonwillison.net/2026/Nov/1/kyle-kingsbury/",
   "hn:50324533",
   "pqGUeS3JqdySdVQSdiffMX",
   "hn:50326118",
@@ -2999,17 +2997,19 @@
   "tg:hacker_news_feed/135217",
   "gh:meta/astryx",
   "2mwAU8nyPzbf2rqtxB235R",
-  "https://www.techspot.com/news/115078-modders-get-doom-3-running-30fps-3d-printer.html"
+  "https://www.techspot.com/news/115078-modders-get-doom-3-running-30fps-3d-printer.html",
+  "NULvvLiUUKJWZtJti9DV8D",
+  "https://www.phoronix.com/news/Mediated-vGPU-Driver-No"
  ],
  "posted": {
   "viral": 1218,
-  "editorial": 1218
+  "editorial": 1219
  },
  "recent_labels": [
-  "The Hacker News",
   "GitHub Trending",
   "Hacker News Feed",
   "Hacker News Feed",
+  "Tom's Hardware",
   "Tom's Hardware"
  ],
  "last_digest": "2026-12-25",
@@ -4755,47 +4755,22 @@
     "HARDWARE"
    ],
    "at": "2026-12-26T12:04:58.190808+00:00"
+  },
+  {
+   "title": "رد پیشنهاد ادغام درایور اشتراک‌گذاری GPU انویدیا در هسته لینوکس",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.18125,
+   "topics": [
+    "PROGRAMMING",
+    "LINUX"
+   ],
+   "at": "2026-12-26T13:05:07.228836+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "across",
-    "amd",
-    "apple",
-    "basalt",
-    "blackwell",
-    "cpu",
-    "engine",
-    "everyday",
-    "gpu",
-    "inference",
-    "intel",
-    "jesdga95",
-    "local",
-    "macs",
-    "magnitude",
-    "magnitudedev",
-    "models",
-    "nvidia",
-    "open",
-    "optimized",
-    "pcs",
-    "ram",
-    "run",
-    "rust",
-    "silicon",
-    "source",
-    "spreads",
-    "ssd",
-    "stars",
-    "today",
-    "total",
-    "works"
-   ],
-   "at": "2026-12-08T16:05:51.937678+00:00",
-   "url": "github.com/magnitudedev/magnitude"
-  },
   {
    "sig": [
     "accessed",
@@ -10205,17 +10180,45 @@
    ],
    "at": "2026-12-26T12:04:58.190808+00:00",
    "url": "tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller"
+  },
+  {
+   "sig": [
+    "alleges",
+    "calls",
+    "conflict",
+    "dev",
+    "developer",
+    "driver",
+    "email",
+    "engineer",
+    "free",
+    "geforce",
+    "gpu-sharing",
+    "gpus",
+    "gsp-based",
+    "harassing",
+    "interest",
+    "kernel",
+    "linux",
+    "llm",
+    "mediated",
+    "nonsensical",
+    "nvidia",
+    "open-iov",
+    "project",
+    "rejected",
+    "rejects",
+    "salad",
+    "stop",
+    "told",
+    "vgpu",
+    "word"
+   ],
+   "at": "2026-12-26T13:05:07.228836+00:00",
+   "url": "tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project"
   }
  ],
  "snapshots": {
-  "hn:50957554": [
-   1360,
-   "2026-12-19T08:54:20.987624+00:00"
-  ],
-  "hn:50957517": [
-   827,
-   "2026-12-19T08:54:20.987624+00:00"
-  ],
   "hn:50957204": [
    461,
    "2026-12-19T08:54:20.987624+00:00"
@@ -12456,10 +12459,6 @@
    151,
    "2026-12-26T03:53:58.551927+00:00"
   ],
-  "gh:Thysrael/Horizon": [
-   950,
-   "2026-12-26T11:54:02.522010+00:00"
-  ],
   "tg:hacker_news_feed/135199": [
    169,
    "2026-12-26T04:54:28.957140+00:00"
@@ -12544,69 +12543,81 @@
    150,
    "2026-12-26T09:54:32.396003+00:00"
   ],
+  "tg:hacker_news_feed/135217": [
+   162,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
+  "gh:meta/astryx": [
+   271,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
   "tg:hacker_news_feed/135206": [
    155,
-   "2026-12-26T11:54:02.522010+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
-   591,
    "2026-12-26T11:54:02.522010+00:00"
   ],
   "hn:51055600": [
    309,
    "2026-12-26T11:54:02.522010+00:00"
   ],
-  "tg:hacker_news_feed/135208": [
-   161,
-   "2026-12-26T11:54:02.522010+00:00"
-  ],
-  "hn:51056347": [
-   288,
-   "2026-12-26T11:54:02.522010+00:00"
-  ],
-  "tg:hacker_news_feed/135212": [
-   152,
-   "2026-12-26T11:54:02.522010+00:00"
-  ],
-  "tg:hacker_news_feed/135213": [
-   157,
-   "2026-12-26T11:54:02.522010+00:00"
-  ],
-  "tg:hacker_news_feed/135214": [
-   162,
-   "2026-12-26T11:54:02.522010+00:00"
-  ],
   "hn:51055742": [
    213,
    "2026-12-26T11:54:02.522010+00:00"
   ],
-  "tg:hacker_news_feed/135217": [
-   162,
-   "2026-12-26T10:54:23.577418+00:00"
+  "gh:Thysrael/Horizon": [
+   1295,
+   "2026-12-26T12:54:10.262539+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
+   593,
+   "2026-12-26T12:54:10.262539+00:00"
+  ],
+  "tg:hacker_news_feed/135208": [
+   161,
+   "2026-12-26T12:54:10.262539+00:00"
+  ],
+  "hn:51056347": [
+   290,
+   "2026-12-26T12:54:10.262539+00:00"
+  ],
+  "tg:hacker_news_feed/135212": [
+   152,
+   "2026-12-26T12:54:10.262539+00:00"
+  ],
+  "tg:hacker_news_feed/135213": [
+   158,
+   "2026-12-26T12:54:10.262539+00:00"
+  ],
+  "tg:hacker_news_feed/135214": [
+   163,
+   "2026-12-26T12:54:10.262539+00:00"
   ],
   "hn:51056627": [
-   134,
-   "2026-12-26T11:54:02.522010+00:00"
+   148,
+   "2026-12-26T12:54:10.262539+00:00"
   ],
   "hn:51056331": [
-   70,
-   "2026-12-26T11:54:02.522010+00:00"
+   73,
+   "2026-12-26T12:54:10.262539+00:00"
   ],
   "hn:51058031": [
-   227,
-   "2026-12-26T11:54:02.522010+00:00"
+   292,
+   "2026-12-26T12:54:10.262539+00:00"
   ],
   "tg:hacker_news_feed/135220": [
-   151,
-   "2026-12-26T11:54:02.522010+00:00"
+   152,
+   "2026-12-26T12:54:10.262539+00:00"
   ],
   "gh:future-agi/future-agi": [
    1180,
-   "2026-12-26T11:54:02.522010+00:00"
+   "2026-12-26T12:54:10.262539+00:00"
   ],
-  "gh:meta/astryx": [
-   271,
-   "2026-12-26T10:54:23.577418+00:00"
+  "hn:51059526": [
+   87,
+   "2026-12-26T12:54:10.262539+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   519,
+   "2026-12-26T12:54:10.262539+00:00"
   ]
  },
  "skips": {
@@ -12649,7 +12660,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 21,
   "Lobsters": 37,
-  "Tom's Hardware": 54,
+  "Tom's Hardware": 55,
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
@@ -12695,7 +12706,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-23T15:06:06.697859+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-26T12:04:58.190920+00:00",
+  "Tom's Hardware": "2026-12-26T13:05:07.228947+00:00",
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
@@ -12730,19 +12741,6 @@
   "Hacker News Feed": "2026-12-26T10:54:26.755029+00:00"
  },
  "posts": {
-  "160": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "title": "معرفی زبان برنامه‌نویسی Declare برای توسعه رابط کاربری با هوش مصنوعی",
-   "url": "https://davidtemkin.github.io/declarelang/",
-   "at": "2026-11-24T11:54:44.887740+00:00",
-   "votes": {},
-   "message_id": 1766,
-   "chat_id": -1004399820759
-  },
   "161": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18334,8 +18332,22 @@
    "votes": {},
    "message_id": 2169,
    "chat_id": -1004399820759
+  },
+  "560": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "PROGRAMMING",
+    "LINUX"
+   ],
+   "title": "رد پیشنهاد ادغام درایور اشتراک‌گذاری GPU انویدیا در هسته لینوکس",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+   "at": "2026-12-26T12:54:13.298444+00:00",
+   "votes": {},
+   "message_id": 2170,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 560,
+ "next_post_id": 561,
  "last_update_id": 276814760
 }
