@@ -1,6 +1,5 @@
 {
  "seen": [
-  "Ek4r3jt56uATcdLLPiRxXc",
   "https://www.engadget.com/2302442/spotify-settings-worth-changing/",
   "https://www.engadget.com/2300281/hardware-accelerated-gpu-scheduling-not-best-fit-cheap-gpu-reason/",
   "hn:50325454",
@@ -2999,18 +2998,19 @@
   "tg:hacker_news_feed/135211",
   "hn:51052301",
   "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+  "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
  ],
  "posted": {
   "viral": 1215,
-  "editorial": 1216
+  "editorial": 1217
  },
  "recent_labels": [
-  "Hi-Tech Mail",
   "Hacker News Feed",
   "Hacker News Feed",
   "InfoQ",
-  "Simon Willison RSS"
+  "Simon Willison RSS",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4691,20 +4691,22 @@
     "LLM"
    ],
    "at": "2026-12-26T07:05:40.105843+00:00"
+  },
+  {
+   "title": "سرقت اطلاعات کارت بانکی مشتریان Supré از طریق حملات پیچیده WebRTC",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 0.1499,
+   "topics": [
+    "SECURITY",
+    "MALWARE"
+   ],
+   "at": "2026-12-26T08:07:25.955992+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "collective",
-    "github",
-    "moderation",
-    "needs",
-    "primitives"
-   ],
-   "at": "2026-12-08T11:04:54.231948+00:00",
-   "url": "blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives"
-  },
   {
    "sig": [
     "algorithm",
@@ -10104,13 +10106,24 @@
    ],
    "at": "2026-12-26T07:05:40.105843+00:00",
    "url": "simonwillison.net/2026/dec/26/sholto-douglas"
+  },
+  {
+   "sig": [
+    "card",
+    "credit",
+    "customers",
+    "data",
+    "may",
+    "skimmer",
+    "stolen",
+    "supr",
+    "webrtc"
+   ],
+   "at": "2026-12-26T08:07:25.955992+00:00",
+   "url": "thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xpegeex62c": [
-   74,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4xq3woqs22f": [
    11,
    "2026-12-19T06:54:10.723787+00:00"
@@ -12447,65 +12460,69 @@
    72,
    "2026-12-26T05:54:12.819437+00:00"
   ],
-  "gh:google-gemini/demolab": [
-   870,
-   "2026-12-26T06:54:30.443642+00:00"
-  ],
-  "gh:Gamer92000/echo-dot-assist": [
-   281,
-   "2026-12-26T06:54:30.443642+00:00"
-  ],
-  "gh:BerriAI/litellm": [
-   271,
-   "2026-12-26T06:54:30.443642+00:00"
-  ],
-  "hn:51053961": [
-   103,
-   "2026-12-26T06:54:30.443642+00:00"
-  ],
   "tg:hacker_news_feed/135202": [
    161,
    "2026-12-26T06:54:30.443642+00:00"
   ],
+  "gh:google-gemini/demolab": [
+   870,
+   "2026-12-26T07:54:09.886138+00:00"
+  ],
+  "gh:Gamer92000/echo-dot-assist": [
+   281,
+   "2026-12-26T07:54:09.886138+00:00"
+  ],
+  "gh:BerriAI/litellm": [
+   271,
+   "2026-12-26T07:54:09.886138+00:00"
+  ],
+  "hn:51053961": [
+   106,
+   "2026-12-26T07:54:09.886138+00:00"
+  ],
   "tg:hacker_news_feed/135206": [
    154,
-   "2026-12-26T06:54:30.443642+00:00"
+   "2026-12-26T07:54:09.886138+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
-   518,
-   "2026-12-26T06:54:30.443642+00:00"
+   538,
+   "2026-12-26T07:54:09.886138+00:00"
   ],
   "hn:51055600": [
-   273,
-   "2026-12-26T06:54:30.443642+00:00"
+   277,
+   "2026-12-26T07:54:09.886138+00:00"
   ],
   "tg:hacker_news_feed/135208": [
-   158,
-   "2026-12-26T06:54:30.443642+00:00"
+   159,
+   "2026-12-26T07:54:09.886138+00:00"
   ],
   "hn:51056347": [
-   268,
-   "2026-12-26T06:54:30.443642+00:00"
+   270,
+   "2026-12-26T07:54:09.886138+00:00"
   ],
   "tg:hacker_news_feed/135212": [
    151,
-   "2026-12-26T06:54:30.443642+00:00"
+   "2026-12-26T07:54:09.886138+00:00"
   ],
   "tg:hacker_news_feed/135213": [
    153,
-   "2026-12-26T06:54:30.443642+00:00"
+   "2026-12-26T07:54:09.886138+00:00"
   ],
   "tg:hacker_news_feed/135214": [
-   156,
-   "2026-12-26T06:54:30.443642+00:00"
+   158,
+   "2026-12-26T07:54:09.886138+00:00"
   ],
   "hn:51055742": [
-   119,
-   "2026-12-26T06:54:30.443642+00:00"
+   137,
+   "2026-12-26T07:54:09.886138+00:00"
   ],
   "tg:hacker_news_feed/135217": [
-   152,
-   "2026-12-26T06:54:30.443642+00:00"
+   154,
+   "2026-12-26T07:54:09.886138+00:00"
+  ],
+  "tg:hacker_news_feed/135218": [
+   150,
+   "2026-12-26T07:54:09.886138+00:00"
   ]
  },
  "skips": {
@@ -12554,7 +12571,7 @@
   "EFF": 4,
   "Hacker News": 268,
   "TechSpot": 28,
-  "The Hacker News": 53,
+  "The Hacker News": 54,
   "Latent Space": 8,
   "InfoQ": 22,
   "The Register": 34,
@@ -12600,7 +12617,7 @@
   "EFF": "2026-12-23T03:10:21.961365+00:00",
   "Hacker News": "2026-12-25T16:04:58.926584+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
-  "The Hacker News": "2026-12-24T17:04:57.845829+00:00",
+  "The Hacker News": "2026-12-26T08:07:25.956110+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-26T06:05:09.635077+00:00",
   "The Register": "2026-12-25T14:06:02.651860+00:00",
@@ -12629,21 +12646,6 @@
   "Hacker News Feed": "2026-12-26T05:07:00.495502+00:00"
  },
  "posts": {
-  "155": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "title": "قابلیت خودشناسی پنهان در مدل‌های زبانی بزرگ برای تشخیص تزریق مفهوم",
-   "url": "https://arxiv.org/abs/2602.20031",
-   "at": "2026-11-24T06:56:01.754041+00:00",
-   "votes": {},
-   "message_id": 1761,
-   "chat_id": -1004399820759
-  },
   "156": {
    "label": "404 Media",
    "pool": "viral",
@@ -18234,8 +18236,22 @@
    "votes": {},
    "message_id": 2164,
    "chat_id": -1004399820759
+  },
+  "555": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "MALWARE"
+   ],
+   "title": "سرقت اطلاعات کارت بانکی مشتریان Supré از طریق حملات پیچیده WebRTC",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "at": "2026-12-26T07:56:32.426983+00:00",
+   "votes": {},
+   "message_id": 2165,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 555,
+ "next_post_id": 556,
  "last_update_id": 276814760
 }
