@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معرفی Hy4.1 flash</title>
+<meta name="description" content="مدل Hy4.1 flash مقرون‌به‌صرفه‌ترین مدل Hy ما تا به امروز است که دارای ۲۲۰ میلیارد پارامتر کل (شامل ۶۴ میلیارد پارامتر Engram) بوده و در هر توکن تنها ا…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="معرفی Hy4.1 flash">
+<meta property="og:description" content="مدل Hy4.1 flash مقرون‌به‌صرفه‌ترین مدل Hy ما تا به امروز است که دارای ۲۲۰ میلیارد پارامتر کل (شامل ۶۴ میلیارد پارامتر Engram) بوده و در هر توکن تنها ا…">
+<meta property="og:url" content="https://github.com/Tencent-Hunyuan/Hy4.1-flash">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/1611ccde16d3cd676ca705de14df1cb8008791b6fb14f78246aef8f921f8a200/Tencent-Hunyuan/Hy4.1-flash">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="معرفی Hy4.1 flash">
+<meta name="twitter:description" content="مدل Hy4.1 flash مقرون‌به‌صرفه‌ترین مدل Hy ما تا به امروز است که دارای ۲۲۰ میلیارد پارامتر کل (شامل ۶۴ میلیارد پارامتر Engram) بوده و در هر توکن تنها ا…">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/1611ccde16d3cd676ca705de14df1cb8008791b6fb14f78246aef8f921f8a200/Tencent-Hunyuan/Hy4.1-flash">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/1611ccde16d3cd676ca705de14df1cb8008791b6fb14f78246aef8f921f8a200/Tencent-Hunyuan/Hy4.1-flash" alt="" loading="lazy">
+<h1>معرفی Hy4.1 flash</h1>
+<p class="meta">Hacker News Feed  ·  2026-12-26</p>
+<p>مدل Hy4.1 flash مقرون‌به‌صرفه‌ترین مدل Hy ما تا به امروز است که دارای ۲۲۰ میلیارد پارامتر کل (شامل ۶۴ میلیارد پارامتر Engram) بوده و در هر توکن تنها از ۱۲ میلیارد پارامتر فعال استفاده می‌کند. این مدل به‌صورت بومی ورودی‌های متنی و تصویری را می‌پذیرد، متن تولید می‌کند و از پنجره بافت (context window) تا ۱ میلیون توکن پشتیبانی می‌کند.</p>
+<p>ستون فقرات زبانی ۴۲ لایه‌ای آن شامل یک لایه متراکم پیش‌خور (dense feed-forward) و ۴۱ لایه MoE است که با اتصالات فرعی (identity Hyper-Connections یا iHC) برای پشتیبانی از جریان اطلاعات بین‌لایه‌ای همراه شده است. یک رمزگذار بینایی (که از SigLIP2-So400m-Patch16-Res512 اقتباس شده) از طریق یک پروژکتور MLP به ستون فقرات متصل می‌شود. علاوه بر ستون فقرات، یک پیش‌نویس‌ساز (drafter) داخلی ۵ لایه‌ای به نام DFly2.1 (با ۰.۸۵ میلیارد پارامتر) وجود دارد که از KV cache و شاخص‌های پراکنده (sparse indices) مدل هدف استفاده مجدد می‌کند تا از رمزگشایی حدسی (speculative decoding) با بافت طولانی و با هزینه‌ای اندک و ثابت پشتیبانی کند.</p>
+<p>در مقایسه با Hy4، مدل Hy4.1 flash سه تغییر معماری قابل‌توجه را معرفی می‌کند:</p>
+<p>- توجه ترکیبی (Hybrid attention): توجه پراکنده (IndexPool) و توجه پنجره لغزان (SWA) با نسبت ۱ به ۳ در هم آمیخته شده‌اند.</p>
+<p>- LatentMoE: متخصص‌های مسیریابی‌شده (Routed experts) در یک فضای نهفته با ابعاد پایین‌تر عمل می‌کنند. هر توکن ۱۶ متخصص از ۵۱۲ متخصص مسیریابی‌شده را به همراه یک متخصص مشترک فعال می‌کند.</p>
+<p>- تعبیه N-gram (Engram): ستون فقرات با بازنمایی‌های دوتایی (bigram) و سه‌تایی (trigram) یادگرفته‌شده که از طریق جستجوهای هش چند‌سره (multi-head hash lookups) بازیابی می‌شوند، تقویت شده است.</p>
+<p>بیت‌بربایت (BPB) در اعتبارسنجی کد و عامل داخلی، هرچه کمتر باشد بهتر است:</p>
+<p>ارزیابی بنچمارک پیش‌آموزش چند‌نمونه‌ای (Few-shot):</p>
+<p>† دقت میانگین کلان برای بنچمارک‌های متنی علامت‌گذاری‌شده. سایر ردیف‌های متنی از معیار دقت گزارش‌شده توسط مجموعه ارزیابی ما استفاده می‌کنند. حروف ضخیم نشان‌دهنده بالاترین امتیاز عددی موجود در هر ردیف است؛ این به معنای اهمیت آماری نیست.</p>
+<p>نتایج چندوجهی فقط برای Hy4.1 flash Base و Hy4 Base گزارش شده‌اند.</p>
+<p>ARC-Challenge و HellaSwag به ترتیب از زیرمجموعه‌های ۲۹۹ موردی و ۳۰۰۰ موردی استفاده می‌کنند. INCLUDE از یک زیرمجموعه Lite با ۵۰۰۰ نمونه که ۴۴ زبان را پوشش می‌دهد، استفاده می‌کند. Belebele زبان‌های آلمانی، کره‌ای، ویتنامی، اسپانیایی و روسی (در مجموع ۴۴۷۵ نمونه) را پوشش می‌دهد.</p>
+<p>سلب مسئولیت: از آنجا که مدل پایه ما در طول آموزش میانی در معرض حجم زیادی از داده‌های آموزشی مصنوعی قرار گرفته است، گاهی اوقات در پیروی از فرمت پاسخ مورد انتظار در ارزیابی‌های چند‌نمونه‌ای (few-shot) دچار خطا می‌شود که ممکن است امتیازها را مخدوش کند.</p>
+<p>با مقیاس‌پذیری پس از آموزش، Hy4.1 flash دستاوردهای عمده‌ای در کارهای دانشی، توسعه فرانت‌اند و استفاده از کامپیوتر ارائه می‌دهد. ما همچنین به‌روزرسانی‌ای برای Hy4 (مدل پرچمدارمان) منتشر می‌کنیم که تفکر بیش‌ازحد (overthinking) را کاهش داده و بهره‌وری توکن را بهبود می‌بخشد. قیمت‌گذاری Hy4.1 flash مشابه Hy4 flash است و قیمت Hy4 بدون تغییر باقی مانده است.</p>
+<p>با وارد کردن WorkBuddy Harness به حلقه RL و گسترش داده‌های آموزشی در کارهای رایج کاری، Hy4.1 flash ضمن ایجاد تعادل بهتر بین عملکرد و هزینه استنتاج، تکمیل کارها را بهبود می‌بخشد. در مقایسه با Hy4 flash، این مدل در ویرایش اسلایدها، کار با اسناد و مدیریت صفحات گسترده به‌طور قابل‌توجهی قوی‌تر است.</p>
+<p>مدل Hy4.1 flash در تبدیل یک پرامپت واحد به یک فرانت‌اند کاربردی، بسیار بهتر از Hy4 flash عمل می‌کند و در زمینه SVGها، انیمیشن‌های دوبعدی، Code2Img و طراحی بصری از Hy4 پیشی می‌گیرد.</p>
+<p>استفاده از کامپیوتر با Hy4.1 flash اکنون در WorkBuddy در دسترس است. این مدل به نرخ موفقیت ۷۴.۹ درصد در کارهای OSWorld 2.1 دست می‌یابد که نسبت به Hy4 flash، ۶.۸ واحد افزایش داشته است. این مدل برای کارهای روزمره مانند ناوبری وب، پر کردن فرم و سازماندهی فایل بسیار مناسب است، در حالی که هماهنگی بین برنامه‌ها و جریان‌های کاری تخصصی حرفه‌ای همچنان حوزه‌هایی برای بهبود هستند.</p>
+<p>- ما Hy4.1 flash و Hy4.1 flash-INT4 را به عنوان مدل‌های با وزن باز در Hugging Face، ModelScope و AtomGit منتشر می‌کنیم.</p>
+<p>مثال‌های چت و استدلال زیر برای Hy4.1 flash و Hy4.1 flash-INT4 اعمال می‌شوند.</p>
+<p>از Transformers برای بارگذاری مدل جهت استنتاج محلی استفاده کنید، یا یک سرور مستقر کرده و از طریق API سازگار با OpenAI به آن دسترسی پیدا کنید.</p>
+<p>حالت استدلال (مدل‌های instruct): پارامتر reasoning_effort از مقادیر &quot;high&quot; (پیش‌فرض، با فعال بودن تفکر) و &quot;no_think&quot; (پاسخ‌های مستقیم) پشتیبانی می‌کند. هر دو مثال زیر از &quot;no_think&quot; استفاده می‌کنند.</p>
+<p>پارامترهای نمونه‌برداری پیشنهادی: temperature=0.9, top_p=1.0.</p>
+<p>پشتیبانی از Hy4.1 flash به‌زودی در شاخه اصلی transformers ادغام خواهد شد. تا آن زمان، از طریق کامیت زیر نصب کنید:</p>
+<p>pip install &quot;transformers[torch,vision] @ git+https://github.com/huggingface/transformers.git@refs/pull/50903/head&quot;</p>
+<p>مثال زیر یک توصیف کوتاه از تصویر تولید می‌کند:</p>
+<p>from transformers import AutoModelForImageTextToText, AutoProcessor</p>
+<p>model_id = &quot;tencent/Hy4.1-flash&quot;</p>
+<p>processor = AutoProcessor.from_pretrained(model_id)</p>
+<p>model = AutoModelForImageTextToText.from_pretrained(model_id, device_map=&quot;auto&quot;)</p>
+<p>messages = [</p>
+<p>{</p>
+<p>&quot;role&quot;: &quot;user&quot;,</p>
+<p>&quot;content&quot;: [</p>
+<p>{</p>
+<p>&quot;type&quot;: &quot;image&quot;,</p>
+<p>&quot;url&quot;: &quot;https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/pipeline-cat-chonk.jpeg&quot;,</p>
+<p>},</p>
+<p>{&quot;type&quot;: &quot;text&quot;, &quot;text&quot;: &quot;Describe this image in one sentence.&quot;},</p>
+<p>],</p>
+<p>}</p>
+<p>]</p>
+<p>inputs = processor.apply_chat_template(</p>
+<p>messages,</p>
+<p>add_generation_prompt=True,</p>
+<p>tokenize=True,</p>
+<p>return_dict=True,</p>
+<p>return_tensors=&quot;pt&quot;,</p>
+<p>reasoning_effort=&quot;no_think&quot;,</p>
+<p>).to(model.device)</p>
+<p>outputs = model.generate(**inputs, max_new_tokens=256)</p>
+<p>print(processor.decode(outputs[0, inputs[&quot;input_ids&quot;].shape[1] :], skip_special_tokens=True))</p>
+<p>برای دسترسی به API، با استفاده از دستورالعمل‌های استقرار vLLM یک سرور راه‌اندازی کنید، سپس مثال کلاینت زیر را اجرا کنید:</p>
+<p>from openai import OpenAI</p>
+<p>client = OpenAI(base_url=&quot;http://127.0.0.1:8000/v1&quot;, api_key=&quot;EMPTY&quot;)</p>
+<p>response = client.chat.completions.create(</p>
+<p>model=&quot;hy4.1-flash&quot;,</p>
+<p>messages=[</p>
+<p>{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Hello! Can you briefly introduce yourself?&quot;},</p>
+<p>],</p>
+<p>temperature=0.9,</p>
+<p>top_p=1.0,</p>
+<p>extra_body={&quot;chat_template_kwargs&quot;: {&quot;reasoning_effort&quot;: &quot;no_think&quot;}},</p>
+<p>)</p>
+<p>print(response.choices[0].message.content)</p>
+<p>مدل DFly2.1 پیش‌نویس‌ساز رمزگشایی حدسی برای Hy4.1 flash است که با AngelSpec آموزش دیده و مستقیماً بر روی Top-k Sparse KV مدل هدف ساخته شده است: هر لایه پیش‌نویس، KV cache (اشتراک KV) و انتخاب حداکثر ۲۰۴۸ موقعیت توسط نمایه‌ساز فشرده (اشتراک شاخص) را با لایه توجه پراکنده متناظر خود به اشتراک می‌گذارد. این امر سه مزیت دارد:</p>
+<p>- هزینه ثابت: هر توکن پیش‌نویس صرف‌نظر از طول بافت، حداکثر به حدود ۲ هزار کلید توجه می‌کند.</p>
+<p>- حافظه KV اضافی صفر: هیچ KV cache جداگانه‌ای برای پیش‌نویس‌ساز نگهداری نمی‌شود.</p>
+<p>- آماده برای تفکیک PD: در مرحله prefill دخالتی ندارد؛ انتقال prefill-to-decode تنها یک وضعیت پنهان لایه آخر را اضافه می‌کند.</p>
+<p>ما AngelSlim را ارائه می‌دهیم، یک جعبه‌ابزار در دسترس‌تر، جامع‌تر و کارآمدتر برای فشرده‌سازی مدل‌های بزرگ. AngelSlim از مجموعه کاملی از ابزارهای فشرده‌سازی برای مدل‌های چندوجهی در مقیاس بزرگ، از جمله الگوریتم‌های کوانتش رایج، کوانتش با بیت پایین و نمونه‌برداری حدسی پشتیبانی می‌کند.</p>
+<p>برای سرویس‌دهی در محیط تولید، توصیه می‌کنیم از vLLM یا SGLang استفاده کنید. لطفاً به دستورالعمل‌ها مراجعه کنید:</p>
+<p>استفاده از ایمیج رسمی پیش‌ساخته vllm/vllm-openai:hy41-flash:</p>
+<p>docker run --gpus all \</p>
+<p>-p 8000:8000 \</p>
+<p>--ipc=host \</p>
+<p>-v ~/.cache/huggingface:/root/.cache/huggingface \</p>
+<p>vllm/vllm-openai:hy41-flash tencent/Hy4.1-flash-INT4 \</p>
+<p>--tensor-parallel-size 8 \</p>
+<p>--enable-expert-parallel \</p>
+<p>--speculative-config &#x27;{&quot;num_speculative_tokens&quot;:7,&quot;method&quot;:&quot;dfly&quot;}&#x27; \</p>
+<p>--attention-backend FLASHMLA_SPARSE \</p>
+<p>--tool-call-parser hy_v4 \</p>
+<p>--reasoning-parser hy_v4 \</p>
+<p>--enable-auto-tool-choice \</p>
+<p>--port 8000 \</p>
+<p>--served-model-name hy4.1-flash</p>
+<p>استفاده از ایمیج رسمی پیش‌ساخته lmsysorg/sglang:hy4.1-flash (چند معماری، x86 و Arm):</p>
+<p>docker pull lmsysorg/sglang:hy4.1-flash</p>
+<p>docker run --gpus all \</p>
+<p>-p 8000:8000 \</p>
+<p>--ipc=host \</p>
+<p>-v ~/.cache/huggingface:/root/.cache/huggingface \</p>
+<p>lmsysorg/sglang:hy4.1-flash \</p>
+<p>sglang serve \</p>
+<p>--trust-remote-code \</p>
+<p>--model-path tencent/Hy4.1-flash-INT4 \</p>
+<p>--tp 8 \</p>
+<p>--ep-size 2 \</p>
+<p>--speculative-algorithm DFLY \</p>
+<p>--speculative-dfly-block-size 8 \</p>
+<p>--reasoning-parser auto \</p>
+<p>--tool-call-parser auto \</p>
+<p>--host 0.0.0.0 \</p>
+<p>--port 8000</p>
+<p>مدل Hy4.1 flash یک خط لوله کامل برای تنظیم دقیق (finetuning) مدل ارائه می‌دهد. برای مستندات دقیق، لطفاً به راهنمای تنظیم دقیق (Finetuning Guide) مراجعه کنید.</p>
+<p>مدل Hy4.1 flash تحت مجوز Tencent Hy منتشر شده است. برای جزئیات به LICENSE مراجعه کنید.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
