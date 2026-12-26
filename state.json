@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.engadget.com/2300621/nifty-ways-reuse-old-laptop/",
-  "https://www.engadget.com/2300298/reason-xbox-controller-uses-aa-batteries/",
   "https://news.slashdot.org/story/26/11/01/0211213/amid-ai-bans-microsoft-and-openai-plan-a-joyful-hour-of-ai-for-kids?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "TheNextWeb=ed6fd69191671d1b32188b907fe81399",
   "hmBtRuVcUktD3Ao3BAnWfa",
@@ -2999,18 +2997,20 @@
   "https://www.theregister.com/a/5318410",
   "https://science.slashdot.org/story/26/12/26/1514230/nasas-curiosity-mars-rover-sets-record-for-longest-operating-surface-mission?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "tg:hacker_news_feed/135224",
-  "hn:51059526"
+  "hn:51059526",
+  "https://www.theregister.com/a/5318331",
+  "hn:51062008"
  ],
  "posted": {
   "viral": 1220,
-  "editorial": 1220
+  "editorial": 1221
  },
  "recent_labels": [
   "Tom's Hardware",
-  "Tom's Hardware",
   "Android Police",
   "Hacker News",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "The Register"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4809,35 +4809,23 @@
     "HARDWARE"
    ],
    "at": "2026-12-26T16:05:57.853606+00:00"
+  },
+  {
+   "title": "راهکارهای مهندسان برای جلوگیری از رفتارهای غیرمنتظره عامل‌های هوش مصنوعی",
+   "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+   "source": "The Register",
+   "label": "The Register",
+   "pool": "editorial",
+   "score": 0.4191,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-26T17:05:15.798656+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agent",
-    "agentic",
-    "analysis",
-    "artificial",
-    "built",
-    "chooses",
-    "coding",
-    "copilot",
-    "effort",
-    "every",
-    "first",
-    "fusion",
-    "here",
-    "index",
-    "models",
-    "ranked",
-    "reasoning",
-    "task",
-    "turn",
-    "workflow"
-   ],
-   "at": "2026-12-09T03:05:03.977087+00:00",
-   "url": "blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
-  },
   {
    "sig": [
     "career",
@@ -10256,49 +10244,27 @@
    ],
    "at": "2026-12-26T16:05:57.853606+00:00",
    "url": "github.com/maxgramser/homeassistant_espscreen"
+  },
+  {
+   "sig": [
+    "agents",
+    "bologna",
+    "creating",
+    "daughter",
+    "developers",
+    "going",
+    "keep",
+    "openai",
+    "rogue",
+    "share",
+    "turns",
+    "ways"
+   ],
+   "at": "2026-12-26T17:05:15.798656+00:00",
+   "url": "theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134953": [
-   177,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
-  "lobsters:tqjdmp": [
-   78,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
-  "lobsters:htfge9": [
-   25,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4y5bkymss27": [
-   32,
-   "2026-12-19T10:54:02.804829+00:00"
-  ],
-  "tg:hacker_news_feed/134954": [
-   158,
-   "2026-12-19T11:54:37.464793+00:00"
-  ],
-  "tg:hacker_news_feed/134956": [
-   153,
-   "2026-12-19T11:54:37.464793+00:00"
-  ],
-  "gh:google/GNM": [
-   329,
-   "2026-12-19T11:54:37.464793+00:00"
-  ],
-  "tg:hacker_news_feed/134958": [
-   157,
-   "2026-12-19T12:53:51.870696+00:00"
-  ],
-  "tg:hacker_news_feed/134959": [
-   165,
-   "2026-12-19T12:53:51.870696+00:00"
-  ],
-  "tg:hacker_news_feed/134960": [
-   159,
-   "2026-12-19T13:54:18.251226+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4zlp2e2wc2w": [
    111,
    "2026-12-19T13:54:18.251226+00:00"
@@ -12595,69 +12561,109 @@
    206,
    "2026-12-26T14:54:05.140003+00:00"
   ],
-  "gh:Thysrael/Horizon": [
-   1295,
-   "2026-12-26T15:54:06.587278+00:00"
-  ],
-  "tg:hacker_news_feed/135212": [
-   155,
-   "2026-12-26T15:54:06.587278+00:00"
-  ],
-  "tg:hacker_news_feed/135213": [
-   159,
-   "2026-12-26T15:54:06.587278+00:00"
-  ],
-  "tg:hacker_news_feed/135214": [
-   164,
-   "2026-12-26T15:54:06.587278+00:00"
-  ],
-  "hn:51058031": [
-   411,
-   "2026-12-26T15:54:06.587278+00:00"
-  ],
-  "tg:hacker_news_feed/135220": [
-   155,
-   "2026-12-26T15:54:06.587278+00:00"
-  ],
-  "gh:future-agi/future-agi": [
-   1180,
-   "2026-12-26T15:54:06.587278+00:00"
-  ],
   "hn:51059526": [
    244,
-   "2026-12-26T15:54:06.587278+00:00"
-  ],
-  "gh:0x0funky/agent-sprite-forge": [
-   519,
-   "2026-12-26T15:54:06.587278+00:00"
-  ],
-  "hn:51059804": [
-   273,
-   "2026-12-26T15:54:06.587278+00:00"
-  ],
-  "hn:51060623": [
-   529,
-   "2026-12-26T15:54:06.587278+00:00"
-  ],
-  "tg:hacker_news_feed/135222": [
-   154,
-   "2026-12-26T15:54:06.587278+00:00"
-  ],
-  "hn:51060935": [
-   131,
-   "2026-12-26T15:54:06.587278+00:00"
-  ],
-  "tg:hacker_news_feed/135223": [
-   157,
    "2026-12-26T15:54:06.587278+00:00"
   ],
   "tg:hacker_news_feed/135224": [
    151,
    "2026-12-26T15:54:06.587278+00:00"
   ],
+  "gh:Thysrael/Horizon": [
+   1295,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "tg:hacker_news_feed/135212": [
+   156,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "tg:hacker_news_feed/135213": [
+   160,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "tg:hacker_news_feed/135214": [
+   164,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "hn:51058031": [
+   436,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "tg:hacker_news_feed/135220": [
+   155,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "gh:future-agi/future-agi": [
+   698,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   519,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "hn:51059804": [
+   284,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "hn:51060623": [
+   693,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "tg:hacker_news_feed/135222": [
+   156,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "hn:51060935": [
+   159,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "tg:hacker_news_feed/135223": [
+   160,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5lg3layl2bi": [
-   110,
-   "2026-12-26T15:54:06.587278+00:00"
+   294,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "hn:51062875": [
+   105,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "hn:51062162": [
+   200,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "hn:51062125": [
+   249,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "hn:51062008": [
+   278,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "hn:51061973": [
+   256,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "hn:51061295": [
+   145,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "lobsters:12fja2": [
+   34,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "tg:hacker_news_feed/135227": [
+   151,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "gh:google/or-tools": [
+   247,
+   "2026-12-26T16:54:04.226812+00:00"
+  ],
+  "gh:sergebulaev/linkedin-skills": [
+   214,
+   "2026-12-26T16:54:04.226812+00:00"
   ]
  },
  "skips": {
@@ -12709,7 +12715,7 @@
   "The Hacker News": 54,
   "Latent Space": 8,
   "InfoQ": 22,
-  "The Register": 34,
+  "The Register": 35,
   "Phoronix": 34,
   "The Next Web": 39,
   "Android Police": 22,
@@ -12755,7 +12761,7 @@
   "The Hacker News": "2026-12-26T08:07:25.956110+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-26T06:05:09.635077+00:00",
-  "The Register": "2026-12-25T14:06:02.651860+00:00",
+  "The Register": "2026-12-26T17:05:15.798758+00:00",
   "Phoronix": "2026-12-26T02:05:03.110839+00:00",
   "The Next Web": "2026-12-24T05:04:55.783173+00:00",
   "Android Police": "2026-12-26T14:05:13.024191+00:00",
@@ -12781,20 +12787,6 @@
   "Hacker News Feed": "2026-12-26T16:05:57.853715+00:00"
  },
  "posts": {
-  "164": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "چرا ایجنت‌های هوش مصنوعی به جای کاربر به شرکت‌های سازنده خدمت می‌کنند",
-   "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-   "at": "2026-11-24T16:54:19.452529+00:00",
-   "votes": {},
-   "message_id": 1770,
-   "chat_id": -1004399820759
-  },
   "165": {
    "label": "404 Media",
    "pool": "viral",
@@ -18387,8 +18379,23 @@
    "votes": {},
    "message_id": 2173,
    "chat_id": -1004399820759
+  },
+  "564": {
+   "label": "The Register",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "راهکارهای مهندسان برای جلوگیری از رفتارهای غیرمنتظره عامل‌های هوش مصنوعی",
+   "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+   "at": "2026-12-26T16:54:05.874340+00:00",
+   "votes": {},
+   "message_id": 2174,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 564,
+ "next_post_id": 565,
  "last_update_id": 276814760
 }
