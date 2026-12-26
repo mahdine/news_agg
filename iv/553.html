@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معرفی قابلیت‌های جدید Amazon EBS: حجم‌های تطبیق‌پذیر و پشتیبانی از Multi-AZ</title>
+<meta name="description" content="AWS دو قابلیت جدید برای Amazon EBS معرفی کرده است: Adaptive Volumes (شامل gp3a و io2a) که هزینه‌ها را بر اساس داده‌های ذخیره‌شده واقعی محاسبه می‌کنند،…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="معرفی قابلیت‌های جدید Amazon EBS: حجم‌های تطبیق‌پذیر و پشتیبانی از Multi-AZ">
+<meta property="og:description" content="AWS دو قابلیت جدید برای Amazon EBS معرفی کرده است: Adaptive Volumes (شامل gp3a و io2a) که هزینه‌ها را بر اساس داده‌های ذخیره‌شده واقعی محاسبه می‌کنند،…">
+<meta property="og:url" content="https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://res.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/en/headerimage/generatedHeaderImage-1797174792261.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="معرفی قابلیت‌های جدید Amazon EBS: حجم‌های تطبیق‌پذیر و پشتیبانی از Multi-AZ">
+<meta name="twitter:description" content="AWS دو قابلیت جدید برای Amazon EBS معرفی کرده است: Adaptive Volumes (شامل gp3a و io2a) که هزینه‌ها را بر اساس داده‌های ذخیره‌شده واقعی محاسبه می‌کنند،…">
+<meta name="twitter:image" content="https://res.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/en/headerimage/generatedHeaderImage-1797174792261.jpg">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://res.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/en/headerimage/generatedHeaderImage-1797174792261.jpg" alt="" loading="lazy">
+<h1>معرفی قابلیت‌های جدید Amazon EBS: حجم‌های تطبیق‌پذیر و پشتیبانی از Multi-AZ</h1>
+<p class="meta">InfoQ  ·  2026-12-26</p>
+<p>AWS دو قابلیت جدید برای Amazon EBS معرفی کرده است: Adaptive Volumes (شامل gp3a و io2a) که هزینه‌ها را بر اساس داده‌های ذخیره‌شده واقعی محاسبه می‌کنند، نه ظرفیت تخصیص‌یافته. این ویژگی باعث کاهش هزینه‌های ذخیره‌سازی برای حجم‌های کم‌کاربرد می‌شود، در حالی که ویژگی‌های عملکردی مشابه نسخه‌های gp3 و io2 خود را حفظ می‌کنند. حجم‌های Multi-AZ نیز داده‌ها را به‌صورت همگام (Synchronous) در دو Availability Zone تکثیر می‌کنند که در صورت بروز خرابی (Failover)، از دست رفتن داده‌ها را به صفر می‌رساند.</p>
+<p>هر دو قابلیت جدید از APIهای موجود EBS پشتیبانی می‌کنند، اما با یکدیگر سازگار نیستند؛ چرا که قابلیت Multi-AZ در حال حاضر تنها برای حجم‌های gp3 و io2 در دسترس است. AWS ادعا می‌کند که برای حجم‌های gp3a بزرگ‌تر از ۲۵۰ گیگابایت، تا ۵۰ درصد و برای io2a در مقایسه با io2، تا ۲۵ درصد صرفه‌جویی در هزینه‌های ذخیره‌سازی ایجاد می‌شود. میزان مصرف واقعی را می‌توان از طریق معیار جدید CloudWatch با نام VolumeConsumedBytes نظارت کرد. قابلیت TRIM به‌صورت پیش‌فرض در حجم‌های جدید فعال است، اما برای حجم‌های موجود، یک‌بار جدا کردن (Detach) و اتصال مجدد (Reattach) برای اعمال آن ضروری است. آزادسازی فضا همچنین به پشتیبانی و پیکربندی TRIM/discard در سطح سیستم‌عامل، مانند اجرای دوره‌ای fstrim در لینوکس، بستگی دارد.</p>
+<p>در مقاله‌ای تکمیلی در وب‌سایت All Things Distributed، مارک اولسون (Marc Olson)، مهندس ارشد در AWS، مهندسی پشت Adaptive Volumes و چگونگی بهبود زیرساخت EBS در طول یک دهه، از جمله پارتیشن‌بندی ذخیره‌سازی، Block Express و پشتیبانی از TRIM را شرح می‌دهد که امکان صدور صورت‌حساب بر اساس میزان مصرف را فراهم کرده است. او همچنین توضیح می‌دهد که چگونه آزادسازی فایل‌سیستم (Filesystem deallocation) به EBS اجازه می‌دهد تا هنگام حذف داده‌ها توسط برنامه‌ها، فضا را بازیابی کند:</p>
+<p>ترتیب‌بندی بین سروری و نشانگرهای حذف (Tombstones) در اسنپ‌شات‌ها جزئیاتی هستند که کسی آن‌ها را نمی‌بیند، اما همین موارد باعث می‌شوند که آزادسازی فضا از سطح فایل‌سیستم تا S3 قابل‌اعتماد باشد. ما TRIM را برای تمام حجم‌ها، نه فقط Adaptive Volumes، در دسترس قرار دادیم تا هر حجمی بتواند از صرفه‌جویی‌های ناشی از اسنپ‌شات بهره‌مند شود.</p>
+<p>هر دو اطلاعیه با واکنش اولیه محتاطانه اما مثبتی روبرو شده‌اند و بیشتر بحث‌ها بر روی Adaptive Volumes، به‌ویژه مدل قیمت‌گذاری مبتنی بر مصرف، صرفه‌جویی‌های احتمالی در هزینه‌ها و تفاوت‌های عملکرد پایه در مقایسه با حجم‌های استاندارد gp3 متمرکز بوده است. دیمین گالاگر (Damien Gallagher)، مهندس ارشد در Brightbeam، در مقاله خود با عنوان «حجم‌های EBS Multi-AZ: تکثیر همگام بین‌منطقه‌ای برای gp3 و io2» می‌نویسد:</p>
+<p>اگر سرورهای دارای وضعیت (Stateful) را روی EC2 اجرا می‌کنید که در آن قطعی یک AZ بدترین اتفاق ممکن است، این موضوع اهمیت دارد. پایگاه‌های داده دارای مجوز، برنامه‌های قدیمی و هر چیزی که بدون نیاز به پایگاه داده خوشه‌ای به RPO صفر نیاز دارد را در نظر بگیرید.</p>
+<p>در یک رشته گفتگو در Reddit، کاربری با نام globalnamespace نظر می‌دهد:</p>
+<p>آن‌ها به ۲۵۰ گیگابایت اشاره می‌کنند و این در واقع نقطه سر‌به‌سر اولیه در مقایسه با gp3 برای درایوهای خالی است، اما تا زمانی که به ۵۰۰ گیگابایت و بالاتر نرسد و تخفیف ۲۸ درصدی (با همان IOPS) اعمال نشود، واقعاً رقابتی نمی‌شود.</p>
+<p>ساکی سینگ (Suky Singh)، مدیر استراتژی هزینه FinOps و هوش مصنوعی در HSBC، می‌گوید:</p>
+<p>پرداخت هزینه برای داده‌هایی که ذخیره می‌کنید، به‌جای حجمی که تخصیص داده‌اید، یکی از قدیمی‌ترین منابع هدررفت در فضای ابری را از بین می‌برد: دیسک‌های بیش‌ازحد بزرگی که فقط برای احتیاط خریداری می‌شدند. اکنون پرسش FinOps به سمت رشد تغییر جهت می‌دهد.</p>
+<p>کوری کوین (Corey Quinn)، اقتصاددان ارشد ابری در The Duckbill Group، در مقاله خود با عنوان «جمع‌بندی re:Invent» می‌افزاید:</p>
+<p>حجم‌های EBS اکنون چندمنطقه‌ای (Multi-AZ) هستند و یک نسخه تطبیق‌پذیر دارند که AWS در توضیح هزینه‌های آن عملکرد بسیار ضعیفی داشته است.</p>
+<p>EBS تنها سرویس ذخیره‌سازی نبود که در طول رویداد re:Invent به‌روزرسانی دریافت کرد. در بخش ذخیره‌سازی شیء (Object Storage)، سرویس S3 Tables امکان دریافت مستقیم جریان داده (Streaming ingestion) را از طریق API جدید PutRows اضافه کرد، در حالی که S3 Files پشتیبانی خود را برای عامل‌های در حال اجرا در Bedrock AgentCore Runtime و AWS Lambda MicroVMs، بدون نیاز به پیکربندی VPC، گسترش داد.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
