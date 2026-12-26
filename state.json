@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50324533",
-  "pqGUeS3JqdySdVQSdiffMX",
   "hn:50326118",
   "hn:50327058",
   "xAK52oucTqhesTykiUBhsU",
@@ -2999,18 +2997,20 @@
   "2mwAU8nyPzbf2rqtxB235R",
   "https://www.techspot.com/news/115078-modders-get-doom-3-running-30fps-3d-printer.html",
   "NULvvLiUUKJWZtJti9DV8D",
-  "https://www.phoronix.com/news/Mediated-vGPU-Driver-No"
+  "https://www.phoronix.com/news/Mediated-vGPU-Driver-No",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5l6xlkekl2c",
+  "https://www.androidpolice.com/do-you-need-an-ai-agent/"
  ],
  "posted": {
   "viral": 1218,
-  "editorial": 1219
+  "editorial": 1220
  },
  "recent_labels": [
-  "GitHub Trending",
   "Hacker News Feed",
   "Hacker News Feed",
   "Tom's Hardware",
-  "Tom's Hardware"
+  "Tom's Hardware",
+  "Android Police"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4768,21 +4768,23 @@
     "LINUX"
    ],
    "at": "2026-12-26T13:05:07.228836+00:00"
+  },
+  {
+   "title": "ظهور ایجنت‌های هوش مصنوعی برای انجام خودکار وظایف روزمره کاربران",
+   "url": "https://www.androidpolice.com/do-you-need-an-ai-agent/",
+   "source": "Android Police",
+   "label": "Android Police",
+   "pool": "editorial",
+   "score": 0.19705,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-26T14:05:13.024056+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "accessed",
-    "australia",
-    "customers",
-    "data",
-    "hacked",
-    "post"
-   ],
-   "at": "2026-12-08T17:05:31.964419+00:00",
-   "url": "nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve"
-  },
   {
    "sig": [
     "1.1b",
@@ -10216,17 +10218,23 @@
    ],
    "at": "2026-12-26T13:05:07.228836+00:00",
    "url": "tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project"
+  },
+  {
+   "sig": [
+    "agents",
+    "bot",
+    "dots",
+    "duet",
+    "grok",
+    "heck",
+    "muse",
+    "need"
+   ],
+   "at": "2026-12-26T14:05:13.024056+00:00",
+   "url": "androidpolice.com/do-you-need-an-ai-agent"
   }
  ],
  "snapshots": {
-  "hn:50957204": [
-   461,
-   "2026-12-19T08:54:20.987624+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4xvfnxcog2c": [
-   159,
-   "2026-12-19T08:54:20.987624+00:00"
-  ],
   "hn:50957183": [
    73,
    "2026-12-19T08:54:20.987624+00:00"
@@ -12563,61 +12571,69 @@
    213,
    "2026-12-26T11:54:02.522010+00:00"
   ],
-  "gh:Thysrael/Horizon": [
-   1295,
-   "2026-12-26T12:54:10.262539+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
    593,
-   "2026-12-26T12:54:10.262539+00:00"
-  ],
-  "tg:hacker_news_feed/135208": [
-   161,
-   "2026-12-26T12:54:10.262539+00:00"
-  ],
-  "hn:51056347": [
-   290,
-   "2026-12-26T12:54:10.262539+00:00"
-  ],
-  "tg:hacker_news_feed/135212": [
-   152,
-   "2026-12-26T12:54:10.262539+00:00"
-  ],
-  "tg:hacker_news_feed/135213": [
-   158,
-   "2026-12-26T12:54:10.262539+00:00"
-  ],
-  "tg:hacker_news_feed/135214": [
-   163,
-   "2026-12-26T12:54:10.262539+00:00"
-  ],
-  "hn:51056627": [
-   148,
    "2026-12-26T12:54:10.262539+00:00"
   ],
   "hn:51056331": [
    73,
    "2026-12-26T12:54:10.262539+00:00"
   ],
-  "hn:51058031": [
+  "gh:Thysrael/Horizon": [
+   1295,
+   "2026-12-26T13:54:04.794123+00:00"
+  ],
+  "tg:hacker_news_feed/135208": [
+   161,
+   "2026-12-26T13:54:04.794123+00:00"
+  ],
+  "hn:51056347": [
    292,
-   "2026-12-26T12:54:10.262539+00:00"
+   "2026-12-26T13:54:04.794123+00:00"
+  ],
+  "tg:hacker_news_feed/135212": [
+   153,
+   "2026-12-26T13:54:04.794123+00:00"
+  ],
+  "tg:hacker_news_feed/135213": [
+   158,
+   "2026-12-26T13:54:04.794123+00:00"
+  ],
+  "tg:hacker_news_feed/135214": [
+   163,
+   "2026-12-26T13:54:04.794123+00:00"
+  ],
+  "hn:51056627": [
+   164,
+   "2026-12-26T13:54:04.794123+00:00"
+  ],
+  "hn:51058031": [
+   353,
+   "2026-12-26T13:54:04.794123+00:00"
   ],
   "tg:hacker_news_feed/135220": [
-   152,
-   "2026-12-26T12:54:10.262539+00:00"
+   153,
+   "2026-12-26T13:54:04.794123+00:00"
   ],
   "gh:future-agi/future-agi": [
    1180,
-   "2026-12-26T12:54:10.262539+00:00"
+   "2026-12-26T13:54:04.794123+00:00"
   ],
   "hn:51059526": [
-   87,
-   "2026-12-26T12:54:10.262539+00:00"
+   149,
+   "2026-12-26T13:54:04.794123+00:00"
   ],
   "gh:0x0funky/agent-sprite-forge": [
    519,
-   "2026-12-26T12:54:10.262539+00:00"
+   "2026-12-26T13:54:04.794123+00:00"
+  ],
+  "hn:51059804": [
+   221,
+   "2026-12-26T13:54:04.794123+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5l6xlkekl2c": [
+   252,
+   "2026-12-26T13:54:04.794123+00:00"
   ]
  },
  "skips": {
@@ -12628,7 +12644,7 @@
   "Lobsters": 11,
   "Hacker News": 97,
   "The Next Web": 2,
-  "404 Media": 41,
+  "404 Media": 42,
   "Emily M. Bender": 13,
   "Simon Willison": 4,
   "Xe Iaso": 10,
@@ -12672,7 +12688,7 @@
   "The Register": 34,
   "Phoronix": 34,
   "The Next Web": 39,
-  "Android Police": 21,
+  "Android Police": 22,
   "Ars Technica": 2,
   "Simon Willison": 9,
   "Simon Willison RSS": 9,
@@ -12718,7 +12734,7 @@
   "The Register": "2026-12-25T14:06:02.651860+00:00",
   "Phoronix": "2026-12-26T02:05:03.110839+00:00",
   "The Next Web": "2026-12-24T05:04:55.783173+00:00",
-  "Android Police": "2026-12-20T05:04:55.453522+00:00",
+  "Android Police": "2026-12-26T14:05:13.024191+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-23T13:05:43.980666+00:00",
   "Simon Willison RSS": "2026-12-26T07:05:40.105970+00:00",
@@ -12741,21 +12757,6 @@
   "Hacker News Feed": "2026-12-26T10:54:26.755029+00:00"
  },
  "posts": {
-  "161": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "BROWSER",
-    "LINUX"
-   ],
-   "title": "اجرای سریع برنامه‌های گرافیکی و لینوکس در مرورگر با WebAssembly",
-   "url": "https://fzakaria.com/2026/11/23/2035-came-early",
-   "at": "2026-11-24T12:56:09.500556+00:00",
-   "votes": {},
-   "message_id": 1767,
-   "chat_id": -1004399820759
-  },
   "162": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18346,8 +18347,23 @@
    "votes": {},
    "message_id": 2170,
    "chat_id": -1004399820759
+  },
+  "561": {
+   "label": "Android Police",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "ظهور ایجنت‌های هوش مصنوعی برای انجام خودکار وظایف روزمره کاربران",
+   "url": "https://www.androidpolice.com/do-you-need-an-ai-agent/",
+   "at": "2026-12-26T13:54:17.048861+00:00",
+   "votes": {},
+   "message_id": 2171,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 561,
+ "next_post_id": 562,
  "last_update_id": 276814760
 }
