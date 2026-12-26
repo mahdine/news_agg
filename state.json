@@ -1,7 +1,5 @@
 {
  "seen": [
-  "TheNextWeb=b708f85c768788e880f5e18596ff39ee",
-  "https://9to5mac.com/?p=1076869",
   "https://yro.slashdot.org/story/26/10/31/0250246/college-students-are-pushing-colleges-to-de-flock?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://simonwillison.net/2026/Nov/1/kyle-kingsbury/",
   "hn:50324533",
@@ -2999,18 +2997,20 @@
   "gh:google-gemini/demolab",
   "tg:hacker_news_feed/135218",
   "tg:hacker_news_feed/135217",
-  "gh:meta/astryx"
+  "gh:meta/astryx",
+  "2mwAU8nyPzbf2rqtxB235R",
+  "https://www.techspot.com/news/115078-modders-get-doom-3-running-30fps-3d-printer.html"
  ],
  "posted": {
   "viral": 1218,
-  "editorial": 1217
+  "editorial": 1218
  },
  "recent_labels": [
-  "Simon Willison RSS",
   "The Hacker News",
   "GitHub Trending",
   "Hacker News Feed",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4742,26 +4742,22 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-26T10:54:26.754909+00:00"
+  },
+  {
+   "title": "اجرای بازی‌های کلاسیک روی پرینتر سه‌بعدی با فریم‌ور جدید",
+   "url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.2607,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-26T12:04:58.190808+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agents",
-    "any",
-    "articles",
-    "give",
-    "ilands",
-    "money",
-    "pitching",
-    "things",
-    "viral",
-    "wants",
-    "weird"
-   ],
-   "at": "2026-12-08T15:08:37.531522+00:00",
-   "url": "404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money"
-  },
   {
    "sig": [
     "across",
@@ -10180,6 +10176,35 @@
    ],
    "at": "2026-12-26T10:54:26.754909+00:00",
    "url": "thelibre.news/a-proposal-for-a-new-kde-styling-system"
+  },
+  {
+   "sig": [
+    "30fps",
+    "3dbenchy",
+    "arm",
+    "built-in",
+    "controller",
+    "diablo",
+    "different",
+    "display",
+    "doom",
+    "fps",
+    "gpu",
+    "iii",
+    "kind",
+    "mali-g52",
+    "modders",
+    "playable",
+    "powers",
+    "printer",
+    "quake",
+    "running",
+    "snapmaker",
+    "usb",
+    "via"
+   ],
+   "at": "2026-12-26T12:04:58.190808+00:00",
+   "url": "tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller"
   }
  ],
  "snapshots": {
@@ -12433,7 +12458,7 @@
   ],
   "gh:Thysrael/Horizon": [
    950,
-   "2026-12-26T04:54:28.957140+00:00"
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "tg:hacker_news_feed/135199": [
    169,
@@ -12521,63 +12546,63 @@
   ],
   "tg:hacker_news_feed/135206": [
    155,
-   "2026-12-26T10:54:23.577418+00:00"
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
-   585,
-   "2026-12-26T10:54:23.577418+00:00"
+   591,
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "hn:51055600": [
-   304,
-   "2026-12-26T10:54:23.577418+00:00"
+   309,
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "tg:hacker_news_feed/135208": [
    161,
-   "2026-12-26T10:54:23.577418+00:00"
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "hn:51056347": [
-   285,
-   "2026-12-26T10:54:23.577418+00:00"
+   288,
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "tg:hacker_news_feed/135212": [
    152,
-   "2026-12-26T10:54:23.577418+00:00"
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "tg:hacker_news_feed/135213": [
    157,
-   "2026-12-26T10:54:23.577418+00:00"
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "tg:hacker_news_feed/135214": [
-   161,
-   "2026-12-26T10:54:23.577418+00:00"
+   162,
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "hn:51055742": [
-   197,
-   "2026-12-26T10:54:23.577418+00:00"
+   213,
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "tg:hacker_news_feed/135217": [
    162,
    "2026-12-26T10:54:23.577418+00:00"
   ],
   "hn:51056627": [
-   129,
-   "2026-12-26T10:54:23.577418+00:00"
+   134,
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "hn:51056331": [
-   68,
-   "2026-12-26T10:54:23.577418+00:00"
+   70,
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "hn:51058031": [
-   151,
-   "2026-12-26T10:54:23.577418+00:00"
+   227,
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "tg:hacker_news_feed/135220": [
    151,
-   "2026-12-26T10:54:23.577418+00:00"
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "gh:future-agi/future-agi": [
    1180,
-   "2026-12-26T10:54:23.577418+00:00"
+   "2026-12-26T11:54:02.522010+00:00"
   ],
   "gh:meta/astryx": [
    271,
@@ -12624,7 +12649,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 21,
   "Lobsters": 37,
-  "Tom's Hardware": 53,
+  "Tom's Hardware": 54,
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
@@ -12670,7 +12695,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-23T15:06:06.697859+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-25T15:05:13.620449+00:00",
+  "Tom's Hardware": "2026-12-26T12:04:58.190920+00:00",
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
@@ -12705,20 +12730,6 @@
   "Hacker News Feed": "2026-12-26T10:54:26.755029+00:00"
  },
  "posts": {
-  "159": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "HARDWARE"
-   ],
-   "title": "ساخت مدارات FPGA با استفاده از زبان برنامه‌نویسی Elixir",
-   "url": "https://github.com/elixir-hls/elixir-hls",
-   "at": "2026-11-24T10:53:56.048999+00:00",
-   "votes": {},
-   "message_id": 1765,
-   "chat_id": -1004399820759
-  },
   "160": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18309,8 +18320,22 @@
    "votes": {},
    "message_id": 2168,
    "chat_id": -1004399820759
+  },
+  "559": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "اجرای بازی‌های کلاسیک روی پرینتر سه‌بعدی با فریم‌ور جدید",
+   "url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
+   "at": "2026-12-26T11:54:05.311264+00:00",
+   "votes": {},
+   "message_id": 2169,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 559,
+ "next_post_id": 560,
  "last_update_id": 276814760
 }
