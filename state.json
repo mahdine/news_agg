@@ -1,10 +1,5 @@
 {
  "seen": [
-  "TheNextWeb=795ad40839eecf2bc05dbc4c7b6d1c25",
-  "663369f7f554f4ca4bded921",
-  "CDwEQQdy3XFNBgtknNG9Dg",
-  "gcyJkc6Wiha9qcEfoFM6DA",
-  "hn:50326099",
   "https://www.engadget.com/2300277/which-android-closest-to-iphone-18-pro-max/",
   "dW4RYtyCGt5E6nmd6qJ4KN",
   "Ek4r3jt56uATcdLLPiRxXc",
@@ -2999,17 +2994,22 @@
   "hn:51053188",
   "tg:hacker_news_feed/135205",
   "https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "tg:hacker_news_feed/135210"
+  "tg:hacker_news_feed/135210",
+  "https://www.theregister.com/a/5311224",
+  "https://hardware.slashdot.org/story/26/12/23/1744222/former-acorn-bigwig-on-taking-the-bbc-micro-to-market?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "DfuEdXHxRCsCPVL47LoLBe",
+  "tg:hacker_news_feed/135211",
+  "hn:51052301"
  ],
  "posted": {
-  "viral": 1214,
+  "viral": 1215,
   "editorial": 1214
  },
  "recent_labels": [
-  "Hacker News Feed",
   "404 Media",
   "Phoronix",
   "Hi-Tech Mail",
+  "Hacker News Feed",
   "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
@@ -4653,22 +4653,21 @@
     "HARDWARE"
    ],
    "at": "2026-12-26T04:06:24.843758+00:00"
+  },
+  {
+   "title": "پروژه‌های چالش‌برانگیز برای تقویت مهارت‌های برنامه‌نویسی",
+   "url": "https://austinhenley.com/blog/challengingprojects.html",
+   "source": "Austinhenley",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.47807,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-26T05:07:00.495361+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "codec",
-    "custom",
-    "finding",
-    "rce",
-    "video",
-    "zero-day",
-    "zoom"
-   ],
-   "at": "2026-12-08T08:05:12.500877+00:00",
-   "url": "mrbruh.com/zoom"
-  },
   {
    "sig": [
     "building",
@@ -10072,13 +10071,21 @@
    ],
    "at": "2026-12-26T04:06:24.843758+00:00",
    "url": "github.com/1c3d1v3r/c-portify"
+  },
+  {
+   "sig": [
+    "challenging",
+    "every",
+    "programmer",
+    "projects",
+    "should",
+    "try"
+   ],
+   "at": "2026-12-26T05:07:00.495361+00:00",
+   "url": "austinhenley.com/blog/challengingprojects"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134945": [
-   192,
-   "2026-12-19T05:54:34.926292+00:00"
-  ],
   "tg:hacker_news_feed/134948": [
    165,
    "2026-12-19T05:54:34.926292+00:00"
@@ -12359,60 +12366,8 @@
    171,
    "2026-12-26T02:53:57.841871+00:00"
   ],
-  "gh:Thysrael/Horizon": [
-   950,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "gh:google-gemini/demolab": [
-   870,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "gh:Gamer92000/echo-dot-assist": [
-   281,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "gh:BerriAI/litellm": [
-   271,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
   "tg:hacker_news_feed/135197": [
    172,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "tg:hacker_news_feed/135199": [
-   168,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "hn:51053961": [
-   99,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "hn:51052363": [
-   155,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "hn:51052301": [
-   298,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "hn:51051998": [
-   167,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "hn:51051982": [
-   94,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "hn:51051890": [
-   92,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "hn:51051835": [
-   95,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "hn:51051509": [
-   149,
    "2026-12-26T03:53:58.551927+00:00"
   ],
   "hn:51051252": [
@@ -12427,60 +12382,116 @@
    38,
    "2026-12-26T03:53:58.551927+00:00"
   ],
-  "tg:hacker_news_feed/135200": [
-   174,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "tg:hacker_news_feed/135202": [
-   161,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "tg:hacker_news_feed/135206": [
-   152,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
-   446,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5j4qknqza2p": [
-   90,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5j7yzanpc2c": [
-   229,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "hn:51055600": [
-   231,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "hn:51051727": [
-   60,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "tg:hacker_news_feed/135208": [
-   152,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "hn:51056347": [
-   227,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "hn:51052017": [
-   71,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
   "tg:hacker_news_feed/135210": [
    151,
    "2026-12-26T03:53:58.551927+00:00"
+  ],
+  "gh:Thysrael/Horizon": [
+   950,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "gh:google-gemini/demolab": [
+   870,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "gh:Gamer92000/echo-dot-assist": [
+   281,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "gh:BerriAI/litellm": [
+   271,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "tg:hacker_news_feed/135199": [
+   169,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "hn:51053961": [
+   101,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "hn:51052363": [
+   173,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "hn:51052301": [
+   314,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "hn:51051998": [
+   178,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "hn:51051982": [
+   96,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "hn:51051890": [
+   96,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "hn:51051835": [
+   109,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "hn:51051509": [
+   152,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "tg:hacker_news_feed/135200": [
+   174,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "tg:hacker_news_feed/135202": [
+   161,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "tg:hacker_news_feed/135206": [
+   154,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
+   472,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5j4qknqza2p": [
+   92,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5j7yzanpc2c": [
+   230,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "hn:51055600": [
+   255,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "hn:51051727": [
+   61,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "tg:hacker_news_feed/135208": [
+   155,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "hn:51056347": [
+   255,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "hn:51052017": [
+   72,
+   "2026-12-26T04:54:28.957140+00:00"
+  ],
+  "tg:hacker_news_feed/135211": [
+   150,
+   "2026-12-26T04:54:28.957140+00:00"
   ]
  },
  "skips": {
   "Tom's Hardware": 13,
   "Article 19": 2,
   "Wired": 38,
-  "TechRadar": 11,
+  "TechRadar": 12,
   "Lobsters": 11,
   "Hacker News": 97,
   "The Next Web": 2,
@@ -12493,7 +12504,7 @@
   "vc.ru": 4,
   "Hi-Tech Mail": 12,
   "Slashdot": 9,
-  "The Register": 13,
+  "The Register": 14,
   "Google AI": 1,
   "Neowin": 2,
   "TechSpot": 2,
@@ -12548,7 +12559,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 57,
-  "Hacker News Feed": 145
+  "Hacker News Feed": 146
  },
  "last_post": {
   "Engadget": "2026-12-24T09:05:20.212777+00:00",
@@ -12594,24 +12605,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-25T11:05:02.401259+00:00",
-  "Hacker News Feed": "2026-12-26T04:06:24.843851+00:00"
+  "Hacker News Feed": "2026-12-26T05:07:00.495502+00:00"
  },
  "posts": {
-  "152": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "RUST",
-    "OPENSOURCE"
-   ],
-   "title": "انتشار فریم‌ورک رابط کاربری GPUI برای زبان Rust",
-   "url": "https://github.com/zed-industries/gpui",
-   "at": "2026-11-24T03:54:11.394763+00:00",
-   "votes": {},
-   "message_id": 1758,
-   "chat_id": -1004399820759
-  },
   "153": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18204,8 +18200,21 @@
    "votes": {},
    "message_id": 2161,
    "chat_id": -1004399820759
+  },
+  "552": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "پروژه‌های چالش‌برانگیز برای تقویت مهارت‌های برنامه‌نویسی",
+   "url": "https://austinhenley.com/blog/challengingprojects.html",
+   "at": "2026-12-26T04:56:05.094762+00:00",
+   "votes": {},
+   "message_id": 2162,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 552,
+ "next_post_id": 553,
  "last_update_id": 276814760
 }
