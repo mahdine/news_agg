@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معرفی ابزار مدیریت بسته nami برای لینوکس و macOS</title>
+<meta name="description" content="مدیریت اعلانی (Declarative) برای Linux و macOS.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="معرفی ابزار مدیریت بسته nami برای لینوکس و macOS">
+<meta property="og:description" content="مدیریت اعلانی (Declarative) برای Linux و macOS.">
+<meta property="og:url" content="https://namios.dev/#">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://namios.dev/og/nami-2.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="معرفی ابزار مدیریت بسته nami برای لینوکس و macOS">
+<meta name="twitter:description" content="مدیریت اعلانی (Declarative) برای Linux و macOS.">
+<meta name="twitter:image" content="https://namios.dev/og/nami-2.png">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://namios.dev/og/nami-2.png" alt="" loading="lazy">
+<h1>معرفی ابزار مدیریت بسته nami برای لینوکس و macOS</h1>
+<p class="meta">Hacker News  ·  2026-12-26</p>
+<p>مدیریت اعلانی (Declarative) برای Linux و macOS.</p>
+<p>بسته‌ها، فایل‌های پیکربندی (dotfiles)، محیط و سرویس‌ها، همگی در یک فایل تعریف می‌شوند.</p>
+<p>nami چه ارتباطی با Nix دارد؟ nami یک مدیر بسته مستقل است که با زبان Rust نوشته شده و زبان اختصاصی خود را برای فایل‌های شما دارد. nixpkgs یکی از منابع آن است، در کنار Flathub، Homebrew، AUR و مخازن زبان‌های برنامه‌نویسی. nami بسته‌های آماده‌ی nixpkgs را نصب می‌کند و به Nix یا زبان Nix وابستگی ندارد.</p>
+<p>محدودیت‌های نسخه</p>
+<p>باینری‌های از پیش ساخته‌شده با وابستگی‌های ایزوله.</p>
+<p>$ nami install firefox</p>
+<p>✓ نصب شد: firefox 160.0 · در user.nami شما · از لانچر باز می‌شود</p>
+<p>$ nami install python3@3.12  # جدیدترین نسخه 3.12.x</p>
+<p>منابع بسته</p>
+<p>از nixpkgs، ripgrep</p>
+<p>از flathub، com.spotify.Client</p>
+<p>از cask، visual-studio-code</p>
+<p>از formula، yt-dlp</p>
+<p>از appstore، xcode</p>
+<p>از github.com/ada/tools، lint</p>
+<p>از aur، google-chrome</p>
+<p>از pypi، ruff</p>
+<p>از ./packages، zed…</p>
+<p>- nixpkgs: ۱۵۴,۸۷۵ بسته</p>
+<p>- Flathub: ۳,۴۲۵ اپلیکیشن</p>
+<p>- Homebrew: فرمول‌ها و ۷,۱۱۱ اپلیکیشن مک</p>
+<p>- App Store: اپلیکیشن‌های مک شما</p>
+<p>- Community: تست‌شده در هر تغییر</p>
+<p>- AUR: ۱۳۱,۵۴۴ بسته لینوکس</p>
+<p>- Registries: PyPI، npm، crates.io و موارد دیگر</p>
+<p>- GitHub releases: همیشه جدیدترین نسخه لینوکس</p>
+<p>- Downloads: فایل‌های .deb، .rpm و AppImage</p>
+<p>تعامل عالی با انسان‌ها و عامل‌های هوشمند.</p>
+<p>// در یک مک</p>
+<p>from nixpkgs import ripgrep</p>
+<p>from cask import visual-studio-code</p>
+<p>from formula import blueutil</p>
+<p>from appstore import xcode</p>
+<p>user ada {</p>
+<p>packages {</p>
+<p>ripgrep</p>
+<p>visual-studio-code</p>
+<p>blueutil</p>
+<p>xcode</p>
+<p>}</p>
+<p>}</p>
+<p>یک فایل اعلانی</p>
+<p>بسته‌ها، نام‌های مستعار (aliases)، محیط و تنظیمات دسکتاپ. متن ساده، با قابلیت نسخه‌گذاری در git.</p>
+<p>مشاهده زبان nami</p>
+<p>// تنظیمات شما، روی هر کامپیوتر</p>
+<p>from nixpkgs import helix</p>
+<p>from aur import google-chrome</p>
+<p>user ada {</p>
+<p>packages {</p>
+<p>helix</p>
+<p>google-chrome</p>
+<p>}</p>
+<p>aliases {</p>
+<p>ll &quot;ls -l&quot;</p>
+<p>}</p>
+<p>environment {</p>
+<p>EDITOR &quot;hx&quot;</p>
+<p>}</p>
+<p>settings {</p>
+<p>org.gnome.desktop.interface {</p>
+<p>color-scheme &quot;prefer-dark&quot;</p>
+<p>}</p>
+<p>}</p>
+<p>}</p>
+<p>مدیریت Dotfile</p>
+<p>فایل‌های موجود در home/ به همان مسیر در دایرکتوری خانگی شما لینک (symlink) می‌شوند.</p>
+<p>├── user.nami       # اپلیکیشن‌های شما</p>
+<p>└── home/           # لینک‌شده به محل مربوطه</p>
+<p>├── .gitconfig</p>
+<p>├── .zshrc</p>
+<p>└── .config/</p>
+<p>├── helix/config.toml</p>
+<p>└── zed/settings.json</p>
+<p>$ nami home adopt ~/.gitconfig ~/.config/helix</p>
+<p>✓ ۲ فایل اکنون در تنظیمات شما قرار گرفت</p>
+<p>بازگشت اتمیک (Atomic rollback)</p>
+<p>هر تغییر یک نسل (generation) ایجاد می‌کند. بازگشت (rollback) با تغییر یک symlink انجام می‌شود.</p>
+<p>$ nami history</p>
+<p>● 4  همین الان    + vlc  · در حال استفاده</p>
+<p>3  دیروز        + gimp</p>
+<p>2  هفته پیش     + firefox, ripgrep</p>
+<p>$ nami undo</p>
+<p>− vlc 3.0.24</p>
+<p>✓ بازگشت به تغییر ۳ · user.nami و nami.lock بازیابی شدند</p>
+<p>محیط‌های پروژه</p>
+<p>ابزارها، وظایف و سرویس‌ها به تفکیک دایرکتوری، که در nami.lock پین شده‌اند.</p>
+<p>// project.nami، در پوشه پروژه</p>
+<p>from nixpkgs import nodejs</p>
+<p>from ./services import postgres</p>
+<p>project shop {</p>
+<p>packages {</p>
+<p>nodejs 22</p>
+<p>}</p>
+<p>tasks {</p>
+<p>test &quot;npm test&quot;</p>
+<p>dev &quot;npm run dev&quot;</p>
+<p>}</p>
+<p>services {</p>
+<p>postgres</p>
+<p>}</p>
+<p>}</p>
+<p>$ cd shop &amp;&amp; nami shell</p>
+<p>$ nami run test</p>
+<p>nami bundle</p>
+<p>فایل‌های اجرایی تک‌فایلی</p>
+<p>شامل تمام وابستگی‌ها، تا سطح glibc. به‌روزرسانی‌های دلتای امضاشده.</p>
+<p>اطلاعات بیشتر درباره nami bundle</p>
+<p>- Ubuntu 20.04</p>
+<p>- Ubuntu 24.04</p>
+<p>- Debian 12</p>
+<p>- Fedora 45</p>
+<p>- Arch Linux</p>
+<p>- openSUSE</p>
+<p>- Linux Mint 22.3</p>
+<p>- namiOS</p>
+<p>همگام‌سازی چند-میزبانه (Multi-host sync)</p>
+<p>پیکربندی از طریق یک مخزن git تکثیر می‌شود.</p>
+<p>+ blender github:ada/nami-config + blender</p>
+<p>کلاینت گرافیکی</p>
+<p>لینوکس و macOS. ویرایش همان فایل‌ها.</p>
+<p>ابزارهایی که جایگزین می‌کند:</p>
+<p>apt, dnf, pacman, Flatpak, Homebrew -&gt; nami install</p>
+<p>PPAs, building it yourself -&gt; firefox 150</p>
+<p>nvm, pyenv, rbenv, asdf, mise, devbox, devenv, direnv -&gt; project.nami</p>
+<p>Docker Compose -&gt; nami up</p>
+<p>npx, pipx run, nix-shell -p -&gt; nami try</p>
+<p>chezmoi, GNU Stow, yadm -&gt; home/</p>
+<p>sops, agenix -&gt; secret &quot;...&quot;</p>
+<p>Setup scripts, Ansible -&gt; nami sync</p>
+<p>AppImage, Snap, a package per distro -&gt; nami bundle</p>
+<p>همچنین شامل:</p>
+<p>- وارد کردن از Ubuntu یا Nix: nami import</p>
+<p>- بسته‌های سفارشی: package.nami</p>
+<p>- سرویس‌های systemd: services</p>
+<p>- همگام‌سازی پوشه همتا-به-همتا: Syncthing</p>
+<p>- فعال‌سازی دایرکتوری: nami hook</p>
+<p>- عیب‌یابی: nami doctor</p>
+<p>نصب</p>
+<p>لینوکس، یا macOS 14 و بالاتر.</p>
+<p>- Ubuntu</p>
+<p>- Debian</p>
+<p>- Fedora</p>
+<p>- Mint</p>
+<p>- Arch</p>
+<p>- openSUSE</p>
+<p>- Alpine</p>
+<p>- Void</p>
+<p>- NixOS</p>
+<p>- macOS</p>
+<p>$ curl -fsSL https://namios.dev/install | sh</p>
+<p>$ curl -fsSL https://namios.dev/install | sh -s -- --no-app</p>
+<p>مشاهده اسکریپت نصب</p>
+<p>#!/bin/sh</p>
+<p># نصب‌کننده nami: curl -fsSL https://namios.dev/install | sh</p>
+<p># آخرین نسخه را دانلود، بررسی و نصب می‌کند (درخواست sudo).</p>
+<p># کاتالوگ بسته‌ها از https://namios.dev/menu/nixos-unstable می‌آید، که توسط یکی از</p>
+<p># کلیدهای زیر امضا شده است؛ nami کاتالوگی که امضا نشده باشد را نمی‌پذیرد.</p>
+<p>#</p>
+<p># گزینه‌ها: curl -fsSL https://namios.dev/install | sh -s -- --config &lt;repo&gt;</p>
+<p>#   --config &lt;repo&gt;  سپس این کامپیوتر را از مخزن پیکربندی شما تنظیم می‌کند</p>
+<p>#                (github:you/nami-config، یا هر URL گیت): `nami apply &lt;repo&gt;`</p>
+<p>#   --no-app     فقط خط فرمان، بدون اپلیکیشن nami (nami-gui)، که</p>
+<p>#                در غیر این صورت در محیط دسکتاپ نصب می‌شود. یا NAMI_NO_APP=1:</p>
+<p>#                curl -fsSL https://namios.dev/install | NAMI_NO_APP=1 sh</p>
+<p>#                اضافه کردن اپلیکیشن بعداً با: sudo nami install nami-gui</p>
+<p>#                حذف آن با: sudo nami remove nami-gui</p>
+<p>#                (در مک اپلیکیشن nami.app است، در Applications: برای حذف به سطل زباله منتقل کنید.)</p>
+<p>set -eu</p>
+<p>BASE=&quot;https://namios.dev&quot;</p>
+<p>CHANNEL=&quot;nixos-unstable&quot;</p>
+<p>KEY=&quot;tray-3:2mdy3XffXu9eaNi6oBseLBb0/wLipqSmsWduhkaaU84=&quot;     # کلید امضای نسخه‌ها</p>
+<p># هر کلیدی که نسخه‌های nami با آن امضا شده‌اند (packaging/keys). کامپیوتر</p>
+<p># به کلیدهای در حال استفاده اعتماد می‌کند: کلید نسخه، و کلید کاتالوگ زمانی که یکی از این‌ها باشد</p>
+<p># (هنگام ورود کلید جدید متفاوت هستند). کلیدهای کاتالوگ nami اینجا نیستند:</p>
+<p># nami خودش آن‌ها را می‌شناسد و هرگز برای یک نسخه از آن‌ها استفاده نمی‌کند.</p>
+<p>KEYS=&quot;tray-2:uHz+KI06voKMb/xTAfd9nd4d8y008M5x5xWFy/pbpIs= tray-3:2mdy3XffXu9eaNi6oBseLBb0/wLipqSmsWduhkaaU84=&quot;</p>
+<p>config=&quot;&quot;</p>
+<p>case ${NAMI_NO_APP:-} in &quot;&quot;|0|no|false) app=1 ;; *) app=&quot;&quot; ;; esac</p>
+<p># NAMI_TEST=1: یک کامپیوتر تست (یک VM، یک کانتینر). سایت دانلودها و</p>
+<p># بررسی‌های به‌روزرسانی آن را به عنوان تست می‌شمارد (?via=test)، و nami هم همینطور:</p>
+<p># نصب‌کننده /nami/test-computer را باقی می‌گذارد (namios.dev/privacy)، که از آن پس این موضوع را اعلام می‌کند.</p>
+<p>[ ! -e /nix/var/nami/test-computer ] || NAMI_TEST=1</p>
+<p>case ${NAMI_TEST:-} in &quot;&quot;|0|no|false) test=&quot;&quot; via=install ;; *) test=&quot;?via=test&quot; via=test ;; esac</p>
+<p># NAMI_MAC_STORE=volume: در مک، /nix به عنوان یک volume مجزا از APFS، همانطور که در نصب‌های قبلی</p>
+<p># انجام می‌شد، به جای لینک به یک پوشه (install-mac.sh).</p>
+<p>case ${NAMI_MAC_STORE:-} in volume) mac_store=volume ;; *) mac_store=&quot;&quot; ;; esac</p>
+<p>while [ $# -gt 0 ]; do</p>
+<p>case $1 in</p>
+<p>-y|--yes) ;;   # دیگر چیزی برای پرسیدن نیست</p>
+<p>--no-app) app=&quot;&quot; ;;</p>
+<p>--config=*) config=${1#--config=} ;;</p>
+<p>--config) [ $# -gt 1 ] || { echo &quot;--config به مخزن پیکربندی شما نیاز دارد (github:you/nami-config)&quot;; exit 1; }; config=$2; shift ;;</p>
+<p>-h|--help) printf &#x27;%s\n&#x27; &quot;نصب‌کننده nami.&quot; &quot;  --config &lt;repo&gt;  سپس این کامپیوتر را از مخزن پیکربندی شما تنظیم می‌کند (github:you/nami-config)&quot; &quot;  --no-app         فقط خط فرمان، بدون اپلیکیشن nami (یا NAMI_NO_APP=1)&quot;; exit 0 ;;</p>
+<p>*) echo &quot;گزینه ناشناخته: $1 (از --help استفاده کنید)&quot;; exit 1 ;;</p>
+<p>esac</p>
+<p>shift</p>
+<p>done</p>
+<p># رنگ‌ها و ترسیم مجدد فقط در ترمینال.</p>
+<p>if [ -t 1 ] &amp;&amp; [ &quot;${NO_COLOR:-}&quot; = &quot;&quot; ]; then</p>
+<p>B=$(printf &#x27;\033[1m&#x27;) D=$(printf &#x27;\033[2m&#x27;) G=$(printf &#x27;\033[32m&#x27;) R=$(printf &#x27;\033[31m&#x27;) Y=$(printf &#x27;\033[33m&#x27;) N=$(printf &#x27;\033[0m&#x27;)</p>
+<p>else</p>
+<p>B=&quot;&quot; D=&quot;&quot; G=&quot;&quot; R=&quot;&quot; Y=&quot;&quot; N=&quot;&quot;</p>
+<p>fi</p>
+<p>say() { printf &#x27;  %s\n&#x27; &quot;$*&quot;; }</p>
+<p>ok() { printf &#x27;  %s✓%s %s\n&#x27; &quot;$G&quot; &quot;$N&quot; &quot;$*&quot;; }</p>
+<p>fail() { printf &#x27;  %s✗ %s%s\n&#x27; &quot;$R&quot; &quot;$*&quot; &quot;$N&quot;; exit 1; }</p>
+<p># کامپیوتر: x86_64 یا ARM (aarch64) لینوکس، یا یک مک (پیش‌نمایش: بسته‌ها و پروژه‌ها).</p>
+<p>machine=$(uname -m)</p>
+<p># (ترمینال یک مک با تراشه اپل تحت Rosetta عبارت x86_64 را نشان می‌دهد: اما همچنان arm64 است.)</p>
+<p>[ &quot;$(uname -s)&quot; = Darwin ] &amp;&amp; [ &quot;$(sysctl -n sysctl.proc_translated 2&gt;/dev/null)&quot; = 1 ] &amp;&amp; machine=arm64</p>
+<p>case &quot;$(uname -s)-$machine&quot; in</p>
+<p>Linux-x86_64) system=x86_64-linux tagline=&quot;کل تنظیمات لینوکس شما در یک فایل&quot; ;;</p>
+<p>Linux-aarch64|Linux-arm64) system=aarch64-linux tagline=&quot;کل تنظیمات لینوکس شما در یک فایل&quot; ;;</p>
+<p>Darwin-arm64) sys</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://namios.dev/#">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
