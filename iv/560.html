@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رد پیشنهاد ادغام درایور اشتراک‌گذاری GPU انویدیا در هسته لینوکس</title>
+<meta name="description" content="مهندس Nvidia درایور رایگان اشتراک‌گذاری GPU مدل GeForce برای هسته Linux را رد کرد و ایمیل توسعه‌دهنده آن را «سالاد کلمات بی‌معنی تولیدشده توسط LLM» خو…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="رد پیشنهاد ادغام درایور اشتراک‌گذاری GPU انویدیا در هسته لینوکس">
+<meta property="og:description" content="مهندس Nvidia درایور رایگان اشتراک‌گذاری GPU مدل GeForce برای هسته Linux را رد کرد و ایمیل توسعه‌دهنده آن را «سالاد کلمات بی‌معنی تولیدشده توسط LLM» خو…">
+<meta property="og:url" content="https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-2560-80.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="رد پیشنهاد ادغام درایور اشتراک‌گذاری GPU انویدیا در هسته لینوکس">
+<meta name="twitter:description" content="مهندس Nvidia درایور رایگان اشتراک‌گذاری GPU مدل GeForce برای هسته Linux را رد کرد و ایمیل توسعه‌دهنده آن را «سالاد کلمات بی‌معنی تولیدشده توسط LLM» خو…">
+<meta name="twitter:image" content="https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-2560-80.jpg">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-2560-80.jpg" alt="" loading="lazy">
+<h1>رد پیشنهاد ادغام درایور اشتراک‌گذاری GPU انویدیا در هسته لینوکس</h1>
+<p class="meta">Tom&#x27;s Hardware  ·  2026-12-26</p>
+<p>مهندس Nvidia درایور رایگان اشتراک‌گذاری GPU مدل GeForce برای هسته Linux را رد کرد و ایمیل توسعه‌دهنده آن را «سالاد کلمات بی‌معنی تولیدشده توسط LLM» خواند؛ توسعه‌دهنده Open-IOV مدعی تضاد منافع شد و به او گفته شد «از آزار این پروژه دست بردار»</p>
+<p>نگهدارنده Nova می‌گوید قابلیت اشتراک‌گذاری GPU باید در فضای کاربری (user space) قرار بگیرد. Alexandre Courbot، مهندس Nvidia که یکی از نگهداران Nova (درایور گرافیکی متن‌باز جدید Nvidia برای هسته Linux) است، پیشنهادی را در لیست پستی برای افزودن Open-IOV به هسته رد کرد. درایور Arthur Rasmusson به چندین ماشین مجازی (VM) اجازه می‌دهد تا از یک GPU مدل GeForce به صورت اشتراکی استفاده کنند؛ قابلیتی که دارای مجوز است و معمولاً به کارت‌های سازمانی (enterprise) محدود می‌شود. Courbot ایمیل Rasmusson را «سالاد کلمات بی‌معنی تولیدشده توسط LLM» خواند و دومی در پاسخ گفت که برای این قابلیتِ پولی، تضاد منافع وجود دارد؛ John Hubbard، دیگر کارمند Nvidia، نیز وارد بحث شد و به او گفت که «از آزار» پروژه Nova دست بردارد.</p>
+<p>کارت‌های جدید Nvidia، از سری RTX 20 به بعد، وظایف مدیریتی را به پردازنده کوچکی در داخل GPU به نام GSP (مخفف GPU System Processor) می‌سپارند. درایور Open-IOV به هر VM یک GSP جعلی می‌دهد تا درایور استاندارد Nvidia بدون تغییر و بدون نیاز به مجوز پولی vGPU در آن VM اجرا شود. این کار به عنوان یک افزونه عمل می‌کند که کاربران می‌توانند خودشان آن را نصب کنند.</p>
+<p>اگر این پروژه در هسته پذیرفته می‌شد، همراه با Linux عرضه می‌شد و در کنار آن نگهداری می‌شد، به جای اینکه نیاز باشد با هر به‌روزرسانی دوباره ساخته شود. پروژه Nova نیز در حال دریافت قابلیت اشتراک‌گذاری GPU است، اما این قابلیت بر روش سنتی SR-IOV تکیه دارد که یک ویژگی سخت‌افزاری است و به یک کارت اجازه می‌دهد به صورت چندین کارت ظاهر شود. همان‌طور که Rasmusson اشاره می‌کند، کارت‌های خرده‌فروشی GeForce فاقد این ویژگی هستند، بنابراین نمی‌توانند از آن با Nova استفاده کنند.</p>
+<p>او از ۱۹ دسامبر درخواست بازخورد کرده بود، اگرچه هنوز کدی ارسال نشده بود. اولین «نه» در عرض چند ساعت از سوی دیگر نگهدارنده Nova، یعنی Danilo Krummrich از شرکت Red Hat (که نرم‌افزارهای سازمانی متن‌باز را نگهداری می‌کند) صادر شد. او به صراحت اعلام کرد که Nova مسیر انتخاب‌شده برای این سخت‌افزار است و جایی برای تلاش‌های موازی وجود ندارد. Rasmusson بدون دلسردی، چهار روز بعد با ایمیلی طولانی بازگشت و پیشنهاد داد که درایور را با زبان Rust بر پایه Nova بازنویسی کند؛ این همان پیامی است که Courbot آن را سالاد کلمات نامید.</p>
+<p>اعتراض فنی Courbot این است که جعل کردن GSP در داخل هسته به معنای دنبال کردن رابط‌های فریم‌ور Nvidia است که مستند نشده و متغیر هستند، آن هم برای «لیستی بی‌پایان از درایورهای مهمانِ اختصاصی»؛ که در اینجا «مهمان» به معنای یک VM کلاینت است که از طریق میزبان اجرا می‌شود. او می‌گوید این کار متعلق به فضای کاربری است، یعنی یک برنامه معمولی خارج از هسته.</p>
+<p>استفاده از هوش مصنوعی در اینجا ممنوع نیست، همان‌طور که Linus Torvalds، خالق Linux، امسال به صراحت اعلام کرد، اگرچه یک انسان همچنان باید پاسخگوی آن باشد. Rasmusson ادعای «نویز تولیدشده توسط LLM» بودن پیشنهادش را رد می‌کند. او همچنین ادعای «مستند نشده بودن» را رد می‌کند، زیرا Nvidia ساختارهای مربوط به GSP را به صورت متن‌باز منتشر می‌کند. Nova هم‌اکنون از آن‌ها استفاده می‌کند. در همین حال، Hubbard پاسخ داد که نگهداران مودب بوده‌اند، اما پروژه Nova هیچ تعهدی برای ادغام «فاجعه حاصل از این کار» ندارد. از نظر او، Open-IOV صرفاً یک «سرگرمی مبتنی بر هوش مصنوعی» است.</p>
+<p>جایگزین ذکر شده توسط Courbot، پروژه Caraxes است که توسط Silas Müller در دانشگاه اشتوتگارت ساخته شده است. این پروژه نیز GSP را برای درایورهای تغییرنیافته جعل می‌کند، اما این کار را به عنوان یک برنامه معمولی روی میزبان انجام می‌دهد، اگرچه Müller می‌گوید این یک «نمونه اولیه کدنویسی شده توسط هوش مصنوعی» است. او همچنین می‌گوید که یک راهکار عمدتاً نیازی به کد هسته ندارد، اما یک رابط هسته می‌تواند کارهایی را انجام دهد که فضای کاربری نمی‌تواند به خوبی از عهده آن‌ها برآید، مانند بررسی‌های ایمن نگاشت حافظه.</p>
+<p>Caraxes در آزمایش‌های Müller، ویندوز ۱۱ و VMهای لینوکسی را با عملکردی نزدیک به سرعت کامل در محاسبات سنگین GPU اجرا می‌کند، اما در بازی‌ها یا کارهای سبک‌تر این‌طور نیست و نتایج آن تنها از یک کارت RTX 2070 به دست آمده است. همچنین در حال حاضر فقط باید با «حداکثر یک VM» اجرا شود، زیرا دو VM می‌توانند حافظه کارت را پر کنند؛ در حالی که Open-IOV گزارش می‌دهد که روی کارت‌های جدیدتر، چهار VM را همزمان پشتیبانی می‌کند.</p>
+<p>Open-IOV همچنان در دسترس است و مانند قبل قابل دانلود و نصب است؛ نسخه 1.0.9 آن در ۲۳ دسامبر منتشر شد. Rasmusson اکنون نتایج تست‌های زنده برای GPUهای RTX 3090 و 5090 را گزارش می‌دهد که پروژه قبلاً فاقد آن بود.</p>
+<p>به‌روزرسانی و نگهداری بر عهده Rasmusson است، زیرا با قرار داشتن پروژه در خارج از هسته، همگام ماندن با به‌روزرسانی‌های هسته بر عهده اوست. او از این تعهد آگاه است و می‌گوید این پروژه برای «یک مسیر چندساله» در اینجا حضور دارد، که البته خوب است، زیرا این قابلیت VM برای علاقه‌مندانی که می‌خواهند VMهای جداگانه‌ای برای کار و بازی روی کارت‌های RTX موجود داشته باشند، کاربردی است.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
