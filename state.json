@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50326118",
   "hn:50327058",
   "xAK52oucTqhesTykiUBhsU",
   "https://www.neowin.net/deals/save-60-on-easeus-data-recovery-wizard-which-includes-lifetime-upgrades/",
@@ -2999,18 +2998,19 @@
   "NULvvLiUUKJWZtJti9DV8D",
   "https://www.phoronix.com/news/Mediated-vGPU-Driver-No",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5l6xlkekl2c",
-  "https://www.androidpolice.com/do-you-need-an-ai-agent/"
+  "https://www.androidpolice.com/do-you-need-an-ai-agent/",
+  "hn:51060641"
  ],
  "posted": {
-  "viral": 1218,
+  "viral": 1219,
   "editorial": 1220
  },
  "recent_labels": [
   "Hacker News Feed",
-  "Hacker News Feed",
   "Tom's Hardware",
   "Tom's Hardware",
-  "Android Police"
+  "Android Police",
+  "Hacker News"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4782,21 +4782,23 @@
     "CHATBOT"
    ],
    "at": "2026-12-26T14:05:13.024056+00:00"
+  },
+  {
+   "title": "معرفی ابزار مدیریت بسته nami برای لینوکس و macOS",
+   "url": "https://namios.dev/#",
+   "source": "namios.dev",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.46815,
+   "topics": [
+    "PROGRAMMING",
+    "LINUX",
+    "APPLE"
+   ],
+   "at": "2026-12-26T15:05:14.946206+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "1.1b",
-    "anthropic",
-    "first",
-    "payment",
-    "record",
-    "settlement"
-   ],
-   "at": "2026-12-08T18:06:45.670951+00:00",
-   "url": "independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686"
-  },
   {
    "sig": [
     "bad",
@@ -10232,21 +10234,19 @@
    ],
    "at": "2026-12-26T14:05:13.024056+00:00",
    "url": "androidpolice.com/do-you-need-an-ai-agent"
+  },
+  {
+   "sig": [
+    "alternative",
+    "faster",
+    "nix",
+    "simpler"
+   ],
+   "at": "2026-12-26T15:05:14.946206+00:00",
+   "url": "namios.dev"
   }
  ],
  "snapshots": {
-  "hn:50957183": [
-   73,
-   "2026-12-19T08:54:20.987624+00:00"
-  ],
-  "hn:50961089": [
-   75,
-   "2026-12-19T08:54:20.987624+00:00"
-  ],
-  "gh:shanraisshan/claude-code-best-practice": [
-   1184,
-   "2026-12-19T09:54:27.143432+00:00"
-  ],
   "hn:50958326": [
    99,
    "2026-12-19T09:54:27.143432+00:00"
@@ -12579,10 +12579,6 @@
    73,
    "2026-12-26T12:54:10.262539+00:00"
   ],
-  "gh:Thysrael/Horizon": [
-   1295,
-   "2026-12-26T13:54:04.794123+00:00"
-  ],
   "tg:hacker_news_feed/135208": [
    161,
    "2026-12-26T13:54:04.794123+00:00"
@@ -12591,49 +12587,65 @@
    292,
    "2026-12-26T13:54:04.794123+00:00"
   ],
-  "tg:hacker_news_feed/135212": [
-   153,
-   "2026-12-26T13:54:04.794123+00:00"
-  ],
-  "tg:hacker_news_feed/135213": [
-   158,
-   "2026-12-26T13:54:04.794123+00:00"
-  ],
-  "tg:hacker_news_feed/135214": [
-   163,
-   "2026-12-26T13:54:04.794123+00:00"
-  ],
   "hn:51056627": [
    164,
-   "2026-12-26T13:54:04.794123+00:00"
-  ],
-  "hn:51058031": [
-   353,
-   "2026-12-26T13:54:04.794123+00:00"
-  ],
-  "tg:hacker_news_feed/135220": [
-   153,
-   "2026-12-26T13:54:04.794123+00:00"
-  ],
-  "gh:future-agi/future-agi": [
-   1180,
-   "2026-12-26T13:54:04.794123+00:00"
-  ],
-  "hn:51059526": [
-   149,
-   "2026-12-26T13:54:04.794123+00:00"
-  ],
-  "gh:0x0funky/agent-sprite-forge": [
-   519,
-   "2026-12-26T13:54:04.794123+00:00"
-  ],
-  "hn:51059804": [
-   221,
    "2026-12-26T13:54:04.794123+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5l6xlkekl2c": [
    252,
    "2026-12-26T13:54:04.794123+00:00"
+  ],
+  "gh:Thysrael/Horizon": [
+   1295,
+   "2026-12-26T14:54:05.140003+00:00"
+  ],
+  "tg:hacker_news_feed/135212": [
+   154,
+   "2026-12-26T14:54:05.140003+00:00"
+  ],
+  "tg:hacker_news_feed/135213": [
+   158,
+   "2026-12-26T14:54:05.140003+00:00"
+  ],
+  "tg:hacker_news_feed/135214": [
+   163,
+   "2026-12-26T14:54:05.140003+00:00"
+  ],
+  "hn:51058031": [
+   392,
+   "2026-12-26T14:54:05.140003+00:00"
+  ],
+  "tg:hacker_news_feed/135220": [
+   153,
+   "2026-12-26T14:54:05.140003+00:00"
+  ],
+  "gh:future-agi/future-agi": [
+   1180,
+   "2026-12-26T14:54:05.140003+00:00"
+  ],
+  "hn:51059526": [
+   195,
+   "2026-12-26T14:54:05.140003+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   519,
+   "2026-12-26T14:54:05.140003+00:00"
+  ],
+  "hn:51059804": [
+   258,
+   "2026-12-26T14:54:05.140003+00:00"
+  ],
+  "hn:51060641": [
+   206,
+   "2026-12-26T14:54:05.140003+00:00"
+  ],
+  "hn:51060623": [
+   214,
+   "2026-12-26T14:54:05.140003+00:00"
+  ],
+  "tg:hacker_news_feed/135222": [
+   153,
+   "2026-12-26T14:54:05.140003+00:00"
   ]
  },
  "skips": {
@@ -12680,7 +12692,7 @@
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
-  "Hacker News": 268,
+  "Hacker News": 269,
   "TechSpot": 28,
   "The Hacker News": 54,
   "Latent Space": 8,
@@ -12726,7 +12738,7 @@
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
-  "Hacker News": "2026-12-25T16:04:58.926584+00:00",
+  "Hacker News": "2026-12-26T15:05:14.946330+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
   "The Hacker News": "2026-12-26T08:07:25.956110+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -12757,20 +12769,6 @@
   "Hacker News Feed": "2026-12-26T10:54:26.755029+00:00"
  },
  "posts": {
-  "162": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "LINUX"
-   ],
-   "title": "معرفی ابزار جدید تحلیل عملکرد برای ماشین‌های مجازی قطعی Rewind",
-   "url": "https://fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg",
-   "at": "2026-11-24T13:54:02.283568+00:00",
-   "votes": {},
-   "message_id": 1768,
-   "chat_id": -1004399820759
-  },
   "163": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18362,8 +18360,23 @@
    "votes": {},
    "message_id": 2171,
    "chat_id": -1004399820759
+  },
+  "562": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING",
+    "LINUX",
+    "APPLE"
+   ],
+   "title": "معرفی ابزار مدیریت بسته nami برای لینوکس و macOS",
+   "url": "https://namios.dev/#",
+   "at": "2026-12-26T14:54:06.637453+00:00",
+   "votes": {},
+   "message_id": 2172,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 562,
+ "next_post_id": 563,
  "last_update_id": 276814760
 }
