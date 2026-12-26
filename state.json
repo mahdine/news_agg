@@ -1,6 +1,5 @@
 {
  "seen": [
-  "dW4RYtyCGt5E6nmd6qJ4KN",
   "Ek4r3jt56uATcdLLPiRxXc",
   "https://www.engadget.com/2302442/spotify-settings-worth-changing/",
   "https://www.engadget.com/2300281/hardware-accelerated-gpu-scheduling-not-best-fit-cheap-gpu-reason/",
@@ -2999,18 +2998,19 @@
   "DfuEdXHxRCsCPVL47LoLBe",
   "tg:hacker_news_feed/135211",
   "hn:51052301",
-  "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
  ],
  "posted": {
   "viral": 1215,
-  "editorial": 1215
+  "editorial": 1216
  },
  "recent_labels": [
-  "Phoronix",
   "Hi-Tech Mail",
   "Hacker News Feed",
   "Hacker News Feed",
-  "InfoQ"
+  "InfoQ",
+  "Simon Willison RSS"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4678,23 +4678,22 @@
     "CLOUD"
    ],
    "at": "2026-12-26T06:05:09.634961+00:00"
+  },
+  {
+   "title": "چالش‌های هوش مصنوعی Anthropic در رعایت بیش از حد قوانین ایمنی",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "source": "Simon Willison RSS",
+   "label": "Simon Willison RSS",
+   "pool": "editorial",
+   "score": 0.10958,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-26T07:05:40.105843+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "allstate",
-    "ceo",
-    "done",
-    "intentionally",
-    "necessary",
-    "outage",
-    "tech",
-    "widespread"
-   ],
-   "at": "2026-12-08T10:04:53.317839+00:00",
-   "url": "techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally"
-  },
   {
    "sig": [
     "collective",
@@ -10095,17 +10094,19 @@
    ],
    "at": "2026-12-26T06:05:09.634961+00:00",
    "url": "infoq.com/news/2026/12/aws-ebs-adaptive-volumes"
+  },
+  {
+   "sig": [
+    "anthropic",
+    "douglas",
+    "quoting",
+    "sholto"
+   ],
+   "at": "2026-12-26T07:05:40.105843+00:00",
+   "url": "simonwillison.net/2026/dec/26/sholto-douglas"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134946": [
-   154,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xspqrcmt2f": [
-   730,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xpegeex62c": [
    74,
    "2026-12-19T06:54:10.723787+00:00"
@@ -12422,22 +12423,6 @@
    150,
    "2026-12-26T04:54:28.957140+00:00"
   ],
-  "gh:google-gemini/demolab": [
-   870,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
-  "gh:Gamer92000/echo-dot-assist": [
-   281,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
-  "gh:BerriAI/litellm": [
-   271,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
-  "hn:51053961": [
-   103,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
   "hn:51052363": [
    181,
    "2026-12-26T05:54:12.819437+00:00"
@@ -12454,49 +12439,73 @@
    174,
    "2026-12-26T05:54:12.819437+00:00"
   ],
-  "tg:hacker_news_feed/135202": [
-   161,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
-  "tg:hacker_news_feed/135206": [
-   154,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
-   496,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5j7yzanpc2c": [
    230,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
-  "hn:51055600": [
-   264,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
-  "tg:hacker_news_feed/135208": [
-   156,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
-  "hn:51056347": [
-   262,
    "2026-12-26T05:54:12.819437+00:00"
   ],
   "hn:51052017": [
    72,
    "2026-12-26T05:54:12.819437+00:00"
   ],
+  "gh:google-gemini/demolab": [
+   870,
+   "2026-12-26T06:54:30.443642+00:00"
+  ],
+  "gh:Gamer92000/echo-dot-assist": [
+   281,
+   "2026-12-26T06:54:30.443642+00:00"
+  ],
+  "gh:BerriAI/litellm": [
+   271,
+   "2026-12-26T06:54:30.443642+00:00"
+  ],
+  "hn:51053961": [
+   103,
+   "2026-12-26T06:54:30.443642+00:00"
+  ],
+  "tg:hacker_news_feed/135202": [
+   161,
+   "2026-12-26T06:54:30.443642+00:00"
+  ],
+  "tg:hacker_news_feed/135206": [
+   154,
+   "2026-12-26T06:54:30.443642+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
+   518,
+   "2026-12-26T06:54:30.443642+00:00"
+  ],
+  "hn:51055600": [
+   273,
+   "2026-12-26T06:54:30.443642+00:00"
+  ],
+  "tg:hacker_news_feed/135208": [
+   158,
+   "2026-12-26T06:54:30.443642+00:00"
+  ],
+  "hn:51056347": [
+   268,
+   "2026-12-26T06:54:30.443642+00:00"
+  ],
   "tg:hacker_news_feed/135212": [
-   150,
-   "2026-12-26T05:54:12.819437+00:00"
+   151,
+   "2026-12-26T06:54:30.443642+00:00"
   ],
   "tg:hacker_news_feed/135213": [
-   152,
-   "2026-12-26T05:54:12.819437+00:00"
+   153,
+   "2026-12-26T06:54:30.443642+00:00"
   ],
   "tg:hacker_news_feed/135214": [
-   154,
-   "2026-12-26T05:54:12.819437+00:00"
+   156,
+   "2026-12-26T06:54:30.443642+00:00"
+  ],
+  "hn:51055742": [
+   119,
+   "2026-12-26T06:54:30.443642+00:00"
+  ],
+  "tg:hacker_news_feed/135217": [
+   152,
+   "2026-12-26T06:54:30.443642+00:00"
   ]
  },
  "skips": {
@@ -12554,7 +12563,7 @@
   "Android Police": 21,
   "Ars Technica": 2,
   "Simon Willison": 9,
-  "Simon Willison RSS": 8,
+  "Simon Willison RSS": 9,
   "vc.ru": 17,
   "SecurityWeek": 18,
   "Hi-Tech Mail": 54,
@@ -12600,7 +12609,7 @@
   "Android Police": "2026-12-20T05:04:55.453522+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-23T13:05:43.980666+00:00",
-  "Simon Willison RSS": "2026-12-22T03:05:06.070938+00:00",
+  "Simon Willison RSS": "2026-12-26T07:05:40.105970+00:00",
   "vc.ru": "2026-12-18T07:05:05.871290+00:00",
   "SecurityWeek": "2026-11-13T15:54:47.415043+00:00",
   "Hi-Tech Mail": "2026-12-26T03:04:52.719673+00:00",
@@ -12620,20 +12629,6 @@
   "Hacker News Feed": "2026-12-26T05:07:00.495502+00:00"
  },
  "posts": {
-  "154": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "NETWORK",
-    "OPENSOURCE"
-   ],
-   "title": "ارائه‌ی سرور Stalwart به عنوان جایگزین متن‌باز برای Microsoft Exchange",
-   "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
-   "at": "2026-11-24T05:54:58.477349+00:00",
-   "votes": {},
-   "message_id": 1760,
-   "chat_id": -1004399820759
-  },
   "155": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18225,8 +18220,22 @@
    "votes": {},
    "message_id": 2163,
    "chat_id": -1004399820759
+  },
+  "554": {
+   "label": "Simon Willison RSS",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "چالش‌های هوش مصنوعی Anthropic در رعایت بیش از حد قوانین ایمنی",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "at": "2026-12-26T06:54:34.612499+00:00",
+   "votes": {},
+   "message_id": 2164,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 554,
+ "next_post_id": 555,
  "last_update_id": 276814760
 }
