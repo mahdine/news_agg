@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50326821",
   "https://9to5mac.com/?p=1076615",
   "https://www.theverge.com/?p=1024206",
   "TheNextWeb=b708f85c768788e880f5e18596ff39ee",
@@ -2999,18 +2998,19 @@
   "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
   "tg:hacker_news_feed/135219",
   "https://www.neowin.net/news/pneura-arc-wants-to-make-charging-your-ev-at-home-fully-hands-free/",
-  "gh:google-gemini/demolab"
+  "gh:google-gemini/demolab",
+  "tg:hacker_news_feed/135218"
  ],
  "posted": {
-  "viral": 1216,
+  "viral": 1217,
   "editorial": 1217
  },
  "recent_labels": [
-  "Hacker News Feed",
   "InfoQ",
   "Simon Willison RSS",
   "The Hacker News",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4717,22 +4717,22 @@
     "LLM"
    ],
    "at": "2026-12-26T09:05:03.482188+00:00"
+  },
+  {
+   "title": "معرفی مدل هوش مصنوعی Hy4.1 Flash توسط تنسنت",
+   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "source": "GitHub",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.13379,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-26T10:05:41.076829+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "built",
-    "capability",
-    "exists",
-    "gap",
-    "industry",
-    "longer",
-    "software"
-   ],
-   "at": "2026-12-08T13:06:41.286718+00:00",
-   "url": "blog.con.rs/2026/12/02/capability-gap"
-  },
   {
    "sig": [
     "dislike",
@@ -10142,13 +10142,24 @@
    ],
    "at": "2026-12-26T09:05:03.482188+00:00",
    "url": "github.com/google-gemini/demolab"
+  },
+  {
+   "sig": [
+    "account",
+    "contribute",
+    "creating",
+    "development",
+    "flash",
+    "github",
+    "hy4.1",
+    "hy4.1-flash",
+    "tencent-hunyuan"
+   ],
+   "at": "2026-12-26T10:05:41.076829+00:00",
+   "url": "github.com/tencent-hunyuan/hy4.1-flash"
   }
  ],
  "snapshots": {
-  "hn:50956920": [
-   604,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
   "tg:hacker_news_feed/134947": [
    202,
    "2026-12-19T07:54:10.719226+00:00"
@@ -12481,69 +12492,73 @@
    870,
    "2026-12-26T08:53:58.648660+00:00"
   ],
-  "gh:Gamer92000/echo-dot-assist": [
-   281,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "gh:BerriAI/litellm": [
-   271,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
   "hn:51053961": [
    107,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "tg:hacker_news_feed/135206": [
-   155,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
-   555,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "hn:51055600": [
-   279,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "tg:hacker_news_feed/135208": [
-   160,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "hn:51056347": [
-   273,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "tg:hacker_news_feed/135212": [
-   151,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "tg:hacker_news_feed/135213": [
-   155,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "tg:hacker_news_feed/135214": [
-   159,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "hn:51055742": [
-   163,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "tg:hacker_news_feed/135217": [
-   159,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "tg:hacker_news_feed/135218": [
-   150,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "hn:51056627": [
-   121,
    "2026-12-26T08:53:58.648660+00:00"
   ],
   "tg:hacker_news_feed/135219": [
    150,
    "2026-12-26T08:53:58.648660+00:00"
+  ],
+  "gh:Gamer92000/echo-dot-assist": [
+   281,
+   "2026-12-26T09:54:32.396003+00:00"
+  ],
+  "gh:BerriAI/litellm": [
+   271,
+   "2026-12-26T09:54:32.396003+00:00"
+  ],
+  "tg:hacker_news_feed/135206": [
+   155,
+   "2026-12-26T09:54:32.396003+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
+   568,
+   "2026-12-26T09:54:32.396003+00:00"
+  ],
+  "hn:51055600": [
+   296,
+   "2026-12-26T09:54:32.396003+00:00"
+  ],
+  "tg:hacker_news_feed/135208": [
+   161,
+   "2026-12-26T09:54:32.396003+00:00"
+  ],
+  "hn:51056347": [
+   284,
+   "2026-12-26T09:54:32.396003+00:00"
+  ],
+  "tg:hacker_news_feed/135212": [
+   151,
+   "2026-12-26T09:54:32.396003+00:00"
+  ],
+  "tg:hacker_news_feed/135213": [
+   156,
+   "2026-12-26T09:54:32.396003+00:00"
+  ],
+  "tg:hacker_news_feed/135214": [
+   159,
+   "2026-12-26T09:54:32.396003+00:00"
+  ],
+  "hn:51055742": [
+   184,
+   "2026-12-26T09:54:32.396003+00:00"
+  ],
+  "tg:hacker_news_feed/135217": [
+   160,
+   "2026-12-26T09:54:32.396003+00:00"
+  ],
+  "tg:hacker_news_feed/135218": [
+   150,
+   "2026-12-26T09:54:32.396003+00:00"
+  ],
+  "hn:51056627": [
+   125,
+   "2026-12-26T09:54:32.396003+00:00"
+  ],
+  "hn:51056331": [
+   65,
+   "2026-12-26T09:54:32.396003+00:00"
   ]
  },
  "skips": {
@@ -12618,7 +12633,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 58,
-  "Hacker News Feed": 146
+  "Hacker News Feed": 147
  },
  "last_post": {
   "Engadget": "2026-12-24T09:05:20.212777+00:00",
@@ -12664,23 +12679,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-26T09:05:03.482296+00:00",
-  "Hacker News Feed": "2026-12-26T05:07:00.495502+00:00"
+  "Hacker News Feed": "2026-12-26T10:05:41.076946+00:00"
  },
  "posts": {
-  "157": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "عرضه‌ی مدل Qwen3.8-27B با تکنیک کوانتایزاسیون NariQ در حجم ۱۰ گیگابایت",
-   "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
-   "at": "2026-11-24T08:54:34.287724+00:00",
-   "votes": {},
-   "message_id": 1763,
-   "chat_id": -1004399820759
-  },
   "158": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18272,8 +18273,22 @@
    "votes": {},
    "message_id": 2166,
    "chat_id": -1004399820759
+  },
+  "557": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "معرفی مدل هوش مصنوعی Hy4.1 Flash توسط تنسنت",
+   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "at": "2026-12-26T09:54:36.016843+00:00",
+   "votes": {},
+   "message_id": 2167,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 557,
+ "next_post_id": 558,
  "last_update_id": 276814760
 }
