@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.engadget.com/2302442/spotify-settings-worth-changing/",
-  "https://www.engadget.com/2300281/hardware-accelerated-gpu-scheduling-not-best-fit-cheap-gpu-reason/",
-  "hn:50325454",
   "hn:50326821",
   "https://9to5mac.com/?p=1076615",
   "https://www.theverge.com/?p=1024206",
@@ -2999,18 +2996,21 @@
   "hn:51052301",
   "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+  "tg:hacker_news_feed/135219",
+  "https://www.neowin.net/news/pneura-arc-wants-to-make-charging-your-ev-at-home-fully-hands-free/",
+  "gh:google-gemini/demolab"
  ],
  "posted": {
-  "viral": 1215,
+  "viral": 1216,
   "editorial": 1217
  },
  "recent_labels": [
   "Hacker News Feed",
-  "Hacker News Feed",
   "InfoQ",
   "Simon Willison RSS",
-  "The Hacker News"
+  "The Hacker News",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4704,21 +4704,22 @@
     "MALWARE"
    ],
    "at": "2026-12-26T08:07:25.955992+00:00"
+  },
+  {
+   "title": "انتشار مجموعه‌ی ابزارهای کاربردی گوگل برای بهبود عملکرد مدل‌های Gemini",
+   "url": "https://github.com/google-gemini/demolab",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.33862,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-26T09:05:03.482188+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "algorithm",
-    "like",
-    "look",
-    "math",
-    "multiplication",
-    "sub-n-log-n"
-   ],
-   "at": "2026-12-08T12:04:52.519288+00:00",
-   "url": "vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm"
-  },
   {
    "sig": [
     "built",
@@ -10121,17 +10122,29 @@
    ],
    "at": "2026-12-26T08:07:25.955992+00:00",
    "url": "thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000"
+  },
+  {
+   "sig": [
+    "build",
+    "demolab",
+    "demos",
+    "gemini",
+    "google-gemini",
+    "javascript",
+    "model",
+    "prompts",
+    "reproduce",
+    "scripts",
+    "skills",
+    "stars",
+    "today",
+    "total"
+   ],
+   "at": "2026-12-26T09:05:03.482188+00:00",
+   "url": "github.com/google-gemini/demolab"
   }
  ],
  "snapshots": {
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4xq3woqs22f": [
-   11,
-   "2026-12-19T06:54:10.723787+00:00"
-  ],
-  "hn:50957123": [
-   725,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
   "hn:50956920": [
    604,
    "2026-12-19T07:54:10.719226+00:00"
@@ -12466,63 +12479,71 @@
   ],
   "gh:google-gemini/demolab": [
    870,
-   "2026-12-26T07:54:09.886138+00:00"
+   "2026-12-26T08:53:58.648660+00:00"
   ],
   "gh:Gamer92000/echo-dot-assist": [
    281,
-   "2026-12-26T07:54:09.886138+00:00"
+   "2026-12-26T08:53:58.648660+00:00"
   ],
   "gh:BerriAI/litellm": [
    271,
-   "2026-12-26T07:54:09.886138+00:00"
+   "2026-12-26T08:53:58.648660+00:00"
   ],
   "hn:51053961": [
-   106,
-   "2026-12-26T07:54:09.886138+00:00"
+   107,
+   "2026-12-26T08:53:58.648660+00:00"
   ],
   "tg:hacker_news_feed/135206": [
-   154,
-   "2026-12-26T07:54:09.886138+00:00"
+   155,
+   "2026-12-26T08:53:58.648660+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
-   538,
-   "2026-12-26T07:54:09.886138+00:00"
+   555,
+   "2026-12-26T08:53:58.648660+00:00"
   ],
   "hn:51055600": [
-   277,
-   "2026-12-26T07:54:09.886138+00:00"
+   279,
+   "2026-12-26T08:53:58.648660+00:00"
   ],
   "tg:hacker_news_feed/135208": [
-   159,
-   "2026-12-26T07:54:09.886138+00:00"
+   160,
+   "2026-12-26T08:53:58.648660+00:00"
   ],
   "hn:51056347": [
-   270,
-   "2026-12-26T07:54:09.886138+00:00"
+   273,
+   "2026-12-26T08:53:58.648660+00:00"
   ],
   "tg:hacker_news_feed/135212": [
    151,
-   "2026-12-26T07:54:09.886138+00:00"
+   "2026-12-26T08:53:58.648660+00:00"
   ],
   "tg:hacker_news_feed/135213": [
-   153,
-   "2026-12-26T07:54:09.886138+00:00"
+   155,
+   "2026-12-26T08:53:58.648660+00:00"
   ],
   "tg:hacker_news_feed/135214": [
-   158,
-   "2026-12-26T07:54:09.886138+00:00"
+   159,
+   "2026-12-26T08:53:58.648660+00:00"
   ],
   "hn:51055742": [
-   137,
-   "2026-12-26T07:54:09.886138+00:00"
+   163,
+   "2026-12-26T08:53:58.648660+00:00"
   ],
   "tg:hacker_news_feed/135217": [
-   154,
-   "2026-12-26T07:54:09.886138+00:00"
+   159,
+   "2026-12-26T08:53:58.648660+00:00"
   ],
   "tg:hacker_news_feed/135218": [
    150,
-   "2026-12-26T07:54:09.886138+00:00"
+   "2026-12-26T08:53:58.648660+00:00"
+  ],
+  "hn:51056627": [
+   121,
+   "2026-12-26T08:53:58.648660+00:00"
+  ],
+  "tg:hacker_news_feed/135219": [
+   150,
+   "2026-12-26T08:53:58.648660+00:00"
   ]
  },
  "skips": {
@@ -12544,13 +12565,13 @@
   "Slashdot": 9,
   "The Register": 14,
   "Google AI": 1,
-  "Neowin": 2,
+  "Neowin": 3,
   "TechSpot": 2,
   "9to5Mac": 9,
   "Engadget": 4,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 69,
+  "Hacker News Feed": 70,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -12596,7 +12617,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 57,
+  "GitHub Trending": 58,
   "Hacker News Feed": 146
  },
  "last_post": {
@@ -12642,23 +12663,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-25T11:05:02.401259+00:00",
+  "GitHub Trending": "2026-12-26T09:05:03.482296+00:00",
   "Hacker News Feed": "2026-12-26T05:07:00.495502+00:00"
  },
  "posts": {
-  "156": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "TECH"
-   ],
-   "title": "تصویب ساخت مرکز داده ۱.۲۵ میلیارد دلاری دانشگاه میشیگان برای تحقیقات هسته‌ای",
-   "url": "https://www.404media.co/ypsilanti-michigan-data-center-vote/",
-   "at": "2026-11-24T07:54:13.952440+00:00",
-   "votes": {},
-   "message_id": 1762,
-   "chat_id": -1004399820759
-  },
   "157": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18250,8 +18258,22 @@
    "votes": {},
    "message_id": 2165,
    "chat_id": -1004399820759
+  },
+  "556": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "انتشار مجموعه‌ی ابزارهای کاربردی گوگل برای بهبود عملکرد مدل‌های Gemini",
+   "url": "https://github.com/google-gemini/demolab",
+   "at": "2026-12-26T08:54:10.455452+00:00",
+   "votes": {},
+   "message_id": 2166,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 556,
+ "next_post_id": 557,
  "last_update_id": 276814760
 }
