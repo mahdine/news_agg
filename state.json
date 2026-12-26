@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://9to5mac.com/?p=1076615",
-  "https://www.theverge.com/?p=1024206",
   "TheNextWeb=b708f85c768788e880f5e18596ff39ee",
   "https://9to5mac.com/?p=1076869",
   "https://yro.slashdot.org/story/26/10/31/0250246/college-students-are-pushing-colleges-to-de-flock?utm_source=rss1.0mainlinkanon&utm_medium=feed",
@@ -2999,17 +2997,19 @@
   "tg:hacker_news_feed/135219",
   "https://www.neowin.net/news/pneura-arc-wants-to-make-charging-your-ev-at-home-fully-hands-free/",
   "gh:google-gemini/demolab",
-  "tg:hacker_news_feed/135218"
+  "tg:hacker_news_feed/135218",
+  "tg:hacker_news_feed/135217",
+  "gh:meta/astryx"
  ],
  "posted": {
-  "viral": 1217,
+  "viral": 1218,
   "editorial": 1217
  },
  "recent_labels": [
-  "InfoQ",
   "Simon Willison RSS",
   "The Hacker News",
   "GitHub Trending",
+  "Hacker News Feed",
   "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
@@ -4730,20 +4730,21 @@
     "LLM"
    ],
    "at": "2026-12-26T10:05:41.076829+00:00"
+  },
+  {
+   "title": "طراحی سیستم جدید برای رابط کاربری KDE",
+   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+   "source": "LibreNews",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.99024,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-26T10:54:26.754909+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "dislike",
-    "fear",
-    "future",
-    "interact",
-    "people"
-   ],
-   "at": "2026-12-08T14:08:35.747324+00:00",
-   "url": "404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it"
-  },
   {
    "sig": [
     "agents",
@@ -10157,25 +10158,31 @@
    ],
    "at": "2026-12-26T10:05:41.076829+00:00",
    "url": "github.com/tencent-hunyuan/hy4.1-flash"
+  },
+  {
+   "sig": [
+    "agent",
+    "astryx",
+    "customizable",
+    "design",
+    "fully",
+    "kde",
+    "meta",
+    "open",
+    "proposal",
+    "ready",
+    "source",
+    "stars",
+    "system",
+    "today",
+    "total",
+    "typescript"
+   ],
+   "at": "2026-12-26T10:54:26.754909+00:00",
+   "url": "thelibre.news/a-proposal-for-a-new-kde-styling-system"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134947": [
-   202,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "hn:50960304": [
-   1344,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "tg:hacker_news_feed/134962": [
-   187,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
-  "hn:50957129": [
-   69,
-   "2026-12-19T07:54:10.719226+00:00"
-  ],
   "hn:50957554": [
    1360,
    "2026-12-19T08:54:20.987624+00:00"
@@ -12508,57 +12515,73 @@
    271,
    "2026-12-26T09:54:32.396003+00:00"
   ],
-  "tg:hacker_news_feed/135206": [
-   155,
-   "2026-12-26T09:54:32.396003+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
-   568,
-   "2026-12-26T09:54:32.396003+00:00"
-  ],
-  "hn:51055600": [
-   296,
-   "2026-12-26T09:54:32.396003+00:00"
-  ],
-  "tg:hacker_news_feed/135208": [
-   161,
-   "2026-12-26T09:54:32.396003+00:00"
-  ],
-  "hn:51056347": [
-   284,
-   "2026-12-26T09:54:32.396003+00:00"
-  ],
-  "tg:hacker_news_feed/135212": [
-   151,
-   "2026-12-26T09:54:32.396003+00:00"
-  ],
-  "tg:hacker_news_feed/135213": [
-   156,
-   "2026-12-26T09:54:32.396003+00:00"
-  ],
-  "tg:hacker_news_feed/135214": [
-   159,
-   "2026-12-26T09:54:32.396003+00:00"
-  ],
-  "hn:51055742": [
-   184,
-   "2026-12-26T09:54:32.396003+00:00"
-  ],
-  "tg:hacker_news_feed/135217": [
-   160,
-   "2026-12-26T09:54:32.396003+00:00"
-  ],
   "tg:hacker_news_feed/135218": [
    150,
    "2026-12-26T09:54:32.396003+00:00"
   ],
+  "tg:hacker_news_feed/135206": [
+   155,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5jxmesgfm2t": [
+   585,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
+  "hn:51055600": [
+   304,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
+  "tg:hacker_news_feed/135208": [
+   161,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
+  "hn:51056347": [
+   285,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
+  "tg:hacker_news_feed/135212": [
+   152,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
+  "tg:hacker_news_feed/135213": [
+   157,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
+  "tg:hacker_news_feed/135214": [
+   161,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
+  "hn:51055742": [
+   197,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
+  "tg:hacker_news_feed/135217": [
+   162,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
   "hn:51056627": [
-   125,
-   "2026-12-26T09:54:32.396003+00:00"
+   129,
+   "2026-12-26T10:54:23.577418+00:00"
   ],
   "hn:51056331": [
-   65,
-   "2026-12-26T09:54:32.396003+00:00"
+   68,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
+  "hn:51058031": [
+   151,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
+  "tg:hacker_news_feed/135220": [
+   151,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
+  "gh:future-agi/future-agi": [
+   1180,
+   "2026-12-26T10:54:23.577418+00:00"
+  ],
+  "gh:meta/astryx": [
+   271,
+   "2026-12-26T10:54:23.577418+00:00"
   ]
  },
  "skips": {
@@ -12633,7 +12656,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 58,
-  "Hacker News Feed": 147
+  "Hacker News Feed": 148
  },
  "last_post": {
   "Engadget": "2026-12-24T09:05:20.212777+00:00",
@@ -12679,23 +12702,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-26T09:05:03.482296+00:00",
-  "Hacker News Feed": "2026-12-26T10:05:41.076946+00:00"
+  "Hacker News Feed": "2026-12-26T10:54:26.755029+00:00"
  },
  "posts": {
-  "158": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "HARDWARE"
-   ],
-   "title": "هوشمندسازی تلویزیون‌های قدیمی با استفاده از ESP32 و هوش مصنوعی",
-   "url": "https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/",
-   "at": "2026-11-24T09:54:29.374308+00:00",
-   "votes": {},
-   "message_id": 1764,
-   "chat_id": -1004399820759
-  },
   "159": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18287,8 +18296,21 @@
    "votes": {},
    "message_id": 2167,
    "chat_id": -1004399820759
+  },
+  "558": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "طراحی سیستم جدید برای رابط کاربری KDE",
+   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+   "at": "2026-12-26T10:54:26.204793+00:00",
+   "votes": {},
+   "message_id": 2168,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 558,
+ "next_post_id": 559,
  "last_update_id": 276814760
 }
