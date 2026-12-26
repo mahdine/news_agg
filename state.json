@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://news.slashdot.org/story/26/11/01/0211213/amid-ai-bans-microsoft-and-openai-plan-a-joyful-hour-of-ai-for-kids?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "TheNextWeb=ed6fd69191671d1b32188b907fe81399",
   "hmBtRuVcUktD3Ao3BAnWfa",
   "https://www.techspot.com/news/114399-fake-students-used-ai-attend-class-government-cost.html",
   "hn:50327266",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/135224",
   "hn:51059526",
   "https://www.theregister.com/a/5318331",
-  "hn:51062008"
+  "hn:51062008",
+  "tg:hacker_news_feed/135230",
+  "hn:51062875"
  ],
  "posted": {
-  "viral": 1220,
+  "viral": 1221,
   "editorial": 1221
  },
  "recent_labels": [
-  "Tom's Hardware",
   "Android Police",
   "Hacker News",
   "Hacker News Feed",
-  "The Register"
+  "The Register",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4823,18 +4823,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-26T17:05:15.798656+00:00"
+  },
+  {
+   "title": "مدل‌های هوش مصنوعی متن‌باز با قابلیت اجرا روی لپ‌تاپ",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "source": "Epoch AI",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 1.48109,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-26T18:05:39.505069+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "career",
-    "developer",
-    "quit"
-   ],
-   "at": "2026-12-09T04:05:07.404964+00:00",
-   "url": "isellsoap.net/articles/ai-made-me-quit-my-developer-career"
-  },
   {
    "sig": [
     "appear",
@@ -10262,21 +10266,23 @@
    ],
    "at": "2026-12-26T17:05:15.798656+00:00",
    "url": "theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331"
+  },
+  {
+   "sig": [
+    "approximately",
+    "arrives",
+    "frontier",
+    "laptop-sized",
+    "later",
+    "models",
+    "months",
+    "open"
+   ],
+   "at": "2026-12-26T18:05:39.505069+00:00",
+   "url": "epoch.ai/data-insights/laptop-open-models-eci-gap"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4zlp2e2wc2w": [
-   111,
-   "2026-12-19T13:54:18.251226+00:00"
-  ],
-  "gh:seemoo-lab/openhaystack": [
-   245,
-   "2026-12-19T14:54:44.315787+00:00"
-  ],
-  "tg:hacker_news_feed/134969": [
-   153,
-   "2026-12-19T14:54:44.315787+00:00"
-  ],
   "hn:50964854": [
    245,
    "2026-12-19T15:53:56.078955+00:00"
@@ -12569,10 +12575,6 @@
    151,
    "2026-12-26T15:54:06.587278+00:00"
   ],
-  "gh:Thysrael/Horizon": [
-   1295,
-   "2026-12-26T16:54:04.226812+00:00"
-  ],
   "tg:hacker_news_feed/135212": [
    156,
    "2026-12-26T16:54:04.226812+00:00"
@@ -12585,85 +12587,101 @@
    164,
    "2026-12-26T16:54:04.226812+00:00"
   ],
-  "hn:51058031": [
-   436,
-   "2026-12-26T16:54:04.226812+00:00"
-  ],
-  "tg:hacker_news_feed/135220": [
-   155,
-   "2026-12-26T16:54:04.226812+00:00"
-  ],
-  "gh:future-agi/future-agi": [
-   698,
-   "2026-12-26T16:54:04.226812+00:00"
-  ],
-  "gh:0x0funky/agent-sprite-forge": [
-   519,
-   "2026-12-26T16:54:04.226812+00:00"
-  ],
-  "hn:51059804": [
-   284,
-   "2026-12-26T16:54:04.226812+00:00"
-  ],
-  "hn:51060623": [
-   693,
-   "2026-12-26T16:54:04.226812+00:00"
-  ],
-  "tg:hacker_news_feed/135222": [
-   156,
-   "2026-12-26T16:54:04.226812+00:00"
-  ],
-  "hn:51060935": [
-   159,
-   "2026-12-26T16:54:04.226812+00:00"
-  ],
-  "tg:hacker_news_feed/135223": [
-   160,
-   "2026-12-26T16:54:04.226812+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5lg3layl2bi": [
-   294,
-   "2026-12-26T16:54:04.226812+00:00"
-  ],
-  "hn:51062875": [
-   105,
-   "2026-12-26T16:54:04.226812+00:00"
-  ],
-  "hn:51062162": [
-   200,
-   "2026-12-26T16:54:04.226812+00:00"
-  ],
-  "hn:51062125": [
-   249,
-   "2026-12-26T16:54:04.226812+00:00"
-  ],
   "hn:51062008": [
    278,
    "2026-12-26T16:54:04.226812+00:00"
   ],
+  "gh:Thysrael/Horizon": [
+   1295,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "hn:51058031": [
+   441,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "tg:hacker_news_feed/135220": [
+   155,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "gh:future-agi/future-agi": [
+   698,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   519,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "hn:51059804": [
+   291,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "hn:51060623": [
+   805,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "tg:hacker_news_feed/135222": [
+   158,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "hn:51060935": [
+   172,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "tg:hacker_news_feed/135223": [
+   163,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5lg3layl2bi": [
+   410,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "hn:51062875": [
+   356,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "hn:51062162": [
+   421,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "hn:51062125": [
+   316,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
   "hn:51061973": [
-   256,
-   "2026-12-26T16:54:04.226812+00:00"
+   276,
+   "2026-12-26T17:54:26.634260+00:00"
   ],
   "hn:51061295": [
-   145,
-   "2026-12-26T16:54:04.226812+00:00"
+   198,
+   "2026-12-26T17:54:26.634260+00:00"
   ],
   "lobsters:12fja2": [
-   34,
-   "2026-12-26T16:54:04.226812+00:00"
+   39,
+   "2026-12-26T17:54:26.634260+00:00"
   ],
   "tg:hacker_news_feed/135227": [
-   151,
-   "2026-12-26T16:54:04.226812+00:00"
+   153,
+   "2026-12-26T17:54:26.634260+00:00"
   ],
   "gh:google/or-tools": [
    247,
-   "2026-12-26T16:54:04.226812+00:00"
+   "2026-12-26T17:54:26.634260+00:00"
   ],
   "gh:sergebulaev/linkedin-skills": [
    214,
-   "2026-12-26T16:54:04.226812+00:00"
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "tg:hacker_news_feed/135228": [
+   160,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "tg:hacker_news_feed/135230": [
+   161,
+   "2026-12-26T17:54:26.634260+00:00"
+  ],
+  "tg:hacker_news_feed/135231": [
+   152,
+   "2026-12-26T17:54:26.634260+00:00"
   ]
  },
  "skips": {
@@ -12738,7 +12756,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 58,
-  "Hacker News Feed": 149
+  "Hacker News Feed": 150
  },
  "last_post": {
   "Engadget": "2026-12-24T09:05:20.212777+00:00",
@@ -12784,25 +12802,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-26T09:05:03.482296+00:00",
-  "Hacker News Feed": "2026-12-26T16:05:57.853715+00:00"
+  "Hacker News Feed": "2026-12-26T18:05:39.505191+00:00"
  },
  "posts": {
-  "165": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "GOOGLE",
-    "LLM",
-    "CHATBOT"
-   ],
-   "title": "حق ثبت اختراع جدید گوگل برای کانال تلویزیونی شخصی‌سازی‌شده با هوش مصنوعی",
-   "url": "https://www.404media.co/googles-customized-ai-tv-channel-starring-you/",
-   "at": "2026-11-24T17:55:51.556007+00:00",
-   "votes": {},
-   "message_id": 1771,
-   "chat_id": -1004399820759
-  },
   "166": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18394,8 +18396,22 @@
    "votes": {},
    "message_id": 2174,
    "chat_id": -1004399820759
+  },
+  "565": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "مدل‌های هوش مصنوعی متن‌باز با قابلیت اجرا روی لپ‌تاپ",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "at": "2026-12-26T17:54:28.799727+00:00",
+   "votes": {},
+   "message_id": 2175,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 565,
+ "next_post_id": 566,
  "last_update_id": 276814760
 }
