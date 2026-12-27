@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حملات تصادم جدید بر روی SHA-512</title>
+<meta name="description" content="چکیده">
+<meta property="og:type" content="article">
+<meta property="og:title" content="حملات تصادم جدید بر روی SHA-512">
+<meta property="og:description" content="چکیده">
+<meta property="og:url" content="https://eprint.iacr.org/2026/3595">
+<meta property="og:site_name" content="PersianTech">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="حملات تصادم جدید بر روی SHA-512">
+<meta name="twitter:description" content="چکیده">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<h1>حملات تصادم جدید بر روی SHA-512</h1>
+<p class="meta">Hacker News  ·  2026-12-27</p>
+<p>چکیده</p>
+<p>SHA-512 عضو ۶۴ بیتی از خانواده توابع هش SHA-2 استاندارد NIST (FIPS PUB 180-4) است. ارزیابی مقاومت در برابر تصادم (Collision Resistance) بر روی نسخه کاهش‌یافته مراحل SHA-512 برای درک حاشیه امنیت باقی‌مانده آن ضروری است. حملات تصادم عملی پیشین با بردار اولیه (standard-IV) بر روی SHA-512 تا ۳۶ مرحله پیش رفته بودند، در حالی که حملات بر روی نسخه‌های ۳۷، ۳۸ و ۳۹ مرحله‌ای SHA-512 همچنان در سطح نظری و با پیچیدگی‌های $2^{75.2}$، $2^{99.0}$ و حدود $2^{101}$ عملیات فشرده‌سازی باقی مانده بودند. در این مقاله، ما نخستین حملات تصادم عملی با بردار اولیه استاندارد را بر روی SHA-512 با ۳۷ و ۳۸ مرحله ارائه می‌دهیم و در کنار آن، یک حمله تصادم نظری بهبودیافته برای SHA-512 با ۳۹ مرحله معرفی می‌کنیم. نخست، برای ۳۷ و ۳۸ مرحله، ما ساختارهای جدیدی از تفاوت پیام (message-difference) ایجاد می‌کنیم که یک مرحله زودتر از کارهای قبلی پایان می‌یابند. ما این ساختارها را با یک جستجوی مشخصه مبتنی بر SAT ترکیب می‌کنیم که تفاوت‌های اولیه در کلمات $A$ را صفر کرده و شرایط مراحل ۱۲ تا ۱۷ را در ۳۸ مرحله کنترل می‌کند. دوم، ما الگوریتم‌های اختصاصی برای اصلاح پیام و تطبیق جدول برای هر دو تعداد مرحله طراحی می‌کنیم: فیلترینگ سریع و زودهنگام بر روی $CV[0]$ در ۳۷ مرحله، و تطبیق بیت‌مپ پنجره‌ای گروه‌بندی‌شده در حافظه کش برای ۳۸ مرحله. این روش‌ها پیچیدگی جستجوی تصادم را به $2^{52.39}$ فشرده‌سازی ($99.29\text{ MiB}$) در ۳۷ مرحله و $2^{53.58}$ فشرده‌سازی ($7.06\text{ GiB}$) در ۳۸ مرحله کاهش می‌دهند که توسط جفت‌پیام‌های تصادم‌ساز واقعی تأیید شده‌اند. در نهایت، برای SHA-512 با ۳۹ مرحله، ما تثبیت دو کلمه‌ای ($W_{16}, W_{17}$) را به کلمات ۶۴ بیتی گسترش می‌دهیم؛ این کار از طریق ترکیب یک جستجوی مشخصه SAT هدفمند با انتخاب آزاد $A_3$ و یک جستجوی بیت‌به‌بیت دسته‌بندی‌شده انجام می‌شود که پیچیدگی تصادم را به $2^{93.01}$ فشرده‌سازی ($40\text{ MiB}$، بدون پیش‌محاسبه) کاهش می‌دهد و توسط یک تصادم ۳۹ مرحله‌ای نیمه‌آزاد (semi-free-start) که با حالت میانی ثابت و دقیق حمله ما مطابقت دارد، تأیید شده است.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://eprint.iacr.org/2026/3595">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
