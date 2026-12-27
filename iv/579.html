@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اجرای بومی macOS روی Raspberry Pi 5 با ابزارهای متن‌باز</title>
+<meta name="description" content="اجرای بومی macOS 27 روی Raspberry Pi 5 با یک دستور واحد؛ پروژه‌های متن‌باز Project Malum و Pectin از درایورهای سفارشی Metal و ترجمه kernelcache استفاد…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="اجرای بومی macOS روی Raspberry Pi 5 با ابزارهای متن‌باز">
+<meta property="og:description" content="اجرای بومی macOS 27 روی Raspberry Pi 5 با یک دستور واحد؛ پروژه‌های متن‌باز Project Malum و Pectin از درایورهای سفارشی Metal و ترجمه kernelcache استفاد…">
+<meta property="og:url" content="https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://cdn.mos.cms.futurecdn.net/FStqSpBaECihHvHVYQqdaW-2560-80.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="اجرای بومی macOS روی Raspberry Pi 5 با ابزارهای متن‌باز">
+<meta name="twitter:description" content="اجرای بومی macOS 27 روی Raspberry Pi 5 با یک دستور واحد؛ پروژه‌های متن‌باز Project Malum و Pectin از درایورهای سفارشی Metal و ترجمه kernelcache استفاد…">
+<meta name="twitter:image" content="https://cdn.mos.cms.futurecdn.net/FStqSpBaECihHvHVYQqdaW-2560-80.jpg">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://cdn.mos.cms.futurecdn.net/FStqSpBaECihHvHVYQqdaW-2560-80.jpg" alt="" loading="lazy">
+<h1>اجرای بومی macOS روی Raspberry Pi 5 با ابزارهای متن‌باز</h1>
+<p class="meta">Tom&#x27;s Hardware  ·  2026-12-27</p>
+<p>اجرای بومی macOS 27 روی Raspberry Pi 5 با یک دستور واحد؛ پروژه‌های متن‌باز Project Malum و Pectin از درایورهای سفارشی Metal و ترجمه kernelcache استفاده می‌کنند و نیازی به شبیه‌سازی ندارند</p>
+<p>عصر عجیبی از Hackintosh فرا رسیده است، اما برای راه‌اندازی آن به یک Apple Silicon Mac نیاز دارید.</p>
+<p>عصر Hackintoshهای کلاسیک به‌آرامی رو به پایان است، اما توسعه‌دهندگان مصمم هستند که عصر جدید و کمی عجیب‌تری را آغاز کنند. دو ابزار متن‌باز به نام‌های Project Malum و Pectin می‌توانند macOS 27.2.1 را با موفقیت روی Raspberry Pi 5، یک Compute Module 5 روی برد CM5 IO یا Pi 500+ نصب و اجرا کنند. این پروژه‌ها از مجازی‌سازی یا شبیه‌سازی استفاده نمی‌کنند، بلکه برای ارائه یک دسکتاپ اصیل و به‌طور شگفت‌انگیزی کاربردیِ macOS 27 Golden Gate روی یک کامپیوتر تک‌برد Pi، به درایورهای سفارشی Metal و ترجمه kernelcache متکی هستند. به‌علاوه، این دو پروژه تنها با یک دستور ترمینال کار می‌کنند. نکته اصلی اینجاست که حداقل در حال حاضر، برای راه‌اندازی نصب‌کننده روی USB، SD یا NVMe، به یک Apple Silicon Mac با ۱۰۰ گیگابایت فضای ذخیره‌سازی خالی نیاز دارید.</p>
+<p>Project Malum توسط Cameron Payne در نوامبر ۲۰۲۶ ایجاد شد. این پروژه زیربنای Pectin را فراهم کرد؛ ابزار خواهرخوانده‌ای که یک ماه بعد توسط Devran Cosmo Uenal ساخته شد. هر دو ابزار کار مشابهی را انجام می‌دهند، اگرچه دومی برای علاقه‌مندانی که می‌خواهند بدون درگیر شدن با تصمیمات یا گزینه‌های جزئی مستقیماً کار را شروع کنند، از پیش تنظیم شده است. Jeff Geerling، استاد Raspberry Pi که به دلیل فعال‌سازی پشتیبانی eGPU روی Pi مشهور است، تخصص خود را به Project Malum و Pectin نیز ارائه می‌دهد. Geerling دنبال‌کنندگان زیادی در یوتیوب دارد و ممکن است توجه بیشتری را نسبت به آنچه پروژه‌ها در حالت عادی دریافت می‌کردند، به سمت آن‌ها جلب کند که یک امتیاز مثبت محسوب می‌شود.</p>
+<p>در هر صورت، این پروژه‌های دوقلو شروعی چشمگیر داشته‌اند. در هر دو، دسکتاپ macOS از شتاب‌دهنده گرافیکی GPU بهره می‌برد و از تنظیمات دو مانیتور با کیفیت 4K 60 Hz و 1440p 144 Hz پشتیبانی می‌کند. درگاه‌های USB و کارت‌خوان microSD دستگاه Pi نیز کار می‌کنند، همان‌طور که رادیوهای Wi-Fi و Bluetooth آن فعال هستند. مهم‌تر از همه، Xcode می‌تواند روی Pi با قابلیت دیباگ SwiftUI و شبیه‌سازی آیفون اجرا شود.</p>
+<p>البته بخش‌هایی از Malum و Pectin هنوز ناقص هستند. درایور گرافیکی سفارشی Metal از همه برنامه‌ها پشتیبانی نمی‌کند، مرورگر Safari کمی دچار مشکل است و ویژگی‌هایی که از سخت‌افزارهای اختصاصی اپل مانند Neural Engine یا Secure Enclave استفاده می‌کنند، اصلاً کار نمی‌کنند. اما این ابزارها برای توسعه‌دهندگانی که می‌خواهند بدون سرمایه‌گذاری روی MacBook، برنامه‌های Mac یا iPhone بسازند، امیدبخش هستند. همچنین کار با آن‌ها صرفاً برای سرگرمی نیز جذاب است.</p>
+<p>شما می‌توانید همین امروز macOS را روی یک Pi 5 با رم 8GB، یک Compute Module 5 با رم 4GB یا یک Pi 500+ با رم 16GB نصب کنید، به شرطی که یک Apple Silicon Mac در دسترس داشته باشید. اگر می‌خواهید خودتان دست‌به‌کار شوید، Project Malum گزینه ایده‌آلی است، در حالی که Pectin برای کسانی که چیزی می‌خواهند که نیاز به تصمیم‌گیری‌های پیچیده نداشته باشد، انتخاب بهتری است.</p>
+<p>ezst036: من مدام فکر می‌کردم که چه زمانی بالاخره کسی راه شروع عصر Hackintosh مبتنی بر ARM را پیدا می‌کند. خب، بالاخره از راه رسید.</p>
+<p>پس شروع شد، حالا فقط باید نصب آن را آسان‌تر کنند. به آنجا هم خواهند رسید.</p>
+<p>AmirTHforum: عالی به نظر می‌رسد! اما چند سوال دارم:</p>
+<p>عملکرد آن چگونه خواهد بود؟</p>
+<p>آیا Raspberry Pi قدرت کافی برای اجرای قابل‌قبول Golden Gate را دارد؟</p>
+<p>آیا می‌توان برنامه‌ها را در این Hackintosh، باز هم به‌صورت قابل‌قبول، اجرا کرد؟</p>
+<p>اگر می‌توان این کار را روی Raspberry Pi انجام داد، آیا روی سایر پردازنده‌های مبتنی بر Arm هم امکان‌پذیر است؟</p>
+<p>مثلاً روی یک کامپیوتر Snapdragon؟</p>
+<p>Benjamin Edelman: وضعیت امنیت آن چگونه است؟ من با هیچ سیستم‌عاملی نمی‌توانم امنیت Raspberry Pi 5 خود را به‌طور کامل تأمین کنم.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
