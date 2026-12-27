@@ -1,7 +1,5 @@
 {
  "seen": [
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mzbmrvrsi32s",
-  "hn:50330005",
   "lobsters:cqzwwg",
   "hn:50328896",
   "hn:50330253",
@@ -2999,18 +2997,20 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5md663npd2h",
   "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
   "https://9to5mac.com/?p=1092013",
-  "https://yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+  "https://yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "tg:hacker_news_feed/135247",
+  "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
  ],
  "posted": {
   "viral": 1223,
-  "editorial": 1224
+  "editorial": 1225
  },
  "recent_labels": [
-  "Phoronix",
   "GitHub Trending",
   "404 Media",
   "Engadget",
-  "Slashdot"
+  "Slashdot",
+  "InfoQ"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4903,20 +4903,22 @@
     "SURVEILLANCE"
    ],
    "at": "2026-12-27T05:54:30.246990+00:00"
+  },
+  {
+   "title": "بررسی مصرف بالای حافظه در نسخه دسکتاپ Claude برای macOS",
+   "url": "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "label": "InfoQ",
+   "pool": "editorial",
+   "score": 0.152,
+   "topics": [
+    "AI",
+    "APPLE"
+   ],
+   "at": "2026-12-27T07:05:38.593089+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "containers",
-    "daemonless.io",
-    "freebsd",
-    "native",
-    "oci"
-   ],
-   "at": "2026-12-09T09:45:15.158954+00:00",
-   "url": "daemonless.io"
-  },
   {
    "sig": [
     "kodak",
@@ -10342,17 +10344,22 @@
    ],
    "at": "2026-12-27T05:54:30.246990+00:00",
    "url": "yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies"
+  },
+  {
+   "sig": [
+    "claude",
+    "installs",
+    "know",
+    "local",
+    "looking",
+    "machine",
+    "while"
+   ],
+   "at": "2026-12-27T07:05:38.593089+00:00",
+   "url": "infoq.com/news/2026/12/claude-local-machine"
   }
  ],
  "snapshots": {
-  "hn:50968353": [
-   2118,
-   "2026-12-20T05:54:04.953395+00:00"
-  ],
-  "hn:50972876": [
-   300,
-   "2026-12-20T05:54:04.953395+00:00"
-  ],
   "tg:hacker_news_feed/134995": [
    159,
    "2026-12-20T05:54:04.953395+00:00"
@@ -12649,101 +12656,109 @@
    629,
    "2026-12-27T04:54:27.588278+00:00"
   ],
-  "gh:future-agi/future-agi": [
-   906,
-   "2026-12-27T05:54:27.577911+00:00"
-  ],
-  "gh:0x0funky/agent-sprite-forge": [
-   512,
-   "2026-12-27T05:54:27.577911+00:00"
-  ],
-  "gh:google/or-tools": [
-   207,
-   "2026-12-27T05:54:27.577911+00:00"
-  ],
-  "hn:51068225": [
-   236,
-   "2026-12-27T05:54:27.577911+00:00"
-  ],
-  "hn:51066798": [
-   214,
-   "2026-12-27T05:54:27.577911+00:00"
-  ],
-  "hn:51066416": [
-   250,
-   "2026-12-27T05:54:27.577911+00:00"
-  ],
-  "hn:51066178": [
-   377,
-   "2026-12-27T05:54:27.577911+00:00"
-  ],
-  "lobsters:siyepb": [
-   58,
-   "2026-12-27T05:54:27.577911+00:00"
-  ],
   "tg:hacker_news_feed/135233": [
    176,
-   "2026-12-27T05:54:27.577911+00:00"
-  ],
-  "tg:hacker_news_feed/135235": [
-   186,
-   "2026-12-27T05:54:27.577911+00:00"
-  ],
-  "tg:hacker_news_feed/135236": [
-   164,
-   "2026-12-27T05:54:27.577911+00:00"
-  ],
-  "tg:hacker_news_feed/135237": [
-   151,
-   "2026-12-27T05:54:27.577911+00:00"
-  ],
-  "tg:hacker_news_feed/135239": [
-   164,
-   "2026-12-27T05:54:27.577911+00:00"
-  ],
-  "tg:hacker_news_feed/135242": [
-   162,
    "2026-12-27T05:54:27.577911+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5lpq3g7zp2l": [
    344,
    "2026-12-27T05:54:27.577911+00:00"
   ],
+  "gh:future-agi/future-agi": [
+   906,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   512,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
+  "gh:google/or-tools": [
+   207,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
+  "hn:51068225": [
+   239,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
+  "hn:51066798": [
+   221,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
+  "hn:51066416": [
+   270,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
+  "hn:51066178": [
+   387,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
+  "lobsters:siyepb": [
+   61,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
+  "tg:hacker_news_feed/135235": [
+   186,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
+  "tg:hacker_news_feed/135236": [
+   165,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
+  "tg:hacker_news_feed/135237": [
+   151,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
+  "tg:hacker_news_feed/135239": [
+   164,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
+  "tg:hacker_news_feed/135242": [
+   162,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5lyjxaoz22g": [
-   182,
-   "2026-12-27T05:54:27.577911+00:00"
+   187,
+   "2026-12-27T06:54:33.797768+00:00"
   ],
   "tg:hacker_news_feed/135243": [
-   155,
-   "2026-12-27T05:54:27.577911+00:00"
+   157,
+   "2026-12-27T06:54:33.797768+00:00"
   ],
   "hn:51068653": [
-   224,
-   "2026-12-27T05:54:27.577911+00:00"
+   230,
+   "2026-12-27T06:54:33.797768+00:00"
   ],
   "tg:hacker_news_feed/135244": [
-   155,
-   "2026-12-27T05:54:27.577911+00:00"
+   156,
+   "2026-12-27T06:54:33.797768+00:00"
   ],
   "hn:51065904": [
-   157,
-   "2026-12-27T05:54:27.577911+00:00"
+   206,
+   "2026-12-27T06:54:33.797768+00:00"
   ],
   "tg:hacker_news_feed/135245": [
    152,
-   "2026-12-27T05:54:27.577911+00:00"
+   "2026-12-27T06:54:33.797768+00:00"
   ],
   "tg:hacker_news_feed/135246": [
    153,
-   "2026-12-27T05:54:27.577911+00:00"
+   "2026-12-27T06:54:33.797768+00:00"
   ],
   "hn:51069669": [
-   156,
-   "2026-12-27T05:54:27.577911+00:00"
+   179,
+   "2026-12-27T06:54:33.797768+00:00"
   ],
   "tg:hacker_news_feed/135247": [
-   152,
-   "2026-12-27T05:54:27.577911+00:00"
+   155,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
+  "hn:51070257": [
+   75,
+   "2026-12-27T06:54:33.797768+00:00"
+  ],
+  "tg:hacker_news_feed/135248": [
+   153,
+   "2026-12-27T06:54:33.797768+00:00"
   ]
  },
  "skips": {
@@ -12771,7 +12786,7 @@
   "Engadget": 4,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 70,
+  "Hacker News Feed": 71,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -12794,7 +12809,7 @@
   "TechSpot": 28,
   "The Hacker News": 54,
   "Latent Space": 8,
-  "InfoQ": 22,
+  "InfoQ": 23,
   "The Register": 35,
   "Phoronix": 35,
   "The Next Web": 39,
@@ -12840,7 +12855,7 @@
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
   "The Hacker News": "2026-12-26T08:07:25.956110+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
-  "InfoQ": "2026-12-26T06:05:09.635077+00:00",
+  "InfoQ": "2026-12-27T07:05:38.593199+00:00",
   "The Register": "2026-12-26T17:05:15.798758+00:00",
   "Phoronix": "2026-12-27T02:05:17.784010+00:00",
   "The Next Web": "2026-12-24T05:04:55.783173+00:00",
@@ -12867,21 +12882,6 @@
   "Hacker News Feed": "2026-12-26T18:05:39.505191+00:00"
  },
  "posts": {
-  "171": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "BREACH",
-    "DATABASE"
-   ],
-   "title": "نشت اطلاعات در شبکه مقابله با جرایم مالی خزانه‌داری آمریکا",
-   "url": "https://github.com/samcorcos/legatum/issues/147",
-   "at": "2026-11-25T06:54:54.252598+00:00",
-   "votes": {},
-   "message_id": 1777,
-   "chat_id": -1004399820759
-  },
   "172": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18474,8 +18474,22 @@
    "votes": {},
    "message_id": 2180,
    "chat_id": -1004399820759
+  },
+  "571": {
+   "label": "InfoQ",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "APPLE"
+   ],
+   "title": "بررسی مصرف بالای حافظه در نسخه دسکتاپ Claude برای macOS",
+   "url": "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "at": "2026-12-27T06:54:36.296235+00:00",
+   "votes": {},
+   "message_id": 2181,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 571,
+ "next_post_id": 572,
  "last_update_id": 276814760
 }
