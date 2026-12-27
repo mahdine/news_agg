@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50328487",
-  "hn:50328488",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mzbmrvrsi32s",
   "hn:50330005",
   "lobsters:cqzwwg",
@@ -2999,18 +2997,20 @@
   "https://9to5mac.com/?p=1075609",
   "gh:Thysrael/Horizon",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5md663npd2h",
-  "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/"
+  "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
+  "https://9to5mac.com/?p=1092013",
+  "https://yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies?utm_source=rss1.0mainlinkanon&utm_medium=feed"
  ],
  "posted": {
   "viral": 1223,
-  "editorial": 1223
+  "editorial": 1224
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Phoronix",
   "GitHub Trending",
   "404 Media",
-  "Engadget"
+  "Engadget",
+  "Slashdot"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4890,20 +4890,22 @@
     "HARDWARE"
    ],
    "at": "2026-12-27T05:05:22.161167+00:00"
+  },
+  {
+   "title": "گسترش نگران‌کننده‌ی سیستم‌های نظارتی Flock در میان نهادهای انتظامی آمریکا",
+   "url": "https://yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "label": "Slashdot",
+   "pool": "editorial",
+   "score": 0.12301,
+   "topics": [
+    "SECURITY",
+    "SURVEILLANCE"
+   ],
+   "at": "2026-12-27T05:54:30.246990+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "1.0",
-    "available",
-    "cli",
-    "cloudflare",
-    "generally"
-   ],
-   "at": "2026-12-09T09:05:02.048453+00:00",
-   "url": "developers.cloudflare.com/changelog/post/2026-12-08-general-availability"
-  },
   {
    "sig": [
     "containers",
@@ -10327,17 +10329,22 @@
    ],
    "at": "2026-12-27T05:05:22.161167+00:00",
    "url": "engadget.com/2353278/wrong-pc-upgrades-dont-waste-money"
+  },
+  {
+   "sig": [
+    "agencies",
+    "america",
+    "cameras",
+    "enforcement",
+    "flock",
+    "law",
+    "pushed"
+   ],
+   "at": "2026-12-27T05:54:30.246990+00:00",
+   "url": "yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134977": [
-   158,
-   "2026-12-20T05:54:04.953395+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n525e3ib3w22": [
-   273,
-   "2026-12-20T05:54:04.953395+00:00"
-  ],
   "hn:50968353": [
    2118,
    "2026-12-20T05:54:04.953395+00:00"
@@ -12622,40 +12629,12 @@
    25,
    "2026-12-27T03:54:33.728546+00:00"
   ],
-  "gh:future-agi/future-agi": [
-   906,
-   "2026-12-27T04:54:27.588278+00:00"
-  ],
-  "gh:0x0funky/agent-sprite-forge": [
-   512,
-   "2026-12-27T04:54:27.588278+00:00"
-  ],
-  "gh:google/or-tools": [
-   207,
-   "2026-12-27T04:54:27.588278+00:00"
-  ],
   "tg:hacker_news_feed/135228": [
    178,
    "2026-12-27T04:54:27.588278+00:00"
   ],
   "tg:hacker_news_feed/135231": [
    158,
-   "2026-12-27T04:54:27.588278+00:00"
-  ],
-  "hn:51068225": [
-   230,
-   "2026-12-27T04:54:27.588278+00:00"
-  ],
-  "hn:51066798": [
-   206,
-   "2026-12-27T04:54:27.588278+00:00"
-  ],
-  "hn:51066416": [
-   241,
-   "2026-12-27T04:54:27.588278+00:00"
-  ],
-  "hn:51066178": [
-   367,
    "2026-12-27T04:54:27.588278+00:00"
   ],
   "hn:51063954": [
@@ -12670,65 +12649,101 @@
    629,
    "2026-12-27T04:54:27.588278+00:00"
   ],
+  "gh:future-agi/future-agi": [
+   906,
+   "2026-12-27T05:54:27.577911+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   512,
+   "2026-12-27T05:54:27.577911+00:00"
+  ],
+  "gh:google/or-tools": [
+   207,
+   "2026-12-27T05:54:27.577911+00:00"
+  ],
+  "hn:51068225": [
+   236,
+   "2026-12-27T05:54:27.577911+00:00"
+  ],
+  "hn:51066798": [
+   214,
+   "2026-12-27T05:54:27.577911+00:00"
+  ],
+  "hn:51066416": [
+   250,
+   "2026-12-27T05:54:27.577911+00:00"
+  ],
+  "hn:51066178": [
+   377,
+   "2026-12-27T05:54:27.577911+00:00"
+  ],
   "lobsters:siyepb": [
-   52,
-   "2026-12-27T04:54:27.588278+00:00"
+   58,
+   "2026-12-27T05:54:27.577911+00:00"
   ],
   "tg:hacker_news_feed/135233": [
    176,
-   "2026-12-27T04:54:27.588278+00:00"
+   "2026-12-27T05:54:27.577911+00:00"
   ],
   "tg:hacker_news_feed/135235": [
    186,
-   "2026-12-27T04:54:27.588278+00:00"
+   "2026-12-27T05:54:27.577911+00:00"
   ],
   "tg:hacker_news_feed/135236": [
    164,
-   "2026-12-27T04:54:27.588278+00:00"
+   "2026-12-27T05:54:27.577911+00:00"
   ],
   "tg:hacker_news_feed/135237": [
    151,
-   "2026-12-27T04:54:27.588278+00:00"
+   "2026-12-27T05:54:27.577911+00:00"
   ],
   "tg:hacker_news_feed/135239": [
    164,
-   "2026-12-27T04:54:27.588278+00:00"
+   "2026-12-27T05:54:27.577911+00:00"
   ],
   "tg:hacker_news_feed/135242": [
-   161,
-   "2026-12-27T04:54:27.588278+00:00"
+   162,
+   "2026-12-27T05:54:27.577911+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5lpq3g7zp2l": [
-   334,
-   "2026-12-27T04:54:27.588278+00:00"
+   344,
+   "2026-12-27T05:54:27.577911+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5lyjxaoz22g": [
    182,
-   "2026-12-27T04:54:27.588278+00:00"
+   "2026-12-27T05:54:27.577911+00:00"
   ],
   "tg:hacker_news_feed/135243": [
    155,
-   "2026-12-27T04:54:27.588278+00:00"
+   "2026-12-27T05:54:27.577911+00:00"
   ],
   "hn:51068653": [
-   185,
-   "2026-12-27T04:54:27.588278+00:00"
+   224,
+   "2026-12-27T05:54:27.577911+00:00"
   ],
   "tg:hacker_news_feed/135244": [
-   154,
-   "2026-12-27T04:54:27.588278+00:00"
+   155,
+   "2026-12-27T05:54:27.577911+00:00"
   ],
   "hn:51065904": [
-   108,
-   "2026-12-27T04:54:27.588278+00:00"
+   157,
+   "2026-12-27T05:54:27.577911+00:00"
   ],
   "tg:hacker_news_feed/135245": [
-   151,
-   "2026-12-27T04:54:27.588278+00:00"
+   152,
+   "2026-12-27T05:54:27.577911+00:00"
   ],
   "tg:hacker_news_feed/135246": [
+   153,
+   "2026-12-27T05:54:27.577911+00:00"
+  ],
+  "hn:51069669": [
+   156,
+   "2026-12-27T05:54:27.577911+00:00"
+  ],
+  "tg:hacker_news_feed/135247": [
    152,
-   "2026-12-27T04:54:27.588278+00:00"
+   "2026-12-27T05:54:27.577911+00:00"
   ]
  },
  "skips": {
@@ -12752,7 +12767,7 @@
   "Google AI": 1,
   "Neowin": 3,
   "TechSpot": 2,
-  "9to5Mac": 10,
+  "9to5Mac": 11,
   "Engadget": 4,
   "antirez": 2,
   "The Verge": 2,
@@ -12764,7 +12779,7 @@
   "Neowin": 30,
   "Wired": 31,
   "TechRadar": 40,
-  "Slashdot": 48,
+  "Slashdot": 49,
   "404 Media": 87,
   "Xe Iaso": 6,
   "The Verge": 23,
@@ -12810,7 +12825,7 @@
   "Neowin": "2026-12-25T01:54:40.437179+00:00",
   "Wired": "2026-12-24T18:05:03.486209+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
-  "Slashdot": "2026-12-25T12:54:01.683487+00:00",
+  "Slashdot": "2026-12-27T05:54:30.247107+00:00",
   "404 Media": "2026-12-27T04:05:25.924755+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
@@ -12852,20 +12867,6 @@
   "Hacker News Feed": "2026-12-26T18:05:39.505191+00:00"
  },
  "posts": {
-  "170": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "NETWORK",
-    "CLOUD"
-   ],
-   "title": "انتقاد از عدم شفافیت Cloudflare در ارتباط با سرورهای مبدأ",
-   "url": "https://charlie.fish/posts/2026/11/what-cloudflare-doesnt-tell-you/",
-   "at": "2026-11-25T05:54:06.682086+00:00",
-   "votes": {},
-   "message_id": 1776,
-   "chat_id": -1004399820759
-  },
   "171": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18459,8 +18460,22 @@
    "votes": {},
    "message_id": 2179,
    "chat_id": -1004399820759
+  },
+  "570": {
+   "label": "Slashdot",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "SURVEILLANCE"
+   ],
+   "title": "گسترش نگران‌کننده‌ی سیستم‌های نظارتی Flock در میان نهادهای انتظامی آمریکا",
+   "url": "https://yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "at": "2026-12-27T05:54:29.745280+00:00",
+   "votes": {},
+   "message_id": 2180,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 570,
+ "next_post_id": 571,
  "last_update_id": 276814760
 }
