@@ -1,8 +1,5 @@
 {
  "seen": [
-  "lobsters:zjjvbo",
-  "https://www.engadget.com/2300320/ai-glasses-replace-prescription-should-they/",
-  "https://www.engadget.com/2299525/ipad-widgets-didnt-realize-existed/",
   "https://www.engadget.com/2300324/android-auto-next-update-could-upset-work-life-balance/",
   "https://www.engadget.com/2300335/how-to-add-rearrange-apps-samsung-smart-tv/",
   "https://www.theregister.com/a/5306860",
@@ -2999,18 +2996,21 @@
   "tg:hacker_news_feed/135251",
   "https://www.phoronix.com/news/Asahi-Linux-EOY2026",
   "hn:51072336",
-  "hn:51072633"
+  "hn:51072633",
+  "MFJFGQWx49UkcRj4fZTXRi",
+  "hn:51072023",
+  "tg:hacker_news_feed/135253"
  ],
  "posted": {
   "viral": 1227,
-  "editorial": 1227
+  "editorial": 1228
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Neowin",
   "Hacker News Feed",
   "Phoronix",
-  "Hacker News"
+  "Hacker News",
+  "TechRadar"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4993,20 +4993,22 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-27T13:04:54.542277+00:00"
+  },
+  {
+   "title": "انتخاب واژه سال ژاپن با محوریت جایگزینی نیروی کار توسط هوش مصنوعی",
+   "url": "https://www.techradar.com/ai-platforms-assistants/japan-has-a-term-for-losing-your-job-to-ai-and-dictionary-editors-just-voted-it-word-of-the-year",
+   "source": "TechRadar",
+   "label": "TechRadar",
+   "pool": "editorial",
+   "score": 0.77779,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-27T14:04:51.268741+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "asic",
-    "building",
-    "chip",
-    "networking",
-    "switch"
-   ],
-   "at": "2026-12-09T16:07:00.672938+00:00",
-   "url": "essenceia.github.io/projects/expresso"
-  },
   {
    "sig": [
     "already",
@@ -10392,13 +10394,23 @@
    ],
    "at": "2026-12-27T13:04:54.542277+00:00",
    "url": "eprint.iacr.org/2026/3595"
+  },
+  {
+   "sig": [
+    "gyurareru",
+    "japan",
+    "job",
+    "losing",
+    "term",
+    "voted",
+    "word",
+    "year"
+   ],
+   "at": "2026-12-27T14:04:51.268741+00:00",
+   "url": "techradar.com/ai-platforms-assistants/japan-has-a-term-for-losing-your-job-to-ai-and-dictionary-editors-just-voted-it-word-of-the-year"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134986": [
-   164,
-   "2026-12-20T11:53:53.203659+00:00"
-  ],
   "gh:HiveForensics-AI/knolo-core": [
    326,
    "2026-12-20T11:53:53.203659+00:00"
@@ -12695,105 +12707,109 @@
    103,
    "2026-12-27T11:54:07.202338+00:00"
   ],
-  "gh:sergebulaev/linkedin-skills": [
-   679,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "gh:0x0funky/agent-sprite-forge": [
-   770,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "gh:google/or-tools": [
-   645,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "tg:hacker_news_feed/135243": [
-   165,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "tg:hacker_news_feed/135244": [
-   165,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "tg:hacker_news_feed/135245": [
-   158,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "tg:hacker_news_feed/135246": [
-   163,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "hn:51069669": [
-   221,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "hn:51070142": [
-   160,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "hn:51070087": [
-   443,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "hn:51069516": [
-   99,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "hn:51070392": [
-   99,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "hn:51072023": [
-   380,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "hn:51071138": [
-   130,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "hn:51070459": [
-   131,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "gh:Panniantong/Agent-Reach": [
-   1925,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "gh:HeyPuter/everything": [
-   1465,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
-  "gh:NVIDIA/warp": [
-   208,
-   "2026-12-27T12:54:01.980727+00:00"
-  ],
   "hn:51072633": [
    162,
    "2026-12-27T12:54:01.980727+00:00"
   ],
+  "gh:sergebulaev/linkedin-skills": [
+   679,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   770,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "gh:google/or-tools": [
+   645,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "tg:hacker_news_feed/135243": [
+   166,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "tg:hacker_news_feed/135244": [
+   165,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "tg:hacker_news_feed/135245": [
+   159,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "tg:hacker_news_feed/135246": [
+   164,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "hn:51069669": [
+   222,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "hn:51070142": [
+   179,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "hn:51070087": [
+   510,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "hn:51069516": [
+   102,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "hn:51070392": [
+   112,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "hn:51072023": [
+   510,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "hn:51071138": [
+   145,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "hn:51070459": [
+   154,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "gh:Panniantong/Agent-Reach": [
+   1925,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "gh:HeyPuter/everything": [
+   1465,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   208,
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
   "gh:opendatalab/MinerU": [
    962,
-   "2026-12-27T12:54:01.980727+00:00"
+   "2026-12-27T13:53:57.400885+00:00"
   ],
   "hn:51069721": [
-   101,
-   "2026-12-27T12:54:01.980727+00:00"
+   110,
+   "2026-12-27T13:53:57.400885+00:00"
   ],
   "tg:hacker_news_feed/135252": [
-   158,
-   "2026-12-27T12:54:01.980727+00:00"
+   161,
+   "2026-12-27T13:53:57.400885+00:00"
   ],
   "tg:hacker_news_feed/135253": [
-   162,
-   "2026-12-27T12:54:01.980727+00:00"
+   171,
+   "2026-12-27T13:53:57.400885+00:00"
   ],
   "tg:hacker_news_feed/135254": [
-   150,
-   "2026-12-27T12:54:01.980727+00:00"
+   151,
+   "2026-12-27T13:53:57.400885+00:00"
   ],
   "gh:openai/whisper": [
    249,
-   "2026-12-27T12:54:01.980727+00:00"
+   "2026-12-27T13:53:57.400885+00:00"
+  ],
+  "tg:hacker_news_feed/135255": [
+   152,
+   "2026-12-27T13:53:57.400885+00:00"
   ]
  },
  "skips": {
@@ -12828,7 +12844,7 @@
   "Engadget": 56,
   "Neowin": 31,
   "Wired": 31,
-  "TechRadar": 40,
+  "TechRadar": 41,
   "Slashdot": 49,
   "404 Media": 87,
   "Xe Iaso": 6,
@@ -12874,7 +12890,7 @@
   "Engadget": "2026-12-27T05:05:22.161287+00:00",
   "Neowin": "2026-12-27T09:53:52.888353+00:00",
   "Wired": "2026-12-24T18:05:03.486209+00:00",
-  "TechRadar": "2026-12-17T06:05:02.193562+00:00",
+  "TechRadar": "2026-12-27T14:04:51.268880+00:00",
   "Slashdot": "2026-12-27T05:54:30.247107+00:00",
   "404 Media": "2026-12-27T04:05:25.924755+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
@@ -12917,21 +12933,6 @@
   "Hacker News Feed": "2026-12-27T11:04:50.243243+00:00"
  },
  "posts": {
-  "178": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "title": "انتقال افکار انسانی به مدل‌های هوش مصنوعی با کمک آداپتورها",
-   "url": "https://ruxytrace.com/research/thought-transfer/",
-   "at": "2026-12-03T17:54:10.952788+00:00",
-   "votes": {},
-   "message_id": 1784,
-   "chat_id": -1004399820759
-  },
   "179": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18520,8 +18521,22 @@
    "votes": {},
    "message_id": 2187,
    "chat_id": -1004399820759
+  },
+  "578": {
+   "label": "TechRadar",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "انتخاب واژه سال ژاپن با محوریت جایگزینی نیروی کار توسط هوش مصنوعی",
+   "url": "https://www.techradar.com/ai-platforms-assistants/japan-has-a-term-for-losing-your-job-to-ai-and-dictionary-editors-just-voted-it-word-of-the-year",
+   "at": "2026-12-27T13:53:58.743061+00:00",
+   "votes": {},
+   "message_id": 2188,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 578,
+ "next_post_id": 579,
  "last_update_id": 276814760
 }
