@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://developers.slashdot.org/story/26/11/02/0026255/stack-overflow-reports-of-our-death-are-greatly-exaggerated?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "QyhjKcdvudUwysgZa9Gojd",
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3mzc7ptyraseu",
   "https://news.slashdot.org/story/26/11/02/0159222/binance-reopens-to-364-in-net-outflows-98-choose-to-stay-says-its-founder?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://9to5mac.com/?p=1076902",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/135249",
   "hn:51066798",
   "tg:hacker_news_feed/135250",
-  "https://www.neowin.net/news/new-hidden-official-god-mode-for-potential-windows-11-27h2-found-heres-how-to-enable-it/"
+  "https://www.neowin.net/news/new-hidden-official-god-mode-for-potential-windows-11-27h2-found-heres-how-to-enable-it/",
+  "6b11edb5dc208911efd0f2ec",
+  "tg:hacker_news_feed/135251"
  ],
  "posted": {
-  "viral": 1225,
+  "viral": 1226,
   "editorial": 1226
  },
  "recent_labels": [
-  "Slashdot",
   "InfoQ",
   "Hacker News Feed",
   "Hacker News Feed",
-  "Neowin"
+  "Neowin",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4954,38 +4954,21 @@
     "WINDOWS"
    ],
    "at": "2026-12-27T09:53:52.888224+00:00"
+  },
+  {
+   "title": "گزارش جامع از وضعیت کاربران و نحوه استفاده از Obsidian در سال ۲۰۲۶",
+   "url": "https://obsidian.md/2026/",
+   "source": "Obsidian",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.80116,
+   "topics": [
+    "TECH"
+   ],
+   "at": "2026-12-27T11:04:50.243128+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "ai-money-maker-handbook",
-    "cash",
-    "check",
-    "cool",
-    "css",
-    "english",
-    "extra",
-    "gigs",
-    "guide",
-    "hustles",
-    "insights",
-    "learn",
-    "leverage",
-    "making",
-    "money",
-    "rake",
-    "side",
-    "stars",
-    "today",
-    "total",
-    "ultimate",
-    "version",
-    "xiaomingx"
-   ],
-   "at": "2026-12-09T13:05:12.908846+00:00",
-   "url": "github.com/xiaomingx/ai-money-maker-handbook"
-  },
   {
    "sig": [
     "africa",
@@ -10374,37 +10357,22 @@
    ],
    "at": "2026-12-27T09:53:52.888224+00:00",
    "url": "neowin.net/news/new-hidden-official-god-mode-for-potential-windows-11-27h2-found-heres-how-to-enable-it"
+  },
+  {
+   "sig": [
+    "collaboration",
+    "obsidian",
+    "people",
+    "plugins",
+    "state",
+    "sync",
+    "told"
+   ],
+   "at": "2026-12-27T11:04:50.243128+00:00",
+   "url": "obsidian.md/2026"
   }
  ],
  "snapshots": {
-  "hn:50969502": [
-   109,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "hn:50969462": [
-   110,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52e2abkbo2q": [
-   366,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n52cbsrjsc26": [
-   30,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "hn:50969998": [
-   137,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "tg:hacker_news_feed/134993": [
-   155,
-   "2026-12-20T07:54:07.937330+00:00"
-  ],
-  "hn:50970379": [
-   378,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
   "tg:hacker_news_feed/134981": [
    198,
    "2026-12-20T08:54:07.427629+00:00"
@@ -12697,22 +12665,6 @@
    154,
    "2026-12-27T07:54:41.394727+00:00"
   ],
-  "gh:future-agi/future-agi": [
-   906,
-   "2026-12-27T09:53:51.336083+00:00"
-  ],
-  "gh:0x0funky/agent-sprite-forge": [
-   512,
-   "2026-12-27T09:53:51.336083+00:00"
-  ],
-  "gh:google/or-tools": [
-   207,
-   "2026-12-27T09:53:51.336083+00:00"
-  ],
-  "hn:51068225": [
-   250,
-   "2026-12-27T09:53:51.336083+00:00"
-  ],
   "tg:hacker_news_feed/135235": [
    188,
    "2026-12-27T08:54:19.838946+00:00"
@@ -12725,63 +12677,107 @@
    151,
    "2026-12-27T08:54:19.838946+00:00"
   ],
+  "tg:hacker_news_feed/135250": [
+   156,
+   "2026-12-27T08:54:19.838946+00:00"
+  ],
+  "gh:future-agi/future-agi": [
+   906,
+   "2026-12-27T09:53:51.336083+00:00"
+  ],
   "tg:hacker_news_feed/135239": [
    166,
    "2026-12-27T09:53:51.336083+00:00"
   ],
+  "gh:0x0funky/agent-sprite-forge": [
+   512,
+   "2026-12-27T10:53:54.783851+00:00"
+  ],
+  "gh:google/or-tools": [
+   207,
+   "2026-12-27T10:53:54.783851+00:00"
+  ],
+  "hn:51068225": [
+   252,
+   "2026-12-27T10:53:54.783851+00:00"
+  ],
   "tg:hacker_news_feed/135242": [
-   165,
-   "2026-12-27T09:53:51.336083+00:00"
+   166,
+   "2026-12-27T10:53:54.783851+00:00"
   ],
   "tg:hacker_news_feed/135243": [
-   160,
-   "2026-12-27T09:53:51.336083+00:00"
+   162,
+   "2026-12-27T10:53:54.783851+00:00"
   ],
   "hn:51068653": [
-   261,
-   "2026-12-27T09:53:51.336083+00:00"
+   268,
+   "2026-12-27T10:53:54.783851+00:00"
   ],
   "tg:hacker_news_feed/135244": [
-   161,
-   "2026-12-27T09:53:51.336083+00:00"
+   162,
+   "2026-12-27T10:53:54.783851+00:00"
   ],
   "tg:hacker_news_feed/135245": [
-   153,
-   "2026-12-27T09:53:51.336083+00:00"
+   156,
+   "2026-12-27T10:53:54.783851+00:00"
   ],
   "tg:hacker_news_feed/135246": [
-   157,
-   "2026-12-27T09:53:51.336083+00:00"
+   160,
+   "2026-12-27T10:53:54.783851+00:00"
   ],
   "hn:51069669": [
-   208,
-   "2026-12-27T09:53:51.336083+00:00"
+   211,
+   "2026-12-27T10:53:54.783851+00:00"
   ],
   "hn:51070142": [
-   122,
-   "2026-12-27T09:53:51.336083+00:00"
+   134,
+   "2026-12-27T10:53:54.783851+00:00"
   ],
   "hn:51070087": [
-   315,
-   "2026-12-27T09:53:51.336083+00:00"
+   354,
+   "2026-12-27T10:53:54.783851+00:00"
   ],
   "hn:51069516": [
-   91,
-   "2026-12-27T09:53:51.336083+00:00"
+   93,
+   "2026-12-27T10:53:54.783851+00:00"
   ],
   "hn:51070392": [
-   71,
-   "2026-12-27T09:53:51.336083+00:00"
+   87,
+   "2026-12-27T10:53:54.783851+00:00"
   ],
-  "tg:hacker_news_feed/135250": [
-   156,
-   "2026-12-27T08:54:19.838946+00:00"
+  "hn:51072023": [
+   147,
+   "2026-12-27T10:53:54.783851+00:00"
+  ],
+  "hn:51071138": [
+   99,
+   "2026-12-27T10:53:54.783851+00:00"
+  ],
+  "hn:51070459": [
+   98,
+   "2026-12-27T10:53:54.783851+00:00"
+  ],
+  "tg:hacker_news_feed/135251": [
+   150,
+   "2026-12-27T10:53:54.783851+00:00"
+  ],
+  "gh:Panniantong/Agent-Reach": [
+   1925,
+   "2026-12-27T10:53:54.783851+00:00"
+  ],
+  "gh:HeyPuter/everything": [
+   1465,
+   "2026-12-27T10:53:54.783851+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   208,
+   "2026-12-27T10:53:54.783851+00:00"
   ]
  },
  "skips": {
   "Tom's Hardware": 14,
   "Article 19": 2,
-  "Wired": 38,
+  "Wired": 39,
   "TechRadar": 12,
   "Lobsters": 11,
   "Hacker News": 97,
@@ -12850,7 +12846,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 59,
-  "Hacker News Feed": 152
+  "Hacker News Feed": 153
  },
  "last_post": {
   "Engadget": "2026-12-27T05:05:22.161287+00:00",
@@ -12896,24 +12892,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-27T03:05:07.636688+00:00",
-  "Hacker News Feed": "2026-12-27T09:05:10.605226+00:00"
+  "Hacker News Feed": "2026-12-27T11:04:50.243243+00:00"
  },
  "posts": {
-  "175": {
-   "label": "Lobsters",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "LINUX",
-    "OPENSOURCE"
-   ],
-   "title": "انتشار نسخه ۲۶.۱۱ توزیع لینوکسی NixOS با نام Zokor",
-   "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-   "at": "2026-12-03T13:55:10.014224+00:00",
-   "votes": {},
-   "message_id": 1781,
-   "chat_id": -1004399820759
-  },
   "176": {
    "label": "404 Media",
    "pool": "viral",
@@ -18505,8 +18486,21 @@
    "votes": {},
    "message_id": 2184,
    "chat_id": -1004399820759
+  },
+  "575": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH"
+   ],
+   "title": "گزارش جامع از وضعیت کاربران و نحوه استفاده از Obsidian در سال ۲۰۲۶",
+   "url": "https://obsidian.md/2026/",
+   "at": "2026-12-27T10:53:56.639681+00:00",
+   "votes": {},
+   "message_id": 2185,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 575,
+ "next_post_id": 576,
  "last_update_id": 276814760
 }
