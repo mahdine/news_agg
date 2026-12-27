@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>کامپایلر سریع‌تر از نور</title>
+<meta name="description" content="ساختِ بسیار مطمئن و به‌مراتب سریع‌ترِ پروژه‌های C و ++C، با بهینه‌سازی بهتر و فایل‌های اجرایی کوچک‌تر. برای معماری‌های x86-64، arm64 و WebAssembly، در…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="کامپایلر سریع‌تر از نور">
+<meta property="og:description" content="ساختِ بسیار مطمئن و به‌مراتب سریع‌ترِ پروژه‌های C و ++C، با بهینه‌سازی بهتر و فایل‌های اجرایی کوچک‌تر. برای معماری‌های x86-64، arm64 و WebAssembly، در…">
+<meta property="og:url" content="https://rysana.com/ftlc">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://rysana.com/og?title=FTLC&amp;description=FTLC+is+a+fast+C+and+C%2B%2B+compiler.&amp;token=6JGAVIPSlrN3sQOrduPwW4o2mdMUz2A8VUTnOuENaUs">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="کامپایلر سریع‌تر از نور">
+<meta name="twitter:description" content="ساختِ بسیار مطمئن و به‌مراتب سریع‌ترِ پروژه‌های C و ++C، با بهینه‌سازی بهتر و فایل‌های اجرایی کوچک‌تر. برای معماری‌های x86-64، arm64 و WebAssembly، در…">
+<meta name="twitter:image" content="https://rysana.com/og?title=FTLC&amp;description=FTLC+is+a+fast+C+and+C%2B%2B+compiler.&amp;token=6JGAVIPSlrN3sQOrduPwW4o2mdMUz2A8VUTnOuENaUs">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://rysana.com/og?title=FTLC&amp;description=FTLC+is+a+fast+C+and+C%2B%2B+compiler.&amp;token=6JGAVIPSlrN3sQOrduPwW4o2mdMUz2A8VUTnOuENaUs" alt="" loading="lazy">
+<h1>کامپایلر سریع‌تر از نور</h1>
+<p class="meta">Hacker News Feed  ·  2026-12-27</p>
+<p>ساختِ بسیار مطمئن و به‌مراتب سریع‌ترِ پروژه‌های C و ++C، با بهینه‌سازی بهتر و فایل‌های اجرایی کوچک‌تر. برای معماری‌های x86-64، arm64 و WebAssembly، در سیستم‌عامل‌های Linux، macOS و Windows.</p>
+<p>سریع‌تر در ساخت، سریع‌تر در اجرا، کوچک‌تر برای توزیع.</p>
+<p>سرعت به قیمتِ کاهش کیفیت تمام نمی‌شود. برنامه‌های یکسان با استفاده از این کامپایلر، ۱.۲۱ برابر سریع‌تر اجرا شده و ۱.۷۴ برابر کوچک‌تر از خروجی‌های GCC عرضه می‌شوند.</p>
+<p>موتورِ وارپ (Warp drive) سریع‌تر حرکت نمی‌کند، بلکه فاصله را از میان برمی‌دارد.</p>
+<p>FTLC نیز همین کار را با فرآیند ساخت انجام می‌دهد: خط لوله (Pipeline) را حذف می‌کند. دیگر خبری از خواندنِ مکرر هدرها، فایل‌های آبجکت، اسمبلر و لینکر نیست. تنها یک فرآیند، کد منبع را به یک برنامه نهایی تبدیل می‌کند.</p>
+<p>سریع‌ترین مسیر از کد تا نتیجه، اکنون ++C است.</p>
+<p>از فایل منبع تا رسیدن به پاسخ، FTLC حدود ۴ برابر سریع‌تر از هر کامپایلر یا زمانِ اجرای (Runtime) دیگری عمل می‌کند و در پروژه‌های مشابه ++C، پنج برابر سریع‌تر از GCC یا Clang است.</p>
+<p>یک ایجنت (Agent) هرگز نباید منتظرِ ساختِ پروژه بماند.</p>
+<p>هر بار که ایجنت منتظرِ ساخت می‌ماند، زمان هدر می‌رود. با FTLC، حلقه بازخورد در چند میلی‌ثانیه بسته می‌شود و فرآیند CI در عرض چند ثانیه به پایان می‌رسد.</p>
+<p>FTLC برای ایجنت‌های کدنویس</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://rysana.com/ftlc">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
