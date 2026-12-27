@@ -1,7 +1,5 @@
 {
  "seen": [
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3mzc7ptyraseu",
-  "https://news.slashdot.org/story/26/11/02/0159222/binance-reopens-to-364-in-net-outflows-98-choose-to-stay-says-its-founder?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://9to5mac.com/?p=1076902",
   "lobsters:zjjvbo",
   "https://www.engadget.com/2300320/ai-glasses-replace-prescription-should-they/",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/135250",
   "https://www.neowin.net/news/new-hidden-official-god-mode-for-potential-windows-11-27h2-found-heres-how-to-enable-it/",
   "6b11edb5dc208911efd0f2ec",
-  "tg:hacker_news_feed/135251"
+  "tg:hacker_news_feed/135251",
+  "https://www.phoronix.com/news/Asahi-Linux-EOY2026",
+  "hn:51072336"
  ],
  "posted": {
   "viral": 1226,
-  "editorial": 1226
+  "editorial": 1227
  },
  "recent_labels": [
-  "InfoQ",
   "Hacker News Feed",
   "Hacker News Feed",
   "Neowin",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Phoronix"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4966,32 +4966,23 @@
     "TECH"
    ],
    "at": "2026-12-27T11:04:50.243128+00:00"
+  },
+  {
+   "title": "پیشرفت‌های پروژه Asahi Linux در پشتیبانی از سخت‌افزارهای Apple Silicon",
+   "url": "https://www.phoronix.com/news/Asahi-Linux-EOY2026",
+   "source": "Phoronix",
+   "label": "Phoronix",
+   "pool": "editorial",
+   "score": 0.70351,
+   "topics": [
+    "PROGRAMMING",
+    "LINUX",
+    "APPLE"
+   ],
+   "at": "2026-12-27T12:05:00.601705+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "africa",
-    "attacked",
-    "black",
-    "change",
-    "connected",
-    "country",
-    "economic",
-    "elon",
-    "empowerment",
-    "firm",
-    "laws",
-    "lobbying",
-    "musk",
-    "politically",
-    "pushing",
-    "south",
-    "starlink"
-   ],
-   "at": "2026-12-09T14:05:09.236762+00:00",
-   "url": "404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws"
-  },
   {
    "sig": [
     "levels",
@@ -10370,21 +10361,24 @@
    ],
    "at": "2026-12-27T11:04:50.243128+00:00",
    "url": "obsidian.md/2026"
+  },
+  {
+   "sig": [
+    "7.4",
+    "apple",
+    "asahi",
+    "ending",
+    "improvements",
+    "kvm",
+    "linux",
+    "progress",
+    "trackpad"
+   ],
+   "at": "2026-12-27T12:05:00.601705+00:00",
+   "url": "phoronix.com/news/asahi-linux-eoy2026"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/134981": [
-   198,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "hn:50973175": [
-   74,
-   "2026-12-20T08:54:07.427629+00:00"
-  ],
-  "tg:hacker_news_feed/134982": [
-   209,
-   "2026-12-20T09:54:18.061325+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n52jupxheh22": [
    281,
    "2026-12-20T09:54:18.061325+00:00"
@@ -12509,10 +12503,6 @@
    39,
    "2026-12-26T17:54:26.634260+00:00"
   ],
-  "gh:sergebulaev/linkedin-skills": [
-   214,
-   "2026-12-26T17:54:26.634260+00:00"
-  ],
   "tg:hacker_news_feed/135230": [
    161,
    "2026-12-26T17:54:26.634260+00:00"
@@ -12689,89 +12679,105 @@
    166,
    "2026-12-27T09:53:51.336083+00:00"
   ],
-  "gh:0x0funky/agent-sprite-forge": [
-   512,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "gh:google/or-tools": [
-   207,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
   "hn:51068225": [
    252,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "tg:hacker_news_feed/135242": [
-   166,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "tg:hacker_news_feed/135243": [
-   162,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "hn:51068653": [
-   268,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "tg:hacker_news_feed/135244": [
-   162,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "tg:hacker_news_feed/135245": [
-   156,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "tg:hacker_news_feed/135246": [
-   160,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "hn:51069669": [
-   211,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "hn:51070142": [
-   134,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "hn:51070087": [
-   354,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "hn:51069516": [
-   93,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "hn:51070392": [
-   87,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "hn:51072023": [
-   147,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "hn:51071138": [
-   99,
-   "2026-12-27T10:53:54.783851+00:00"
-  ],
-  "hn:51070459": [
-   98,
    "2026-12-27T10:53:54.783851+00:00"
   ],
   "tg:hacker_news_feed/135251": [
    150,
    "2026-12-27T10:53:54.783851+00:00"
   ],
+  "gh:sergebulaev/linkedin-skills": [
+   679,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   770,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "gh:google/or-tools": [
+   645,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "tg:hacker_news_feed/135242": [
+   166,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "tg:hacker_news_feed/135243": [
+   163,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "hn:51068653": [
+   273,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "tg:hacker_news_feed/135244": [
+   162,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "tg:hacker_news_feed/135245": [
+   157,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "tg:hacker_news_feed/135246": [
+   160,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "hn:51069669": [
+   217,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "hn:51070142": [
+   146,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "hn:51070087": [
+   383,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "hn:51069516": [
+   96,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "hn:51070392": [
+   95,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "hn:51072023": [
+   277,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "hn:51071138": [
+   112,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "hn:51070459": [
+   111,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
   "gh:Panniantong/Agent-Reach": [
    1925,
-   "2026-12-27T10:53:54.783851+00:00"
+   "2026-12-27T11:54:07.202338+00:00"
   ],
   "gh:HeyPuter/everything": [
    1465,
-   "2026-12-27T10:53:54.783851+00:00"
+   "2026-12-27T11:54:07.202338+00:00"
   ],
   "gh:NVIDIA/warp": [
    208,
-   "2026-12-27T10:53:54.783851+00:00"
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "hn:51072633": [
+   73,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "hn:51072336": [
+   103,
+   "2026-12-27T11:54:07.202338+00:00"
+  ],
+  "gh:opendatalab/MinerU": [
+   962,
+   "2026-12-27T11:54:07.202338+00:00"
   ]
  },
  "skips": {
@@ -12824,7 +12830,7 @@
   "Latent Space": 8,
   "InfoQ": 23,
   "The Register": 35,
-  "Phoronix": 35,
+  "Phoronix": 36,
   "The Next Web": 39,
   "Android Police": 22,
   "Ars Technica": 2,
@@ -12870,7 +12876,7 @@
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-27T07:05:38.593199+00:00",
   "The Register": "2026-12-26T17:05:15.798758+00:00",
-  "Phoronix": "2026-12-27T02:05:17.784010+00:00",
+  "Phoronix": "2026-12-27T12:05:00.601845+00:00",
   "The Next Web": "2026-12-24T05:04:55.783173+00:00",
   "Android Police": "2026-12-26T14:05:13.024191+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
@@ -12895,21 +12901,6 @@
   "Hacker News Feed": "2026-12-27T11:04:50.243243+00:00"
  },
  "posts": {
-  "176": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "APPLE",
-    "MALWARE"
-   ],
-   "title": "بدافزار دولتی UltraMob در اپ استور اپل کشف شد",
-   "url": "https://bsky.app/profile/404media.co/post/3n3rhfafmkk27",
-   "at": "2026-12-03T14:55:49.809404+00:00",
-   "votes": {},
-   "message_id": 1782,
-   "chat_id": -1004399820759
-  },
   "177": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -18499,8 +18490,23 @@
    "votes": {},
    "message_id": 2185,
    "chat_id": -1004399820759
+  },
+  "576": {
+   "label": "Phoronix",
+   "pool": "editorial",
+   "topics": [
+    "PROGRAMMING",
+    "LINUX",
+    "APPLE"
+   ],
+   "title": "پیشرفت‌های پروژه Asahi Linux در پشتیبانی از سخت‌افزارهای Apple Silicon",
+   "url": "https://www.phoronix.com/news/Asahi-Linux-EOY2026",
+   "at": "2026-12-27T11:54:09.408593+00:00",
+   "votes": {},
+   "message_id": 2186,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 576,
+ "next_post_id": 577,
  "last_update_id": 276814760
 }
