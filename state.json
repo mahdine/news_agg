@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/",
   "https://developers.slashdot.org/story/26/11/02/0026255/stack-overflow-reports-of-our-death-are-greatly-exaggerated?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "QyhjKcdvudUwysgZa9Gojd",
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3mzc7ptyraseu",
@@ -2999,18 +2998,19 @@
   "lobsters:siyepb",
   "tg:hacker_news_feed/135249",
   "hn:51066798",
-  "tg:hacker_news_feed/135250"
+  "tg:hacker_news_feed/135250",
+  "https://www.neowin.net/news/new-hidden-official-god-mode-for-potential-windows-11-27h2-found-heres-how-to-enable-it/"
  ],
  "posted": {
   "viral": 1225,
-  "editorial": 1225
+  "editorial": 1226
  },
  "recent_labels": [
-  "Engadget",
   "Slashdot",
   "InfoQ",
   "Hacker News Feed",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Neowin"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -4941,23 +4941,22 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-27T09:05:10.605099+00:00"
+  },
+  {
+   "title": "کشف قابلیت مخفی God Mode در نسخه آینده ویندوز ۱۱",
+   "url": "https://www.neowin.net/news/new-hidden-official-god-mode-for-potential-windows-11-27h2-found-heres-how-to-enable-it/?utm_source=rss",
+   "source": "Neowin",
+   "label": "Neowin",
+   "pool": "editorial",
+   "score": 0.12255,
+   "topics": [
+    "TECH",
+    "WINDOWS"
+   ],
+   "at": "2026-12-27T09:53:52.888224+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "chrome",
-    "config",
-    "hybrid",
-    "mldsa",
-    "p-256",
-    "post-quantum",
-    "signing",
-    "switched"
-   ],
-   "at": "2026-12-09T11:54:10.992846+00:00",
-   "url": "x.com/paulmillr/status/2129049156719427881"
-  },
   {
    "sig": [
     "ai-money-maker-handbook",
@@ -10359,6 +10358,22 @@
    ],
    "at": "2026-12-27T09:05:10.605099+00:00",
    "url": "rysana.com/ftlc"
+  },
+  {
+   "sig": [
+    "27h2",
+    "enable",
+    "found",
+    "god",
+    "here",
+    "hidden",
+    "mode",
+    "official",
+    "potential",
+    "windows"
+   ],
+   "at": "2026-12-27T09:53:52.888224+00:00",
+   "url": "neowin.net/news/new-hidden-official-god-mode-for-potential-windows-11-27h2-found-heres-how-to-enable-it"
   }
  ],
  "snapshots": {
@@ -12684,19 +12699,19 @@
   ],
   "gh:future-agi/future-agi": [
    906,
-   "2026-12-27T08:54:19.838946+00:00"
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "gh:0x0funky/agent-sprite-forge": [
    512,
-   "2026-12-27T08:54:19.838946+00:00"
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "gh:google/or-tools": [
    207,
-   "2026-12-27T08:54:19.838946+00:00"
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "hn:51068225": [
-   249,
-   "2026-12-27T08:54:19.838946+00:00"
+   250,
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "tg:hacker_news_feed/135235": [
    188,
@@ -12711,52 +12726,52 @@
    "2026-12-27T08:54:19.838946+00:00"
   ],
   "tg:hacker_news_feed/135239": [
-   165,
-   "2026-12-27T08:54:19.838946+00:00"
+   166,
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "tg:hacker_news_feed/135242": [
    165,
-   "2026-12-27T08:54:19.838946+00:00"
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "tg:hacker_news_feed/135243": [
-   159,
-   "2026-12-27T08:54:19.838946+00:00"
+   160,
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "hn:51068653": [
-   253,
-   "2026-12-27T08:54:19.838946+00:00"
+   261,
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "tg:hacker_news_feed/135244": [
-   159,
-   "2026-12-27T08:54:19.838946+00:00"
+   161,
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "tg:hacker_news_feed/135245": [
-   152,
-   "2026-12-27T08:54:19.838946+00:00"
+   153,
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "tg:hacker_news_feed/135246": [
-   156,
-   "2026-12-27T08:54:19.838946+00:00"
+   157,
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "hn:51069669": [
-   200,
-   "2026-12-27T08:54:19.838946+00:00"
+   208,
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "hn:51070142": [
-   91,
-   "2026-12-27T08:54:19.838946+00:00"
+   122,
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "hn:51070087": [
-   248,
-   "2026-12-27T08:54:19.838946+00:00"
+   315,
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "hn:51069516": [
-   76,
-   "2026-12-27T08:54:19.838946+00:00"
+   91,
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "hn:51070392": [
-   59,
-   "2026-12-27T08:54:19.838946+00:00"
+   71,
+   "2026-12-27T09:53:51.336083+00:00"
   ],
   "tg:hacker_news_feed/135250": [
    156,
@@ -12793,7 +12808,7 @@
  },
  "posts_by_label": {
   "Engadget": 56,
-  "Neowin": 30,
+  "Neowin": 31,
   "Wired": 31,
   "TechRadar": 40,
   "Slashdot": 49,
@@ -12839,7 +12854,7 @@
  },
  "last_post": {
   "Engadget": "2026-12-27T05:05:22.161287+00:00",
-  "Neowin": "2026-12-25T01:54:40.437179+00:00",
+  "Neowin": "2026-12-27T09:53:52.888353+00:00",
   "Wired": "2026-12-24T18:05:03.486209+00:00",
   "TechRadar": "2026-12-17T06:05:02.193562+00:00",
   "Slashdot": "2026-12-27T05:54:30.247107+00:00",
@@ -12884,20 +12899,6 @@
   "Hacker News Feed": "2026-12-27T09:05:10.605226+00:00"
  },
  "posts": {
-  "174": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "OPENSOURCE"
-   ],
-   "title": "ابزار متن‌باز برای تمرین گیتار با قابلیت جداسازی صدا و مدل‌سازی عصبی",
-   "url": "https://guitarist.tools/",
-   "at": "2026-12-03T12:54:37.884737+00:00",
-   "votes": {},
-   "message_id": 1780,
-   "chat_id": -1004399820759
-  },
   "175": {
    "label": "Lobsters",
    "pool": "viral",
@@ -18490,8 +18491,22 @@
    "votes": {},
    "message_id": 2183,
    "chat_id": -1004399820759
+  },
+  "574": {
+   "label": "Neowin",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "WINDOWS"
+   ],
+   "title": "کشف قابلیت مخفی God Mode در نسخه آینده ویندوز ۱۱",
+   "url": "https://www.neowin.net/news/new-hidden-official-god-mode-for-potential-windows-11-27h2-found-heres-how-to-enable-it/?utm_source=rss",
+   "at": "2026-12-27T09:53:52.560609+00:00",
+   "votes": {},
+   "message_id": 2184,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 574,
+ "next_post_id": 575,
  "last_update_id": 276814760
 }
