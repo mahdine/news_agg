@@ -1,8 +1,5 @@
 {
  "seen": [
-  "29a5a7a69bcf74e2e0b8e428d5102a03",
-  "46dee2319e2f0cf84fd10757537052f6",
-  "fd35bff44c0606e6cab71096227bcbf7",
   "hn:50333339",
   "3230164",
   "https://www.theregister.com/a/5306879",
@@ -2999,18 +2996,21 @@
   "tg:hacker_news_feed/135279",
   "gh:opendatalab/MinerU",
   "tg:hacker_news_feed/135273",
-  "hn:51080048"
+  "hn:51080048",
+  "hn:51083217",
+  "6cb5ab75ec4ff06fbb7cc28f309547a8",
+  "https://www.cnews.ru/news/line/2026-12-28_caviar_predstavil_novogodnij"
  ],
  "posted": {
   "viral": 1233,
-  "editorial": 1234
+  "editorial": 1235
  },
  "recent_labels": [
-  "Neowin",
   "GitHub Trending",
   "Wired",
   "GitHub Trending",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Hi-Tech Mail"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5163,20 +5163,23 @@
     "APPLE"
    ],
    "at": "2026-12-28T09:05:22.520569+00:00"
+  },
+  {
+   "title": "احتمال بازگشت دکمه‌های لمسی به آیفون ۲۰ پرو",
+   "url": "https://hi-tech.mail.ru/news/164720-v-iphone-20-pro-mozhet-vernutsya-proekt-tverdotelnyh-knopok/",
+   "source": "Hi-Tech Mail",
+   "label": "Hi-Tech Mail",
+   "pool": "editorial",
+   "score": 0.30568,
+   "topics": [
+    "TECH",
+    "APPLE",
+    "HARDWARE"
+   ],
+   "at": "2026-12-28T10:05:03.153440+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "1.1.1.1",
-    "belgium",
-    "cloudflare",
-    "forced",
-    "withdrawal"
-   ],
-   "at": "2026-12-10T13:05:38.377918+00:00",
-   "url": "blog.cloudflare.com/1111-withdrawal-from-belgium"
-  },
   {
    "sig": [
     "access",
@@ -10527,21 +10530,29 @@
    ],
    "at": "2026-12-28T09:05:22.520569+00:00",
    "url": "axxzywastaken.github.io/aurora-feed"
+  },
+  {
+   "sig": [
+    "18e",
+    "9to5mac",
+    "air",
+    "apple",
+    "bongo",
+    "caviar",
+    "digital",
+    "duo",
+    "instant",
+    "iphone",
+    "max",
+    "pro",
+    "project",
+    "weibo"
+   ],
+   "at": "2026-12-28T10:05:03.153440+00:00",
+   "url": "hi-tech.mail.ru/news/164720-v-iphone-20-pro-mozhet-vernutsya-proekt-tverdotelnyh-knopok"
   }
  ],
  "snapshots": {
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n554s24bh22u": [
-   10,
-   "2026-12-21T10:54:21.830456+00:00"
-  ],
-  "hn:50983734": [
-   1001,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "hn:50983657": [
-   991,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
   "tg:hacker_news_feed/135033": [
    151,
    "2026-12-21T11:55:03.260128+00:00"
@@ -12810,30 +12821,6 @@
    155,
    "2026-12-28T07:53:56.517140+00:00"
   ],
-  "gh:sergebulaev/linkedin-skills": [
-   675,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "gh:0x0funky/agent-sprite-forge": [
-   770,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "gh:google/or-tools": [
-   649,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "gh:HeyPuter/everything": [
-   1529,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "gh:NVIDIA/warp": [
-   230,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "gh:openai/whisper": [
-   204,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
   "gh:yushui2022/Moltskin-Browser": [
    227,
    "2026-12-28T08:54:08.877884+00:00"
@@ -12858,77 +12845,113 @@
    158,
    "2026-12-28T08:54:08.877884+00:00"
   ],
-  "tg:hacker_news_feed/135270": [
-   199,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "tg:hacker_news_feed/135271": [
-   168,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5oykuyjql2k": [
-   482,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5opbrkvvj2h": [
-   685,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5onotkcc72c": [
-   50,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "hn:51079983": [
-   252,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "hn:51079731": [
-   159,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "hn:51079804": [
-   262,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
   "tg:hacker_news_feed/135273": [
    175,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "hn:51080118": [
-   269,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "hn:51079811": [
-   124,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "tg:hacker_news_feed/135276": [
-   161,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "hn:51080492": [
-   190,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "hn:51081476": [
-   102,
-   "2026-12-28T08:54:08.877884+00:00"
-  ],
-  "hn:51079145": [
-   62,
    "2026-12-28T08:54:08.877884+00:00"
   ],
   "lobsters:8skmvv": [
    28,
    "2026-12-28T08:54:08.877884+00:00"
   ],
+  "gh:sergebulaev/linkedin-skills": [
+   675,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   770,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "gh:google/or-tools": [
+   649,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "gh:HeyPuter/everything": [
+   1529,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   230,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "gh:openai/whisper": [
+   204,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "tg:hacker_news_feed/135270": [
+   202,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "tg:hacker_news_feed/135271": [
+   169,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5oykuyjql2k": [
+   490,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5opbrkvvj2h": [
+   694,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5onotkcc72c": [
+   51,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "hn:51079983": [
+   275,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "hn:51079731": [
+   159,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "hn:51079804": [
+   292,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "hn:51080118": [
+   315,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "hn:51079811": [
+   130,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "tg:hacker_news_feed/135276": [
+   162,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "hn:51080492": [
+   207,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "hn:51081476": [
+   114,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "hn:51079145": [
+   72,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
   "hn:51081936": [
-   88,
-   "2026-12-28T08:54:08.877884+00:00"
+   97,
+   "2026-12-28T09:54:03.865392+00:00"
   ],
   "hn:51083217": [
-   90,
-   "2026-12-28T08:54:08.877884+00:00"
+   100,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "hn:51081568": [
+   136,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "tg:hacker_news_feed/135281": [
+   152,
+   "2026-12-28T09:54:03.865392+00:00"
+  ],
+  "tg:hacker_news_feed/135283": [
+   151,
+   "2026-12-28T09:54:03.865392+00:00"
   ]
  },
  "skips": {
@@ -12937,7 +12960,7 @@
   "Wired": 39,
   "TechRadar": 12,
   "Lobsters": 11,
-  "Hacker News": 97,
+  "Hacker News": 98,
   "The Next Web": 2,
   "404 Media": 43,
   "Emily M. Bender": 13,
@@ -12989,7 +13012,7 @@
   "Simon Willison RSS": 9,
   "vc.ru": 17,
   "SecurityWeek": 18,
-  "Hi-Tech Mail": 54,
+  "Hi-Tech Mail": 55,
   "MIT Tech Review": 1,
   "Filippo Valsorda": 6,
   "Dan Luu": 1,
@@ -13035,7 +13058,7 @@
   "Simon Willison RSS": "2026-12-26T07:05:40.105970+00:00",
   "vc.ru": "2026-12-18T07:05:05.871290+00:00",
   "SecurityWeek": "2026-11-13T15:54:47.415043+00:00",
-  "Hi-Tech Mail": "2026-12-26T03:04:52.719673+00:00",
+  "Hi-Tech Mail": "2026-12-28T10:05:03.153554+00:00",
   "MIT Tech Review": "2026-11-02T13:54:53.911216+00:00",
   "Filippo Valsorda": "2026-12-18T13:05:00.390727+00:00",
   "Dan Luu": "2026-11-03T05:54:58.391973+00:00",
@@ -13052,19 +13075,6 @@
   "Hacker News Feed": "2026-12-28T09:05:22.520687+00:00"
  },
  "posts": {
-  "191": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "AI"
-   ],
-   "title": "مجموعه ابزارهای کاربردی برای بهبود عملکرد دستیارهای هوش مصنوعی در برنامه‌نویسی",
-   "url": "https://github.com/mattpocock/skills",
-   "at": "2026-12-04T13:54:03.250278+00:00",
-   "votes": {},
-   "message_id": 1797,
-   "chat_id": -1004399820759
-  },
   "192": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18656,8 +18666,23 @@
    "votes": {},
    "message_id": 2200,
    "chat_id": -1004399820759
+  },
+  "591": {
+   "label": "Hi-Tech Mail",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "APPLE",
+    "HARDWARE"
+   ],
+   "title": "احتمال بازگشت دکمه‌های لمسی به آیفون ۲۰ پرو",
+   "url": "https://hi-tech.mail.ru/news/164720-v-iphone-20-pro-mozhet-vernutsya-proekt-tverdotelnyh-knopok/",
+   "at": "2026-12-28T09:54:12.698298+00:00",
+   "votes": {},
+   "message_id": 2201,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 591,
+ "next_post_id": 592,
  "last_update_id": 276814760
 }
