@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50333339",
   "3230164",
   "https://www.theregister.com/a/5306879",
   "https://www.neowin.net/news/microsoft-issues-final-warning-and-guidance-on-entra-id-memberof-retirement/",
@@ -2999,18 +2998,19 @@
   "hn:51080048",
   "hn:51083217",
   "6cb5ab75ec4ff06fbb7cc28f309547a8",
-  "https://www.cnews.ru/news/line/2026-12-28_caviar_predstavil_novogodnij"
+  "https://www.cnews.ru/news/line/2026-12-28_caviar_predstavil_novogodnij",
+  "hn:51083908"
  ],
  "posted": {
-  "viral": 1233,
+  "viral": 1234,
   "editorial": 1235
  },
  "recent_labels": [
-  "GitHub Trending",
   "Wired",
   "GitHub Trending",
   "Hacker News Feed",
-  "Hi-Tech Mail"
+  "Hi-Tech Mail",
+  "Hacker News"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5177,27 +5177,23 @@
     "HARDWARE"
    ],
    "at": "2026-12-28T10:05:03.153440+00:00"
+  },
+  {
+   "title": "تجربه‌ی بازی شطرنج با مدل‌های هوش مصنوعی Astra و Fable",
+   "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+   "source": "alexandershov.github.io",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.33633,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2026-12-28T11:05:01.475434+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "access",
-    "anthropic",
-    "approved",
-    "book",
-    "books",
-    "ceo",
-    "copyrighted",
-    "illegal",
-    "lawsuit",
-    "personally",
-    "torrenting",
-    "umpg"
-   ],
-   "at": "2026-12-10T13:54:18.968779+00:00",
-   "url": "yro.slashdot.org/story/26/12/10/063216/anthropic-ceo-personally-approved-book-torrenting-umpg-says"
-  },
   {
    "sig": [
     "donation",
@@ -10550,25 +10546,19 @@
    ],
    "at": "2026-12-28T10:05:03.153440+00:00",
    "url": "hi-tech.mail.ru/news/164720-v-iphone-20-pro-mozhet-vernutsya-proekt-tverdotelnyh-knopok"
+  },
+  {
+   "sig": [
+    "astra",
+    "chess",
+    "fable",
+    "playing"
+   ],
+   "at": "2026-12-28T11:05:01.475434+00:00",
+   "url": "alexandershov.github.io/playing-chess-with-astra-and-fable"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135033": [
-   151,
-   "2026-12-21T11:55:03.260128+00:00"
-  ],
-  "tg:hacker_news_feed/135016": [
-   150,
-   "2026-12-21T12:54:11.928389+00:00"
-  ],
-  "hn:50984048": [
-   798,
-   "2026-12-21T12:54:11.928389+00:00"
-  ],
-  "hn:50984133": [
-   416,
-   "2026-12-21T12:54:11.928389+00:00"
-  ],
   "tg:hacker_news_feed/135017": [
    153,
    "2026-12-21T13:54:01.747296+00:00"
@@ -12853,24 +12843,8 @@
    28,
    "2026-12-28T08:54:08.877884+00:00"
   ],
-  "gh:sergebulaev/linkedin-skills": [
-   675,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
-  "gh:0x0funky/agent-sprite-forge": [
-   770,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
-  "gh:google/or-tools": [
-   649,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
   "gh:HeyPuter/everything": [
    1529,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
-  "gh:NVIDIA/warp": [
-   230,
    "2026-12-28T09:54:03.865392+00:00"
   ],
   "gh:openai/whisper": [
@@ -12881,14 +12855,6 @@
    202,
    "2026-12-28T09:54:03.865392+00:00"
   ],
-  "tg:hacker_news_feed/135271": [
-   169,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5oykuyjql2k": [
-   490,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5opbrkvvj2h": [
    694,
    "2026-12-28T09:54:03.865392+00:00"
@@ -12897,61 +12863,101 @@
    51,
    "2026-12-28T09:54:03.865392+00:00"
   ],
-  "hn:51079983": [
-   275,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
-  "hn:51079731": [
-   159,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
-  "hn:51079804": [
-   292,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
-  "hn:51080118": [
-   315,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
-  "hn:51079811": [
-   130,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
-  "tg:hacker_news_feed/135276": [
-   162,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
-  "hn:51080492": [
-   207,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
-  "hn:51081476": [
-   114,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
-  "hn:51079145": [
-   72,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
-  "hn:51081936": [
-   97,
-   "2026-12-28T09:54:03.865392+00:00"
-  ],
   "hn:51083217": [
    100,
    "2026-12-28T09:54:03.865392+00:00"
   ],
+  "gh:sergebulaev/linkedin-skills": [
+   675,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   770,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "gh:google/or-tools": [
+   649,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   230,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "tg:hacker_news_feed/135271": [
+   171,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5oykuyjql2k": [
+   498,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "hn:51079983": [
+   283,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "hn:51079731": [
+   159,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "hn:51079804": [
+   305,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "hn:51080118": [
+   327,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "hn:51079811": [
+   138,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "tg:hacker_news_feed/135276": [
+   163,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "hn:51080492": [
+   218,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "hn:51081476": [
+   117,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "hn:51079145": [
+   73,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "hn:51081936": [
+   110,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
   "hn:51081568": [
-   136,
-   "2026-12-28T09:54:03.865392+00:00"
+   153,
+   "2026-12-28T10:54:01.389936+00:00"
   ],
   "tg:hacker_news_feed/135281": [
    152,
-   "2026-12-28T09:54:03.865392+00:00"
+   "2026-12-28T10:54:01.389936+00:00"
   ],
   "tg:hacker_news_feed/135283": [
-   151,
-   "2026-12-28T09:54:03.865392+00:00"
+   152,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "hn:51083908": [
+   98,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "hn:51081563": [
+   118,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "tg:hacker_news_feed/135284": [
+   189,
+   "2026-12-28T10:54:01.389936+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   1183,
+   "2026-12-28T10:54:01.389936+00:00"
   ]
  },
  "skips": {
@@ -12998,7 +13004,7 @@
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
-  "Hacker News": 271,
+  "Hacker News": 272,
   "TechSpot": 28,
   "The Hacker News": 54,
   "Latent Space": 8,
@@ -13044,7 +13050,7 @@
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
-  "Hacker News": "2026-12-28T02:54:06.238617+00:00",
+  "Hacker News": "2026-12-28T11:05:01.475546+00:00",
   "TechSpot": "2026-12-19T17:05:02.445179+00:00",
   "The Hacker News": "2026-12-26T08:07:25.956110+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -13075,20 +13081,6 @@
   "Hacker News Feed": "2026-12-28T09:05:22.520687+00:00"
  },
  "posts": {
-  "192": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "CLOUD"
-   ],
-   "title": "خطای سیستم ابری گوگل و صدور قبض سنگین ۷۶ هزار دلاری",
-   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "at": "2026-12-04T15:54:39.477084+00:00",
-   "votes": {},
-   "message_id": 1799,
-   "chat_id": -1004399820759
-  },
   "193": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18681,8 +18673,23 @@
    "votes": {},
    "message_id": 2201,
    "chat_id": -1004399820759
+  },
+  "592": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "تجربه‌ی بازی شطرنج با مدل‌های هوش مصنوعی Astra و Fable",
+   "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+   "at": "2026-12-28T10:54:04.643658+00:00",
+   "votes": {},
+   "message_id": 2202,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 592,
+ "next_post_id": 593,
  "last_update_id": 276814760
 }
