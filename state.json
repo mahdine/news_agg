@@ -1,7 +1,5 @@
 {
  "seen": [
-  "3230164",
-  "https://www.theregister.com/a/5306879",
   "https://www.neowin.net/news/microsoft-issues-final-warning-and-guidance-on-entra-id-memberof-retirement/",
   "https://www.neowin.net/news/binance-faces-billions-in-user-withdrawals-following-massive-security-breach/",
   "hn:50331957",
@@ -2999,18 +2997,20 @@
   "hn:51083217",
   "6cb5ab75ec4ff06fbb7cc28f309547a8",
   "https://www.cnews.ru/news/line/2026-12-28_caviar_predstavil_novogodnij",
-  "hn:51083908"
+  "hn:51083908",
+  "t5CsawZEoDeJREprxmtw8c",
+  "0912031bb2d1e643324833c379da954d"
  ],
  "posted": {
   "viral": 1234,
-  "editorial": 1235
+  "editorial": 1236
  },
  "recent_labels": [
-  "Wired",
   "GitHub Trending",
   "Hacker News Feed",
   "Hi-Tech Mail",
-  "Hacker News"
+  "Hacker News",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5191,20 +5191,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-28T11:05:01.475434+00:00"
+  },
+  {
+   "title": "اجرای سیستم‌عامل لینوکس و بازی Doom درون یک فایل تصویری",
+   "url": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.37567,
+   "topics": [
+    "PROGRAMMING",
+    "LINUX"
+   ],
+   "at": "2026-12-28T12:04:56.786220+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "donation",
-    "fee",
-    "github",
-    "sponsors",
-    "took"
-   ],
-   "at": "2026-12-10T15:06:04.210898+00:00",
-   "url": "hyperknot.com/blog/github-sponsors-fee-bug"
-  },
   {
    "sig": [
     "engineer",
@@ -10556,21 +10558,24 @@
    ],
    "at": "2026-12-28T11:05:01.475434+00:00",
    "url": "alexandershov.github.io/playing-chess-with-astra-and-fable"
+  },
+  {
+   "sig": [
+    "4.1mb",
+    "bootable",
+    "developer",
+    "doom",
+    "entire",
+    "image",
+    "linux",
+    "packs",
+    "png"
+   ],
+   "at": "2026-12-28T12:04:56.786220+00:00",
+   "url": "tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135017": [
-   153,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "tg:hacker_news_feed/135018": [
-   150,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
-  "tg:hacker_news_feed/135019": [
-   232,
-   "2026-12-21T13:54:01.747296+00:00"
-  ],
   "hn:50984235": [
    666,
    "2026-12-21T13:54:01.747296+00:00"
@@ -12867,97 +12872,109 @@
    100,
    "2026-12-28T09:54:03.865392+00:00"
   ],
-  "gh:sergebulaev/linkedin-skills": [
-   675,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "gh:0x0funky/agent-sprite-forge": [
-   770,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "gh:google/or-tools": [
-   649,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "gh:NVIDIA/warp": [
-   230,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "tg:hacker_news_feed/135271": [
-   171,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5oykuyjql2k": [
-   498,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "hn:51079983": [
-   283,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "hn:51079731": [
-   159,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "hn:51079804": [
-   305,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "hn:51080118": [
-   327,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "hn:51079811": [
-   138,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "tg:hacker_news_feed/135276": [
-   163,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "hn:51080492": [
-   218,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "hn:51081476": [
-   117,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
   "hn:51079145": [
    73,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "hn:51081936": [
-   110,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "hn:51081568": [
-   153,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "tg:hacker_news_feed/135281": [
-   152,
-   "2026-12-28T10:54:01.389936+00:00"
-  ],
-  "tg:hacker_news_feed/135283": [
-   152,
    "2026-12-28T10:54:01.389936+00:00"
   ],
   "hn:51083908": [
    98,
    "2026-12-28T10:54:01.389936+00:00"
   ],
+  "gh:sergebulaev/linkedin-skills": [
+   911,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   1490,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "gh:google/or-tools": [
+   604,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   680,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "tg:hacker_news_feed/135271": [
+   171,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5oykuyjql2k": [
+   506,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "hn:51079983": [
+   297,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "hn:51079731": [
+   160,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "hn:51079804": [
+   313,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "hn:51080118": [
+   344,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "hn:51079811": [
+   147,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "tg:hacker_news_feed/135276": [
+   165,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "hn:51080492": [
+   232,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "hn:51081476": [
+   131,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "hn:51081936": [
+   123,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "hn:51081568": [
+   160,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "tg:hacker_news_feed/135281": [
+   153,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "tg:hacker_news_feed/135283": [
+   154,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
   "hn:51081563": [
-   118,
-   "2026-12-28T10:54:01.389936+00:00"
+   119,
+   "2026-12-28T11:53:59.591851+00:00"
   ],
   "tg:hacker_news_feed/135284": [
-   189,
-   "2026-12-28T10:54:01.389936+00:00"
+   225,
+   "2026-12-28T11:53:59.591851+00:00"
   ],
   "gh:thisnick/agent-wechat": [
    1183,
-   "2026-12-28T10:54:01.389936+00:00"
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "hn:51084326": [
+   878,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "lobsters:fuaovk": [
+   27,
+   "2026-12-28T11:53:59.591851+00:00"
+  ],
+  "gh:lusor-ai/lusor": [
+   922,
+   "2026-12-28T11:53:59.591851+00:00"
   ]
  },
  "skips": {
@@ -13000,7 +13017,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 21,
   "Lobsters": 37,
-  "Tom's Hardware": 57,
+  "Tom's Hardware": 58,
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
@@ -13046,7 +13063,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-23T15:06:06.697859+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-28T02:06:30.104483+00:00",
+  "Tom's Hardware": "2026-12-28T12:04:56.786330+00:00",
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
@@ -13081,19 +13098,6 @@
   "Hacker News Feed": "2026-12-28T09:05:22.520687+00:00"
  },
  "posts": {
-  "193": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "title": "معرفی Wax، سینتکس کاربرپسند برای نوشتن کدهای WebAssembly",
-   "url": "https://tarides.com/blog/2026-11-26-wax/",
-   "at": "2026-12-04T16:54:40.236149+00:00",
-   "votes": {},
-   "message_id": 1800,
-   "chat_id": -1004399820759
-  },
   "194": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18688,8 +18692,22 @@
    "votes": {},
    "message_id": 2202,
    "chat_id": -1004399820759
+  },
+  "593": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "PROGRAMMING",
+    "LINUX"
+   ],
+   "title": "اجرای سیستم‌عامل لینوکس و بازی Doom درون یک فایل تصویری",
+   "url": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+   "at": "2026-12-28T11:54:02.270537+00:00",
+   "votes": {},
+   "message_id": 2203,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 593,
+ "next_post_id": 594,
  "last_update_id": 276814760
 }
