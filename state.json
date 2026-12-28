@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.theregister.com/a/5306872",
-  "hn:50332086",
   "hn:50332163",
   "https://www.theverge.com/?p=1023173",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mzck5d2pfa2n",
@@ -2999,18 +2997,20 @@
   "lobsters:yjn8p0",
   "tg:hacker_news_feed/135272",
   "https://tech.slashdot.org/story/26/12/27/2035204/windows-31-source-code-leaks---including-strange-comments-from-the-1990s?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "hn:51080871"
+  "hn:51080871",
+  "https://tech.slashdot.org/story/26/12/28/0210201/after-26-years-freenet-10-released?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.neowin.net/news/freenet-10-gives-a-decades-old-vision-for-the-web-a-fresh-start/"
  ],
  "posted": {
   "viral": 1230,
-  "editorial": 1231
+  "editorial": 1232
  },
  "recent_labels": [
-  "The Next Web",
   "Hacker News Feed",
   "Hacker News Feed",
   "Tom's Hardware",
-  "Hacker News"
+  "Hacker News",
+  "Slashdot"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5084,24 +5084,22 @@
     "CHATBOT"
    ],
    "at": "2026-12-28T02:54:06.238490+00:00"
+  },
+  {
+   "title": "انتشار نسخه ۱.۰ شبکه غیرمتمرکز Freenet پس از ۲۶ سال توسعه",
+   "url": "https://tech.slashdot.org/story/26/12/28/0210201/after-26-years-freenet-10-released?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "label": "Slashdot",
+   "pool": "editorial",
+   "score": 0.2366,
+   "topics": [
+    "NETWORK",
+    "OPENSOURCE"
+   ],
+   "at": "2026-12-28T03:54:01.374836+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "113k",
-    "brain",
-    "devices",
-    "encoder",
-    "five",
-    "hours",
-    "meta",
-    "model",
-    "universal"
-   ],
-   "at": "2026-12-10T07:20:45.316506+00:00",
-   "url": "github.com/facebookresearch/universal-brain"
-  },
   {
    "sig": [
     "could",
@@ -10466,21 +10464,25 @@
    ],
    "at": "2026-12-28T02:54:06.238490+00:00",
    "url": "news.ycombinator.com/item"
+  },
+  {
+   "sig": [
+    "1.0",
+    "decades-old",
+    "freenet",
+    "fresh",
+    "gives",
+    "released",
+    "start",
+    "vision",
+    "web",
+    "years"
+   ],
+   "at": "2026-12-28T03:54:01.374836+00:00",
+   "url": "tech.slashdot.org/story/26/12/28/0210201/after-26-years-freenet-10-released"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135006": [
-   162,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "tg:hacker_news_feed/135007": [
-   170,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "tg:hacker_news_feed/135009": [
-   167,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
   "tg:hacker_news_feed/135010": [
    157,
    "2026-12-21T07:54:05.133535+00:00"
@@ -12717,38 +12719,6 @@
    159,
    "2026-12-28T01:54:05.433595+00:00"
   ],
-  "gh:sergebulaev/linkedin-skills": [
-   675,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "gh:0x0funky/agent-sprite-forge": [
-   770,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "gh:google/or-tools": [
-   649,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "gh:Panniantong/Agent-Reach": [
-   1913,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "gh:HeyPuter/everything": [
-   1529,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "gh:NVIDIA/warp": [
-   230,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "gh:opendatalab/MinerU": [
-   963,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "gh:openai/whisper": [
-   204,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
   "hn:51074534": [
    571,
    "2026-12-28T02:54:02.889187+00:00"
@@ -12765,109 +12735,153 @@
    2124,
    "2026-12-28T02:54:02.889187+00:00"
   ],
-  "tg:hacker_news_feed/135261": [
-   162,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "tg:hacker_news_feed/135262": [
-   159,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "gh:yushui2022/Moltskin-Browser": [
-   227,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "hn:51080048": [
-   268,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
   "hn:51079241": [
    223,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "hn:51078422": [
-   154,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "hn:51078365": [
-   209,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "hn:51077295": [
-   399,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "hn:51077249": [
-   452,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "hn:51076992": [
-   78,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "hn:51076855": [
-   529,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "hn:51075712": [
-   655,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "hn:51075346": [
-   108,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "tg:hacker_news_feed/135265": [
-   180,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "tg:hacker_news_feed/135266": [
-   239,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "tg:hacker_news_feed/135267": [
-   157,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "tg:hacker_news_feed/135268": [
-   171,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "tg:hacker_news_feed/135269": [
-   158,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "tg:hacker_news_feed/135270": [
-   188,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "tg:hacker_news_feed/135271": [
-   159,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5oykuyjql2k": [
-   294,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5opbrkvvj2h": [
-   557,
-   "2026-12-28T02:54:02.889187+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5onotkcc72c": [
-   40,
    "2026-12-28T02:54:02.889187+00:00"
   ],
   "hn:51080871": [
    133,
    "2026-12-28T02:54:02.889187+00:00"
   ],
+  "gh:sergebulaev/linkedin-skills": [
+   675,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   770,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "gh:google/or-tools": [
+   649,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "gh:Panniantong/Agent-Reach": [
+   1913,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "gh:HeyPuter/everything": [
+   1529,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   230,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "gh:opendatalab/MinerU": [
+   963,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "gh:openai/whisper": [
+   204,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "tg:hacker_news_feed/135261": [
+   162,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "tg:hacker_news_feed/135262": [
+   159,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "gh:yushui2022/Moltskin-Browser": [
+   227,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "hn:51080048": [
+   420,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "hn:51078422": [
+   158,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "hn:51078365": [
+   218,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "hn:51077295": [
+   419,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "hn:51077249": [
+   475,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "hn:51076992": [
+   95,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "hn:51076855": [
+   574,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "hn:51075712": [
+   682,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "hn:51075346": [
+   111,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "tg:hacker_news_feed/135265": [
+   181,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "tg:hacker_news_feed/135266": [
+   243,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "tg:hacker_news_feed/135267": [
+   157,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "tg:hacker_news_feed/135268": [
+   173,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "tg:hacker_news_feed/135269": [
+   158,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "tg:hacker_news_feed/135270": [
+   190,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "tg:hacker_news_feed/135271": [
+   161,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5oykuyjql2k": [
+   370,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5opbrkvvj2h": [
+   596,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5onotkcc72c": [
+   42,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
   "hn:51079983": [
-   90,
-   "2026-12-28T02:54:02.889187+00:00"
+   135,
+   "2026-12-28T03:53:59.910914+00:00"
   ],
   "hn:51079731": [
-   118,
-   "2026-12-28T02:54:02.889187+00:00"
+   195,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "hn:51079804": [
+   94,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "lobsters:vbndef": [
+   25,
+   "2026-12-28T03:53:59.910914+00:00"
+  ],
+  "tg:hacker_news_feed/135273": [
+   163,
+   "2026-12-28T03:53:59.910914+00:00"
   ]
  },
  "skips": {
@@ -12903,7 +12917,7 @@
   "Neowin": 31,
   "Wired": 31,
   "TechRadar": 41,
-  "Slashdot": 49,
+  "Slashdot": 50,
   "404 Media": 87,
   "Xe Iaso": 6,
   "The Verge": 23,
@@ -12949,7 +12963,7 @@
   "Neowin": "2026-12-27T09:53:52.888353+00:00",
   "Wired": "2026-12-24T18:05:03.486209+00:00",
   "TechRadar": "2026-12-27T14:04:51.268880+00:00",
-  "Slashdot": "2026-12-27T05:54:30.247107+00:00",
+  "Slashdot": "2026-12-28T03:54:01.374962+00:00",
   "404 Media": "2026-12-27T04:05:25.924755+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
   "The Verge": "2026-12-13T18:04:46.455292+00:00",
@@ -12991,20 +13005,6 @@
   "Hacker News Feed": "2026-12-27T18:05:14.577175+00:00"
  },
  "posts": {
-  "185": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "BROWSER"
-   ],
-   "title": "تغییر استانداردهای امنیتی گوگل کروم برای مقابله با تهدیدات کوانتومی",
-   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-   "at": "2026-12-04T07:54:01.294357+00:00",
-   "votes": {},
-   "message_id": 1791,
-   "chat_id": -1004399820759
-  },
   "186": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18595,8 +18595,22 @@
    "votes": {},
    "message_id": 2194,
    "chat_id": -1004399820759
+  },
+  "585": {
+   "label": "Slashdot",
+   "pool": "editorial",
+   "topics": [
+    "NETWORK",
+    "OPENSOURCE"
+   ],
+   "title": "انتشار نسخه ۱.۰ شبکه غیرمتمرکز Freenet پس از ۲۶ سال توسعه",
+   "url": "https://tech.slashdot.org/story/26/12/28/0210201/after-26-years-freenet-10-released?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "at": "2026-12-28T03:54:01.057049+00:00",
+   "votes": {},
+   "message_id": 2195,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 585,
+ "next_post_id": 586,
  "last_update_id": 276814760
 }
