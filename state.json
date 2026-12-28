@@ -1,8 +1,5 @@
 {
  "seen": [
-  "3230140",
-  "https://www.neowin.net/news/apple-rewind-a-lot-of-apple-hardware-glowing-logo-returns-and-apples-smart-display/",
-  "hn:50331158",
   "hn:50331784",
   "d2c67eb32bc0842cb617efa5c4cd9683",
   "29a5a7a69bcf74e2e0b8e428d5102a03",
@@ -2999,18 +2996,21 @@
   "gh:Panniantong/Agent-Reach",
   "6b2183d0e5084cb65f05347f",
   "https://www.neowin.net/news/heres-what-you-can-expect-from-the-camera-upgrade-on-apple-iphone-duo-2/",
-  "https://9to5mac.com/?p=1072736"
+  "https://9to5mac.com/?p=1072736",
+  "tg:hacker_news_feed/135278",
+  "tg:hacker_news_feed/135279",
+  "gh:opendatalab/MinerU"
  ],
  "posted": {
-  "viral": 1231,
+  "viral": 1232,
   "editorial": 1234
  },
  "recent_labels": [
-  "Hacker News",
   "Slashdot",
   "Neowin",
   "GitHub Trending",
-  "Wired"
+  "Wired",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5136,52 +5136,22 @@
     "APPLE"
    ],
    "at": "2026-12-28T07:04:43.793043+00:00"
+  },
+  {
+   "title": "ابزار MinerU برای تبدیل اسناد پیچیده به فرمت‌های قابل فهم برای هوش مصنوعی",
+   "url": "https://github.com/opendatalab/MinerU",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.75362,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-28T08:04:59.655956+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agent",
-    "agentic",
-    "bots",
-    "building",
-    "chatgpt",
-    "claude",
-    "coze",
-    "deepseek",
-    "dify",
-    "discord",
-    "e.g",
-    "gemini",
-    "glm",
-    "gpt",
-    "hermes",
-    "integrated",
-    "kimi",
-    "langbot",
-    "langbot-app",
-    "langflow",
-    "line",
-    "matrix",
-    "multica",
-    "n8n",
-    "ollama",
-    "openclaw",
-    "platform",
-    "production-grade",
-    "python",
-    "siliconflow",
-    "slack",
-    "stars",
-    "telegram",
-    "today",
-    "total",
-    "wechat",
-    "workflow"
-   ],
-   "at": "2026-12-10T11:07:12.128614+00:00",
-   "url": "github.com/langbot-app/langbot"
-  },
   {
    "sig": [
     "9.6",
@@ -10525,13 +10495,33 @@
    ],
    "at": "2026-12-28T07:04:43.793043+00:00",
    "url": "wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo"
+  },
+  {
+   "sig": [
+    "agentic",
+    "complex",
+    "docs",
+    "documents",
+    "json",
+    "like",
+    "llm-ready",
+    "markdown",
+    "mineru",
+    "office",
+    "opendatalab",
+    "pdfs",
+    "python",
+    "stars",
+    "today",
+    "total",
+    "transforms",
+    "workflows"
+   ],
+   "at": "2026-12-28T08:04:59.655956+00:00",
+   "url": "github.com/opendatalab/mineru"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135013": [
-   172,
-   "2026-12-21T09:54:16.880957+00:00"
-  ],
   "hn:50982847": [
    1000,
    "2026-12-21T10:54:21.830456+00:00"
@@ -12784,50 +12774,6 @@
    27,
    "2026-12-28T05:53:55.947573+00:00"
   ],
-  "gh:sergebulaev/linkedin-skills": [
-   675,
-   "2026-12-28T06:53:51.018860+00:00"
-  ],
-  "gh:0x0funky/agent-sprite-forge": [
-   770,
-   "2026-12-28T06:53:51.018860+00:00"
-  ],
-  "gh:google/or-tools": [
-   649,
-   "2026-12-28T06:53:51.018860+00:00"
-  ],
-  "gh:HeyPuter/everything": [
-   1529,
-   "2026-12-28T06:53:51.018860+00:00"
-  ],
-  "gh:NVIDIA/warp": [
-   230,
-   "2026-12-28T06:53:51.018860+00:00"
-  ],
-  "gh:opendatalab/MinerU": [
-   963,
-   "2026-12-28T06:53:51.018860+00:00"
-  ],
-  "gh:openai/whisper": [
-   204,
-   "2026-12-28T06:53:51.018860+00:00"
-  ],
-  "gh:yushui2022/Moltskin-Browser": [
-   227,
-   "2026-12-28T06:53:51.018860+00:00"
-  ],
-  "hn:51080048": [
-   781,
-   "2026-12-28T06:53:51.018860+00:00"
-  ],
-  "hn:51078422": [
-   171,
-   "2026-12-28T06:53:51.018860+00:00"
-  ],
-  "hn:51078365": [
-   224,
-   "2026-12-28T06:53:51.018860+00:00"
-  ],
   "hn:51077295": [
    445,
    "2026-12-28T06:53:51.018860+00:00"
@@ -12844,89 +12790,137 @@
    245,
    "2026-12-28T06:53:51.018860+00:00"
   ],
+  "gh:sergebulaev/linkedin-skills": [
+   675,
+   "2026-12-28T07:53:56.517140+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   770,
+   "2026-12-28T07:53:56.517140+00:00"
+  ],
+  "gh:google/or-tools": [
+   649,
+   "2026-12-28T07:53:56.517140+00:00"
+  ],
+  "gh:HeyPuter/everything": [
+   1529,
+   "2026-12-28T07:53:56.517140+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   230,
+   "2026-12-28T07:53:56.517140+00:00"
+  ],
+  "gh:opendatalab/MinerU": [
+   963,
+   "2026-12-28T07:53:56.517140+00:00"
+  ],
+  "gh:openai/whisper": [
+   204,
+   "2026-12-28T07:53:56.517140+00:00"
+  ],
+  "gh:yushui2022/Moltskin-Browser": [
+   227,
+   "2026-12-28T07:53:56.517140+00:00"
+  ],
+  "hn:51080048": [
+   866,
+   "2026-12-28T07:53:56.517140+00:00"
+  ],
+  "hn:51078422": [
+   173,
+   "2026-12-28T07:53:56.517140+00:00"
+  ],
+  "hn:51078365": [
+   228,
+   "2026-12-28T07:53:56.517140+00:00"
+  ],
   "tg:hacker_news_feed/135267": [
    158,
-   "2026-12-28T06:53:51.018860+00:00"
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "tg:hacker_news_feed/135268": [
    176,
-   "2026-12-28T06:53:51.018860+00:00"
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "tg:hacker_news_feed/135269": [
    158,
-   "2026-12-28T06:53:51.018860+00:00"
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "tg:hacker_news_feed/135270": [
-   195,
-   "2026-12-28T06:53:51.018860+00:00"
+   197,
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "tg:hacker_news_feed/135271": [
-   165,
-   "2026-12-28T06:53:51.018860+00:00"
+   167,
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5oykuyjql2k": [
-   460,
-   "2026-12-28T06:53:51.018860+00:00"
+   474,
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5opbrkvvj2h": [
-   656,
-   "2026-12-28T06:53:51.018860+00:00"
+   672,
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5onotkcc72c": [
-   47,
-   "2026-12-28T06:53:51.018860+00:00"
+   48,
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "hn:51079983": [
-   220,
-   "2026-12-28T06:53:51.018860+00:00"
+   232,
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "hn:51079731": [
    159,
-   "2026-12-28T06:53:51.018860+00:00"
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "hn:51079804": [
-   216,
-   "2026-12-28T06:53:51.018860+00:00"
+   239,
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "tg:hacker_news_feed/135273": [
-   171,
-   "2026-12-28T06:53:51.018860+00:00"
+   172,
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "hn:51080118": [
-   195,
-   "2026-12-28T06:53:51.018860+00:00"
+   232,
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "hn:51079811": [
-   110,
-   "2026-12-28T06:53:51.018860+00:00"
+   116,
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "tg:hacker_news_feed/135276": [
    160,
-   "2026-12-28T06:53:51.018860+00:00"
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "hn:51080492": [
-   149,
-   "2026-12-28T06:53:51.018860+00:00"
+   170,
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "hn:51081476": [
-   65,
-   "2026-12-28T06:53:51.018860+00:00"
+   87,
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "hn:51079145": [
-   57,
-   "2026-12-28T06:53:51.018860+00:00"
+   59,
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "lobsters:8skmvv": [
    25,
-   "2026-12-28T06:53:51.018860+00:00"
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "tg:hacker_news_feed/135278": [
    150,
-   "2026-12-28T06:53:51.018860+00:00"
+   "2026-12-28T07:53:56.517140+00:00"
   ],
   "tg:hacker_news_feed/135279": [
-   154,
-   "2026-12-28T06:53:51.018860+00:00"
+   155,
+   "2026-12-28T07:53:56.517140+00:00"
+  ],
+  "hn:51081936": [
+   65,
+   "2026-12-28T07:53:56.517140+00:00"
   ]
  },
  "skips": {
@@ -12954,7 +12948,7 @@
   "Engadget": 4,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 72,
+  "Hacker News Feed": 74,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -13000,7 +12994,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 60,
+  "GitHub Trending": 61,
   "Hacker News Feed": 155
  },
  "last_post": {
@@ -13046,24 +13040,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-28T06:04:50.752306+00:00",
+  "GitHub Trending": "2026-12-28T08:04:59.656068+00:00",
   "Hacker News Feed": "2026-12-27T18:05:14.577175+00:00"
  },
  "posts": {
-  "189": {
-   "label": "Filippo Valsorda",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "title": "هشدار فوری NSA برای گذار به رمزنگاری پساکوانتومی و کنار گذاشتن منحنی‌های بیضوی",
-   "url": "https://words.filippo.io/nsa-advisory/",
-   "at": "2026-12-04T11:54:02.314440+00:00",
-   "votes": {},
-   "message_id": 1795,
-   "chat_id": -1004399820759
-  },
   "190": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18653,8 +18633,22 @@
    "votes": {},
    "message_id": 2198,
    "chat_id": -1004399820759
+  },
+  "589": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "ابزار MinerU برای تبدیل اسناد پیچیده به فرمت‌های قابل فهم برای هوش مصنوعی",
+   "url": "https://github.com/opendatalab/MinerU",
+   "at": "2026-12-28T07:54:03.795831+00:00",
+   "votes": {},
+   "message_id": 2199,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 589,
+ "next_post_id": 590,
  "last_update_id": 276814760
 }
