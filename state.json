@@ -1,7 +1,5 @@
 {
  "seen": [
-  "9dccb4af252f12566a643fa7f8f6b2af",
-  "3b0f709ef6821576fbc38286db64048e",
   "e871f84c12be5d61869e6eaa7a750eb4",
   "TheNextWeb=50234449e13d28eeb6654ba11190b6e1",
   "c7932fe4566e391d90823867d4232e24",
@@ -2999,18 +2997,20 @@
   "nPvsrW9qnhCiMzvcZVLzpP",
   "tg:hacker_news_feed/135285",
   "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
-  "gh:lusor-ai/lusor"
+  "gh:lusor-ai/lusor",
+  "https://www.theregister.com/a/5315361",
+  "TheNextWeb=c0370f7da64175e882a0016338eff606"
  ],
  "posted": {
   "viral": 1236,
-  "editorial": 1236
+  "editorial": 1237
  },
  "recent_labels": [
-  "Hi-Tech Mail",
   "Hacker News",
   "Tom's Hardware",
   "Hacker News Feed",
-  "GitHub Trending"
+  "GitHub Trending",
+  "The Register"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5230,30 +5230,21 @@
     "MOBILE"
    ],
    "at": "2026-12-28T14:05:08.006124+00:00"
+  },
+  {
+   "title": "تغییر سیاست‌های مشارکت در Alpine Linux برای کدهای هوش مصنوعی",
+   "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
+   "source": "The Register",
+   "label": "The Register",
+   "pool": "editorial",
+   "score": 0.30872,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-28T15:05:30.406812+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "builder",
-    "degrees",
-    "dropped",
-    "drops",
-    "inventive",
-    "overheating",
-    "owner",
-    "pads",
-    "solve",
-    "ssd",
-    "stacked",
-    "stacks",
-    "successfully",
-    "temps",
-    "thermal"
-   ],
-   "at": "2026-12-10T18:06:30.157527+00:00",
-   "url": "tomshardware.com/pc-components/thermal-paste/inventive-pc-owner-stacks-14-thermal-pads-to-successfully-solve-ssd-overheating-drops-temps-by-36-degrees-21mm-of-pads-provide-contact-to-cases-metal-chassis-dissipating-heat"
-  },
   {
    "sig": [
     "dominating",
@@ -10612,37 +10603,28 @@
    ],
    "at": "2026-12-28T14:05:08.006124+00:00",
    "url": "github.com/lusor-ai/lusor"
+  },
+  {
+   "sig": [
+    "10-year",
+    "airbus",
+    "cloud",
+    "cut",
+    "files",
+    "flight",
+    "herd",
+    "plan",
+    "plans",
+    "register",
+    "reports",
+    "sap",
+    "systems"
+   ],
+   "at": "2026-12-28T15:05:30.406812+00:00",
+   "url": "theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361"
   }
  ],
  "snapshots": {
-  "hn:50984921": [
-   482,
-   "2026-12-21T14:54:17.115500+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n55lvamrns27": [
-   17,
-   "2026-12-21T14:54:17.115500+00:00"
-  ],
-  "hn:50984976": [
-   375,
-   "2026-12-21T14:54:17.115500+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n55qchksac2e": [
-   41,
-   "2026-12-21T15:54:44.702857+00:00"
-  ],
-  "gh:MengTo/Skills": [
-   462,
-   "2026-12-21T15:54:44.702857+00:00"
-  ],
-  "tg:hacker_news_feed/135026": [
-   174,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "gh:fastrepl/anarlog": [
-   791,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
   "hn:50990663": [
    269,
    "2026-12-21T16:54:32.172435+00:00"
@@ -12911,10 +12893,6 @@
    147,
    "2026-12-28T11:53:59.591851+00:00"
   ],
-  "gh:0x0funky/agent-sprite-forge": [
-   1490,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5oykuyjql2k": [
    509,
    "2026-12-28T12:53:51.594311+00:00"
@@ -12931,89 +12909,121 @@
    156,
    "2026-12-28T12:53:51.594311+00:00"
   ],
-  "gh:sergebulaev/linkedin-skills": [
-   911,
-   "2026-12-28T13:54:07.142128+00:00"
-  ],
-  "gh:google/or-tools": [
-   604,
-   "2026-12-28T13:54:07.142128+00:00"
-  ],
-  "gh:NVIDIA/warp": [
-   680,
-   "2026-12-28T13:54:07.142128+00:00"
-  ],
-  "tg:hacker_news_feed/135276": [
-   165,
-   "2026-12-28T13:54:07.142128+00:00"
-  ],
-  "hn:51081476": [
-   170,
-   "2026-12-28T13:54:07.142128+00:00"
-  ],
-  "hn:51081936": [
-   140,
-   "2026-12-28T13:54:07.142128+00:00"
-  ],
-  "hn:51081568": [
-   164,
-   "2026-12-28T13:54:07.142128+00:00"
-  ],
-  "tg:hacker_news_feed/135281": [
-   154,
-   "2026-12-28T13:54:07.142128+00:00"
-  ],
-  "tg:hacker_news_feed/135283": [
-   156,
-   "2026-12-28T13:54:07.142128+00:00"
-  ],
-  "hn:51081563": [
-   121,
-   "2026-12-28T13:54:07.142128+00:00"
-  ],
-  "tg:hacker_news_feed/135284": [
-   257,
-   "2026-12-28T13:54:07.142128+00:00"
-  ],
-  "gh:thisnick/agent-wechat": [
-   1183,
-   "2026-12-28T13:54:07.142128+00:00"
-  ],
-  "hn:51084326": [
-   1485,
-   "2026-12-28T13:54:07.142128+00:00"
-  ],
-  "lobsters:fuaovk": [
-   46,
-   "2026-12-28T13:54:07.142128+00:00"
-  ],
   "gh:lusor-ai/lusor": [
    922,
    "2026-12-28T13:54:07.142128+00:00"
   ],
+  "gh:0x0funky/agent-sprite-forge": [
+   1490,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "gh:sergebulaev/linkedin-skills": [
+   911,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "gh:google/or-tools": [
+   604,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   680,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "tg:hacker_news_feed/135276": [
+   165,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "hn:51081476": [
+   195,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "hn:51081936": [
+   156,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "hn:51081568": [
+   164,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "tg:hacker_news_feed/135281": [
+   155,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "tg:hacker_news_feed/135283": [
+   156,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "hn:51081563": [
+   123,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "tg:hacker_news_feed/135284": [
+   259,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   1183,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "hn:51084326": [
+   1859,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "lobsters:fuaovk": [
+   55,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
   "hn:51085572": [
-   147,
-   "2026-12-28T13:54:07.142128+00:00"
+   254,
+   "2026-12-28T14:54:03.455726+00:00"
   ],
   "lobsters:tkka8h": [
-   44,
-   "2026-12-28T13:54:07.142128+00:00"
+   49,
+   "2026-12-28T14:54:03.455726+00:00"
   ],
   "tg:hacker_news_feed/135287": [
    152,
-   "2026-12-28T13:54:07.142128+00:00"
+   "2026-12-28T14:54:03.455726+00:00"
   ],
   "hn:51085553": [
-   97,
-   "2026-12-28T13:54:07.142128+00:00"
+   129,
+   "2026-12-28T14:54:03.455726+00:00"
   ],
   "lobsters:e4vojc": [
    25,
-   "2026-12-28T13:54:07.142128+00:00"
+   "2026-12-28T14:54:03.455726+00:00"
   ],
   "lobsters:ylovdt": [
-   27,
-   "2026-12-28T13:54:07.142128+00:00"
+   33,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "hn:51086663": [
+   272,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "hn:51086611": [
+   244,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "tg:hacker_news_feed/135288": [
+   158,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "tg:hacker_news_feed/135289": [
+   156,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "tg:hacker_news_feed/135290": [
+   171,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5qdf2z55223": [
+   73,
+   "2026-12-28T14:54:03.455726+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5qcymcsjs23": [
+   133,
+   "2026-12-28T14:54:03.455726+00:00"
   ]
  },
  "skips": {
@@ -13065,7 +13075,7 @@
   "The Hacker News": 54,
   "Latent Space": 8,
   "InfoQ": 23,
-  "The Register": 35,
+  "The Register": 36,
   "Phoronix": 36,
   "The Next Web": 40,
   "Android Police": 22,
@@ -13111,7 +13121,7 @@
   "The Hacker News": "2026-12-26T08:07:25.956110+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-27T07:05:38.593199+00:00",
-  "The Register": "2026-12-26T17:05:15.798758+00:00",
+  "The Register": "2026-12-28T15:05:30.406989+00:00",
   "Phoronix": "2026-12-27T12:05:00.601845+00:00",
   "The Next Web": "2026-12-27T16:04:55.344918+00:00",
   "Android Police": "2026-12-26T14:05:13.024191+00:00",
@@ -13137,19 +13147,6 @@
   "Hacker News Feed": "2026-12-28T13:05:19.680394+00:00"
  },
  "posts": {
-  "196": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "SECURITY"
-   ],
-   "title": "هشدار NSA درباره آسیب‌پذیری الگوریتم‌های رمزنگاری ECC",
-   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-   "at": "2026-12-05T02:53:59.103778+00:00",
-   "votes": {},
-   "message_id": 1803,
-   "chat_id": -1004399820759
-  },
   "197": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18745,8 +18742,21 @@
    "votes": {},
    "message_id": 2205,
    "chat_id": -1004399820759
+  },
+  "596": {
+   "label": "The Register",
+   "pool": "editorial",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "تغییر سیاست‌های مشارکت در Alpine Linux برای کدهای هوش مصنوعی",
+   "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
+   "at": "2026-12-28T14:54:35.464238+00:00",
+   "votes": {},
+   "message_id": 2206,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 596,
+ "next_post_id": 597,
  "last_update_id": 276814760
 }
