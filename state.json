@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50332163",
   "https://www.theverge.com/?p=1023173",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mzck5d2pfa2n",
   "https://9to5mac.com/?p=1044511",
@@ -2999,18 +2998,19 @@
   "https://tech.slashdot.org/story/26/12/27/2035204/windows-31-source-code-leaks---including-strange-comments-from-the-1990s?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "hn:51080871",
   "https://tech.slashdot.org/story/26/12/28/0210201/after-26-years-freenet-10-released?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "https://www.neowin.net/news/freenet-10-gives-a-decades-old-vision-for-the-web-a-fresh-start/"
+  "https://www.neowin.net/news/freenet-10-gives-a-decades-old-vision-for-the-web-a-fresh-start/",
+  "https://www.neowin.net/news/google-gemini-could-soon-get-its-own-version-of-chromes-dinosaur-game/"
  ],
  "posted": {
   "viral": 1230,
-  "editorial": 1232
+  "editorial": 1233
  },
  "recent_labels": [
   "Hacker News Feed",
-  "Hacker News Feed",
   "Tom's Hardware",
   "Hacker News",
-  "Slashdot"
+  "Slashdot",
+  "Neowin"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5097,24 +5097,22 @@
     "OPENSOURCE"
    ],
    "at": "2026-12-28T03:54:01.374836+00:00"
+  },
+  {
+   "title": "بازی دایناسور کروم برای هوش مصنوعی Gemini عرضه می‌شود",
+   "url": "https://www.neowin.net/news/google-gemini-could-soon-get-its-own-version-of-chromes-dinosaur-game/?utm_source=rss",
+   "source": "Neowin",
+   "label": "Neowin",
+   "pool": "editorial",
+   "score": 0.18396,
+   "topics": [
+    "AI",
+    "CHATBOT"
+   ],
+   "at": "2026-12-28T04:53:58.669936+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "could",
-    "draft",
-    "law",
-    "models",
-    "open",
-    "pdf",
-    "publication",
-    "restrict",
-    "weights"
-   ],
-   "at": "2026-12-10T07:56:33.317887+00:00",
-   "url": "sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
-  },
   {
    "sig": [
     "announces",
@@ -10480,25 +10478,24 @@
    ],
    "at": "2026-12-28T03:54:01.374836+00:00",
    "url": "tech.slashdot.org/story/26/12/28/0210201/after-26-years-freenet-10-released"
+  },
+  {
+   "sig": [
+    "chrome",
+    "could",
+    "dinosaur",
+    "game",
+    "gemini",
+    "google",
+    "own",
+    "soon",
+    "version"
+   ],
+   "at": "2026-12-28T04:53:58.669936+00:00",
+   "url": "neowin.net/news/google-gemini-could-soon-get-its-own-version-of-chromes-dinosaur-game"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135010": [
-   157,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n54tmvxyie2f": [
-   1181,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n54v47bvjc2t": [
-   289,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
-  "hn:50986383": [
-   192,
-   "2026-12-21T07:54:05.133535+00:00"
-  ],
   "tg:hacker_news_feed/135012": [
    180,
    "2026-12-21T08:54:02.282439+00:00"
@@ -12743,78 +12740,6 @@
    133,
    "2026-12-28T02:54:02.889187+00:00"
   ],
-  "gh:sergebulaev/linkedin-skills": [
-   675,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "gh:0x0funky/agent-sprite-forge": [
-   770,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "gh:google/or-tools": [
-   649,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "gh:Panniantong/Agent-Reach": [
-   1913,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "gh:HeyPuter/everything": [
-   1529,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "gh:NVIDIA/warp": [
-   230,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "gh:opendatalab/MinerU": [
-   963,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "gh:openai/whisper": [
-   204,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "tg:hacker_news_feed/135261": [
-   162,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "tg:hacker_news_feed/135262": [
-   159,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "gh:yushui2022/Moltskin-Browser": [
-   227,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "hn:51080048": [
-   420,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "hn:51078422": [
-   158,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "hn:51078365": [
-   218,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "hn:51077295": [
-   419,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "hn:51077249": [
-   475,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "hn:51076992": [
-   95,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
-  "hn:51076855": [
-   574,
-   "2026-12-28T03:53:59.910914+00:00"
-  ],
   "hn:51075712": [
    682,
    "2026-12-28T03:53:59.910914+00:00"
@@ -12823,65 +12748,153 @@
    111,
    "2026-12-28T03:53:59.910914+00:00"
   ],
+  "gh:sergebulaev/linkedin-skills": [
+   675,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   770,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "gh:google/or-tools": [
+   649,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "gh:Panniantong/Agent-Reach": [
+   1913,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "gh:HeyPuter/everything": [
+   1529,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   230,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "gh:opendatalab/MinerU": [
+   963,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "gh:openai/whisper": [
+   204,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "tg:hacker_news_feed/135261": [
+   162,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "tg:hacker_news_feed/135262": [
+   159,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "gh:yushui2022/Moltskin-Browser": [
+   227,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "hn:51080048": [
+   540,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "hn:51078422": [
+   170,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "hn:51078365": [
+   220,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "hn:51077295": [
+   421,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "hn:51077249": [
+   501,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "hn:51076992": [
+   101,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "hn:51076855": [
+   596,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
   "tg:hacker_news_feed/135265": [
    181,
-   "2026-12-28T03:53:59.910914+00:00"
+   "2026-12-28T04:53:56.912204+00:00"
   ],
   "tg:hacker_news_feed/135266": [
    243,
-   "2026-12-28T03:53:59.910914+00:00"
+   "2026-12-28T04:53:56.912204+00:00"
   ],
   "tg:hacker_news_feed/135267": [
    157,
-   "2026-12-28T03:53:59.910914+00:00"
+   "2026-12-28T04:53:56.912204+00:00"
   ],
   "tg:hacker_news_feed/135268": [
-   173,
-   "2026-12-28T03:53:59.910914+00:00"
+   174,
+   "2026-12-28T04:53:56.912204+00:00"
   ],
   "tg:hacker_news_feed/135269": [
    158,
-   "2026-12-28T03:53:59.910914+00:00"
+   "2026-12-28T04:53:56.912204+00:00"
   ],
   "tg:hacker_news_feed/135270": [
-   190,
-   "2026-12-28T03:53:59.910914+00:00"
+   192,
+   "2026-12-28T04:53:56.912204+00:00"
   ],
   "tg:hacker_news_feed/135271": [
-   161,
-   "2026-12-28T03:53:59.910914+00:00"
+   162,
+   "2026-12-28T04:53:56.912204+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5oykuyjql2k": [
-   370,
-   "2026-12-28T03:53:59.910914+00:00"
+   400,
+   "2026-12-28T04:53:56.912204+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5opbrkvvj2h": [
-   596,
-   "2026-12-28T03:53:59.910914+00:00"
+   618,
+   "2026-12-28T04:53:56.912204+00:00"
   ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5onotkcc72c": [
-   42,
-   "2026-12-28T03:53:59.910914+00:00"
+   44,
+   "2026-12-28T04:53:56.912204+00:00"
   ],
   "hn:51079983": [
-   135,
-   "2026-12-28T03:53:59.910914+00:00"
+   186,
+   "2026-12-28T04:53:56.912204+00:00"
   ],
   "hn:51079731": [
-   195,
-   "2026-12-28T03:53:59.910914+00:00"
+   229,
+   "2026-12-28T04:53:56.912204+00:00"
   ],
   "hn:51079804": [
-   94,
-   "2026-12-28T03:53:59.910914+00:00"
+   156,
+   "2026-12-28T04:53:56.912204+00:00"
   ],
   "lobsters:vbndef": [
-   25,
-   "2026-12-28T03:53:59.910914+00:00"
+   27,
+   "2026-12-28T04:53:56.912204+00:00"
   ],
   "tg:hacker_news_feed/135273": [
-   163,
-   "2026-12-28T03:53:59.910914+00:00"
+   166,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "hn:51081074": [
+   80,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "hn:51080118": [
+   119,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "hn:51079811": [
+   84,
+   "2026-12-28T04:53:56.912204+00:00"
+  ],
+  "tg:hacker_news_feed/135276": [
+   155,
+   "2026-12-28T04:53:56.912204+00:00"
   ]
  },
  "skips": {
@@ -12914,7 +12927,7 @@
  },
  "posts_by_label": {
   "Engadget": 56,
-  "Neowin": 31,
+  "Neowin": 32,
   "Wired": 31,
   "TechRadar": 41,
   "Slashdot": 50,
@@ -12960,7 +12973,7 @@
  },
  "last_post": {
   "Engadget": "2026-12-27T05:05:22.161287+00:00",
-  "Neowin": "2026-12-27T09:53:52.888353+00:00",
+  "Neowin": "2026-12-28T04:53:58.670065+00:00",
   "Wired": "2026-12-24T18:05:03.486209+00:00",
   "TechRadar": "2026-12-27T14:04:51.268880+00:00",
   "Slashdot": "2026-12-28T03:54:01.374962+00:00",
@@ -13005,20 +13018,6 @@
   "Hacker News Feed": "2026-12-27T18:05:14.577175+00:00"
  },
  "posts": {
-  "186": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "CRYPTO"
-   ],
-   "title": "راهکار پیشنهادی برای مقابله با تهدید کامپیوترهای کوانتومی در شبکه اتریوم",
-   "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-   "at": "2026-12-04T08:54:04.815226+00:00",
-   "votes": {},
-   "message_id": 1792,
-   "chat_id": -1004399820759
-  },
   "187": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18609,8 +18608,22 @@
    "votes": {},
    "message_id": 2195,
    "chat_id": -1004399820759
+  },
+  "586": {
+   "label": "Neowin",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "CHATBOT"
+   ],
+   "title": "بازی دایناسور کروم برای هوش مصنوعی Gemini عرضه می‌شود",
+   "url": "https://www.neowin.net/news/google-gemini-could-soon-get-its-own-version-of-chromes-dinosaur-game/?utm_source=rss",
+   "at": "2026-12-28T04:53:58.255419+00:00",
+   "votes": {},
+   "message_id": 2196,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 586,
+ "next_post_id": 587,
  "last_update_id": 276814760
 }
