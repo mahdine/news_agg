@@ -1,7 +1,5 @@
 {
  "seen": [
-  "e871f84c12be5d61869e6eaa7a750eb4",
-  "TheNextWeb=50234449e13d28eeb6654ba11190b6e1",
   "c7932fe4566e391d90823867d4232e24",
   "https://www.infoq.com/news/2026/11/shopify-kubernetes-ingresses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "https://www.theregister.com/a/5306614",
@@ -2999,18 +2997,20 @@
   "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
   "gh:lusor-ai/lusor",
   "https://www.theregister.com/a/5315361",
-  "TheNextWeb=c0370f7da64175e882a0016338eff606"
+  "TheNextWeb=c0370f7da64175e882a0016338eff606",
+  "3360001",
+  "https://www.androidpolice.com/nothing-phone-4c-price-release-date/"
  ],
  "posted": {
   "viral": 1236,
-  "editorial": 1237
+  "editorial": 1238
  },
  "recent_labels": [
-  "Hacker News",
   "Tom's Hardware",
   "Hacker News Feed",
   "GitHub Trending",
-  "The Register"
+  "The Register",
+  "vc.ru"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5242,22 +5242,22 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-28T15:05:30.406812+00:00"
+  },
+  {
+   "title": "معرفی گوشی اقتصادی Nothing Phone (4c) برای بازار هند",
+   "url": "https://vc.ru/tech/3360001-nothing-phone-4c-budjetnyj-smartfon-indija?from=rss",
+   "source": "vc.ru",
+   "label": "vc.ru",
+   "pool": "editorial",
+   "score": 0.48954,
+   "topics": [
+    "TECH",
+    "MOBILE"
+   ],
+   "at": "2026-12-28T16:05:00.739974+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "dominating",
-    "grafana",
-    "introduces",
-    "models",
-    "observability",
-    "open-weight",
-    "openrouter"
-   ],
-   "at": "2026-12-11T02:05:14.074771+00:00",
-   "url": "theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656"
-  },
   {
    "sig": [
     "back",
@@ -10622,29 +10622,23 @@
    ],
    "at": "2026-12-28T15:05:30.406812+00:00",
    "url": "theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361"
+  },
+  {
+   "sig": [
+    "budget",
+    "glyph",
+    "headphone",
+    "jack",
+    "nothing",
+    "phone",
+    "price",
+    "revives"
+   ],
+   "at": "2026-12-28T16:05:00.739974+00:00",
+   "url": "vc.ru/tech/3360001-nothing-phone-4c-budjetnyj-smartfon-indija"
   }
  ],
  "snapshots": {
-  "hn:50990663": [
-   269,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "lobsters:v42p9p": [
-   29,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "tg:hacker_news_feed/135044": [
-   170,
-   "2026-12-21T16:54:32.172435+00:00"
-  ],
-  "tg:hacker_news_feed/135027": [
-   184,
-   "2026-12-21T17:54:14.243602+00:00"
-  ],
-  "tg:hacker_news_feed/135028": [
-   197,
-   "2026-12-21T17:54:14.243602+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
    311,
    "2026-12-21T17:54:14.243602+00:00"
@@ -12913,117 +12907,137 @@
    922,
    "2026-12-28T13:54:07.142128+00:00"
   ],
-  "gh:0x0funky/agent-sprite-forge": [
-   1490,
-   "2026-12-28T14:54:03.455726+00:00"
-  ],
-  "gh:sergebulaev/linkedin-skills": [
-   911,
-   "2026-12-28T14:54:03.455726+00:00"
-  ],
-  "gh:google/or-tools": [
-   604,
-   "2026-12-28T14:54:03.455726+00:00"
-  ],
-  "gh:NVIDIA/warp": [
-   680,
-   "2026-12-28T14:54:03.455726+00:00"
-  ],
-  "tg:hacker_news_feed/135276": [
-   165,
-   "2026-12-28T14:54:03.455726+00:00"
-  ],
   "hn:51081476": [
    195,
    "2026-12-28T14:54:03.455726+00:00"
   ],
+  "gh:0x0funky/agent-sprite-forge": [
+   1490,
+   "2026-12-28T15:54:04.583883+00:00"
+  ],
+  "gh:sergebulaev/linkedin-skills": [
+   911,
+   "2026-12-28T15:54:04.583883+00:00"
+  ],
+  "gh:google/or-tools": [
+   604,
+   "2026-12-28T15:54:04.583883+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   680,
+   "2026-12-28T15:54:04.583883+00:00"
+  ],
+  "tg:hacker_news_feed/135276": [
+   165,
+   "2026-12-28T15:54:04.583883+00:00"
+  ],
   "hn:51081936": [
-   156,
-   "2026-12-28T14:54:03.455726+00:00"
+   162,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "hn:51081568": [
-   164,
-   "2026-12-28T14:54:03.455726+00:00"
+   166,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "tg:hacker_news_feed/135281": [
    155,
-   "2026-12-28T14:54:03.455726+00:00"
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "tg:hacker_news_feed/135283": [
    156,
-   "2026-12-28T14:54:03.455726+00:00"
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "hn:51081563": [
    123,
-   "2026-12-28T14:54:03.455726+00:00"
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "tg:hacker_news_feed/135284": [
-   259,
-   "2026-12-28T14:54:03.455726+00:00"
+   260,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "gh:thisnick/agent-wechat": [
-   1183,
-   "2026-12-28T14:54:03.455726+00:00"
+   873,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "hn:51084326": [
-   1859,
-   "2026-12-28T14:54:03.455726+00:00"
+   2022,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "lobsters:fuaovk": [
-   55,
-   "2026-12-28T14:54:03.455726+00:00"
+   58,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "hn:51085572": [
-   254,
-   "2026-12-28T14:54:03.455726+00:00"
+   323,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "lobsters:tkka8h": [
-   49,
-   "2026-12-28T14:54:03.455726+00:00"
+   56,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "tg:hacker_news_feed/135287": [
-   152,
-   "2026-12-28T14:54:03.455726+00:00"
+   156,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "hn:51085553": [
-   129,
-   "2026-12-28T14:54:03.455726+00:00"
+   151,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "lobsters:e4vojc": [
    25,
-   "2026-12-28T14:54:03.455726+00:00"
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "lobsters:ylovdt": [
-   33,
-   "2026-12-28T14:54:03.455726+00:00"
+   44,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "hn:51086663": [
-   272,
-   "2026-12-28T14:54:03.455726+00:00"
+   418,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "hn:51086611": [
-   244,
-   "2026-12-28T14:54:03.455726+00:00"
+   750,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "tg:hacker_news_feed/135288": [
    158,
-   "2026-12-28T14:54:03.455726+00:00"
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "tg:hacker_news_feed/135289": [
-   156,
-   "2026-12-28T14:54:03.455726+00:00"
+   165,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "tg:hacker_news_feed/135290": [
-   171,
-   "2026-12-28T14:54:03.455726+00:00"
+   209,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5qdf2z55223": [
-   73,
-   "2026-12-28T14:54:03.455726+00:00"
+   107,
+   "2026-12-28T15:54:04.583883+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5qcymcsjs23": [
-   133,
-   "2026-12-28T14:54:03.455726+00:00"
+   203,
+   "2026-12-28T15:54:04.583883+00:00"
+  ],
+  "hn:51086990": [
+   106,
+   "2026-12-28T15:54:04.583883+00:00"
+  ],
+  "hn:51086720": [
+   115,
+   "2026-12-28T15:54:04.583883+00:00"
+  ],
+  "tg:hacker_news_feed/135291": [
+   159,
+   "2026-12-28T15:54:04.583883+00:00"
+  ],
+  "tg:hacker_news_feed/135292": [
+   179,
+   "2026-12-28T15:54:04.583883+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5qe3ctpra2t": [
+   72,
+   "2026-12-28T15:54:04.583883+00:00"
   ]
  },
  "skips": {
@@ -13082,7 +13096,7 @@
   "Ars Technica": 2,
   "Simon Willison": 9,
   "Simon Willison RSS": 9,
-  "vc.ru": 17,
+  "vc.ru": 18,
   "SecurityWeek": 18,
   "Hi-Tech Mail": 55,
   "MIT Tech Review": 1,
@@ -13128,7 +13142,7 @@
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-23T13:05:43.980666+00:00",
   "Simon Willison RSS": "2026-12-26T07:05:40.105970+00:00",
-  "vc.ru": "2026-12-18T07:05:05.871290+00:00",
+  "vc.ru": "2026-12-28T16:05:00.740097+00:00",
   "SecurityWeek": "2026-11-13T15:54:47.415043+00:00",
   "Hi-Tech Mail": "2026-12-28T10:05:03.153554+00:00",
   "MIT Tech Review": "2026-11-02T13:54:53.911216+00:00",
@@ -13147,19 +13161,6 @@
   "Hacker News Feed": "2026-12-28T13:05:19.680394+00:00"
  },
  "posts": {
-  "197": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "SECURITY"
-   ],
-   "title": "هشدار گوگل درباره ضعف احتمالی در کلیدهای رمزنگاری ECDSA P-256",
-   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-   "at": "2026-12-05T03:54:16.532213+00:00",
-   "votes": {},
-   "message_id": 1804,
-   "chat_id": -1004399820759
-  },
   "198": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18755,8 +18756,22 @@
    "votes": {},
    "message_id": 2206,
    "chat_id": -1004399820759
+  },
+  "597": {
+   "label": "vc.ru",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "MOBILE"
+   ],
+   "title": "معرفی گوشی اقتصادی Nothing Phone (4c) برای بازار هند",
+   "url": "https://vc.ru/tech/3360001-nothing-phone-4c-budjetnyj-smartfon-indija?from=rss",
+   "at": "2026-12-28T15:54:08.146947+00:00",
+   "votes": {},
+   "message_id": 2207,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 597,
+ "next_post_id": 598,
  "last_update_id": 276814760
 }
