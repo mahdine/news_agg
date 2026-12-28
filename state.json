@@ -1,8 +1,5 @@
 {
  "seen": [
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mzck5d2pfa2n",
-  "https://9to5mac.com/?p=1044511",
-  "https://tech.slashdot.org/story/26/11/02/0317207/rocky-linux-creator-built-a-new-not-linux-kernel-in-11-days-using-ai?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "3230140",
   "https://www.neowin.net/news/apple-rewind-a-lot-of-apple-hardware-glowing-logo-returns-and-apples-smart-display/",
   "hn:50331158",
@@ -2999,18 +2996,21 @@
   "https://tech.slashdot.org/story/26/12/28/0210201/after-26-years-freenet-10-released?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.neowin.net/news/freenet-10-gives-a-decades-old-vision-for-the-web-a-fresh-start/",
   "https://www.neowin.net/news/google-gemini-could-soon-get-its-own-version-of-chromes-dinosaur-game/",
-  "gh:Panniantong/Agent-Reach"
+  "gh:Panniantong/Agent-Reach",
+  "6b2183d0e5084cb65f05347f",
+  "https://www.neowin.net/news/heres-what-you-can-expect-from-the-camera-upgrade-on-apple-iphone-duo-2/",
+  "https://9to5mac.com/?p=1072736"
  ],
  "posted": {
   "viral": 1231,
-  "editorial": 1233
+  "editorial": 1234
  },
  "recent_labels": [
-  "Tom's Hardware",
   "Hacker News",
   "Slashdot",
   "Neowin",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Wired"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5123,28 +5123,22 @@
     "LLM"
    ],
    "at": "2026-12-28T06:04:50.752175+00:00"
+  },
+  {
+   "title": "پشتیبانی محدود آیفون تاشو از قلم Apple Pencil USB-C",
+   "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+   "source": "Wired",
+   "label": "Wired",
+   "pool": "editorial",
+   "score": 0.3444,
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "at": "2026-12-28T07:04:43.793043+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "adds",
-    "agent",
-    "agents",
-    "catch",
-    "coding",
-    "eligible",
-    "google",
-    "plan",
-    "privacy",
-    "support",
-    "there",
-    "third-party",
-    "ultra"
-   ],
-   "at": "2026-12-10T10:05:19.032148+00:00",
-   "url": "blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents"
-  },
   {
    "sig": [
     "agent",
@@ -10513,29 +10507,27 @@
    ],
    "at": "2026-12-28T06:04:50.752175+00:00",
    "url": "github.com/panniantong/agent-reach"
+  },
+  {
+   "sig": [
+    "apple",
+    "camera",
+    "duo",
+    "expect",
+    "here",
+    "iphone",
+    "need",
+    "pencil",
+    "series",
+    "ultra",
+    "upgrade",
+    "watch"
+   ],
+   "at": "2026-12-28T07:04:43.793043+00:00",
+   "url": "wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo"
   }
  ],
  "snapshots": {
-  "hn:50983461": [
-   308,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "lobsters:ahbqfs": [
-   37,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "tg:hacker_news_feed/135029": [
-   153,
-   "2026-12-21T08:54:02.282439+00:00"
-  ],
-  "gh:antirez/ds4": [
-   202,
-   "2026-12-21T09:54:16.880957+00:00"
-  ],
-  "gh:SnailSploit/Claude-Red": [
-   188,
-   "2026-12-21T09:54:16.880957+00:00"
-  ],
   "tg:hacker_news_feed/135013": [
    172,
    "2026-12-21T09:54:16.880957+00:00"
@@ -12776,64 +12768,8 @@
    80,
    "2026-12-28T04:53:56.912204+00:00"
   ],
-  "gh:sergebulaev/linkedin-skills": [
-   675,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "gh:0x0funky/agent-sprite-forge": [
-   770,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "gh:google/or-tools": [
-   649,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
   "gh:Panniantong/Agent-Reach": [
    1913,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "gh:HeyPuter/everything": [
-   1529,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "gh:NVIDIA/warp": [
-   230,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "gh:opendatalab/MinerU": [
-   963,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "gh:openai/whisper": [
-   204,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "gh:yushui2022/Moltskin-Browser": [
-   227,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "hn:51080048": [
-   677,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "hn:51078422": [
-   171,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "hn:51078365": [
-   222,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "hn:51077295": [
-   436,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "hn:51077249": [
-   511,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "hn:51076992": [
-   111,
    "2026-12-28T05:53:55.947573+00:00"
   ],
   "hn:51076855": [
@@ -12844,77 +12780,153 @@
    181,
    "2026-12-28T05:53:55.947573+00:00"
   ],
-  "tg:hacker_news_feed/135266": [
-   243,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "tg:hacker_news_feed/135267": [
-   158,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "tg:hacker_news_feed/135268": [
-   176,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "tg:hacker_news_feed/135269": [
-   158,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "tg:hacker_news_feed/135270": [
-   193,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "tg:hacker_news_feed/135271": [
-   162,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5oykuyjql2k": [
-   426,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5opbrkvvj2h": [
-   641,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5onotkcc72c": [
-   46,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "hn:51079983": [
-   199,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "hn:51079731": [
-   158,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
-  "hn:51079804": [
-   183,
-   "2026-12-28T05:53:55.947573+00:00"
-  ],
   "lobsters:vbndef": [
    27,
    "2026-12-28T05:53:55.947573+00:00"
   ],
+  "gh:sergebulaev/linkedin-skills": [
+   675,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "gh:0x0funky/agent-sprite-forge": [
+   770,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "gh:google/or-tools": [
+   649,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "gh:HeyPuter/everything": [
+   1529,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   230,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "gh:opendatalab/MinerU": [
+   963,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "gh:openai/whisper": [
+   204,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "gh:yushui2022/Moltskin-Browser": [
+   227,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "hn:51080048": [
+   781,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "hn:51078422": [
+   171,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "hn:51078365": [
+   224,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "hn:51077295": [
+   445,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "hn:51077249": [
+   524,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "hn:51076992": [
+   113,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "tg:hacker_news_feed/135266": [
+   245,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "tg:hacker_news_feed/135267": [
+   158,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "tg:hacker_news_feed/135268": [
+   176,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "tg:hacker_news_feed/135269": [
+   158,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "tg:hacker_news_feed/135270": [
+   195,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "tg:hacker_news_feed/135271": [
+   165,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5oykuyjql2k": [
+   460,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5opbrkvvj2h": [
+   656,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5onotkcc72c": [
+   47,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "hn:51079983": [
+   220,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "hn:51079731": [
+   159,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "hn:51079804": [
+   216,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
   "tg:hacker_news_feed/135273": [
-   167,
-   "2026-12-28T05:53:55.947573+00:00"
+   171,
+   "2026-12-28T06:53:51.018860+00:00"
   ],
   "hn:51080118": [
-   162,
-   "2026-12-28T05:53:55.947573+00:00"
+   195,
+   "2026-12-28T06:53:51.018860+00:00"
   ],
   "hn:51079811": [
-   93,
-   "2026-12-28T05:53:55.947573+00:00"
+   110,
+   "2026-12-28T06:53:51.018860+00:00"
   ],
   "tg:hacker_news_feed/135276": [
-   159,
-   "2026-12-28T05:53:55.947573+00:00"
+   160,
+   "2026-12-28T06:53:51.018860+00:00"
   ],
   "hn:51080492": [
-   120,
-   "2026-12-28T05:53:55.947573+00:00"
+   149,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "hn:51081476": [
+   65,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "hn:51079145": [
+   57,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "lobsters:8skmvv": [
+   25,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "tg:hacker_news_feed/135278": [
+   150,
+   "2026-12-28T06:53:51.018860+00:00"
+  ],
+  "tg:hacker_news_feed/135279": [
+   154,
+   "2026-12-28T06:53:51.018860+00:00"
   ]
  },
  "skips": {
@@ -12948,7 +12960,7 @@
  "posts_by_label": {
   "Engadget": 56,
   "Neowin": 32,
-  "Wired": 31,
+  "Wired": 32,
   "TechRadar": 41,
   "Slashdot": 50,
   "404 Media": 87,
@@ -12994,7 +13006,7 @@
  "last_post": {
   "Engadget": "2026-12-27T05:05:22.161287+00:00",
   "Neowin": "2026-12-28T04:53:58.670065+00:00",
-  "Wired": "2026-12-24T18:05:03.486209+00:00",
+  "Wired": "2026-12-28T07:04:43.793159+00:00",
   "TechRadar": "2026-12-27T14:04:51.268880+00:00",
   "Slashdot": "2026-12-28T03:54:01.374962+00:00",
   "404 Media": "2026-12-27T04:05:25.924755+00:00",
@@ -13038,20 +13050,6 @@
   "Hacker News Feed": "2026-12-27T18:05:14.577175+00:00"
  },
  "posts": {
-  "188": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "CHATBOT"
-   ],
-   "title": "قابلیت جدید Claude برای مدیریت و تحلیل هوشمند حساب‌های مالی شخصی",
-   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-   "at": "2026-12-04T10:53:52.088372+00:00",
-   "votes": {},
-   "message_id": 1794,
-   "chat_id": -1004399820759
-  },
   "189": {
    "label": "Filippo Valsorda",
    "pool": "viral",
@@ -18641,8 +18639,22 @@
    "votes": {},
    "message_id": 2197,
    "chat_id": -1004399820759
+  },
+  "588": {
+   "label": "Wired",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "title": "پشتیبانی محدود آیفون تاشو از قلم Apple Pencil USB-C",
+   "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+   "at": "2026-12-28T06:53:52.475037+00:00",
+   "votes": {},
+   "message_id": 2198,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 588,
+ "next_post_id": 589,
  "last_update_id": 276814760
 }
