@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>آماده‌سازی اسناد پیچیده برای هوش مصنوعی</title>
+<meta name="description" content="اسناد پیچیده PDF، تصاویر و فایل‌های آفیس را به فرمت Markdown و داده‌های ساختاریافته آماده برای هوش مصنوعی تبدیل کنید. دموی وب را امتحان کنید یا MinerU…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="آماده‌سازی اسناد پیچیده برای هوش مصنوعی">
+<meta property="og:description" content="اسناد پیچیده PDF، تصاویر و فایل‌های آفیس را به فرمت Markdown و داده‌های ساختاریافته آماده برای هوش مصنوعی تبدیل کنید. دموی وب را امتحان کنید یا MinerU…">
+<meta property="og:url" content="https://github.com/opendatalab/MinerU">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="آماده‌سازی اسناد پیچیده برای هوش مصنوعی">
+<meta name="twitter:description" content="اسناد پیچیده PDF، تصاویر و فایل‌های آفیس را به فرمت Markdown و داده‌های ساختاریافته آماده برای هوش مصنوعی تبدیل کنید. دموی وب را امتحان کنید یا MinerU…">
+<meta name="twitter:image" content="https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c" alt="" loading="lazy">
+<h1>آماده‌سازی اسناد پیچیده برای هوش مصنوعی</h1>
+<p class="meta">GitHub Trending  ·  2026-12-28</p>
+<p>اسناد پیچیده PDF، تصاویر و فایل‌های آفیس را به فرمت Markdown و داده‌های ساختاریافته آماده برای هوش مصنوعی تبدیل کنید. دموی وب را امتحان کنید یا MinerU را به‌صورت محلی اجرا کنید.</p>
+<p>- پوشش گسترده‌تر در دنیای واقعی با دقت پایدار: پشتیبانی از اسناد بسیار بلند، بسیار عریض و تاشو، و اصلاح خودکار کجی و اعوجاج پرسپکتیو در اسکن‌ها و عکس‌ها. این مدل در بنچمارک OmniDocBench 1.6 امتیاز استاندارد 95.71 را کسب کرده و در Real5-OmniDocBench امتیاز 95.07 (0.64- امتیاز / 0.67-%-) و در Wild-OmniDocBench امتیاز 91.85 (4.03-%-) را حفظ کرده است که در هر دو بنچمارک دنیای واقعی از مدل SOTA اخیر یعنی PaddleOCR-VL-1.8 (با امتیاز Real5 94.67 و Wild 91.18) پیشی می‌گیرد.</p>
+<p>- نسخه Basic با نصف حجم مدل و سرعت 2 تا 3 برابری GPU، از MinerU 2.5 پیشی می‌گیرد: نسخه Basic در OmniDocBench 1.6 به امتیاز 93.07 دست می‌یابد و در عین حال تجزیه جداول را بسیار قدرتمندتر انجام می‌دهد و کل بسته مدل کوچک را در حدود 400 مگابایت نگه می‌دارد. با بسته پایه پیش‌فرض، تجزیه GPU در ONNX برای ویندوز/لینوکس حدود 3 برابر سریع‌تر از نسخه 4.4، در مک با Torch GPU حدود 2 برابر سریع‌تر و در ONNX CPU حدود 1.3 برابر سریع‌تر عمل می‌کند.</p>
+<p>- بسته اصلی سبک‌تر، پیش‌نمایش‌های آفلاین با فرمت کامل و جستجوی چندزبانه: رابط کاربری وب (WebUI) به بسته اختیاری mineru-webui تفکیک شده است که شامل پیش‌نمایش‌های آفلاین برای تمامی فرمت‌های پشتیبانی‌شده است و حجم هسته اصلی (Core Wheel) را از 3.8 مگابایت به 1.1 مگابایت کاهش می‌دهد. برش‌های بصری PDF به‌صورت پیش‌فرض از فرمت WebP بدون افت کیفیت استفاده می‌کنند و Doclib قابلیت جستجوی تمام‌متن چندزبانه (FTS v5) را اضافه کرده است.</p>
+<p>نکته</p>
+<p>برای انتخاب بین سطوح flash، basic، standard و advanced، به «راهنمای سطوح تجزیه MinerU 4.x» برای کسب اطلاعات در مورد کیفیت، سرعت و مبادلات منابع مراجعه کنید.</p>
+<p>MinerU را بدون نصب محلی در مرورگر خود امتحان کنید:</p>
+<p>- — به دلیل محدودیت‌های ZeroGPU، فقط سطوح flash و basic در دسترس هستند.</p>
+<p>- — هر چهار سطح در دسترس هستند: flash، basic، standard و advanced.</p>
+<p>از ایجنت خود بخواهید اسناد طولانی را چند صفحه در هر بار بخواند، جداول و فرمول‌ها را با نسخه اصلی مطابقت دهد و صفحه یا بخش مربوط به هر پاسخ را ذکر کند. همچنین می‌توانید پوشه‌ای از فایل‌های PDF، اسکن‌ها و فایل‌های آفیس را به Markdown یا JSON ساختاریافته تبدیل کنید.</p>
+<p>این درخواست را در چت ایجنت خود کپی کنید.</p>
+<p>مهارت (Skill) جهانی mineru را از opendatalab/MinerU نصب یا به‌روزرسانی کنید.</p>
+<p>بررسی کنید که CLI نسخه MinerU 4.x کار می‌کند و به من در راه‌اندازی تجزیه محلی کمک کنید.</p>
+<p>قبل از آپلود هرگونه سند در سرویس‌های راه دور، اجازه بگیرید.</p>
+<p>همچنین می‌توانید این مهارت را از طریق ترمینال خود نصب کنید.</p>
+<p>npx skills add opendatalab/MinerU --skill mineru --global --yes</p>
+<p>اگر npx در دسترس نیست، فایل SKILL.md را به‌عنوان mineru/SKILL.md در دایرکتوری مهارت‌های جهانی ایجنت خود ذخیره کنید.</p>
+<p>این مهارت، ایجنت شما را در انجام وظایف مربوط به اسناد راهنمایی می‌کند. CLI مربوط به MinerU آن‌ها را اجرا می‌کند. برای اینکه MinerU را به گزینه پیش‌فرض خود برای خواندن اسناد محلی تبدیل کنید، این اولویت را به‌صورت جداگانه در تنظیمات ایجنت خود اضافه کنید.</p>
+<p>- «روش‌ها و یافته‌های این مقاله را خلاصه کن. صفحاتی که از هر نتیجه پشتیبانی می‌کنند را ذکر کن.»</p>
+<p>- «جداول و فرمول‌ها را از این گزارش اسکن‌شده استخراج کن و آن‌ها را به‌عنوان Markdown ذخیره کن.»</p>
+<p>- «شرایط تحویل را در قراردادهای نمایه‌شده من پیدا کن و بندهای مربوطه را نقل‌قول کن.»</p>
+<p>- «فایل‌های موجود در این پوشه را به JSON ساختاریافته تبدیل کن، برای هر سند یک فایل.»</p>
+<p>دستورات CLI برای ایجنت‌ها</p>
+<p>برای تبدیل‌های یک‌باره، mineru-kit parse به‌صورت پیش‌فرض تمام صفحات PDF را پردازش می‌کند و نیازی به سرویس کتابخانه ندارد. اولین اجرا ممکن است مدل‌ها را دانلود کند.</p>
+<p>برای دستورات کتابخانه‌ای، Doclib را با دستور mineru server start راه‌اندازی کنید. سرور تجزیه محلی در ابتدا غیرفعال است. برای خواندن PDF و تصویر با کیفیت پیش‌فرض، وضعیت mineru server status --json را برای سطوح standard یا basic بررسی کنید. اگر هیچ‌کدام در دسترس نیست، از ایجنت خود بخواهید تجزیه محلی را پیکربندی کند. اسناد Word و سایر اسناد بومی مستقیماً از flash محلی استفاده می‌کنند.</p>
+<p>دستور mineru parse به‌صورت پیش‌فرض 10 صفحه اول PDF را درخواست می‌کند. برای ادامه، دستور parse را روی همان فایل با استفاده از هر page_range غیرخالی و با استفاده از content.next_request به‌عنوان --pages و --after اجرا کنید. از read فقط برای محتوای کش‌شده استفاده کنید. برای خروجی گرفتن از کل PDF به‌عنوان Markdown از کتابخانه، دستور mineru parse report.pdf --pages all -o report.md را اجرا کنید.</p>
+<p>Python &gt;=3.11,&lt;3.15. آخرین نسخه پایدار 4.x را در یک محیط مجازی نصب کنید:</p>
+<p>pip install uv</p>
+<p>uv venv .mineru --python 3.12</p>
+<p># Linux/macOS</p>
+<p>source .mineru/bin/activate</p>
+<p># Windows (PowerShell)</p>
+<p>.\.mineru\Scripts\Activate.ps1</p>
+<p>uv pip install -U &quot;mineru&gt;=4.0,&lt;5&quot;</p>
+<p>mineru-kit parse document.pdf -o document.md --tier standard</p>
+<p># رابط مرورگر اختیاری برای بازبینی اسناد و نتایج</p>
+<p>uv pip install -U &quot;mineru[webui]&gt;=4.0,&lt;5&quot;</p>
+<p>mineru-kit webui</p>
+<p>بسته پایه شامل ONNX Runtime و llama.cpp است و از استنتاج محلی CPU پشتیبانی می‌کند. MinerU مدل‌های مورد نیاز خود را در اولین استفاده دانلود می‌کند.</p>
+<p>شتاب‌دهنده GPU در سخت‌افزارهای سازگار Intel، AMD و NVIDIA در ویندوز و لینوکس، از جمله گرافیک‌های یکپارچه، و در Apple Silicon تحت macOS در دسترس است.</p>
+<p>نکته</p>
+<p>- استقرار NVIDIA با توان عملیاتی بالا: برای استفاده از vLLM در لینوکس یا LMDeploy در ویندوز، mineru[full] را نصب کنید. برای گنجاندن WebUI از mineru[all] استفاده کنید. برای جزئیات نصب به بخش «ماژول‌های الحاقی» مراجعه کنید.</p>
+<p>- شتاب‌دهنده CUDA در ویندوز: بسته پایه از قبل از شتاب‌دهنده GPU انویدیا، ای‌ام‌دی و اینتل پشتیبانی می‌کند و برای استفاده روزمره نیازی به تنظیمات اضافی CUDA نیست. اگر از mineru[torch] یا mineru[full] برای شتاب‌دهنده CUDA انویدیا استفاده می‌کنید، باید CUDA و نسخه PyTorch دارای قابلیت CUDA را نیز نصب کنید. به «راهنمای شتاب‌دهنده CUDA ویندوز» مراجعه کنید.</p>
+<p>- ویندوز + WSL2: نصب بومی ویندوز برای اکثر کاربران توصیه می‌شود. برای استفاده از vLLM از طریق WSL2، باید mineru[full] را در داخل WSL2 نصب کنید. قبل از ادامه، «راهنمای استقرار WSL2» را مطالعه کنید.</p>
+<p>فایل‌های PDF، تصاویر و اسناد آفیس را مستقیماً در پایتون بدون راه‌اندازی سرور تجزیه کنید. این مثال کل PDF را یک‌بار تجزیه کرده و هم Markdown و هم JSON ساختاریافته را ذخیره می‌کند.</p>
+<p>from pathlib import Path</p>
+<p>from mineru import parse</p>
+<p>if __name__ == &quot;__main__&quot;:</p>
+<p>result = parse(&quot;document.pdf&quot;, tier=&quot;standard&quot;)</p>
+<p>Path(&quot;document.md&quot;).write_text(result.markdown(), encoding=&quot;utf-8&quot;)</p>
+<p>Path(&quot;document.json&quot;).write_text(result.to_json(), encoding=&quot;utf-8&quot;)</p>
+<p>برای فراخوانی‌های ناهمگام از parse_async() یا برای اتصال به API شخصی‌سازی‌شده از MinerUApiParser استفاده کنید. برای نتایج کش‌شده، جستجوی بین‌اسنادی، پوشه‌های تحت نظارت و خواندن صفحه به صفحه، از DoclibClient همراه با کتابخانه اسناد محلی استفاده کنید.</p>
+<p>استقرار Docker برای دستگاه‌های غیر NVIDIA در انتظار به‌روزرسانی است؛ در این فاصله به راهنماهای پلتفرم‌های قدیمی مراجعه کنید.</p>
+<p>پشتیبانی از فرمت‌های گسترده‌تر، دقت و کارایی بالاتر در تجزیه و سازگاری وسیع‌تر با پلتفرم‌ها در راه است. برای اطلاع از به‌روزرسانی‌های هیجان‌انگیز و نسخه‌های جدید، MinerU را ستاره‌دار کنید.</p>
+<p>این مخزن تحت مجوز متن‌باز MinerU، مبتنی بر Apache 2.0 با شرایط اضافی، منتشر شده است.</p>
+<p>- DocVortex — اسناد PDF و آفیس را به‌صورت بومی تجزیه کرده و نتایج را به Markdown، HTML و سایر فرمت‌ها صادر می‌کند.</p>
+<p>- metafile-render — گرافیک‌های برداری WMF و EMF تعبیه‌شده در اسناد آفیس را رندر می‌کند.</p>
+<p>- TableStructureRec — خطوط جدول را برای بازسازی مرزهای سلول تشخیص می‌دهد.</p>
+<p>- LynxTSR — سطرها، ستون‌ها و سلول‌های ادغام‌شده جدول را شناسایی می‌کند.</p>
+<p>- PaddleOCR — مدل‌هایی برای تحلیل طرح‌بندی، تشخیص و شناسایی متن و تشخیص فرمول ارائه می‌دهد.</p>
+<p>- pypdfium2 — صفحات PDF را رندر کرده و متن را با مختصات آن استخراج می‌کند.</p>
+<p>- pypdf — صفحات PDF را برای وظایفی مانند تقسیم صفحات طولانی و افزودن لایه‌های طرح‌بندی می‌خواند و می‌نویسد.</p>
+<p>- magika — انواع فایل و زبان‌های برنامه‌نویسی را از روی محتوا شناسایی می‌کند.</p>
+<p>- vLLM — استنتاج با توان عملیاتی بالا را برای مدل‌های بینایی-زبانی MinerU در لینوکس فراهم می‌کند.</p>
+<p>- LMDeploy — استنتاج با توان عملیاتی بالا را برای مدل‌های بینایی-زبانی MinerU در ویندوز فراهم می‌کند.</p>
+<p>@article{wang2026mineru2,</p>
+<p>title={MinerU2. 5-Pro: Pushing the Limits of Data-Centric Document Parsing at Scale},</p>
+<p>author={Wang, Bin and He, Tianyao and Ouyang, Linke and Wu, Fan and Zhao, Zhiyuan and Chu, Tao and Qu, Yuan and Jin, Zhenjiang and Zeng, Weijun and Miao, Ziyang and others},</p>
+<p>journal={arXiv preprint arXiv:2604.04771},</p>
+<p>year={2026}</p>
+<p>}</p>
+<p>@article{niu2025mineru2,</p>
+<p>title={Mineru2. 5: A decoupled vision-language model for efficient high-resolution document parsing},</p>
+<p>author={Niu, Junbo and Liu, Zheng and Gu, Zhuangcheng and Wang,</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/opendatalab/MinerU">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
