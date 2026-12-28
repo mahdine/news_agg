@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题</title>
+<meta name="description" content="让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题">
+<meta property="og:type" content="article">
+<meta property="og:title" content="让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题">
+<meta property="og:description" content="让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题">
+<meta property="og:url" content="https://github.com/Panniantong/Agent-Reach">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/d24b69e0c5868a1cfd9e4a084499543e8af92b670df20476e7153938261dc06a/Panniantong/Agent-Reach">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题">
+<meta name="twitter:description" content="让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/d24b69e0c5868a1cfd9e4a084499543e8af92b670df20476e7153938261dc06a/Panniantong/Agent-Reach">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/d24b69e0c5868a1cfd9e4a084499543e8af92b670df20476e7153938261dc06a/Panniantong/Agent-Reach" alt="" loading="lazy">
+<h1>让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题</h1>
+<p class="meta">GitHub Trending  ·  2026-12-28</p>
+<p>让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题</p>
+<p>免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent</p>
+<p>用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版（免安装）</p>
+<p>💬 有问题、想要新平台、或者想看看别人怎么用？来 Discord 社区 聊聊。</p>
+<p>现在的 AI 大多自带网页搜索，但遇到下面这些还是经常抓瞎：</p>
+<p>- 要登录才看得全的内容：小红书笔记与评论、职场招聘 JD、社交平台动态。</p>
+<p>- 视频和播客里的干货：B站和 YouTube 字幕，以及 YouTube 视频、小宇宙播客语音转文字。</p>
+<p>- 中文社区和垂直站点：小红书、B站、V2EX、雪球，通用搜索通常只能搜到几行碎片。</p>
+<p>- 干净的结构化信息：雪球行情、V2EX 帖子与完整回复、GitHub 仓库和 Issue 讨论。</p>
+<p>接上 Agent Reach 之后，你不用记任何命令，直接用大白话问 AI：</p>
+<p>- 「帮我搜一下小红书上大家对 XX 产品的真实避坑评价，顺便看看高赞评论怎么说。」</p>
+<p>- 「把这个 B站 / YouTube 视频的字幕拉出来，按要点总结给我。」</p>
+<p>- 「去 Reddit 和 V2EX 看看大家最近怎么评价 XX 工具，整理成优缺点对比。」</p>
+<p>把这句话直接发给你的 Agent（安装和升级都是这一句话）：</p>
+<p>帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md</p>
+<p>详细步骤见下方 免费本地安装。</p>
+<p>支持远程 MCP 的 Agent，直接把这句话发给它——它会为你准备好配置并打开授权页面，由你确认授权后先做一次免费的连接检查（不会自动发起收费查询）：</p>
+<p>帮我接入 Agent Reach Cloud，按照 https://agent-reach.ai/llms.txt?utm_source=github 完成配置，打开授权页面由我确认授权，然后只做一次免费的账户连接检查。</p>
+<p>用的是 ChatGPT / Claude 网页或 App 等不支持自动改配置的客户端？在平台的「连接器 / Apps」设置里手动添加远程 MCP 地址 https://agent-reach.ai/mcp/ 并完成 OAuth 授权即可，详见网页版 Agent 接入指南（也支持 HTTP API Key）。</p>
+<p>支持哪些 Personal Agent？（点击展开完整已核实名单）</p>
+<p>- 本机 / 开源个人 Agent 与编程 Agent（开源版和云端版都支持）：Claude Code、Codex、Cursor、OpenClaw、WorkBuddy，以及任何支持 MCP 或执行本地命令的 Agent。</p>
+<p>- 云端 / 桌面个人 Agent（通过远程 MCP / 自定义连接器接入云端版）：Grok Bot、Meta Muse（含 Muse Code）、Claude（Claude Cowork / Desktop / Web）、ChatGPT、Manus、Perplexity Computer 等。</p>
+<p>下表是当前开源版本的情况。</p>
+<p>- 默认：装好就能用；不想要也可以去掉，以后更新不会再加回来。</p>
+<p>- 可选：说一句&quot;帮我加上 XX&quot;就开启，需要的软件会自动装好。</p>
+<p>- 实验：能用，但平台反爬更严，可能随时失效。</p>
+<p>需要抖音、TikTok、微信公众号/视频号等更多平台，或不想维护本地环境？Agent Reach Cloud 额外提供 60+ 云端数据源 → 查看完整平台清单。</p>
+<p>把这句话发给你的 Agent：</p>
+<p>帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md</p>
+<p>无论是安装还是升级，都只需要这一句话就行了。</p>
+<p>剩下的 Agent 自己做完。过程中你可能会被问到：</p>
+<p>- 允许它执行命令：如果 Agent 说自己不能运行命令，去它的设置里打开&quot;允许执行命令&quot;。</p>
+<p>- 装 uv：uv 是一个安装命令行程序的小工具，不需要管理员密码。电脑上没有的话 Agent 会先装它，会跟你说一声。</p>
+<p>- 要不要加可选渠道：装完后 Agent 会告诉你哪些已经能用（B站、V2EX、GitHub、YouTube、网页），以及还能加哪些。你选了再加，也可以以后随时说&quot;帮我加上小红书&quot;，它就会自动装好。</p>
+<p>关于登录：部分平台会直接复用你电脑上已有的登录。想换成某个特定账号（比如小号），跟 Agent 说一声就行。Agent 从不替你登录，也不会要你的密码。</p>
+<p>agent-reach 的包不是本项目，请勿从 PyPI 安装，只用 install.md 里的 GitHub 地址。</p>
+<p>⚠️ PyPI 上叫</p>
+<p>Agent Reach 装的所有东西（各渠道的工具、登录、设置）都放在你电脑上同一个文件夹里（~/.agent-reach/），不散落到别处。所以升级、管理、删除都很省事，一句话就行。</p>
+<p>直接用大白话跟 Agent 说：</p>
+<p>出了问题，Agent 会告诉你是哪个平台、什么原因、下一步怎么做。常见问题见 troubleshooting.md。</p>
+<p>开发者手动命令（可选）</p>
+<p>agent-reach channels                          # 有哪些渠道、每个渠道能做什么</p>
+<p>agent-reach bilibili search &quot;大模型&quot;           # agent-reach &lt;渠道&gt; &lt;动作&gt; [参数]</p>
+<p>agent-reach read https://www.v2ex.com/t/123   # 按链接自动选渠道</p>
+<p>- 只读：只搜索和读取，不发帖、不评论、不点赞、不私信。</p>
+<p>- 登录态只留本机，不上传、不读密码库。 开源版使用独立后台专用浏览器（不弹窗、只对你这台电脑开放）。首次使用需登录的网站时，会从你 Chrome 复制这一个网站的登录态过去，原浏览器不变；需要重新登录时会打开专用窗口由你本人完成，Agent 从不替你登录，也不会要你的密码。详见会话配置。</p>
+<p>- 建议用小号登录。 复用过来的通常是主账号，而平台可能限制自动访问的账号。想换成小号，跟 Agent 说一声就行。</p>
+<p>- 不想碰任何个人账号？ 使用 Agent Reach Cloud，由 Agent Reach 作者团队托管运行，完全不接触你的任何平台账号。</p>
+<p>- Key 不要发在聊天里：在你自己的终端里运行 agent-reach configure groq-key 填写。</p>
+<p>跟 Agent 说&quot;卸载 Agent Reach&quot;。它会先列出要删的东西，你确认后再删。只删 Agent Reach 自己装的东西，你的其他文件和浏览器都不动。最后它会告诉你怎么删掉程序本身。</p>
+<p>这个项目我自己每天在用，所以我会一直维护它。</p>
+<p>- 有新需求或者大家提了想要的渠道，我会陆续加上</p>
+<p>- 每个渠道我会尽量保证能用、好用、免费</p>
+<p>- 平台接口或页面改版了，我会尽快跟进适配</p>
+<p>Star 一下，下次需要的时候能找到。⭐</p>
+<p>OpenCLI · bili-cli · boss-agent-cli · yt-dlp · Jina Reader · Exa</p>
+<p>- 📧 Email: pnt01@foxmail.com</p>
+<p>有相关合作，或者想加交流群，加我微信，或直接加入 Discord 社区：</p>
+<p>Bug 反馈和功能请求请用 GitHub Issues，更容易跟踪。</p>
+<p>- 唯一官网与云端服务：https://agent-reach.ai 是 Agent Reach 唯一的官方网站与远程 MCP 服务域名。任何形似域名（如agentreach.cfd 、agentreach.net 等）均与本项目无关，请勿在非官方站点输入密钥或付款。</p>
+<p>- PyPI 同名包提醒：PyPI 上的同名包 agent-reach 是另一位开发者的独立无关项目，请勿通过pip / PyPI 直接安装。本地安装本项目请使用官方 GitHub Release（uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip ，详见 docs/install.md）；免本地安装直连云端请访问https://agent-reach.ai 。</p>
+<p>Agent Reach 没有官方代币、币、投资产品、领取手续费活动、钱包连接，也没有 Solana/Pump.fun 项目。任何借用 Agent Reach 名字、GitHub 地址或作者身份的加密项目都与本仓库无关，请勿据此连接钱包或领取任何费用。</p>
+<p>Agent Skills Hub — 找 Claude 技能和 MCP 服务器，不用猜哪个安全：133,000+ 个条目全部安全分级、质量评分，每 8 小时刷新。</p>
+<p>AtomGit 镜像 — Agent Reach 的 AtomGit 同步镜像，便于国内访问与克隆。</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/Panniantong/Agent-Reach">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
