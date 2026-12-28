@@ -1,7 +1,5 @@
 {
  "seen": [
-  "557fbd0175abe06a38f5440d54936be7",
-  "8c4307202d4a5968db9e380c909652e6",
   "9dccb4af252f12566a643fa7f8f6b2af",
   "3b0f709ef6821576fbc38286db64048e",
   "e871f84c12be5d61869e6eaa7a750eb4",
@@ -2999,18 +2997,20 @@
   "0912031bb2d1e643324833c379da954d",
   "https://9to5mac.com/?p=1092043",
   "nPvsrW9qnhCiMzvcZVLzpP",
-  "tg:hacker_news_feed/135285"
+  "tg:hacker_news_feed/135285",
+  "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
+  "gh:lusor-ai/lusor"
  ],
  "posted": {
-  "viral": 1235,
+  "viral": 1236,
   "editorial": 1236
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Hi-Tech Mail",
   "Hacker News",
   "Tom's Hardware",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5217,31 +5217,22 @@
     "LLM"
    ],
    "at": "2026-12-28T13:05:19.680276+00:00"
+  },
+  {
+   "title": "اتصال هوش مصنوعی به گوشی‌های واقعی برای اجرای خودکار برنامه‌ها",
+   "url": "https://github.com/lusor-ai/lusor",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 1.36348,
+   "topics": [
+    "AI",
+    "MOBILE"
+   ],
+   "at": "2026-12-28T14:05:08.006124+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "adding",
-    "ali",
-    "basically",
-    "ceo",
-    "company",
-    "databricks",
-    "everything",
-    "ghodsi",
-    "handed",
-    "job",
-    "leading",
-    "software",
-    "staff",
-    "taken",
-    "tomorrowxsummit",
-    "week"
-   ],
-   "at": "2026-12-10T16:54:28.243058+00:00",
-   "url": "bsky.app/profile/404media.co/post/3n4dcgmefnc2s"
-  },
   {
    "sig": [
     "builder",
@@ -10599,21 +10590,31 @@
    ],
    "at": "2026-12-28T13:05:19.680276+00:00",
    "url": "ivysly.com/blog/i-give-up-on-games"
+  },
+  {
+   "sig": [
+    "agents",
+    "android",
+    "bring",
+    "cloud",
+    "deploy",
+    "devices",
+    "iphones",
+    "lusor",
+    "lusor-ai",
+    "mobile",
+    "real",
+    "scale",
+    "stars",
+    "today",
+    "total",
+    "typescript"
+   ],
+   "at": "2026-12-28T14:05:08.006124+00:00",
+   "url": "github.com/lusor-ai/lusor"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135022": [
-   180,
-   "2026-12-21T14:54:17.115500+00:00"
-  ],
-  "tg:hacker_news_feed/135023": [
-   172,
-   "2026-12-21T14:54:17.115500+00:00"
-  ],
-  "tg:hacker_news_feed/135024": [
-   206,
-   "2026-12-21T14:54:17.115500+00:00"
-  ],
   "hn:50984921": [
    482,
    "2026-12-21T14:54:17.115500+00:00"
@@ -12910,20 +12911,8 @@
    147,
    "2026-12-28T11:53:59.591851+00:00"
   ],
-  "gh:sergebulaev/linkedin-skills": [
-   911,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
   "gh:0x0funky/agent-sprite-forge": [
    1490,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "gh:google/or-tools": [
-   604,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "gh:NVIDIA/warp": [
-   680,
    "2026-12-28T12:53:51.594311+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5oykuyjql2k": [
@@ -12934,73 +12923,97 @@
    372,
    "2026-12-28T12:53:51.594311+00:00"
   ],
-  "tg:hacker_news_feed/135276": [
-   165,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
   "hn:51080492": [
    241,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "hn:51081476": [
-   150,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "hn:51081936": [
-   136,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "hn:51081568": [
-   161,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "tg:hacker_news_feed/135281": [
-   154,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "tg:hacker_news_feed/135283": [
-   155,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "hn:51081563": [
-   119,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "tg:hacker_news_feed/135284": [
-   251,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "gh:thisnick/agent-wechat": [
-   1183,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "hn:51084326": [
-   1264,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "lobsters:fuaovk": [
-   39,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "gh:lusor-ai/lusor": [
-   922,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "hn:51085572": [
-   74,
-   "2026-12-28T12:53:51.594311+00:00"
-  ],
-  "lobsters:tkka8h": [
-   26,
    "2026-12-28T12:53:51.594311+00:00"
   ],
   "tg:hacker_news_feed/135285": [
    156,
    "2026-12-28T12:53:51.594311+00:00"
   ],
+  "gh:sergebulaev/linkedin-skills": [
+   911,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "gh:google/or-tools": [
+   604,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   680,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "tg:hacker_news_feed/135276": [
+   165,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "hn:51081476": [
+   170,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "hn:51081936": [
+   140,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "hn:51081568": [
+   164,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "tg:hacker_news_feed/135281": [
+   154,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "tg:hacker_news_feed/135283": [
+   156,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "hn:51081563": [
+   121,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "tg:hacker_news_feed/135284": [
+   257,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   1183,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "hn:51084326": [
+   1485,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "lobsters:fuaovk": [
+   46,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "gh:lusor-ai/lusor": [
+   922,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "hn:51085572": [
+   147,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "lobsters:tkka8h": [
+   44,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
   "tg:hacker_news_feed/135287": [
    152,
-   "2026-12-28T12:53:51.594311+00:00"
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "hn:51085553": [
+   97,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "lobsters:e4vojc": [
+   25,
+   "2026-12-28T13:54:07.142128+00:00"
+  ],
+  "lobsters:ylovdt": [
+   27,
+   "2026-12-28T13:54:07.142128+00:00"
   ]
  },
  "skips": {
@@ -13025,7 +13038,7 @@
   "Neowin": 3,
   "TechSpot": 2,
   "9to5Mac": 12,
-  "Engadget": 4,
+  "Engadget": 5,
   "antirez": 2,
   "The Verge": 2,
   "Hacker News Feed": 74,
@@ -13074,7 +13087,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 61,
+  "GitHub Trending": 62,
   "Hacker News Feed": 157
  },
  "last_post": {
@@ -13120,24 +13133,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-28T08:04:59.656068+00:00",
+  "GitHub Trending": "2026-12-28T14:05:08.006245+00:00",
   "Hacker News Feed": "2026-12-28T13:05:19.680394+00:00"
  },
  "posts": {
-  "195": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "کشف خودکار یک کد بهینه توسط ایجنت هوشمند OpenAI",
-   "url": "https://echo.ls/dots-cwc/",
-   "at": "2026-12-05T01:54:22.237304+00:00",
-   "votes": {},
-   "message_id": 1802,
-   "chat_id": -1004399820759
-  },
   "196": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18732,8 +18731,22 @@
    "votes": {},
    "message_id": 2204,
    "chat_id": -1004399820759
+  },
+  "595": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "MOBILE"
+   ],
+   "title": "اتصال هوش مصنوعی به گوشی‌های واقعی برای اجرای خودکار برنامه‌ها",
+   "url": "https://github.com/lusor-ai/lusor",
+   "at": "2026-12-28T13:54:12.522125+00:00",
+   "votes": {},
+   "message_id": 2205,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 595,
+ "next_post_id": 596,
  "last_update_id": 276814760
 }
