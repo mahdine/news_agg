@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.theregister.com/a/5306614",
-  "HLPDJFhjebCMQcw9P5tk7W",
-  "ZJfQz7QC2WZr4Dgkk9KkzU",
   "https://www.theregister.com/a/5306715",
   "N79sASJ27nwzcJKz9aVUEB",
   "a2d7fcd8295e5997d0c405e42cd4591d",
@@ -2999,18 +2996,21 @@
   "3360001",
   "https://www.androidpolice.com/nothing-phone-4c-price-release-date/",
   "https://www.techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html",
-  "https://www.neowin.net/news/playstation-policy-change-lets-sony-train-ai-on-your-data-with-no-opt-out/"
+  "https://www.neowin.net/news/playstation-policy-change-lets-sony-train-ai-on-your-data-with-no-opt-out/",
+  "tg:hacker_news_feed/135295",
+  "hn:51085553",
+  "lobsters:tkka8h"
  ],
  "posted": {
-  "viral": 1236,
+  "viral": 1237,
   "editorial": 1239
  },
  "recent_labels": [
-  "Hacker News Feed",
   "GitHub Trending",
   "The Register",
   "vc.ru",
-  "TechSpot"
+  "TechSpot",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5268,19 +5268,22 @@
     "PRIVACY"
    ],
    "at": "2026-12-28T17:05:10.596591+00:00"
+  },
+  {
+   "title": "کشف آسیب‌پذیری‌های رمزنگاری در گواهی‌های صدور گذرنامه چین",
+   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+   "source": "blog.hboeck.de",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.99492,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "at": "2026-12-28T18:05:34.274422+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "code",
-    "helps",
-    "lot",
-    "visualizing"
-   ],
-   "at": "2026-12-11T04:04:56.913575+00:00",
-   "url": "robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot"
-  },
   {
    "sig": [
     "data",
@@ -10648,33 +10651,21 @@
    ],
    "at": "2026-12-28T17:05:10.596591+00:00",
    "url": "techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data"
+  },
+  {
+   "sig": [
+    "certificates",
+    "china",
+    "insecure",
+    "keys",
+    "passport-issuing",
+    "rsa"
+   ],
+   "at": "2026-12-28T18:05:34.274422+00:00",
+   "url": "blog.hboeck.de/archives/911-insecure-rsa-keys-in-chinas-passport-issuing-certificates"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135031": [
-   172,
-   "2026-12-21T17:54:14.243602+00:00"
-  ],
-  "tg:hacker_news_feed/135032": [
-   196,
-   "2026-12-21T17:54:14.243602+00:00"
-  ],
-  "hn:50987861": [
-   362,
-   "2026-12-21T17:54:14.243602+00:00"
-  ],
-  "lobsters:ptiq4n": [
-   122,
-   "2026-12-21T17:54:14.243602+00:00"
-  ],
-  "tg:hacker_news_feed/135034": [
-   156,
-   "2026-12-21T17:54:14.243602+00:00"
-  ],
-  "tg:hacker_news_feed/135035": [
-   154,
-   "2026-12-21T17:54:14.243602+00:00"
-  ],
   "hn:50989370": [
    146,
    "2026-12-21T17:54:14.243602+00:00"
@@ -12923,133 +12914,157 @@
    123,
    "2026-12-28T15:54:04.583883+00:00"
   ],
-  "gh:0x0funky/agent-sprite-forge": [
-   1490,
-   "2026-12-28T16:54:13.909896+00:00"
-  ],
-  "gh:sergebulaev/linkedin-skills": [
-   911,
-   "2026-12-28T16:54:13.909896+00:00"
-  ],
-  "gh:google/or-tools": [
-   604,
-   "2026-12-28T16:54:13.909896+00:00"
-  ],
-  "gh:NVIDIA/warp": [
-   680,
-   "2026-12-28T16:54:13.909896+00:00"
-  ],
-  "tg:hacker_news_feed/135281": [
-   156,
-   "2026-12-28T16:54:13.909896+00:00"
-  ],
-  "tg:hacker_news_feed/135283": [
-   156,
-   "2026-12-28T16:54:13.909896+00:00"
-  ],
-  "tg:hacker_news_feed/135284": [
-   263,
-   "2026-12-28T16:54:13.909896+00:00"
-  ],
-  "gh:thisnick/agent-wechat": [
-   873,
-   "2026-12-28T16:54:13.909896+00:00"
-  ],
-  "hn:51084326": [
-   2148,
-   "2026-12-28T16:54:13.909896+00:00"
-  ],
   "lobsters:fuaovk": [
    65,
    "2026-12-28T16:54:13.909896+00:00"
   ],
+  "gh:0x0funky/agent-sprite-forge": [
+   1490,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
+  "gh:sergebulaev/linkedin-skills": [
+   911,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
+  "gh:google/or-tools": [
+   604,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   680,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
+  "tg:hacker_news_feed/135281": [
+   156,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
+  "tg:hacker_news_feed/135283": [
+   157,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
+  "tg:hacker_news_feed/135284": [
+   263,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   873,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
+  "hn:51084326": [
+   2445,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
   "hn:51085572": [
-   395,
-   "2026-12-28T16:54:13.909896+00:00"
+   467,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "lobsters:tkka8h": [
-   64,
-   "2026-12-28T16:54:13.909896+00:00"
+   70,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "tg:hacker_news_feed/135287": [
    156,
-   "2026-12-28T16:54:13.909896+00:00"
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "hn:51085553": [
-   169,
-   "2026-12-28T16:54:13.909896+00:00"
+   197,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "lobsters:e4vojc": [
-   26,
-   "2026-12-28T16:54:13.909896+00:00"
+   29,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "lobsters:ylovdt": [
-   48,
-   "2026-12-28T16:54:13.909896+00:00"
+   51,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "hn:51086663": [
-   572,
-   "2026-12-28T16:54:13.909896+00:00"
+   619,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "hn:51086611": [
-   1256,
-   "2026-12-28T16:54:13.909896+00:00"
+   1649,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "tg:hacker_news_feed/135288": [
    158,
-   "2026-12-28T16:54:13.909896+00:00"
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "tg:hacker_news_feed/135289": [
-   169,
-   "2026-12-28T16:54:13.909896+00:00"
+   173,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "tg:hacker_news_feed/135290": [
-   216,
-   "2026-12-28T16:54:13.909896+00:00"
+   221,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5qdf2z55223": [
-   132,
-   "2026-12-28T16:54:13.909896+00:00"
+   140,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5qcymcsjs23": [
-   245,
-   "2026-12-28T16:54:13.909896+00:00"
+   264,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "hn:51086990": [
-   141,
-   "2026-12-28T16:54:13.909896+00:00"
+   196,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "hn:51086720": [
-   138,
-   "2026-12-28T16:54:13.909896+00:00"
+   179,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "tg:hacker_news_feed/135291": [
-   160,
-   "2026-12-28T16:54:13.909896+00:00"
+   162,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "tg:hacker_news_feed/135292": [
-   188,
-   "2026-12-28T16:54:13.909896+00:00"
+   189,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5qe3ctpra2t": [
-   89,
-   "2026-12-28T16:54:13.909896+00:00"
+   93,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "hn:51089303": [
-   122,
-   "2026-12-28T16:54:13.909896+00:00"
+   284,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "lobsters:v5nvh5": [
-   28,
-   "2026-12-28T16:54:13.909896+00:00"
+   30,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5qlmwmeps2l": [
-   93,
-   "2026-12-28T16:54:13.909896+00:00"
+   295,
+   "2026-12-28T17:54:17.114687+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5qhobkdc22g": [
-   72,
-   "2026-12-28T16:54:13.909896+00:00"
+   88,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
+  "tg:hacker_news_feed/135294": [
+   151,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
+  "tg:hacker_news_feed/135295": [
+   156,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
+  "tg:hacker_news_feed/135296": [
+   156,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
+  "tg:hacker_news_feed/135297": [
+   150,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
+  "tg:hacker_news_feed/135298": [
+   154,
+   "2026-12-28T17:54:17.114687+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5qnujtk322s": [
+   10,
+   "2026-12-28T17:54:17.114687+00:00"
   ]
  },
  "skips": {
@@ -13124,7 +13139,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 62,
-  "Hacker News Feed": 157
+  "Hacker News Feed": 158
  },
  "last_post": {
   "Engadget": "2026-12-27T05:05:22.161287+00:00",
@@ -13170,22 +13185,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-28T14:05:08.006245+00:00",
-  "Hacker News Feed": "2026-12-28T13:05:19.680394+00:00"
+  "Hacker News Feed": "2026-12-28T18:05:34.274551+00:00"
  },
  "posts": {
-  "199": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "title": "معرفی مخزن رسمی پلاگین‌های Cursor برای توسعه‌دهندگان",
-   "url": "https://github.com/cursor/plugins",
-   "at": "2026-12-05T05:54:03.357234+00:00",
-   "votes": {},
-   "message_id": 1806,
-   "chat_id": -1004399820759
-  },
   "200": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18782,8 +18784,22 @@
    "votes": {},
    "message_id": 2208,
    "chat_id": -1004399820759
+  },
+  "599": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "title": "کشف آسیب‌پذیری‌های رمزنگاری در گواهی‌های صدور گذرنامه چین",
+   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+   "at": "2026-12-28T17:54:20.576250+00:00",
+   "votes": {},
+   "message_id": 2209,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 599,
+ "next_post_id": 600,
  "last_update_id": 276814760
 }
