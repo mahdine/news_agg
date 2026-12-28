@@ -1,7 +1,5 @@
 {
  "seen": [
-  "c7932fe4566e391d90823867d4232e24",
-  "https://www.infoq.com/news/2026/11/shopify-kubernetes-ingresses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "https://www.theregister.com/a/5306614",
   "HLPDJFhjebCMQcw9P5tk7W",
   "ZJfQz7QC2WZr4Dgkk9KkzU",
@@ -2999,18 +2997,20 @@
   "https://www.theregister.com/a/5315361",
   "TheNextWeb=c0370f7da64175e882a0016338eff606",
   "3360001",
-  "https://www.androidpolice.com/nothing-phone-4c-price-release-date/"
+  "https://www.androidpolice.com/nothing-phone-4c-price-release-date/",
+  "https://www.techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html",
+  "https://www.neowin.net/news/playstation-policy-change-lets-sony-train-ai-on-your-data-with-no-opt-out/"
  ],
  "posted": {
   "viral": 1236,
-  "editorial": 1238
+  "editorial": 1239
  },
  "recent_labels": [
-  "Tom's Hardware",
   "Hacker News Feed",
   "GitHub Trending",
   "The Register",
-  "vc.ru"
+  "vc.ru",
+  "TechSpot"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5255,25 +5255,22 @@
     "MOBILE"
    ],
    "at": "2026-12-28T16:05:00.739974+00:00"
+  },
+  {
+   "title": "تغییر سیاست حریم خصوصی سونی برای آموزش مدل‌های هوش مصنوعی",
+   "url": "https://www.techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html",
+   "source": "TechSpot",
+   "label": "TechSpot",
+   "pool": "editorial",
+   "score": 0.43702,
+   "topics": [
+    "AI",
+    "PRIVACY"
+   ],
+   "at": "2026-12-28T17:05:10.596591+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "back",
-    "bring",
-    "could",
-    "gpu",
-    "netbooks",
-    "nvidia",
-    "please",
-    "rtx",
-    "shortage",
-    "worsens"
-   ],
-   "at": "2026-12-11T03:05:17.013404+00:00",
-   "url": "techspot.com/news/114913-nvidia-could-bring-back-rtx-3070-ti-gpu"
-  },
   {
    "sig": [
     "code",
@@ -10636,25 +10633,24 @@
    ],
    "at": "2026-12-28T16:05:00.739974+00:00",
    "url": "vc.ru/tech/3360001-nothing-phone-4c-budjetnyj-smartfon-indija"
+  },
+  {
+   "sig": [
+    "change",
+    "data",
+    "lets",
+    "opt-out",
+    "playstation",
+    "policy",
+    "privacy",
+    "sony",
+    "train"
+   ],
+   "at": "2026-12-28T17:05:10.596591+00:00",
+   "url": "techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n55wtmdvvb2j": [
-   311,
-   "2026-12-21T17:54:14.243602+00:00"
-  ],
-  "hn:50988234": [
-   570,
-   "2026-12-21T17:54:14.243602+00:00"
-  ],
-  "hn:50988103": [
-   2098,
-   "2026-12-21T17:54:14.243602+00:00"
-  ],
-  "tg:hacker_news_feed/135030": [
-   151,
-   "2026-12-21T17:54:14.243602+00:00"
-  ],
   "tg:hacker_news_feed/135031": [
    172,
    "2026-12-21T17:54:14.243602+00:00"
@@ -12911,22 +12907,6 @@
    195,
    "2026-12-28T14:54:03.455726+00:00"
   ],
-  "gh:0x0funky/agent-sprite-forge": [
-   1490,
-   "2026-12-28T15:54:04.583883+00:00"
-  ],
-  "gh:sergebulaev/linkedin-skills": [
-   911,
-   "2026-12-28T15:54:04.583883+00:00"
-  ],
-  "gh:google/or-tools": [
-   604,
-   "2026-12-28T15:54:04.583883+00:00"
-  ],
-  "gh:NVIDIA/warp": [
-   680,
-   "2026-12-28T15:54:04.583883+00:00"
-  ],
   "tg:hacker_news_feed/135276": [
    165,
    "2026-12-28T15:54:04.583883+00:00"
@@ -12939,105 +12919,137 @@
    166,
    "2026-12-28T15:54:04.583883+00:00"
   ],
-  "tg:hacker_news_feed/135281": [
-   155,
-   "2026-12-28T15:54:04.583883+00:00"
-  ],
-  "tg:hacker_news_feed/135283": [
-   156,
-   "2026-12-28T15:54:04.583883+00:00"
-  ],
   "hn:51081563": [
    123,
    "2026-12-28T15:54:04.583883+00:00"
   ],
+  "gh:0x0funky/agent-sprite-forge": [
+   1490,
+   "2026-12-28T16:54:13.909896+00:00"
+  ],
+  "gh:sergebulaev/linkedin-skills": [
+   911,
+   "2026-12-28T16:54:13.909896+00:00"
+  ],
+  "gh:google/or-tools": [
+   604,
+   "2026-12-28T16:54:13.909896+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   680,
+   "2026-12-28T16:54:13.909896+00:00"
+  ],
+  "tg:hacker_news_feed/135281": [
+   156,
+   "2026-12-28T16:54:13.909896+00:00"
+  ],
+  "tg:hacker_news_feed/135283": [
+   156,
+   "2026-12-28T16:54:13.909896+00:00"
+  ],
   "tg:hacker_news_feed/135284": [
-   260,
-   "2026-12-28T15:54:04.583883+00:00"
+   263,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "gh:thisnick/agent-wechat": [
    873,
-   "2026-12-28T15:54:04.583883+00:00"
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "hn:51084326": [
-   2022,
-   "2026-12-28T15:54:04.583883+00:00"
+   2148,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "lobsters:fuaovk": [
-   58,
-   "2026-12-28T15:54:04.583883+00:00"
+   65,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "hn:51085572": [
-   323,
-   "2026-12-28T15:54:04.583883+00:00"
+   395,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "lobsters:tkka8h": [
-   56,
-   "2026-12-28T15:54:04.583883+00:00"
+   64,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "tg:hacker_news_feed/135287": [
    156,
-   "2026-12-28T15:54:04.583883+00:00"
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "hn:51085553": [
-   151,
-   "2026-12-28T15:54:04.583883+00:00"
+   169,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "lobsters:e4vojc": [
-   25,
-   "2026-12-28T15:54:04.583883+00:00"
+   26,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "lobsters:ylovdt": [
-   44,
-   "2026-12-28T15:54:04.583883+00:00"
+   48,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "hn:51086663": [
-   418,
-   "2026-12-28T15:54:04.583883+00:00"
+   572,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "hn:51086611": [
-   750,
-   "2026-12-28T15:54:04.583883+00:00"
+   1256,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "tg:hacker_news_feed/135288": [
    158,
-   "2026-12-28T15:54:04.583883+00:00"
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "tg:hacker_news_feed/135289": [
-   165,
-   "2026-12-28T15:54:04.583883+00:00"
+   169,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "tg:hacker_news_feed/135290": [
-   209,
-   "2026-12-28T15:54:04.583883+00:00"
+   216,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5qdf2z55223": [
-   107,
-   "2026-12-28T15:54:04.583883+00:00"
+   132,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5qcymcsjs23": [
-   203,
-   "2026-12-28T15:54:04.583883+00:00"
+   245,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "hn:51086990": [
-   106,
-   "2026-12-28T15:54:04.583883+00:00"
+   141,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "hn:51086720": [
-   115,
-   "2026-12-28T15:54:04.583883+00:00"
+   138,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "tg:hacker_news_feed/135291": [
-   159,
-   "2026-12-28T15:54:04.583883+00:00"
+   160,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "tg:hacker_news_feed/135292": [
-   179,
-   "2026-12-28T15:54:04.583883+00:00"
+   188,
+   "2026-12-28T16:54:13.909896+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5qe3ctpra2t": [
+   89,
+   "2026-12-28T16:54:13.909896+00:00"
+  ],
+  "hn:51089303": [
+   122,
+   "2026-12-28T16:54:13.909896+00:00"
+  ],
+  "lobsters:v5nvh5": [
+   28,
+   "2026-12-28T16:54:13.909896+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5qlmwmeps2l": [
+   93,
+   "2026-12-28T16:54:13.909896+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5qhobkdc22g": [
    72,
-   "2026-12-28T15:54:04.583883+00:00"
+   "2026-12-28T16:54:13.909896+00:00"
   ]
  },
  "skips": {
@@ -13085,7 +13097,7 @@
   "9to5Mac": 28,
   "EFF": 4,
   "Hacker News": 272,
-  "TechSpot": 28,
+  "TechSpot": 29,
   "The Hacker News": 54,
   "Latent Space": 8,
   "InfoQ": 23,
@@ -13131,7 +13143,7 @@
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
   "Hacker News": "2026-12-28T11:05:01.475546+00:00",
-  "TechSpot": "2026-12-19T17:05:02.445179+00:00",
+  "TechSpot": "2026-12-28T17:05:10.596679+00:00",
   "The Hacker News": "2026-12-26T08:07:25.956110+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-27T07:05:38.593199+00:00",
@@ -13161,20 +13173,6 @@
   "Hacker News Feed": "2026-12-28T13:05:19.680394+00:00"
  },
  "posts": {
-  "198": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "CHIP"
-   ],
-   "title": "تاخیر در گزارش مالی Nvidia به دلیل نقص‌های کنترل داخلی",
-   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-   "at": "2026-12-05T04:54:08.408784+00:00",
-   "votes": {},
-   "message_id": 1805,
-   "chat_id": -1004399820759
-  },
   "199": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -18770,8 +18768,22 @@
    "votes": {},
    "message_id": 2207,
    "chat_id": -1004399820759
+  },
+  "598": {
+   "label": "TechSpot",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "PRIVACY"
+   ],
+   "title": "تغییر سیاست حریم خصوصی سونی برای آموزش مدل‌های هوش مصنوعی",
+   "url": "https://www.techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html",
+   "at": "2026-12-28T16:54:16.796251+00:00",
+   "votes": {},
+   "message_id": 2208,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 598,
+ "next_post_id": 599,
  "last_update_id": 276814760
 }
