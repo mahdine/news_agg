@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اجرای اپلیکیشن‌های واقعی آیفون و اندروید با استفاده از هوش مصنوعی</title>
+<meta name="description" content="اپلیکیشن‌های واقعی iPhone و Android را از طریق Claude، ChatGPT، Cursor، Codex، Grok، Hermes، یا Pi، و یا با استفاده از کدنویسی توسط @lusor/sdk و npx l…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="اجرای اپلیکیشن‌های واقعی آیفون و اندروید با استفاده از هوش مصنوعی">
+<meta property="og:description" content="اپلیکیشن‌های واقعی iPhone و Android را از طریق Claude، ChatGPT، Cursor، Codex، Grok، Hermes، یا Pi، و یا با استفاده از کدنویسی توسط @lusor/sdk و npx l…">
+<meta property="og:url" content="https://github.com/lusor-ai/lusor">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://repository-images.githubusercontent.com/1400177826/c567042f-4f8e-43cc-ad38-54144fbd6209">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="اجرای اپلیکیشن‌های واقعی آیفون و اندروید با استفاده از هوش مصنوعی">
+<meta name="twitter:description" content="اپلیکیشن‌های واقعی iPhone و Android را از طریق Claude، ChatGPT، Cursor، Codex، Grok، Hermes، یا Pi، و یا با استفاده از کدنویسی توسط @lusor/sdk و npx l…">
+<meta name="twitter:image" content="https://repository-images.githubusercontent.com/1400177826/c567042f-4f8e-43cc-ad38-54144fbd6209">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://repository-images.githubusercontent.com/1400177826/c567042f-4f8e-43cc-ad38-54144fbd6209" alt="" loading="lazy">
+<h1>اجرای اپلیکیشن‌های واقعی آیفون و اندروید با استفاده از هوش مصنوعی</h1>
+<p class="meta">GitHub Trending  ·  2026-12-28</p>
+<p>اپلیکیشن‌های واقعی iPhone و Android را از طریق Claude، ChatGPT، Cursor، Codex، Grok، Hermes، یا Pi، و یا با استفاده از کدنویسی توسط @lusor/sdk و npx lusor-ai اجرا کنید. شبیه‌سازها اپلیکیشن‌هایی را که می‌سازید تست می‌کنند، اما Lusor اپلیکیشن‌های واقعی را که کاربران در دنیای واقعی با آن‌ها سروکار دارند، اجرا می‌کند. شبیه‌سازهای iOS اپلیکیشن‌هایی را که خودتان کامپایل کرده‌اید، بدون نیاز به نصب از App Store یا وضعیت کاربریِ واردشده (signed-in) اجرا می‌کنند؛ Lusor اپلیکیشن‌های واقعی iOS و Android را روی گوشی شخصی شما یا یک Lusor Phone در فضای ابری، اسکرپ، خزش و با آن‌ها تعامل می‌کند. هنگامی که یک جریان کاری مشخص است، اسکریپت‌های قطعی phone.* را اجرا کنید، زمانی که صفحات تغییر می‌کنند به یک ایجنت هوش مصنوعی متوسل شوید، یا Playwright را از طریق CDP به Chrome در اندروید متصل کنید.</p>
+<p>- CLI محلی اندروید: npx lusor-ai را از طریق Wi-Fi (adb connect یا Wireless Debugging)، USB adb، یا یک شبیه‌ساز اندروید بدون نیاز به Mac و بدون حساب کاربری Lusor اجرا کنید.</p>
+<p>- CLI محلی آیفون: اجرای npx lusor-ai به صورت محلی روی آیفون نیازمند یک Mac با Xcode است تا بتواند Lusor WebDriverAgent را از طریق یک تونل ایزوله (--wda-url)، USB iproxy، یا یک شبیه‌ساز iOS اجرا کند.</p>
+<p>- جفت‌سازی آیفون شخصی در iOS 27: اپلیکیشن بتای TestFlight آیفون را بدون نیاز به کامپیوتر از طریق Wi-Fi جفت می‌کند و نیازمند حساب کاربری Lusor است. در iOS 17 تا 26، از طریق Lusor برای Mac جفت‌سازی کنید.</p>
+<p>- گوشی‌های ابری Lusor: گوشی‌های اندرویدی ابری میزبانی‌شده (۴۰ دلار در ماه برای هر گوشی) نیازی به سخت‌افزار محلی ندارند و مستلزم داشتن حساب کاربری و طرح اشتراک Lusor هستند.</p>
+<p>- ضبط محلی اختیاری: CLI محلی تنها زمانی ویدیو ضبط می‌کند که شما گزینه‌های --record و saverecording.mp4 و steps.json را روی دستگاه خود وارد کنید.</p>
+<p>- بنچمارک AndroidWorld: بیلد تولیدی ۹ نوامبر ۲۰۲۶ Lusor در بنچمارک AndroidWorld در سیستم ارزیابی Mobilerun امتیاز ۱۱۶/۱۱۶ و در سیستم ارزیابی اصلی گوگل امتیاز ۱۱۴/۱۱۶ را کسب کرد، با میانگین ۴۸.۲ ثانیه برای هر وظیفه و ۲.۹۵ دلار هزینه کل مدل. نتایج AndroidWorld را ببینید. CLI متن‌باز و اجراکننده محلی در این مخزن بنچمارک نشده‌اند.</p>
+<p>این پرامپت را در Claude Code، Codex، Cursor، ChatGPT، Grok، Hermes، OpenCode، یا Pi کپی کنید:</p>
+<p>Set up Lusor for my iPhone or Android. Read https://lusor.ai/agent-onboarding/SKILL.md, help me connect my phone locally or through Lusor MCP, then verify the connection by reading one screen in Settings. Ask before changing configuration or spending credits.</p>
+<p>Lusor روی ران‌تایم ایجنت کدنویسی Pi (@earendil-works/pi-coding-agent) اجرا می‌شود. یک InteractEngine مشترک، ایجنت‌های کدنویسی، @lusor/sdk و npx lusor-ai را به اسکریپت‌های قطعی phone.*، ارجاعات اسنپ‌شات نسلی { ref, seq }، و درایورهای واقعی اندروید و آیفون متصل می‌کند. پست معماری را در lusor.ai/blog/built-on-pi بخوانید.</p>
+<p>Lusor را به صورت محلی روی یک گوشی واقعی بدون نیاز به حساب کاربری Lusor اجرا کنید. کنترل محلی با اندروید از طریق Wi-Fi (adb connect و Wireless Debugging)، USB adb، و شبیه‌سازهای اندروید، و با آیفون از طریق یک تونل ایزوله WebDriverAgent (--wda-url، مانند تونل رمزگذاری‌شده CoreDevice یا SSH loopback forward)، USB iproxy، و شبیه‌سازهای iOS کار می‌کند.</p>
+<p># ۱. لیست گوشی‌های اندرویدی متصل و اجراکننده‌های WDA آیفون</p>
+<p>npx lusor-ai devices</p>
+<p># ۲. خواندن صفحه اپلیکیشن به صورت Markdown (بدون نیاز به کلید مدل)</p>
+<p>npx lusor-ai scrape app://settings --formats markdown</p>
+<p># ۳. بررسی یک صفحه با ارجاعات اسنپ‌شات نسلی { ref, seq }، سپس ضربه زدن روی یک ارجاع</p>
+<p>ID=$(npx lusor-ai interact app://settings --direct &#x27;[{&quot;type&quot;:&quot;state&quot;}]&#x27; | jq -r .id)</p>
+<p>npx lusor-ai interact --id &quot;$ID&quot; --direct &#x27;{&quot;type&quot;:&quot;tap&quot;,&quot;ref&quot;:&quot;e2&quot;,&quot;seq&quot;:1}&#x27; --formats markdown</p>
+<p>npx lusor-ai interact --id &quot;$ID&quot; --stop</p>
+<p>نمونه خروجی npx lusor-ai devices:</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;serial&quot;: &quot;emulator-5554&quot;,</p>
+<p>&quot;state&quot;: &quot;device&quot;,</p>
+<p>&quot;model&quot;: &quot;sdk_gphone64_arm64&quot;,</p>
+<p>&quot;product&quot;: &quot;sdk_gphone64_arm64&quot;,</p>
+<p>&quot;device&quot;: &quot;emu64a&quot;</p>
+<p>}</p>
+<p>]</p>
+<p>نمونه خروجی npx lusor-ai scrape app://settings --formats markdown:</p>
+<p>{</p>
+<p>&quot;status&quot;: &quot;completed&quot;,</p>
+<p>&quot;markdown&quot;: &quot;# Settings\n- **Network &amp; internet**: Mobile, Wi-Fi, hotspot\n- **Connected devices**: Bluetooth, pairing\n- **Apps**: Assistant, recent apps, default apps\n- **Battery**: 100%\n- **Display &amp; touch**: Dark theme, font size, brightness&quot;,</p>
+<p>&quot;metadata&quot;: {</p>
+<p>&quot;url&quot;: &quot;app://settings&quot;,</p>
+<p>&quot;sourceURL&quot;: &quot;app://settings&quot;,</p>
+<p>&quot;title&quot;: &quot;Settings&quot;,</p>
+<p>&quot;app&quot;: &quot;com.android.settings&quot;,</p>
+<p>&quot;screensRead&quot;: 2,</p>
+<p>&quot;reachedEnd&quot;: true,</p>
+<p>&quot;durationMs&quot;: 4120</p>
+<p>},</p>
+<p>&quot;error&quot;: null</p>
+<p>}</p>
+<p>تمام Lusor Kits و App Skills را با یک دستور در ایجنت کدنویسی خود نصب کنید:</p>
+<p>npx skills add lusor-ai/lusor</p>
+<p>گوشی‌های خود را از طریق سرور Lusor MCP در https://mcp.lusor.ai/mcp به اپلیکیشن‌های هوش مصنوعی متصل کنید (شما با حساب کاربری Lusor خود وارد می‌شوید، بنابراین اپلیکیشن هوش مصنوعی هرگز کلید شما را نمی‌بیند)، یا افزونه MIT Pi به نام @lusor/pi-phone-use را از packages/pi نصب کنید.</p>
+<p>برای ایجنت‌های کدنویسی که مستندات را مستقیماً می‌خوانند، آن‌ها را به docs.lusor.ai/llms.txt و Docs for AI agents ارجاع دهید.</p>
+<p>این مخزن دانش اتوماسیون موبایل را به دو لایه با مجوز MIT تقسیم می‌کند:</p>
+<p>- App Skills (skills/): راهنماهای ناوبری فشرده برای هر اپلیکیشن که به ایجنت می‌آموزد کنترل‌ها کجا هستند، کدام مراحل کار می‌کنند و از کدام تله‌ها در یک اپلیکیشن باید اجتناب کرد.</p>
+<p>- Lusor Kits (kits/): کارهای اجراییِ نتیجه‌محور که اسکریپت‌های قطعی phone.*، بازگشت به ایجنت Pi در صورت تغییر صفحات، قابلیت‌های اعلام‌شده و گیت‌های توقف، یک JSON Schema (output.schema.json)، و خروجی تاییدشده گوشی واقعی (sample-output.json) را ترکیب می‌کنند.</p>
+<p>با کد قطعی phone.* و ارجاعات اسنپ‌شات نسلی { ref, seq } سریع شروع کنید. هنگامی که یک صفحه در میانه مرحله تغییر می‌کند، StaleRefError ضربه قدیمی را متوقف می‌کند تا اسکریپت شما بتواند phone.snapshot() را دوباره بخواند. اگر طرح‌بندی فراتر از آنچه اسکریپت مدیریت می‌کند تغییر کرد، نشست زنده را مستقیماً به ایجنت Pi در همان شناسه وظیفه بسپارید.</p>
+<p>import Lusor from &quot;@lusor/sdk&quot;;</p>
+<p>const lusor = new Lusor({ apiKey: process.env.LUSOR_API_KEY! });</p>
+<p>const checkoutSchema = {</p>
+<p>type: &quot;object&quot;,</p>
+<p>properties: {</p>
+<p>status: { type: &quot;string&quot; },</p>
+<p>itemTotalUsd: { type: &quot;number&quot; },</p>
+<p>taxUsd: { type: &quot;number&quot; },</p>
+<p>totalUsd: { type: &quot;number&quot; },</p>
+<p>finishVisible: { type: &quot;boolean&quot; },</p>
+<p>finishTapped: { type: &quot;boolean&quot; },</p>
+<p>},</p>
+<p>required: [&quot;status&quot;, &quot;itemTotalUsd&quot;, &quot;taxUsd&quot;, &quot;totalUsd&quot;, &quot;finishVisible&quot;, &quot;finishTapped&quot;],</p>
+<p>};</p>
+<p>const code = `</p>
+<p>const labelOf = (el) =&gt; String(el.text || el.desc || &quot;&quot;);</p>
+<p>async function tapRef(pattern) {</p>
+<p>const snap = await phone.snapshot();</p>
+<p>const target = snap.elements.find((el) =&gt; pattern.test(labelOf(el)));</p>
+<p>if (!target?.ref) throw new Error(&quot;Missing element: &quot; + pattern);</p>
+<p>try {</p>
+<p>await phone.tap({ ref: target.ref, seq: snap.seq });</p>
+<p>} catch (err) {</p>
+<p>if (!String(err?.message ?? &quot;&quot;).startsWith(&quot;StaleRefError:&quot;)) throw err;</p>
+<p>const fresh = await phone.snapshot();</p>
+<p>const updated = fresh.elements.find((el) =&gt; pattern.test(labelOf(el)));</p>
+<p>if (!updated?.ref) throw err;</p>
+<p>await phone.tap({ ref: updated.ref, seq: fresh.seq });</p>
+<p>}</p>
+<p>}</p>
+<p>await tapRef(/add to cart/i);</p>
+<p>await tapRef(/cart/i);</p>
+<p>await tapRef(/checkout/i);</p>
+<p>const overview = await phone.snapshot();</p>
+<p>const finishVisible = overview.elements.some((el) =&gt; /finish/i.test(labelOf(el)));</p>
+<p>return JSON.stringify({ status: finishVisible ? &quot;passed_to_overview&quot; : &quot;failed&quot;, finishVisible, finishTapped: false });</p>
+<p>`;</p>
+<p>const turn = await lusor.interact(&quot;app://com.swaglabsmobileapp&quot;, {</p>
+<p>freshLaunch: true,</p>
+<p>code,</p>
+<p>formats: [&quot;markdown&quot;],</p>
+<p>});</p>
+<p>try {</p>
+<p>let scriptResult: { status?: string } | null = null;</p>
+<p>if (typeof turn.output === &quot;string&quot;) {</p>
+<p>try {</p>
+<p>scriptResult = JSON.parse(turn.output) as { status?: string };</p>
+<p>} catch {</p>
+<p>scriptResult = null;</p>
+<p>}</p>
+<p>}</p>
+<p>if (!turn.success || turn.status !== &quot;completed&quot; || scriptResult?.status !== &quot;passed_to_overview&quot;) {</p>
+<p>const fallback = await lusor.interact(turn.id, {</p>
+<p>prompt: &quot;Continue to Checkout Overview, read item totals and tax, and stop before tapping Finish.&quot;,</p>
+<p>formats: [{ type:</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/lusor-ai/lusor">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
