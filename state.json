@@ -1,7 +1,5 @@
 {
  "seen": [
-  "4b0a6e4295748711f4ca6436956d0f50",
-  "LEcwm9f5TPcmW2s4Qn6KUT",
   "hn:50333877",
   "hn:50334038",
   "lobsters:caksp0",
@@ -2999,18 +2997,20 @@
   "hn:51097527",
   "tg:hacker_news_feed/135322",
   "https://www.theregister.com/a/5312472",
-  "gh:HeyPuter/everything"
+  "gh:HeyPuter/everything",
+  "sJJSSaNRc5HJFnpgmH8jqM",
+  "https://www.neowin.net/news/airpods-pro-3-users-report-bug-that-eats-up-gigabytes-of-iphone-storage/"
  ],
  "posted": {
   "viral": 1242,
-  "editorial": 1244
+  "editorial": 1245
  },
  "recent_labels": [
-  "Slashdot",
   "Tom's Hardware",
   "The Hacker News",
   "The Register",
-  "GitHub Trending"
+  "GitHub Trending",
+  "TechRadar"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5411,24 +5411,22 @@
     "JAVASCRIPT"
    ],
    "at": "2026-12-29T11:06:22.632432+00:00"
+  },
+  {
+   "title": "باگ نرم‌افزاری AirPods Pro 3 و اشغال فضای ذخیره‌سازی آیفون",
+   "url": "https://www.techradar.com/audio/earbuds-airpods/airpods-pro-3-using-up-loads-of-your-phone-storage-youre-not-alone-users-are-reporting-a-nasty-update-bug",
+   "source": "TechRadar",
+   "label": "TechRadar",
+   "pool": "editorial",
+   "score": 0.25062,
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "at": "2026-12-29T12:04:48.706908+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "changes",
-    "check",
-    "cloud",
-    "introducing",
-    "openwrt",
-    "policy",
-    "security",
-    "support",
-    "workload"
-   ],
-   "at": "2026-12-11T15:05:05.262151+00:00",
-   "url": "blog.cloudflare.com/introducing-cloud-workload-security"
-  },
   {
    "sig": [
     "act",
@@ -10790,21 +10788,27 @@
    ],
    "at": "2026-12-29T11:06:22.632432+00:00",
    "url": "github.com/heyputer/everything"
+  },
+  {
+   "sig": [
+    "airpods",
+    "bug",
+    "eats",
+    "few",
+    "gigabytes",
+    "gobbling",
+    "iphone",
+    "online",
+    "pro",
+    "report",
+    "storage",
+    "users"
+   ],
+   "at": "2026-12-29T12:04:48.706908+00:00",
+   "url": "techradar.com/audio/earbuds-airpods/airpods-pro-3-using-up-loads-of-your-phone-storage-youre-not-alone-users-are-reporting-a-nasty-update-bug"
   }
  ],
  "snapshots": {
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n57mpx5cdc2l": [
-   241,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "hn:51000025": [
-   228,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "hn:50998337": [
-   110,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
   "tg:hacker_news_feed/135078": [
    155,
    "2026-12-22T09:54:11.226979+00:00"
@@ -13101,97 +13105,109 @@
    2380,
    "2026-12-29T10:53:58.996194+00:00"
   ],
-  "gh:thisnick/agent-wechat": [
-   841,
-   "2026-12-29T10:53:58.996194+00:00"
-  ],
   "tg:hacker_news_feed/135314": [
    196,
-   "2026-12-29T10:53:58.996194+00:00"
-  ],
-  "tg:hacker_news_feed/135315": [
-   174,
    "2026-12-29T10:53:58.996194+00:00"
   ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5rbzeusf327": [
    63,
    "2026-12-29T10:53:58.996194+00:00"
   ],
-  "tg:hacker_news_feed/135316": [
-   163,
-   "2026-12-29T10:53:58.996194+00:00"
-  ],
-  "lobsters:my0gqz": [
-   117,
-   "2026-12-29T10:53:58.996194+00:00"
-  ],
-  "hn:51097345": [
-   177,
-   "2026-12-29T10:53:58.996194+00:00"
-  ],
   "hn:51096430": [
    83,
-   "2026-12-29T10:53:58.996194+00:00"
-  ],
-  "tg:hacker_news_feed/135317": [
-   162,
-   "2026-12-29T10:53:58.996194+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rl22jgy22j": [
-   9,
-   "2026-12-29T10:53:58.996194+00:00"
-  ],
-  "hn:51098769": [
-   716,
-   "2026-12-29T10:53:58.996194+00:00"
-  ],
-  "hn:51098444": [
-   178,
-   "2026-12-29T10:53:58.996194+00:00"
-  ],
-  "hn:51097384": [
-   166,
-   "2026-12-29T10:53:58.996194+00:00"
-  ],
-  "tg:hacker_news_feed/135319": [
-   166,
    "2026-12-29T10:53:58.996194+00:00"
   ],
   "hn:51096046": [
    107,
    "2026-12-29T10:53:58.996194+00:00"
   ],
+  "gh:thisnick/agent-wechat": [
+   1875,
+   "2026-12-29T11:53:56.212427+00:00"
+  ],
+  "tg:hacker_news_feed/135315": [
+   175,
+   "2026-12-29T11:53:56.212427+00:00"
+  ],
+  "tg:hacker_news_feed/135316": [
+   164,
+   "2026-12-29T11:53:56.212427+00:00"
+  ],
+  "lobsters:my0gqz": [
+   137,
+   "2026-12-29T11:53:56.212427+00:00"
+  ],
+  "hn:51097345": [
+   178,
+   "2026-12-29T11:53:56.212427+00:00"
+  ],
+  "tg:hacker_news_feed/135317": [
+   162,
+   "2026-12-29T11:53:56.212427+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rl22jgy22j": [
+   9,
+   "2026-12-29T11:53:56.212427+00:00"
+  ],
+  "hn:51098769": [
+   743,
+   "2026-12-29T11:53:56.212427+00:00"
+  ],
+  "hn:51098444": [
+   183,
+   "2026-12-29T11:53:56.212427+00:00"
+  ],
+  "hn:51097384": [
+   172,
+   "2026-12-29T11:53:56.212427+00:00"
+  ],
+  "tg:hacker_news_feed/135319": [
+   167,
+   "2026-12-29T11:53:56.212427+00:00"
+  ],
   "tg:hacker_news_feed/135320": [
-   193,
-   "2026-12-29T10:53:58.996194+00:00"
+   195,
+   "2026-12-29T11:53:56.212427+00:00"
   ],
   "tg:hacker_news_feed/135321": [
    177,
-   "2026-12-29T10:53:58.996194+00:00"
+   "2026-12-29T11:53:56.212427+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rxnhiqwc2x": [
-   29,
-   "2026-12-29T10:53:58.996194+00:00"
+   31,
+   "2026-12-29T11:53:56.212427+00:00"
   ],
   "hn:51099528": [
-   267,
-   "2026-12-29T10:53:58.996194+00:00"
+   280,
+   "2026-12-29T11:53:56.212427+00:00"
   ],
   "hn:51098599": [
-   122,
-   "2026-12-29T10:53:58.996194+00:00"
+   140,
+   "2026-12-29T11:53:56.212427+00:00"
   ],
   "gh:shinyobjectz/raea": [
    222,
-   "2026-12-29T10:53:58.996194+00:00"
+   "2026-12-29T11:53:56.212427+00:00"
   ],
   "gh:infiniflow/ragflow": [
    273,
-   "2026-12-29T10:53:58.996194+00:00"
+   "2026-12-29T11:53:56.212427+00:00"
   ],
   "gh:pbakaus/impeccable": [
    528,
-   "2026-12-29T10:53:58.996194+00:00"
+   "2026-12-29T11:53:56.212427+00:00"
+  ],
+  "hn:51099175": [
+   147,
+   "2026-12-29T11:53:56.212427+00:00"
+  ],
+  "hn:51098063": [
+   87,
+   "2026-12-29T11:53:56.212427+00:00"
+  ],
+  "tg:hacker_news_feed/135323": [
+   152,
+   "2026-12-29T11:53:56.212427+00:00"
   ]
  },
  "skips": {
@@ -13226,7 +13242,7 @@
   "Engadget": 56,
   "Neowin": 32,
   "Wired": 32,
-  "TechRadar": 41,
+  "TechRadar": 42,
   "Slashdot": 52,
   "404 Media": 88,
   "Xe Iaso": 6,
@@ -13272,7 +13288,7 @@
   "Engadget": "2026-12-27T05:05:22.161287+00:00",
   "Neowin": "2026-12-28T04:53:58.670065+00:00",
   "Wired": "2026-12-28T07:04:43.793159+00:00",
-  "TechRadar": "2026-12-27T14:04:51.268880+00:00",
+  "TechRadar": "2026-12-29T12:04:48.707037+00:00",
   "Slashdot": "2026-12-29T06:54:15.497942+00:00",
   "404 Media": "2026-12-29T06:06:39.940750+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
@@ -13315,20 +13331,6 @@
   "Hacker News Feed": "2026-12-28T18:05:34.274551+00:00"
  },
  "posts": {
-  "210": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "title": "نفوذ به مودم‌های دست‌دوم با بک‌دور Tailscale برای دسترسی به شبکه",
-   "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-   "at": "2026-12-05T16:54:03.896994+00:00",
-   "votes": {},
-   "message_id": 1817,
-   "chat_id": -1004399820759
-  },
   "211": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18925,8 +18927,22 @@
    "votes": {},
    "message_id": 2219,
    "chat_id": -1004399820759
+  },
+  "610": {
+   "label": "TechRadar",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "title": "باگ نرم‌افزاری AirPods Pro 3 و اشغال فضای ذخیره‌سازی آیفون",
+   "url": "https://www.techradar.com/audio/earbuds-airpods/airpods-pro-3-using-up-loads-of-your-phone-storage-youre-not-alone-users-are-reporting-a-nasty-update-bug",
+   "at": "2026-12-29T11:53:57.778014+00:00",
+   "votes": {},
+   "message_id": 2220,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 610,
+ "next_post_id": 611,
  "last_update_id": 276814760
 }
