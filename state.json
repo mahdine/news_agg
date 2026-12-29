@@ -1,9 +1,5 @@
 {
  "seen": [
-  "hn:50334038",
-  "lobsters:caksp0",
-  "hn:50334704",
-  "6ad7d51fa4cc6513f80c0e64",
   "5dc9ad0a182de80009f7ff25",
   "https://games.slashdot.org/story/26/11/02/0354237/itch-is-being-flooded-by-ai-generated-garbage?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "VeQFvgP5hLD5pxhNH6wcyi",
@@ -2999,18 +2995,22 @@
   "gh:HeyPuter/everything",
   "sJJSSaNRc5HJFnpgmH8jqM",
   "https://www.neowin.net/news/airpods-pro-3-users-report-bug-that-eats-up-gigabytes-of-iphone-storage/",
-  "hn:51101734"
+  "hn:51101734",
+  "https://www.techspot.com/news/115138-samsung-made-monster-200mp-camera-sensor-own-galaxy.html",
+  "ae7ea0a1ee5e79bbeb5fe1c8549fc822",
+  "https://www.androidpolice.com/the-galaxy-s27-ultra-could-make-you-miss-samsungs-worst-camera/",
+  "https://www.androidpolice.com/samsung-isocell-hpu-200mp-camera-specs-release-date/"
  ],
  "posted": {
   "viral": 1243,
-  "editorial": 1245
+  "editorial": 1246
  },
  "recent_labels": [
-  "The Hacker News",
   "The Register",
   "GitHub Trending",
   "TechRadar",
-  "Hacker News"
+  "Hacker News",
+  "TechSpot"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5436,21 +5436,22 @@
     "AI"
    ],
    "at": "2026-12-29T12:54:02.379113+00:00"
+  },
+  {
+   "title": "رونمایی سامسونگ از حسگر دوربین ۲۰۰ مگاپیکسلی ISOCELL HPU",
+   "url": "https://www.techspot.com/news/115138-samsung-made-monster-200mp-camera-sensor-own-galaxy.html",
+   "source": "TechSpot",
+   "label": "TechSpot",
+   "pool": "editorial",
+   "score": 0.36589,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-29T14:04:50.794204+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "breach",
-    "hashicorp",
-    "hasn",
-    "hours",
-    "since",
-    "updated"
-   ],
-   "at": "2026-12-11T17:04:45.134364+00:00",
-   "url": "x.com/gergelyorosz/status/2131369752366821563"
-  },
   {
    "sig": [
     "alpha",
@@ -10812,17 +10813,32 @@
    ],
    "at": "2026-12-29T12:54:02.379113+00:00",
    "url": "theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
+  },
+  {
+   "sig": [
+    "200mp",
+    "camera",
+    "could",
+    "fold9",
+    "galaxy",
+    "good",
+    "miss",
+    "monster",
+    "own",
+    "pen",
+    "s27",
+    "samsung",
+    "sensor",
+    "too",
+    "ultra",
+    "won",
+    "worst"
+   ],
+   "at": "2026-12-29T14:04:50.794204+00:00",
+   "url": "techspot.com/news/115138-samsung-made-monster-200mp-camera-sensor-own-galaxy"
   }
  ],
  "snapshots": {
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57roi6wzc2w": [
-   8,
-   "2026-12-22T11:53:59.409714+00:00"
-  ],
-  "lobsters:xl2iuk": [
-   63,
-   "2026-12-22T11:53:59.409714+00:00"
-  ],
   "gh:deepseek-ai/3FS": [
    568,
    "2026-12-22T12:54:15.135761+00:00"
@@ -13103,16 +13119,8 @@
    107,
    "2026-12-29T10:53:58.996194+00:00"
   ],
-  "gh:thisnick/agent-wechat": [
-   1875,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
   "tg:hacker_news_feed/135315": [
    175,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "tg:hacker_news_feed/135316": [
-   164,
    "2026-12-29T12:54:00.451198+00:00"
   ],
   "lobsters:my0gqz": [
@@ -13123,97 +13131,113 @@
    182,
    "2026-12-29T12:54:00.451198+00:00"
   ],
-  "tg:hacker_news_feed/135317": [
-   162,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rl22jgy22j": [
-   9,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "hn:51098769": [
-   765,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "hn:51098444": [
-   183,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
   "hn:51097384": [
    179,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "tg:hacker_news_feed/135319": [
-   168,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "tg:hacker_news_feed/135320": [
-   195,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "tg:hacker_news_feed/135321": [
-   178,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rxnhiqwc2x": [
-   32,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "hn:51099528": [
-   285,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "hn:51098599": [
-   172,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "gh:shinyobjectz/raea": [
-   222,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   273,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   528,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "hn:51099175": [
-   148,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "hn:51098063": [
-   96,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "tg:hacker_news_feed/135323": [
-   154,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "hn:51101985": [
-   194,
-   "2026-12-29T12:54:00.451198+00:00"
-  ],
-  "hn:51101836": [
-   100,
    "2026-12-29T12:54:00.451198+00:00"
   ],
   "hn:51101734": [
    190,
    "2026-12-29T12:54:00.451198+00:00"
   ],
+  "gh:thisnick/agent-wechat": [
+   1875,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "tg:hacker_news_feed/135316": [
+   169,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "tg:hacker_news_feed/135317": [
+   162,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rl22jgy22j": [
+   9,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "hn:51098769": [
+   794,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "hn:51098444": [
+   185,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "tg:hacker_news_feed/135319": [
+   168,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "tg:hacker_news_feed/135320": [
+   199,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "tg:hacker_news_feed/135321": [
+   181,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rxnhiqwc2x": [
+   32,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "hn:51099528": [
+   291,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "hn:51098599": [
+   227,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "gh:shinyobjectz/raea": [
+   222,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   273,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "gh:pbakaus/impeccable": [
+   528,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "hn:51099175": [
+   153,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "hn:51098063": [
+   103,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "tg:hacker_news_feed/135323": [
+   155,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "hn:51101985": [
+   345,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "hn:51101836": [
+   165,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
   "hn:51100778": [
-   148,
-   "2026-12-29T12:54:00.451198+00:00"
+   166,
+   "2026-12-29T13:53:55.706825+00:00"
   ],
   "lobsters:b4ne78": [
-   26,
-   "2026-12-29T12:54:00.451198+00:00"
+   60,
+   "2026-12-29T13:53:55.706825+00:00"
   ],
   "lobsters:gjg1w9": [
    30,
-   "2026-12-29T12:54:00.451198+00:00"
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "hn:51099141": [
+   58,
+   "2026-12-29T13:53:55.706825+00:00"
+  ],
+  "tg:hacker_news_feed/135325": [
+   199,
+   "2026-12-29T13:53:55.706825+00:00"
   ]
  },
  "skips": {
@@ -13261,7 +13285,7 @@
   "9to5Mac": 28,
   "EFF": 4,
   "Hacker News": 274,
-  "TechSpot": 29,
+  "TechSpot": 30,
   "The Hacker News": 55,
   "Latent Space": 8,
   "InfoQ": 23,
@@ -13307,7 +13331,7 @@
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
   "Hacker News": "2026-12-29T12:54:02.379239+00:00",
-  "TechSpot": "2026-12-28T17:05:10.596679+00:00",
+  "TechSpot": "2026-12-29T14:04:50.794325+00:00",
   "The Hacker News": "2026-12-29T09:05:16.044831+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-27T07:05:38.593199+00:00",
@@ -13337,20 +13361,6 @@
   "Hacker News Feed": "2026-12-28T18:05:34.274551+00:00"
  },
  "posts": {
-  "212": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "PRIVACY"
-   ],
-   "title": "نگرانی‌های امنیتی پیرامون قابلیت ضبط و تحلیل مکالمات در Apple Watch",
-   "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
-   "at": "2026-12-06T01:54:06.882434+00:00",
-   "votes": {},
-   "message_id": 1819,
-   "chat_id": -1004399820759
-  },
   "213": {
    "label": "404 Media",
    "pool": "viral",
@@ -18946,8 +18956,22 @@
    "votes": {},
    "message_id": 2221,
    "chat_id": -1004399820759
+  },
+  "612": {
+   "label": "TechSpot",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "رونمایی سامسونگ از حسگر دوربین ۲۰۰ مگاپیکسلی ISOCELL HPU",
+   "url": "https://www.techspot.com/news/115138-samsung-made-monster-200mp-camera-sensor-own-galaxy.html",
+   "at": "2026-12-29T13:53:59.330760+00:00",
+   "votes": {},
+   "message_id": 2222,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 612,
+ "next_post_id": 613,
  "last_update_id": 276814760
 }
