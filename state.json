@@ -1,7 +1,5 @@
 {
  "seen": [
-  "jxtFwVQ3FApu2TSb8o7TyT",
-  "GhaJtjk8j2B6nzLQFZL668",
   "https://www.theverge.com/?p=1024300",
   "https://www.securityweek.com/?p=50468",
   "https://www.techspot.com/news/114407-gears-war-e-day-half-billion-dollar-budget.html",
@@ -2999,18 +2997,20 @@
   "TheNextWeb=0f6dbaa6c62f9c4980ad34c881c9fb49",
   "hn:51104011",
   "tg:hacker_news_feed/135328",
-  "tg:hacker_news_feed/135333"
+  "tg:hacker_news_feed/135333",
+  "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+  "https://www.androidpolice.com/samsung-galaxy-buds-hearing-aids-us/"
  ],
  "posted": {
   "viral": 1245,
-  "editorial": 1247
+  "editorial": 1248
  },
  "recent_labels": [
-  "Hacker News",
   "TechSpot",
   "Hacker News Feed",
   "The Next Web",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Engadget"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5486,30 +5486,22 @@
     "TECH"
    ],
    "at": "2026-12-29T16:54:02.052125+00:00"
+  },
+  {
+   "title": "افزودن قابلیت سمعک به هدفون‌های Galaxy Buds سامسونگ",
+   "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+   "source": "Engadget",
+   "label": "Engadget",
+   "pool": "editorial",
+   "score": 0.48186,
+   "topics": [
+    "TECH",
+    "MOBILE"
+   ],
+   "at": "2026-12-29T18:05:21.767658+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "audits",
-    "cloudflare",
-    "coding-agent",
-    "findings",
-    "independently",
-    "javascript",
-    "machine-readable",
-    "multi-phase",
-    "security",
-    "security-audit-skill",
-    "skill",
-    "stars",
-    "today",
-    "total",
-    "verified"
-   ],
-   "at": "2026-12-12T04:05:13.322201+00:00",
-   "url": "github.com/cloudflare/security-audit-skill"
-  },
   {
    "sig": [
     "5.2",
@@ -10864,29 +10856,25 @@
    ],
    "at": "2026-12-29T16:54:02.052125+00:00",
    "url": "yespress.io/netbsd"
+  },
+  {
+   "sig": [
+    "adds",
+    "aid",
+    "aids",
+    "buds",
+    "features",
+    "galaxy",
+    "hearing",
+    "models",
+    "samsung",
+    "work"
+   ],
+   "at": "2026-12-29T18:05:21.767658+00:00",
+   "url": "engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us"
   }
  ],
  "snapshots": {
-  "lobsters:azcrgi": [
-   47,
-   "2026-12-22T17:54:48.478705+00:00"
-  ],
-  "hn:51006467": [
-   156,
-   "2026-12-22T17:54:48.478705+00:00"
-  ],
-  "hn:51005458": [
-   97,
-   "2026-12-22T17:54:48.478705+00:00"
-  ],
-  "lobsters:efuanp": [
-   31,
-   "2026-12-22T17:54:48.478705+00:00"
-  ],
-  "lobsters:pvn3lv": [
-   33,
-   "2026-12-22T17:54:48.478705+00:00"
-  ],
   "hn:51006911": [
    820,
    "2026-12-23T01:53:57.603511+00:00"
@@ -13139,20 +13127,8 @@
    157,
    "2026-12-29T15:53:52.738752+00:00"
   ],
-  "gh:thisnick/agent-wechat": [
-   1875,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
   "tg:hacker_news_feed/135319": [
    170,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "tg:hacker_news_feed/135320": [
-   202,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "tg:hacker_news_feed/135321": [
-   184,
    "2026-12-29T16:54:00.177844+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rxnhiqwc2x": [
@@ -13163,109 +13139,141 @@
    307,
    "2026-12-29T16:54:00.177844+00:00"
   ],
-  "gh:shinyobjectz/raea": [
-   222,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   273,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   528,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
   "hn:51099175": [
    166,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "tg:hacker_news_feed/135323": [
-   158,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "hn:51101985": [
-   698,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "hn:51100778": [
-   183,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "lobsters:b4ne78": [
-   101,
    "2026-12-29T16:54:00.177844+00:00"
   ],
   "hn:51099141": [
    74,
    "2026-12-29T16:54:00.177844+00:00"
   ],
-  "tg:hacker_news_feed/135325": [
-   241,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "hn:51103319": [
-   152,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "hn:51102377": [
-   337,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
   "hn:51099304": [
    129,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "tg:hacker_news_feed/135326": [
-   163,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "hn:51104266": [
-   176,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "hn:51104148": [
-   549,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "tg:hacker_news_feed/135330": [
-   154,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5sxyzdwib2c": [
-   163,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "hn:51105330": [
-   133,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "hn:51104927": [
-   235,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "hn:51104907": [
-   69,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "hn:51104263": [
-   77,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "tg:hacker_news_feed/135331": [
-   168,
-   "2026-12-29T16:54:00.177844+00:00"
-  ],
-  "tg:hacker_news_feed/135332": [
-   160,
    "2026-12-29T16:54:00.177844+00:00"
   ],
   "tg:hacker_news_feed/135333": [
    157,
    "2026-12-29T16:54:00.177844+00:00"
   ],
+  "gh:thisnick/agent-wechat": [
+   1875,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "tg:hacker_news_feed/135320": [
+   206,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "tg:hacker_news_feed/135321": [
+   186,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "gh:shinyobjectz/raea": [
+   222,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   273,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "gh:pbakaus/impeccable": [
+   528,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "tg:hacker_news_feed/135323": [
+   159,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "hn:51101985": [
+   807,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "hn:51100778": [
+   187,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "lobsters:b4ne78": [
+   127,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "tg:hacker_news_feed/135325": [
+   249,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "hn:51103319": [
+   154,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "hn:51102377": [
+   418,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "tg:hacker_news_feed/135326": [
+   169,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "hn:51104266": [
+   240,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "hn:51104148": [
+   886,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "tg:hacker_news_feed/135330": [
+   156,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5sxyzdwib2c": [
+   205,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "hn:51105330": [
+   277,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "hn:51104927": [
+   376,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "hn:51104907": [
+   117,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "hn:51104263": [
+   144,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "tg:hacker_news_feed/135331": [
+   177,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "tg:hacker_news_feed/135332": [
+   165,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5t2gpq4sn2a": [
-   416,
-   "2026-12-29T16:54:00.177844+00:00"
+   584,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "hn:51106023": [
+   67,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "tg:hacker_news_feed/135334": [
+   156,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "tg:hacker_news_feed/135335": [
+   157,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "tg:hacker_news_feed/135336": [
+   150,
+   "2026-12-29T17:54:12.470151+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5t53sunvs2o": [
+   277,
+   "2026-12-29T17:54:12.470151+00:00"
   ]
  },
  "skips": {
@@ -13297,7 +13305,7 @@
   "GitHub Trending": 4
  },
  "posts_by_label": {
-  "Engadget": 56,
+  "Engadget": 57,
   "Neowin": 32,
   "Wired": 32,
   "TechRadar": 42,
@@ -13343,7 +13351,7 @@
   "Hacker News Feed": 160
  },
  "last_post": {
-  "Engadget": "2026-12-27T05:05:22.161287+00:00",
+  "Engadget": "2026-12-29T18:05:21.767777+00:00",
   "Neowin": "2026-12-28T04:53:58.670065+00:00",
   "Wired": "2026-12-28T07:04:43.793159+00:00",
   "TechRadar": "2026-12-29T12:04:48.707037+00:00",
@@ -13389,20 +13397,6 @@
   "Hacker News Feed": "2026-12-29T16:54:02.052250+00:00"
  },
  "posts": {
-  "216": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "عرضه‌ی مدل جدید MAI Transcribe 2.5 با دقت و سرعت بالا",
-   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "at": "2026-12-06T05:54:33.330976+00:00",
-   "votes": {},
-   "message_id": 1823,
-   "chat_id": -1004399820759
-  },
   "217": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18996,8 +18990,22 @@
    "votes": {},
    "message_id": 2225,
    "chat_id": -1004399820759
+  },
+  "616": {
+   "label": "Engadget",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "MOBILE"
+   ],
+   "title": "افزودن قابلیت سمعک به هدفون‌های Galaxy Buds سامسونگ",
+   "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+   "at": "2026-12-29T17:54:13.980467+00:00",
+   "votes": {},
+   "message_id": 2226,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 616,
+ "next_post_id": 617,
  "last_update_id": 276814760
 }
