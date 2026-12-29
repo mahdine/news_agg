@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50333877",
   "hn:50334038",
   "lobsters:caksp0",
   "hn:50334704",
@@ -2999,18 +2998,19 @@
   "https://www.theregister.com/a/5312472",
   "gh:HeyPuter/everything",
   "sJJSSaNRc5HJFnpgmH8jqM",
-  "https://www.neowin.net/news/airpods-pro-3-users-report-bug-that-eats-up-gigabytes-of-iphone-storage/"
+  "https://www.neowin.net/news/airpods-pro-3-users-report-bug-that-eats-up-gigabytes-of-iphone-storage/",
+  "hn:51101734"
  ],
  "posted": {
-  "viral": 1242,
+  "viral": 1243,
   "editorial": 1245
  },
  "recent_labels": [
-  "Tom's Hardware",
   "The Hacker News",
   "The Register",
   "GitHub Trending",
-  "TechRadar"
+  "TechRadar",
+  "Hacker News"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5424,24 +5424,21 @@
     "APPLE"
    ],
    "at": "2026-12-29T12:04:48.706908+00:00"
+  },
+  {
+   "title": "گزارش‌ها از تهدید هوش مصنوعی برای فرصت‌های شغلی در بریتانیا",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+   "source": "theguardian.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.43739,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-29T12:54:02.379113+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "act",
-    "amodei",
-    "dario",
-    "destroy",
-    "llms",
-    "open",
-    "through",
-    "trace",
-    "wants"
-   ],
-   "at": "2026-12-11T15:54:09.019976+00:00",
-   "url": "impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
-  },
   {
    "sig": [
     "breach",
@@ -10806,33 +10803,18 @@
    ],
    "at": "2026-12-29T12:04:48.706908+00:00",
    "url": "techradar.com/audio/earbuds-airpods/airpods-pro-3-using-up-loads-of-your-phone-storage-youre-not-alone-users-are-reporting-a-nasty-update-bug"
+  },
+  {
+   "sig": [
+    "being",
+    "devoured",
+    "jobs"
+   ],
+   "at": "2026-12-29T12:54:02.379113+00:00",
+   "url": "theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135078": [
-   155,
-   "2026-12-22T09:54:11.226979+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57oqmdfvc2m": [
-   10,
-   "2026-12-22T10:54:07.041382+00:00"
-  ],
-  "hn:50999149": [
-   155,
-   "2026-12-22T10:54:07.041382+00:00"
-  ],
-  "hn:50998800": [
-   132,
-   "2026-12-22T10:54:07.041382+00:00"
-  ],
-  "gh:nextlevelbuilder/ui-ux-pro-max-skill": [
-   415,
-   "2026-12-22T10:54:07.041382+00:00"
-  ],
-  "hn:50999499": [
-   838,
-   "2026-12-22T11:53:59.409714+00:00"
-  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57roi6wzc2w": [
    8,
    "2026-12-22T11:53:59.409714+00:00"
@@ -13123,91 +13105,115 @@
   ],
   "gh:thisnick/agent-wechat": [
    1875,
-   "2026-12-29T11:53:56.212427+00:00"
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "tg:hacker_news_feed/135315": [
    175,
-   "2026-12-29T11:53:56.212427+00:00"
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "tg:hacker_news_feed/135316": [
    164,
-   "2026-12-29T11:53:56.212427+00:00"
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "lobsters:my0gqz": [
-   137,
-   "2026-12-29T11:53:56.212427+00:00"
+   151,
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "hn:51097345": [
-   178,
-   "2026-12-29T11:53:56.212427+00:00"
+   182,
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "tg:hacker_news_feed/135317": [
    162,
-   "2026-12-29T11:53:56.212427+00:00"
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rl22jgy22j": [
    9,
-   "2026-12-29T11:53:56.212427+00:00"
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "hn:51098769": [
-   743,
-   "2026-12-29T11:53:56.212427+00:00"
+   765,
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "hn:51098444": [
    183,
-   "2026-12-29T11:53:56.212427+00:00"
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "hn:51097384": [
-   172,
-   "2026-12-29T11:53:56.212427+00:00"
+   179,
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "tg:hacker_news_feed/135319": [
-   167,
-   "2026-12-29T11:53:56.212427+00:00"
+   168,
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "tg:hacker_news_feed/135320": [
    195,
-   "2026-12-29T11:53:56.212427+00:00"
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "tg:hacker_news_feed/135321": [
-   177,
-   "2026-12-29T11:53:56.212427+00:00"
+   178,
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rxnhiqwc2x": [
-   31,
-   "2026-12-29T11:53:56.212427+00:00"
+   32,
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "hn:51099528": [
-   280,
-   "2026-12-29T11:53:56.212427+00:00"
+   285,
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "hn:51098599": [
-   140,
-   "2026-12-29T11:53:56.212427+00:00"
+   172,
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "gh:shinyobjectz/raea": [
    222,
-   "2026-12-29T11:53:56.212427+00:00"
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "gh:infiniflow/ragflow": [
    273,
-   "2026-12-29T11:53:56.212427+00:00"
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "gh:pbakaus/impeccable": [
    528,
-   "2026-12-29T11:53:56.212427+00:00"
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "hn:51099175": [
-   147,
-   "2026-12-29T11:53:56.212427+00:00"
+   148,
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "hn:51098063": [
-   87,
-   "2026-12-29T11:53:56.212427+00:00"
+   96,
+   "2026-12-29T12:54:00.451198+00:00"
   ],
   "tg:hacker_news_feed/135323": [
-   152,
-   "2026-12-29T11:53:56.212427+00:00"
+   154,
+   "2026-12-29T12:54:00.451198+00:00"
+  ],
+  "hn:51101985": [
+   194,
+   "2026-12-29T12:54:00.451198+00:00"
+  ],
+  "hn:51101836": [
+   100,
+   "2026-12-29T12:54:00.451198+00:00"
+  ],
+  "hn:51101734": [
+   190,
+   "2026-12-29T12:54:00.451198+00:00"
+  ],
+  "hn:51100778": [
+   148,
+   "2026-12-29T12:54:00.451198+00:00"
+  ],
+  "lobsters:b4ne78": [
+   26,
+   "2026-12-29T12:54:00.451198+00:00"
+  ],
+  "lobsters:gjg1w9": [
+   30,
+   "2026-12-29T12:54:00.451198+00:00"
   ]
  },
  "skips": {
@@ -13254,7 +13260,7 @@
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
-  "Hacker News": 273,
+  "Hacker News": 274,
   "TechSpot": 29,
   "The Hacker News": 55,
   "Latent Space": 8,
@@ -13300,7 +13306,7 @@
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
-  "Hacker News": "2026-12-29T03:05:19.946746+00:00",
+  "Hacker News": "2026-12-29T12:54:02.379239+00:00",
   "TechSpot": "2026-12-28T17:05:10.596679+00:00",
   "The Hacker News": "2026-12-29T09:05:16.044831+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -13331,20 +13337,6 @@
   "Hacker News Feed": "2026-12-28T18:05:34.274551+00:00"
  },
  "posts": {
-  "211": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "RUST"
-   ],
-   "title": "معرفی Tinybrowser، مرورگر هدلس سبک برای اتوماسیون و ایجنت‌های هوش مصنوعی",
-   "url": "https://tinybrowser.ericc.ch/",
-   "at": "2026-12-05T17:53:50.982730+00:00",
-   "votes": {},
-   "message_id": 1818,
-   "chat_id": -1004399820759
-  },
   "212": {
    "label": "404 Media",
    "pool": "viral",
@@ -18941,8 +18933,21 @@
    "votes": {},
    "message_id": 2220,
    "chat_id": -1004399820759
+  },
+  "611": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "AI"
+   ],
+   "title": "گزارش‌ها از تهدید هوش مصنوعی برای فرصت‌های شغلی در بریتانیا",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+   "at": "2026-12-29T12:54:01.913632+00:00",
+   "votes": {},
+   "message_id": 2221,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 611,
+ "next_post_id": 612,
  "last_update_id": 276814760
 }
