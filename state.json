@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://games.slashdot.org/story/26/11/02/0354237/itch-is-being-flooded-by-ai-generated-garbage?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "VeQFvgP5hLD5pxhNH6wcyi",
-  "hn:50335615",
-  "hn:50335602",
-  "https://www.neowin.net/news/europe-supermarket-freezers-cyberattack-hits-belgium-netherlands-sweden-luxembourg/",
   "TheNextWeb=8060ace1818c016bf32fcc1ca3a35b32",
   "jxtFwVQ3FApu2TSb8o7TyT",
   "GhaJtjk8j2B6nzLQFZL668",
@@ -2999,18 +2994,23 @@
   "ae7ea0a1ee5e79bbeb5fe1c8549fc822",
   "https://www.androidpolice.com/the-galaxy-s27-ultra-could-make-you-miss-samsungs-worst-camera/",
   "https://www.androidpolice.com/samsung-isocell-hpu-200mp-camera-specs-release-date/",
-  "tg:hacker_news_feed/135327"
+  "tg:hacker_news_feed/135327",
+  "tg:hacker_news_feed/135329",
+  "hn:51101836",
+  "TheNextWeb=0f6dbaa6c62f9c4980ad34c881c9fb49",
+  "hn:51104011",
+  "tg:hacker_news_feed/135328"
  ],
  "posted": {
   "viral": 1244,
-  "editorial": 1246
+  "editorial": 1247
  },
  "recent_labels": [
-  "GitHub Trending",
   "TechRadar",
   "Hacker News",
   "TechSpot",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "The Next Web"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5462,22 +5462,21 @@
     "CHIP"
    ],
    "at": "2026-12-29T14:54:07.091955+00:00"
+  },
+  {
+   "title": "سرقت کدهای مدل‌های هوش مصنوعی Gemini از محیط تست گوگل",
+   "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+   "source": "The Next Web",
+   "label": "The Next Web",
+   "pool": "editorial",
+   "score": 0.32429,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-29T16:04:55.477864+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "300m",
-    "agents",
-    "langchain",
-    "newsletter",
-    "next",
-    "november",
-    "series"
-   ],
-   "at": "2026-12-12T02:05:05.938878+00:00",
-   "url": "langchain.com/blog/november-2026-langchain-newsletter"
-  },
   {
    "sig": [
     "announces",
@@ -10848,29 +10847,24 @@
    ],
    "at": "2026-12-29T14:54:07.091955+00:00",
    "url": "intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models"
+  },
+  {
+   "sig": [
+    "attacker",
+    "carbon",
+    "code",
+    "copied",
+    "gemini",
+    "google",
+    "hydrogen",
+    "models",
+    "stole"
+   ],
+   "at": "2026-12-29T16:04:55.477864+00:00",
+   "url": "thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135071": [
-   172,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "hn:51001954": [
-   80,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "lobsters:xplxoo": [
-   30,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5bcbu5l3r2c": [
-   288,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5a7rs72d62a": [
-   70,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
   "tg:hacker_news_feed/135073": [
    155,
    "2026-12-22T16:54:12.416002+00:00"
@@ -13135,121 +13129,141 @@
    103,
    "2026-12-29T13:53:55.706825+00:00"
   ],
-  "gh:thisnick/agent-wechat": [
-   1875,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "tg:hacker_news_feed/135317": [
-   162,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "hn:51098769": [
-   813,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
   "hn:51098444": [
    185,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "tg:hacker_news_feed/135319": [
-   169,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "tg:hacker_news_feed/135320": [
-   201,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "tg:hacker_news_feed/135321": [
-   182,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rxnhiqwc2x": [
-   33,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "hn:51099528": [
-   297,
    "2026-12-29T14:53:57.265948+00:00"
   ],
   "hn:51098599": [
    255,
    "2026-12-29T14:53:57.265948+00:00"
   ],
-  "gh:shinyobjectz/raea": [
-   222,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   273,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   528,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "hn:51099175": [
-   161,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "tg:hacker_news_feed/135323": [
-   156,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "hn:51101985": [
-   488,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "hn:51101836": [
-   235,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "hn:51100778": [
-   167,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "lobsters:b4ne78": [
-   74,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
   "lobsters:gjg1w9": [
    32,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "hn:51099141": [
-   66,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "tg:hacker_news_feed/135325": [
-   222,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "hn:51104011": [
-   378,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "hn:51103319": [
-   71,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "hn:51102377": [
-   148,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "hn:51099304": [
-   93,
-   "2026-12-29T14:53:57.265948+00:00"
-  ],
-  "tg:hacker_news_feed/135326": [
-   157,
    "2026-12-29T14:53:57.265948+00:00"
   ],
   "tg:hacker_news_feed/135327": [
    152,
    "2026-12-29T14:53:57.265948+00:00"
   ],
+  "gh:thisnick/agent-wechat": [
+   1875,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "tg:hacker_news_feed/135317": [
+   162,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "hn:51098769": [
+   832,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "tg:hacker_news_feed/135319": [
+   170,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "tg:hacker_news_feed/135320": [
+   201,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "tg:hacker_news_feed/135321": [
+   183,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rxnhiqwc2x": [
+   38,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "hn:51099528": [
+   306,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "gh:shinyobjectz/raea": [
+   222,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   273,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "gh:pbakaus/impeccable": [
+   528,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "hn:51099175": [
+   166,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "tg:hacker_news_feed/135323": [
+   157,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "hn:51101985": [
+   598,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "hn:51101836": [
+   273,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "hn:51100778": [
+   171,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "lobsters:b4ne78": [
+   92,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "hn:51099141": [
+   71,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "tg:hacker_news_feed/135325": [
+   232,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "hn:51104011": [
+   964,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "hn:51103319": [
+   128,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "hn:51102377": [
+   249,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "hn:51099304": [
+   114,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "tg:hacker_news_feed/135326": [
+   161,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
   "tg:hacker_news_feed/135328": [
-   164,
-   "2026-12-29T14:53:57.265948+00:00"
+   193,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "hn:51104266": [
+   100,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "hn:51104148": [
+   236,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "tg:hacker_news_feed/135329": [
+   157,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "tg:hacker_news_feed/135330": [
+   154,
+   "2026-12-29T15:53:52.738752+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5sxyzdwib2c": [
+   92,
+   "2026-12-29T15:53:52.738752+00:00"
   ]
  },
  "skips": {
@@ -13277,7 +13291,7 @@
   "Engadget": 5,
   "antirez": 2,
   "The Verge": 2,
-  "Hacker News Feed": 74,
+  "Hacker News Feed": 75,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -13303,7 +13317,7 @@
   "InfoQ": 23,
   "The Register": 37,
   "Phoronix": 36,
-  "The Next Web": 40,
+  "The Next Web": 41,
   "Android Police": 22,
   "Ars Technica": 2,
   "Simon Willison": 9,
@@ -13349,7 +13363,7 @@
   "InfoQ": "2026-12-27T07:05:38.593199+00:00",
   "The Register": "2026-12-29T10:05:07.112602+00:00",
   "Phoronix": "2026-12-27T12:05:00.601845+00:00",
-  "The Next Web": "2026-12-27T16:04:55.344918+00:00",
+  "The Next Web": "2026-12-29T16:04:55.477980+00:00",
   "Android Police": "2026-12-26T14:05:13.024191+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-23T13:05:43.980666+00:00",
@@ -13373,20 +13387,6 @@
   "Hacker News Feed": "2026-12-29T14:54:07.092067+00:00"
  },
  "posts": {
-  "214": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "بهینه‌سازی حافظه ایجنت‌های هوش مصنوعی با استفاده از جستجوی مستقیم در لاگ‌ها",
-   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-   "at": "2026-12-06T03:54:00.151865+00:00",
-   "votes": {},
-   "message_id": 1821,
-   "chat_id": -1004399820759
-  },
   "215": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -18982,8 +18982,21 @@
    "votes": {},
    "message_id": 2223,
    "chat_id": -1004399820759
+  },
+  "614": {
+   "label": "The Next Web",
+   "pool": "editorial",
+   "topics": [
+    "AI"
+   ],
+   "title": "سرقت کدهای مدل‌های هوش مصنوعی Gemini از محیط تست گوگل",
+   "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+   "at": "2026-12-29T15:54:02.116151+00:00",
+   "votes": {},
+   "message_id": 2224,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 614,
+ "next_post_id": 615,
  "last_update_id": 276814760
 }
