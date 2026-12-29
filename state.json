@@ -1,6 +1,5 @@
 {
  "seen": [
-  "5dc9ad0a182de80009f7ff25",
   "https://games.slashdot.org/story/26/11/02/0354237/itch-is-being-flooded-by-ai-generated-garbage?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "VeQFvgP5hLD5pxhNH6wcyi",
   "hn:50335615",
@@ -2999,18 +2998,19 @@
   "https://www.techspot.com/news/115138-samsung-made-monster-200mp-camera-sensor-own-galaxy.html",
   "ae7ea0a1ee5e79bbeb5fe1c8549fc822",
   "https://www.androidpolice.com/the-galaxy-s27-ultra-could-make-you-miss-samsungs-worst-camera/",
-  "https://www.androidpolice.com/samsung-isocell-hpu-200mp-camera-specs-release-date/"
+  "https://www.androidpolice.com/samsung-isocell-hpu-200mp-camera-specs-release-date/",
+  "tg:hacker_news_feed/135327"
  ],
  "posted": {
-  "viral": 1243,
+  "viral": 1244,
   "editorial": 1246
  },
  "recent_labels": [
-  "The Register",
   "GitHub Trending",
   "TechRadar",
   "Hacker News",
-  "TechSpot"
+  "TechSpot",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5449,23 +5449,22 @@
     "HARDWARE"
    ],
    "at": "2026-12-29T14:04:50.794204+00:00"
+  },
+  {
+   "title": "معرفی نرم‌افزار جدید اینتل برای بهینه‌سازی مدل‌های هوش مصنوعی",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "source": "Intel",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 1.70945,
+   "topics": [
+    "AI",
+    "CHIP"
+   ],
+   "at": "2026-12-29T14:54:07.091955+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "alpha",
-    "earendil",
-    "excited",
-    "launch",
-    "memberships",
-    "move",
-    "radius",
-    "today"
-   ],
-   "at": "2026-12-11T18:05:02.672662+00:00",
-   "url": "earendil.com/posts/radius"
-  },
   {
    "sig": [
     "300m",
@@ -10836,37 +10835,22 @@
    ],
    "at": "2026-12-29T14:04:50.794204+00:00",
    "url": "techspot.com/news/115138-samsung-made-monster-200mp-camera-sensor-own-galaxy"
+  },
+  {
+   "sig": [
+    "d270",
+    "evolving",
+    "gpu",
+    "intel",
+    "models",
+    "ready",
+    "software"
+   ],
+   "at": "2026-12-29T14:54:07.091955+00:00",
+   "url": "intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models"
   }
  ],
  "snapshots": {
-  "gh:deepseek-ai/3FS": [
-   568,
-   "2026-12-22T12:54:15.135761+00:00"
-  ],
-  "hn:51000529": [
-   184,
-   "2026-12-22T12:54:15.135761+00:00"
-  ],
-  "hn:51000342": [
-   73,
-   "2026-12-22T12:54:15.135761+00:00"
-  ],
-  "hn:51005157": [
-   178,
-   "2026-12-22T13:54:03.241079+00:00"
-  ],
-  "tg:hacker_news_feed/135066": [
-   192,
-   "2026-12-22T14:54:29.699616+00:00"
-  ],
-  "hn:51001491": [
-   149,
-   "2026-12-22T14:54:29.699616+00:00"
-  ],
-  "tg:hacker_news_feed/135069": [
-   189,
-   "2026-12-22T15:54:12.226065+00:00"
-  ],
   "tg:hacker_news_feed/135071": [
    172,
    "2026-12-22T15:54:12.226065+00:00"
@@ -13139,105 +13123,133 @@
    190,
    "2026-12-29T12:54:00.451198+00:00"
   ],
-  "gh:thisnick/agent-wechat": [
-   1875,
-   "2026-12-29T13:53:55.706825+00:00"
-  ],
   "tg:hacker_news_feed/135316": [
    169,
-   "2026-12-29T13:53:55.706825+00:00"
-  ],
-  "tg:hacker_news_feed/135317": [
-   162,
    "2026-12-29T13:53:55.706825+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rl22jgy22j": [
    9,
    "2026-12-29T13:53:55.706825+00:00"
   ],
-  "hn:51098769": [
-   794,
-   "2026-12-29T13:53:55.706825+00:00"
-  ],
-  "hn:51098444": [
-   185,
-   "2026-12-29T13:53:55.706825+00:00"
-  ],
-  "tg:hacker_news_feed/135319": [
-   168,
-   "2026-12-29T13:53:55.706825+00:00"
-  ],
-  "tg:hacker_news_feed/135320": [
-   199,
-   "2026-12-29T13:53:55.706825+00:00"
-  ],
-  "tg:hacker_news_feed/135321": [
-   181,
-   "2026-12-29T13:53:55.706825+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rxnhiqwc2x": [
-   32,
-   "2026-12-29T13:53:55.706825+00:00"
-  ],
-  "hn:51099528": [
-   291,
-   "2026-12-29T13:53:55.706825+00:00"
-  ],
-  "hn:51098599": [
-   227,
-   "2026-12-29T13:53:55.706825+00:00"
-  ],
-  "gh:shinyobjectz/raea": [
-   222,
-   "2026-12-29T13:53:55.706825+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   273,
-   "2026-12-29T13:53:55.706825+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   528,
-   "2026-12-29T13:53:55.706825+00:00"
-  ],
-  "hn:51099175": [
-   153,
-   "2026-12-29T13:53:55.706825+00:00"
-  ],
   "hn:51098063": [
    103,
    "2026-12-29T13:53:55.706825+00:00"
   ],
+  "gh:thisnick/agent-wechat": [
+   1875,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "tg:hacker_news_feed/135317": [
+   162,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "hn:51098769": [
+   813,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "hn:51098444": [
+   185,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "tg:hacker_news_feed/135319": [
+   169,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "tg:hacker_news_feed/135320": [
+   201,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "tg:hacker_news_feed/135321": [
+   182,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rxnhiqwc2x": [
+   33,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "hn:51099528": [
+   297,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "hn:51098599": [
+   255,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "gh:shinyobjectz/raea": [
+   222,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   273,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "gh:pbakaus/impeccable": [
+   528,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "hn:51099175": [
+   161,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
   "tg:hacker_news_feed/135323": [
-   155,
-   "2026-12-29T13:53:55.706825+00:00"
+   156,
+   "2026-12-29T14:53:57.265948+00:00"
   ],
   "hn:51101985": [
-   345,
-   "2026-12-29T13:53:55.706825+00:00"
+   488,
+   "2026-12-29T14:53:57.265948+00:00"
   ],
   "hn:51101836": [
-   165,
-   "2026-12-29T13:53:55.706825+00:00"
+   235,
+   "2026-12-29T14:53:57.265948+00:00"
   ],
   "hn:51100778": [
-   166,
-   "2026-12-29T13:53:55.706825+00:00"
+   167,
+   "2026-12-29T14:53:57.265948+00:00"
   ],
   "lobsters:b4ne78": [
-   60,
-   "2026-12-29T13:53:55.706825+00:00"
+   74,
+   "2026-12-29T14:53:57.265948+00:00"
   ],
   "lobsters:gjg1w9": [
-   30,
-   "2026-12-29T13:53:55.706825+00:00"
+   32,
+   "2026-12-29T14:53:57.265948+00:00"
   ],
   "hn:51099141": [
-   58,
-   "2026-12-29T13:53:55.706825+00:00"
+   66,
+   "2026-12-29T14:53:57.265948+00:00"
   ],
   "tg:hacker_news_feed/135325": [
-   199,
-   "2026-12-29T13:53:55.706825+00:00"
+   222,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "hn:51104011": [
+   378,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "hn:51103319": [
+   71,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "hn:51102377": [
+   148,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "hn:51099304": [
+   93,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "tg:hacker_news_feed/135326": [
+   157,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "tg:hacker_news_feed/135327": [
+   152,
+   "2026-12-29T14:53:57.265948+00:00"
+  ],
+  "tg:hacker_news_feed/135328": [
+   164,
+   "2026-12-29T14:53:57.265948+00:00"
   ]
  },
  "skips": {
@@ -13312,7 +13324,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 64,
-  "Hacker News Feed": 158
+  "Hacker News Feed": 159
  },
  "last_post": {
   "Engadget": "2026-12-27T05:05:22.161287+00:00",
@@ -13358,23 +13370,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-29T11:06:22.632502+00:00",
-  "Hacker News Feed": "2026-12-28T18:05:34.274551+00:00"
+  "Hacker News Feed": "2026-12-29T14:54:07.092067+00:00"
  },
  "posts": {
-  "213": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "STARTUP"
-   ],
-   "title": "اخراج گسترده کارکنان شرکت Flock پس از یک سال پرچالش",
-   "url": "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
-   "at": "2026-12-06T02:54:09.919558+00:00",
-   "votes": {},
-   "message_id": 1820,
-   "chat_id": -1004399820759
-  },
   "214": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18970,8 +18968,22 @@
    "votes": {},
    "message_id": 2222,
    "chat_id": -1004399820759
+  },
+  "613": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "CHIP"
+   ],
+   "title": "معرفی نرم‌افزار جدید اینتل برای بهینه‌سازی مدل‌های هوش مصنوعی",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "at": "2026-12-29T14:54:06.694568+00:00",
+   "votes": {},
+   "message_id": 2223,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 613,
+ "next_post_id": 614,
  "last_update_id": 276814760
 }
