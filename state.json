@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.phoronix.com/news/Raspberry-Pi-5-16GB-385",
-  "JCcR8LUtJY2RzUZy8HJ3qN",
   "f6a305fbbe43a9b73561f3ed159e6389",
   "CNDfyirFpWmzuNuyJqfGnP",
   "https://www.androidpolice.com/usb-setup-shows-movies-offline/",
@@ -2999,18 +2997,20 @@
   "https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "3361829",
   "https://9to5mac.com/?p=1033487",
-  "TheNextWeb=150c8cfd7bda4188ace9d58d14f8a523"
+  "TheNextWeb=150c8cfd7bda4188ace9d58d14f8a523",
+  "hsuvsAujSNhvz6TKEULuVf",
+  "https://www.neowin.net/news/asrocks-ces-2027-lineup-includes-z990-motherboards-and-a-steamos-pc/"
  ],
  "posted": {
   "viral": 1241,
-  "editorial": 1241
+  "editorial": 1242
  },
  "recent_labels": [
-  "Hacker News",
   "GitHub Trending",
   "Dan Luu",
   "404 Media",
-  "Slashdot"
+  "Slashdot",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5358,37 +5358,22 @@
     "APPLE"
    ],
    "at": "2026-12-29T06:54:15.497827+00:00"
+  },
+  {
+   "title": "پیش‌نمایش محصولات جدید ASRock برای نمایشگاه CES ۲۰۲۷",
+   "url": "https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.39647,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-29T08:04:57.115473+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "debuts",
-    "dlss",
-    "finally",
-    "finals",
-    "frame",
-    "game",
-    "geforce",
-    "generation",
-    "gpus",
-    "here",
-    "improving",
-    "latency",
-    "latency-reduction",
-    "low",
-    "nvidia",
-    "ready",
-    "reflex",
-    "rtx",
-    "spark",
-    "tech",
-    "video",
-    "warp"
-   ],
-   "at": "2026-12-11T11:05:14.782887+00:00",
-   "url": "tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement"
-  },
   {
    "sig": [
     "artex",
@@ -10741,17 +10726,27 @@
    ],
    "at": "2026-12-29T06:54:15.497827+00:00",
    "url": "apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac"
+  },
+  {
+   "sig": [
+    "ahead",
+    "asrock",
+    "ces",
+    "components",
+    "includes",
+    "intel",
+    "lineup",
+    "motherboards",
+    "other",
+    "shows",
+    "steamos",
+    "z990"
+   ],
+   "at": "2026-12-29T08:04:57.115473+00:00",
+   "url": "tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens"
   }
  ],
  "snapshots": {
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n57i245z6n22": [
-   7,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
-  "hn:50997969": [
-   64,
-   "2026-12-22T08:54:08.173163+00:00"
-  ],
   "lobsters:raco1t": [
    32,
    "2026-12-22T08:54:08.173163+00:00"
@@ -12948,62 +12943,6 @@
    188,
    "2026-12-29T05:54:14.920416+00:00"
   ],
-  "gh:yushui2022/Moltskin-Browser": [
-   532,
-   "2026-12-29T06:54:13.602342+00:00"
-  ],
-  "gh:sergebulaev/linkedin-skills": [
-   910,
-   "2026-12-29T06:54:13.602342+00:00"
-  ],
-  "gh:google/or-tools": [
-   605,
-   "2026-12-29T06:54:13.602342+00:00"
-  ],
-  "gh:NVIDIA/warp": [
-   680,
-   "2026-12-29T06:54:13.602342+00:00"
-  ],
-  "gh:thisnick/agent-wechat": [
-   841,
-   "2026-12-29T06:54:13.602342+00:00"
-  ],
-  "hn:51095595": [
-   331,
-   "2026-12-29T06:54:13.602342+00:00"
-  ],
-  "hn:51095482": [
-   179,
-   "2026-12-29T06:54:13.602342+00:00"
-  ],
-  "hn:51095312": [
-   256,
-   "2026-12-29T06:54:13.602342+00:00"
-  ],
-  "hn:51094636": [
-   160,
-   "2026-12-29T06:54:13.602342+00:00"
-  ],
-  "hn:51094527": [
-   90,
-   "2026-12-29T06:54:13.602342+00:00"
-  ],
-  "hn:51093899": [
-   666,
-   "2026-12-29T06:54:13.602342+00:00"
-  ],
-  "hn:51093891": [
-   191,
-   "2026-12-29T06:54:13.602342+00:00"
-  ],
-  "hn:51093827": [
-   88,
-   "2026-12-29T06:54:13.602342+00:00"
-  ],
-  "hn:51093501": [
-   1435,
-   "2026-12-29T06:54:13.602342+00:00"
-  ],
   "hn:51093131": [
    952,
    "2026-12-29T06:54:13.602342+00:00"
@@ -13028,121 +12967,185 @@
    170,
    "2026-12-29T06:54:13.602342+00:00"
   ],
+  "gh:yushui2022/Moltskin-Browser": [
+   532,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "gh:sergebulaev/linkedin-skills": [
+   910,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "gh:google/or-tools": [
+   605,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "gh:NVIDIA/warp": [
+   680,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   841,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "hn:51095595": [
+   333,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "hn:51095482": [
+   179,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "hn:51095312": [
+   270,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "hn:51094636": [
+   167,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "hn:51094527": [
+   90,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "hn:51093899": [
+   672,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "hn:51093891": [
+   196,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "hn:51093827": [
+   93,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "hn:51093501": [
+   1474,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
   "tg:hacker_news_feed/135304": [
-   216,
-   "2026-12-29T06:54:13.602342+00:00"
+   226,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "tg:hacker_news_feed/135305": [
    167,
-   "2026-12-29T06:54:13.602342+00:00"
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "tg:hacker_news_feed/135307": [
-   156,
-   "2026-12-29T06:54:13.602342+00:00"
+   157,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "tg:hacker_news_feed/135309": [
-   210,
-   "2026-12-29T06:54:13.602342+00:00"
+   213,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "tg:hacker_news_feed/135310": [
-   241,
-   "2026-12-29T06:54:13.602342+00:00"
+   245,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "tg:hacker_news_feed/135311": [
-   180,
-   "2026-12-29T06:54:13.602342+00:00"
+   181,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "tg:hacker_news_feed/135312": [
-   156,
-   "2026-12-29T06:54:13.602342+00:00"
+   157,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "tg:hacker_news_feed/135313": [
-   169,
-   "2026-12-29T06:54:13.602342+00:00"
+   170,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "tg:hacker_news_feed/135314": [
-   189,
-   "2026-12-29T06:54:13.602342+00:00"
+   191,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "tg:hacker_news_feed/135315": [
-   169,
-   "2026-12-29T06:54:13.602342+00:00"
+   171,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5rbzeusf327": [
-   42,
-   "2026-12-29T06:54:13.602342+00:00"
+   52,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5qy3derm22s": [
    28,
-   "2026-12-29T06:54:13.602342+00:00"
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "hn:51093845": [
-   102,
-   "2026-12-29T06:54:13.602342+00:00"
+   108,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "tg:hacker_news_feed/135316": [
-   157,
-   "2026-12-29T06:54:13.602342+00:00"
+   161,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "lobsters:my0gqz": [
-   67,
-   "2026-12-29T06:54:13.602342+00:00"
+   75,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "hn:51097527": [
-   238,
-   "2026-12-29T06:54:13.602342+00:00"
+   323,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "hn:51097345": [
-   159,
-   "2026-12-29T06:54:13.602342+00:00"
+   165,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "hn:51096430": [
-   68,
-   "2026-12-29T06:54:13.602342+00:00"
+   75,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "hn:51094394": [
-   63,
-   "2026-12-29T06:54:13.602342+00:00"
+   65,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "tg:hacker_news_feed/135317": [
-   158,
-   "2026-12-29T06:54:13.602342+00:00"
+   160,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rl22jgy22j": [
-   6,
-   "2026-12-29T06:54:13.602342+00:00"
+   7,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "hn:51098769": [
-   471,
-   "2026-12-29T06:54:13.602342+00:00"
+   553,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "hn:51098444": [
-   155,
-   "2026-12-29T06:54:13.602342+00:00"
+   168,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "hn:51097384": [
-   130,
-   "2026-12-29T06:54:13.602342+00:00"
+   140,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "tg:hacker_news_feed/135319": [
-   158,
-   "2026-12-29T06:54:13.602342+00:00"
+   160,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "hn:51096046": [
-   69,
-   "2026-12-29T06:54:13.602342+00:00"
+   78,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "tg:hacker_news_feed/135320": [
-   182,
-   "2026-12-29T06:54:13.602342+00:00"
+   185,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "tg:hacker_news_feed/135321": [
-   153,
-   "2026-12-29T06:54:13.602342+00:00"
+   164,
+   "2026-12-29T07:54:02.754961+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5rxnhiqwc2x": [
-   12,
-   "2026-12-29T06:54:13.602342+00:00"
+   14,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "hn:51099528": [
+   204,
+   "2026-12-29T07:54:02.754961+00:00"
+  ],
+  "tg:hacker_news_feed/135322": [
+   151,
+   "2026-12-29T07:54:02.754961+00:00"
   ]
  },
  "skips": {
@@ -13185,7 +13188,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 21,
   "Lobsters": 37,
-  "Tom's Hardware": 58,
+  "Tom's Hardware": 59,
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
@@ -13231,7 +13234,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-23T15:06:06.697859+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-28T12:04:56.786330+00:00",
+  "Tom's Hardware": "2026-12-29T08:04:57.115607+00:00",
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
@@ -13266,20 +13269,6 @@
   "Hacker News Feed": "2026-12-28T18:05:34.274551+00:00"
  },
  "posts": {
-  "206": {
-   "label": "Filippo Valsorda",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "CRYPTO"
-   ],
-   "title": "هشدار درباره آسیب‌پذیری احتمالی در رمزنگاری ECC",
-   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3wb2soh5q2j",
-   "at": "2026-12-05T12:53:52.510104+00:00",
-   "votes": {},
-   "message_id": 1813,
-   "chat_id": -1004399820759
-  },
   "207": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -18876,8 +18865,22 @@
    "votes": {},
    "message_id": 2215,
    "chat_id": -1004399820759
+  },
+  "606": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "پیش‌نمایش محصولات جدید ASRock برای نمایشگاه CES ۲۰۲۷",
+   "url": "https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens",
+   "at": "2026-12-29T07:54:04.084378+00:00",
+   "votes": {},
+   "message_id": 2216,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 606,
+ "next_post_id": 607,
  "last_update_id": 276814760
 }
