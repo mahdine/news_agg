@@ -1,6 +1,5 @@
 {
  "seen": [
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3mzdm5ibtv223",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mzdmwy3etk2f",
   "hn:50338747",
   "hn:50334372",
@@ -2999,18 +2998,19 @@
   "https://www.securityweek.com/?p=51776",
   "tg:hacker_news_feed/135366",
   "https://www.techspot.com/article/3211-linux-gaming-os/",
-  "https://www.phoronix.com/review/intel-jay-linux"
+  "https://www.phoronix.com/review/intel-jay-linux",
+  "gh:OpenBMB/VoxCPM"
  ],
  "posted": {
-  "viral": 1250,
+  "viral": 1251,
   "editorial": 1253
  },
  "recent_labels": [
-  "Simon Willison RSS",
   "Hacker News Feed",
   "SecurityWeek",
   "Hacker News Feed",
-  "TechSpot"
+  "TechSpot",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5629,36 +5629,22 @@
     "LINUX"
    ],
    "at": "2026-12-30T11:05:50.924690+00:00"
+  },
+  {
+   "title": "معرفی مدل هوش مصنوعی VoxCPM2 برای تولید گفتار چندزبانه با کیفیت استودیویی",
+   "url": "https://github.com/OpenBMB/VoxCPM",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 1.3534,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-30T12:05:03.675837+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agent",
-    "alternative",
-    "any",
-    "bots",
-    "closed",
-    "copilotkit",
-    "customizable",
-    "every",
-    "fully",
-    "model",
-    "open",
-    "openbot",
-    "plugs",
-    "production-ready",
-    "self-hostable",
-    "stack",
-    "stars",
-    "today",
-    "tool",
-    "total",
-    "typescript"
-   ],
-   "at": "2026-12-12T15:04:59.533080+00:00",
-   "url": "github.com/copilotkit/openbot"
-  },
   {
    "sig": [
     "apple",
@@ -11017,13 +11003,32 @@
    ],
    "at": "2026-12-30T11:05:50.924690+00:00",
    "url": "techspot.com/article/3211-linux-gaming-os"
+  },
+  {
+   "sig": [
+    "cloning",
+    "creative",
+    "design",
+    "generation",
+    "multilingual",
+    "openbmb",
+    "python",
+    "speech",
+    "stars",
+    "today",
+    "tokenizer-free",
+    "total",
+    "true-to-life",
+    "tts",
+    "voice",
+    "voxcpm",
+    "voxcpm2"
+   ],
+   "at": "2026-12-30T12:05:03.675837+00:00",
+   "url": "github.com/openbmb/voxcpm"
   }
  ],
  "snapshots": {
-  "hn:51018319": [
-   203,
-   "2026-12-23T15:54:33.430062+00:00"
-  ],
   "hn:51018481": [
    79,
    "2026-12-23T15:54:33.430062+00:00"
@@ -13304,22 +13309,6 @@
    155,
    "2026-12-30T09:54:11.864640+00:00"
   ],
-  "gh:yushui2022/Moltskin-Browser": [
-   480,
-   "2026-12-30T10:54:53.376466+00:00"
-  ],
-  "gh:thisnick/agent-wechat": [
-   1877,
-   "2026-12-30T10:54:53.376466+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   280,
-   "2026-12-30T10:54:53.376466+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   561,
-   "2026-12-30T10:54:53.376466+00:00"
-  ],
   "hn:51111927": [
    339,
    "2026-12-30T10:54:53.376466+00:00"
@@ -13328,97 +13317,117 @@
    178,
    "2026-12-30T10:54:53.376466+00:00"
   ],
-  "tg:hacker_news_feed/135350": [
-   178,
-   "2026-12-30T10:54:53.376466+00:00"
-  ],
-  "tg:hacker_news_feed/135351": [
-   153,
-   "2026-12-30T10:54:53.376466+00:00"
-  ],
-  "tg:hacker_news_feed/135352": [
-   165,
-   "2026-12-30T10:54:53.376466+00:00"
-  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5tr6ffjas2g": [
    103,
-   "2026-12-30T10:54:53.376466+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5txpai2v22x": [
-   12,
    "2026-12-30T10:54:53.376466+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tsvywmg22x": [
    57,
    "2026-12-30T10:54:53.376466+00:00"
   ],
+  "gh:yushui2022/Moltskin-Browser": [
+   480,
+   "2026-12-30T11:54:07.287292+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   1877,
+   "2026-12-30T11:54:07.287292+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   280,
+   "2026-12-30T11:54:07.287292+00:00"
+  ],
+  "gh:pbakaus/impeccable": [
+   561,
+   "2026-12-30T11:54:07.287292+00:00"
+  ],
+  "tg:hacker_news_feed/135350": [
+   178,
+   "2026-12-30T11:54:07.287292+00:00"
+  ],
+  "tg:hacker_news_feed/135351": [
+   153,
+   "2026-12-30T11:54:07.287292+00:00"
+  ],
+  "tg:hacker_news_feed/135352": [
+   166,
+   "2026-12-30T11:54:07.287292+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5txpai2v22x": [
+   12,
+   "2026-12-30T11:54:07.287292+00:00"
+  ],
   "tg:hacker_news_feed/135354": [
    160,
-   "2026-12-30T10:54:53.376466+00:00"
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "tg:hacker_news_feed/135355": [
-   177,
-   "2026-12-30T10:54:53.376466+00:00"
+   179,
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "tg:hacker_news_feed/135356": [
-   174,
-   "2026-12-30T10:54:53.376466+00:00"
+   176,
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "hn:51113632": [
-   307,
-   "2026-12-30T10:54:53.376466+00:00"
+   317,
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "tg:hacker_news_feed/135357": [
    165,
-   "2026-12-30T10:54:53.376466+00:00"
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "tg:hacker_news_feed/135359": [
-   152,
-   "2026-12-30T10:54:53.376466+00:00"
+   153,
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
-   263,
-   "2026-12-30T10:54:53.376466+00:00"
+   290,
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "hn:51114179": [
-   196,
-   "2026-12-30T10:54:53.376466+00:00"
+   198,
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "tg:hacker_news_feed/135362": [
-   158,
-   "2026-12-30T10:54:53.376466+00:00"
+   159,
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "tg:hacker_news_feed/135363": [
-   156,
-   "2026-12-30T10:54:53.376466+00:00"
+   157,
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "hn:51115743": [
-   251,
-   "2026-12-30T10:54:53.376466+00:00"
+   282,
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "tg:hacker_news_feed/135365": [
-   162,
-   "2026-12-30T10:54:53.376466+00:00"
+   163,
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "hn:51115843": [
-   100,
-   "2026-12-30T10:54:53.376466+00:00"
+   129,
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "hn:51114644": [
-   81,
-   "2026-12-30T10:54:53.376466+00:00"
+   109,
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "gh:OpenBMB/VoxCPM": [
    864,
-   "2026-12-30T10:54:53.376466+00:00"
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "gh:coreyhaines31/marketingskills": [
    375,
-   "2026-12-30T10:54:53.376466+00:00"
+   "2026-12-30T11:54:07.287292+00:00"
   ],
   "gh:physicsdolphin/nv-uefi-unlocker": [
    541,
-   "2026-12-30T10:54:53.376466+00:00"
+   "2026-12-30T11:54:07.287292+00:00"
+  ],
+  "hn:51117176": [
+   95,
+   "2026-12-30T11:54:07.287292+00:00"
   ]
  },
  "skips": {
@@ -13492,7 +13501,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 64,
+  "GitHub Trending": 65,
   "Hacker News Feed": 163
  },
  "last_post": {
@@ -13538,23 +13547,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-29T11:06:22.632502+00:00",
+  "GitHub Trending": "2026-12-30T12:05:03.675964+00:00",
   "Hacker News Feed": "2026-12-30T10:05:24.041143+00:00"
  },
  "posts": {
-  "227": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "SECURITY"
-   ],
-   "title": "انتشار نسخه دوم ابزار امضای دیجیتال Minisign با پشتیبانی از الگوریتم‌های کوانتومی",
-   "url": "https://00f.net/2026/12/04/minisign2/",
-   "at": "2026-12-06T16:54:23.755376+00:00",
-   "votes": {},
-   "message_id": 1834,
-   "chat_id": -1004399820759
-  },
   "228": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19150,8 +19146,22 @@
    "votes": {},
    "message_id": 2236,
    "chat_id": -1004399820759
+  },
+  "627": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "معرفی مدل هوش مصنوعی VoxCPM2 برای تولید گفتار چندزبانه با کیفیت استودیویی",
+   "url": "https://github.com/OpenBMB/VoxCPM",
+   "at": "2026-12-30T11:54:09.686702+00:00",
+   "votes": {},
+   "message_id": 2237,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 627,
+ "next_post_id": 628,
  "last_update_id": 276814760
 }
