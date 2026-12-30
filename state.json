@@ -1,8 +1,5 @@
 {
  "seen": [
-  "lobsters:saskzi",
-  "hn:50336518",
-  "hn:50337454",
   "hn:50338728",
   "hn:50339221",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mzdt7me33w2r",
@@ -2999,18 +2996,21 @@
   "gh:OpenBMB/VoxCPM",
   "Rhnaq7Xca98c5CtzvSBnbb",
   "hn:51113632",
-  "hn:51117176"
+  "hn:51117176",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vezgkc4a2c",
+  "https://www.theregister.com/a/5318595",
+  "gh:physicsdolphin/nv-uefi-unlocker"
  ],
  "posted": {
-  "viral": 1252,
+  "viral": 1253,
   "editorial": 1254
  },
  "recent_labels": [
-  "Hacker News Feed",
   "TechSpot",
   "GitHub Trending",
   "TechRadar",
-  "Hacker News"
+  "Hacker News",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5666,18 +5666,22 @@
     "SECURITY"
    ],
    "at": "2026-12-30T14:05:04.403000+00:00"
+  },
+  {
+   "title": "ابزار متن‌باز برای آزادسازی توان پردازشی کارت‌های گرافیک NVIDIA",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 0.77359,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-30T15:06:02.905557+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "better",
-    "internet",
-    "old"
-   ],
-   "at": "2026-12-12T18:04:59.131604+00:00",
-   "url": "plainmeaning.com/articles/money/14_what-the-old-internet-was-and-why-it-was-better"
-  },
   {
    "sig": [
     "major",
@@ -11040,17 +11044,47 @@
    ],
    "at": "2026-12-30T14:05:04.403000+00:00",
    "url": "adriankrebs.ch/blog/holiday-shutdowns"
+  },
+  {
+   "sig": [
+    "arbitrary-plm-attack",
+    "booter",
+    "efi-bootable",
+    "etc",
+    "falcgen-payload",
+    "fwsec",
+    "general-purpose",
+    "gpu",
+    "gtx",
+    "hackintosh",
+    "linux",
+    "nv-uefi-unlocker",
+    "nvidia",
+    "physicsdolphin",
+    "pre-driver",
+    "rebar",
+    "rtx",
+    "rust",
+    "scrubber",
+    "sec2",
+    "series",
+    "signed",
+    "stars",
+    "system",
+    "today",
+    "total",
+    "tpc",
+    "uefi",
+    "unlocker",
+    "verified",
+    "windows",
+    "wpr2"
+   ],
+   "at": "2026-12-30T15:06:02.905557+00:00",
+   "url": "github.com/physicsdolphin/nv-uefi-unlocker"
   }
  ],
  "snapshots": {
-  "lobsters:u6lrzv": [
-   40,
-   "2026-12-23T15:54:33.430062+00:00"
-  ],
-  "hn:51018766": [
-   352,
-   "2026-12-23T16:54:18.116918+00:00"
-  ],
   "lobsters:z1mpzo": [
    38,
    "2026-12-23T16:54:18.116918+00:00"
@@ -13343,22 +13377,6 @@
    864,
    "2026-12-30T11:54:07.287292+00:00"
   ],
-  "gh:yushui2022/Moltskin-Browser": [
-   480,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "gh:thisnick/agent-wechat": [
-   978,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   626,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   1077,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
   "tg:hacker_news_feed/135351": [
    153,
    "2026-12-30T12:54:02.173253+00:00"
@@ -13371,77 +13389,101 @@
    12,
    "2026-12-30T12:54:02.173253+00:00"
   ],
-  "tg:hacker_news_feed/135354": [
-   160,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "tg:hacker_news_feed/135355": [
-   181,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "tg:hacker_news_feed/135356": [
-   180,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
   "hn:51113632": [
    320,
    "2026-12-30T12:54:02.173253+00:00"
-  ],
-  "tg:hacker_news_feed/135357": [
-   165,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "tg:hacker_news_feed/135359": [
-   153,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
-   316,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "hn:51114179": [
-   201,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "tg:hacker_news_feed/135362": [
-   159,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "tg:hacker_news_feed/135363": [
-   157,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "hn:51115743": [
-   320,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "tg:hacker_news_feed/135365": [
-   165,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "hn:51115843": [
-   195,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "hn:51114644": [
-   157,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "gh:coreyhaines31/marketingskills": [
-   375,
-   "2026-12-30T13:54:06.078066+00:00"
-  ],
-  "gh:physicsdolphin/nv-uefi-unlocker": [
-   1217,
-   "2026-12-30T13:54:06.078066+00:00"
   ],
   "hn:51117176": [
    271,
    "2026-12-30T13:54:06.078066+00:00"
   ],
+  "gh:yushui2022/Moltskin-Browser": [
+   480,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   978,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   626,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "gh:pbakaus/impeccable": [
+   1077,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "tg:hacker_news_feed/135354": [
+   160,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "tg:hacker_news_feed/135355": [
+   181,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "tg:hacker_news_feed/135356": [
+   182,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "tg:hacker_news_feed/135357": [
+   165,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "tg:hacker_news_feed/135359": [
+   153,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
+   338,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "hn:51114179": [
+   204,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "tg:hacker_news_feed/135362": [
+   159,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "tg:hacker_news_feed/135363": [
+   157,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "hn:51115743": [
+   338,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "tg:hacker_news_feed/135365": [
+   166,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "hn:51115843": [
+   215,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "hn:51114644": [
+   186,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "gh:coreyhaines31/marketingskills": [
+   375,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "gh:physicsdolphin/nv-uefi-unlocker": [
+   1217,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
   "tg:hacker_news_feed/135368": [
-   150,
-   "2026-12-30T13:54:06.078066+00:00"
+   151,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "tg:hacker_news_feed/135369": [
+   153,
+   "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vezgkc4a2c": [
+   100,
+   "2026-12-30T14:54:37.764628+00:00"
   ]
  },
  "skips": {
@@ -13452,7 +13494,7 @@
   "Lobsters": 11,
   "Hacker News": 98,
   "The Next Web": 2,
-  "404 Media": 44,
+  "404 Media": 45,
   "Emily M. Bender": 13,
   "Simon Willison": 4,
   "Xe Iaso": 10,
@@ -13461,7 +13503,7 @@
   "vc.ru": 4,
   "Hi-Tech Mail": 13,
   "Slashdot": 9,
-  "The Register": 15,
+  "The Register": 16,
   "Google AI": 1,
   "Neowin": 3,
   "TechSpot": 2,
@@ -13515,7 +13557,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 65,
+  "GitHub Trending": 66,
   "Hacker News Feed": 163
  },
  "last_post": {
@@ -13561,24 +13603,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-30T12:05:03.675964+00:00",
+  "GitHub Trending": "2026-12-30T15:06:02.905665+00:00",
   "Hacker News Feed": "2026-12-30T10:05:24.041143+00:00"
  },
  "posts": {
-  "230": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "STARTUP"
-   ],
-   "title": "چرا ایده‌ی ساخت دیتاسنترهای هوش مصنوعی در فضا از نظر فیزیکی غیرممکن است",
-   "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
-   "at": "2026-12-07T02:54:14.205647+00:00",
-   "votes": {},
-   "message_id": 1837,
-   "chat_id": -1004399820759
-  },
   "231": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19173,8 +19201,22 @@
    "votes": {},
    "message_id": 2239,
    "chat_id": -1004399820759
+  },
+  "630": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "ابزار متن‌باز برای آزادسازی توان پردازشی کارت‌های گرافیک NVIDIA",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "at": "2026-12-30T14:55:04.429182+00:00",
+   "votes": {},
+   "message_id": 2240,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 630,
+ "next_post_id": 631,
  "last_update_id": 276814760
 }
