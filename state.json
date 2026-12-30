@@ -1,6 +1,5 @@
 {
  "seen": [
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3mzdgpm5fcl2t",
   "lobsters:maqsgl",
   "hn:50337439",
   "hn:50337725",
@@ -2999,18 +2998,19 @@
   "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
   "hn:51114459",
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5tifu6ke22y",
-  "tg:hacker_news_feed/135361"
+  "tg:hacker_news_feed/135361",
+  "https://www.securityweek.com/?p=51776"
  ],
  "posted": {
   "viral": 1249,
-  "editorial": 1251
+  "editorial": 1252
  },
  "recent_labels": [
-  "404 Media",
   "Neowin",
   "Hacker News",
   "Simon Willison RSS",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "SecurityWeek"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5590,21 +5590,22 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-30T08:05:24.342896+00:00"
+  },
+  {
+   "title": "آسیب‌پذیری بحرانی در عامل هوش مصنوعی UI-TARS شرکت ByteDance",
+   "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "label": "SecurityWeek",
+   "pool": "editorial",
+   "score": 0.19632,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "at": "2026-12-30T09:05:10.182635+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "point",
-    "prove",
-    "research",
-    "rigs",
-    "search",
-    "smuggling"
-   ],
-   "at": "2026-12-12T12:04:56.394118+00:00",
-   "url": "danshapiro.com/blog/2026/12/search-smuggling"
-  },
   {
    "sig": [
     "abandoned",
@@ -10978,6 +10979,18 @@
    ],
    "at": "2026-12-30T08:05:24.342896+00:00",
    "url": "boppreh.com/strings"
+  },
+  {
+   "sig": [
+    "agent",
+    "attacks",
+    "bytedance",
+    "critical",
+    "exploited",
+    "vulnerability"
+   ],
+   "at": "2026-12-30T09:05:10.182635+00:00",
+   "url": "securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks"
   }
  ],
  "snapshots": {
@@ -13243,27 +13256,27 @@
   ],
   "gh:thisnick/agent-wechat": [
    1877,
-   "2026-12-30T07:54:10.182880+00:00"
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "gh:shinyobjectz/raea": [
    295,
-   "2026-12-30T07:54:10.182880+00:00"
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "gh:infiniflow/ragflow": [
    280,
-   "2026-12-30T07:54:10.182880+00:00"
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "gh:pbakaus/impeccable": [
    561,
-   "2026-12-30T07:54:10.182880+00:00"
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "hn:51111927": [
-   293,
-   "2026-12-30T07:54:10.182880+00:00"
+   307,
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "hn:51110905": [
-   1196,
-   "2026-12-30T07:54:10.182880+00:00"
+   1267,
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "hn:51109732": [
    167,
@@ -13291,47 +13304,47 @@
   ],
   "tg:hacker_news_feed/135347": [
    150,
-   "2026-12-30T07:54:10.182880+00:00"
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "tg:hacker_news_feed/135348": [
    173,
-   "2026-12-30T07:54:10.182880+00:00"
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "tg:hacker_news_feed/135350": [
    175,
-   "2026-12-30T07:54:10.182880+00:00"
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "tg:hacker_news_feed/135351": [
    153,
-   "2026-12-30T07:54:10.182880+00:00"
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "tg:hacker_news_feed/135352": [
-   159,
-   "2026-12-30T07:54:10.182880+00:00"
+   161,
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5tmu6gf7e2g": [
-   1046,
-   "2026-12-30T07:54:10.182880+00:00"
+   1099,
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5tjitlma32a": [
    397,
    "2026-12-30T07:54:10.182880+00:00"
   ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5tr6ffjas2g": [
-   100,
-   "2026-12-30T07:54:10.182880+00:00"
+   103,
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5txpai2v22x": [
-   11,
-   "2026-12-30T07:54:10.182880+00:00"
+   12,
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tsvywmg22x": [
    54,
-   "2026-12-30T07:54:10.182880+00:00"
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tkbxvabs2b": [
    7,
-   "2026-12-30T07:54:10.182880+00:00"
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5tgy737hc2g": [
    17,
@@ -13339,47 +13352,47 @@
   ],
   "tg:hacker_news_feed/135354": [
    157,
-   "2026-12-30T07:54:10.182880+00:00"
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "tg:hacker_news_feed/135355": [
-   171,
-   "2026-12-30T07:54:10.182880+00:00"
+   174,
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "tg:hacker_news_feed/135356": [
    166,
-   "2026-12-30T07:54:10.182880+00:00"
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "hn:51113632": [
-   261,
-   "2026-12-30T07:54:10.182880+00:00"
+   288,
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "tg:hacker_news_feed/135357": [
-   162,
-   "2026-12-30T07:54:10.182880+00:00"
+   165,
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "tg:hacker_news_feed/135359": [
    150,
-   "2026-12-30T07:54:10.182880+00:00"
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
-   221,
-   "2026-12-30T07:54:10.182880+00:00"
+   243,
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "hn:51114179": [
-   168,
-   "2026-12-30T07:54:10.182880+00:00"
+   192,
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "tg:hacker_news_feed/135361": [
    152,
    "2026-12-30T07:54:10.182880+00:00"
   ],
   "tg:hacker_news_feed/135362": [
-   153,
-   "2026-12-30T07:54:10.182880+00:00"
+   156,
+   "2026-12-30T08:54:16.029647+00:00"
   ],
   "tg:hacker_news_feed/135363": [
-   151,
-   "2026-12-30T07:54:10.182880+00:00"
+   153,
+   "2026-12-30T08:54:16.029647+00:00"
   ]
  },
  "skips": {
@@ -13439,7 +13452,7 @@
   "Simon Willison": 9,
   "Simon Willison RSS": 11,
   "vc.ru": 18,
-  "SecurityWeek": 18,
+  "SecurityWeek": 19,
   "Hi-Tech Mail": 55,
   "MIT Tech Review": 1,
   "Filippo Valsorda": 6,
@@ -13485,7 +13498,7 @@
   "Simon Willison": "2026-12-23T13:05:43.980666+00:00",
   "Simon Willison RSS": "2026-12-30T07:06:29.619387+00:00",
   "vc.ru": "2026-12-28T16:05:00.740097+00:00",
-  "SecurityWeek": "2026-11-13T15:54:47.415043+00:00",
+  "SecurityWeek": "2026-12-30T09:05:10.182779+00:00",
   "Hi-Tech Mail": "2026-12-28T10:05:03.153554+00:00",
   "MIT Tech Review": "2026-11-02T13:54:53.911216+00:00",
   "Filippo Valsorda": "2026-12-18T13:05:00.390727+00:00",
@@ -13503,21 +13516,6 @@
   "Hacker News Feed": "2026-12-30T08:05:24.343030+00:00"
  },
  "posts": {
-  "224": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "MOBILE",
-    "PRIVACY"
-   ],
-   "title": "ضرورت ظهور سیستم‌عامل‌های جایگزین برای مقابله با انحصار اندروید و iOS",
-   "url": "https://blog.ovalerio.net/archives/3359",
-   "at": "2026-12-06T13:53:55.974551+00:00",
-   "votes": {},
-   "message_id": 1831,
-   "chat_id": -1004399820759
-  },
   "225": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19113,8 +19111,22 @@
    "votes": {},
    "message_id": 2233,
    "chat_id": -1004399820759
+  },
+  "624": {
+   "label": "SecurityWeek",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "title": "آسیب‌پذیری بحرانی در عامل هوش مصنوعی UI-TARS شرکت ByteDance",
+   "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "at": "2026-12-30T08:54:17.561202+00:00",
+   "votes": {},
+   "message_id": 2234,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 624,
+ "next_post_id": 625,
  "last_update_id": 276814760
 }
