@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50337439",
-  "hn:50337725",
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3mzdm5ibtv223",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mzdmwy3etk2f",
   "hn:50338747",
@@ -2999,18 +2997,20 @@
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5tifu6ke22y",
   "tg:hacker_news_feed/135361",
   "https://www.securityweek.com/?p=51776",
-  "tg:hacker_news_feed/135366"
+  "tg:hacker_news_feed/135366",
+  "https://www.techspot.com/article/3211-linux-gaming-os/",
+  "https://www.phoronix.com/review/intel-jay-linux"
  ],
  "posted": {
   "viral": 1250,
-  "editorial": 1252
+  "editorial": 1253
  },
  "recent_labels": [
-  "Hacker News",
   "Simon Willison RSS",
   "Hacker News Feed",
   "SecurityWeek",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "TechSpot"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5616,21 +5616,22 @@
     "HARDWARE"
    ],
    "at": "2026-12-30T10:05:24.041025+00:00"
+  },
+  {
+   "title": "معرفی هشت توزیع لینوکس بهینه برای تجربه گیمینگ",
+   "url": "https://www.techspot.com/article/3211-linux-gaming-os/",
+   "source": "TechSpot",
+   "label": "TechSpot",
+   "pool": "editorial",
+   "score": 0.29714,
+   "topics": [
+    "TECH",
+    "LINUX"
+   ],
+   "at": "2026-12-30T11:05:50.924690+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "fix",
-    "laptop",
-    "problem",
-    "ran",
-    "screen",
-    "windows"
-   ],
-   "at": "2026-12-12T14:04:59.284670+00:00",
-   "url": "engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix"
-  },
   {
    "sig": [
     "agent",
@@ -10998,29 +10999,27 @@
    ],
    "at": "2026-12-30T10:05:24.041025+00:00",
    "url": "shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601"
+  },
+  {
+   "sig": [
+    "built",
+    "compiler",
+    "distros",
+    "gains",
+    "gaming",
+    "graphics",
+    "intel",
+    "jay",
+    "linux",
+    "nice",
+    "performance",
+    "providing"
+   ],
+   "at": "2026-12-30T11:05:50.924690+00:00",
+   "url": "techspot.com/article/3211-linux-gaming-os"
   }
  ],
  "snapshots": {
-  "hn:51016989": [
-   119,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5danq6lnk2e": [
-   37,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "tg:hacker_news_feed/135113": [
-   171,
-   "2026-12-23T13:53:58.881952+00:00"
-  ],
-  "tg:hacker_news_feed/135115": [
-   250,
-   "2026-12-23T13:53:58.881952+00:00"
-  ],
-  "tg:hacker_news_feed/135116": [
-   162,
-   "2026-12-23T15:54:33.430062+00:00"
-  ],
   "hn:51018319": [
    203,
    "2026-12-23T15:54:33.430062+00:00"
@@ -12841,10 +12840,6 @@
    157,
    "2026-12-29T08:54:13.745208+00:00"
   ],
-  "gh:yushui2022/Moltskin-Browser": [
-   532,
-   "2026-12-29T09:53:53.822908+00:00"
-  ],
   "gh:sergebulaev/linkedin-skills": [
    910,
    "2026-12-29T09:53:53.822908+00:00"
@@ -13293,24 +13288,8 @@
    7,
    "2026-12-30T08:54:16.029647+00:00"
   ],
-  "gh:thisnick/agent-wechat": [
-   1877,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
   "gh:shinyobjectz/raea": [
    295,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   280,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   561,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "hn:51111927": [
-   323,
    "2026-12-30T09:54:11.864640+00:00"
   ],
   "hn:51110905": [
@@ -13321,85 +13300,125 @@
    150,
    "2026-12-30T09:54:11.864640+00:00"
   ],
-  "tg:hacker_news_feed/135348": [
-   175,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "tg:hacker_news_feed/135350": [
-   178,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "tg:hacker_news_feed/135351": [
-   153,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "tg:hacker_news_feed/135352": [
-   163,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5tr6ffjas2g": [
-   103,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5txpai2v22x": [
-   12,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tsvywmg22x": [
-   56,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "tg:hacker_news_feed/135354": [
-   157,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "tg:hacker_news_feed/135355": [
-   176,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "tg:hacker_news_feed/135356": [
-   171,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "hn:51113632": [
-   296,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "tg:hacker_news_feed/135357": [
-   165,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "tg:hacker_news_feed/135359": [
-   151,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
-   256,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "hn:51114179": [
-   195,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "tg:hacker_news_feed/135362": [
-   157,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "tg:hacker_news_feed/135363": [
-   155,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "hn:51115743": [
-   149,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
-  "tg:hacker_news_feed/135365": [
-   159,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
   "tg:hacker_news_feed/135366": [
    155,
    "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "gh:yushui2022/Moltskin-Browser": [
+   480,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   1877,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   280,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "gh:pbakaus/impeccable": [
+   561,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "hn:51111927": [
+   339,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "tg:hacker_news_feed/135348": [
+   178,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "tg:hacker_news_feed/135350": [
+   178,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "tg:hacker_news_feed/135351": [
+   153,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "tg:hacker_news_feed/135352": [
+   165,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5tr6ffjas2g": [
+   103,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5txpai2v22x": [
+   12,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tsvywmg22x": [
+   57,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "tg:hacker_news_feed/135354": [
+   160,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "tg:hacker_news_feed/135355": [
+   177,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "tg:hacker_news_feed/135356": [
+   174,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "hn:51113632": [
+   307,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "tg:hacker_news_feed/135357": [
+   165,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "tg:hacker_news_feed/135359": [
+   152,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
+   263,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "hn:51114179": [
+   196,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "tg:hacker_news_feed/135362": [
+   158,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "tg:hacker_news_feed/135363": [
+   156,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "hn:51115743": [
+   251,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "tg:hacker_news_feed/135365": [
+   162,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "hn:51115843": [
+   100,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "hn:51114644": [
+   81,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "gh:OpenBMB/VoxCPM": [
+   864,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "gh:coreyhaines31/marketingskills": [
+   375,
+   "2026-12-30T10:54:53.376466+00:00"
+  ],
+  "gh:physicsdolphin/nv-uefi-unlocker": [
+   541,
+   "2026-12-30T10:54:53.376466+00:00"
   ]
  },
  "skips": {
@@ -13447,7 +13466,7 @@
   "9to5Mac": 28,
   "EFF": 4,
   "Hacker News": 275,
-  "TechSpot": 30,
+  "TechSpot": 31,
   "The Hacker News": 55,
   "Latent Space": 8,
   "InfoQ": 23,
@@ -13493,7 +13512,7 @@
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
   "Hacker News": "2026-12-30T06:05:07.345631+00:00",
-  "TechSpot": "2026-12-29T14:04:50.794325+00:00",
+  "TechSpot": "2026-12-30T11:05:50.924807+00:00",
   "The Hacker News": "2026-12-29T09:05:16.044831+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-27T07:05:38.593199+00:00",
@@ -13523,21 +13542,6 @@
   "Hacker News Feed": "2026-12-30T10:05:24.041143+00:00"
  },
  "posts": {
-  "226": {
-   "label": "Lobsters",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "RUST",
-    "HARDWARE"
-   ],
-   "title": "آموزش برنامه‌نویسی به زبان Rust برای میکروکنترلرهای ARM",
-   "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
-   "at": "2026-12-06T15:53:58.844244+00:00",
-   "votes": {},
-   "message_id": 1833,
-   "chat_id": -1004399820759
-  },
   "227": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19132,8 +19136,22 @@
    "votes": {},
    "message_id": 2235,
    "chat_id": -1004399820759
+  },
+  "626": {
+   "label": "TechSpot",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "LINUX"
+   ],
+   "title": "معرفی هشت توزیع لینوکس بهینه برای تجربه گیمینگ",
+   "url": "https://www.techspot.com/article/3211-linux-gaming-os/",
+   "at": "2026-12-30T10:54:55.060016+00:00",
+   "votes": {},
+   "message_id": 2236,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 626,
+ "next_post_id": 627,
  "last_update_id": 276814760
 }
