@@ -1,8 +1,5 @@
 {
  "seen": [
-  "PXr7qHE2wEZTXctAD7nLpJ",
-  "fff6beacd19fd3897ef0085a1b00e3e1",
-  "https://www.androidpolice.com/reduced-usage-of-habitnow-improved-my-mental-health/",
   "hn:50335341",
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3mzdgpm5fcl2t",
   "lobsters:maqsgl",
@@ -2999,18 +2996,21 @@
   "lobsters:ldpnxo",
   "tg:hacker_news_feed/135346",
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tk427rms2x",
-  "hn:51114340"
+  "hn:51114340",
+  "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+  "hn:51114459",
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5tifu6ke22y"
  ],
  "posted": {
   "viral": 1248,
-  "editorial": 1250
+  "editorial": 1251
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Simon Willison RSS",
   "404 Media",
   "Neowin",
-  "Hacker News"
+  "Hacker News",
+  "Simon Willison RSS"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5565,21 +5565,21 @@
     "AI"
    ],
    "at": "2026-12-30T06:05:07.345503+00:00"
+  },
+  {
+   "title": "بررسی پروژه‌ی تقویم ویدیویی Datasette و تجربه‌ی استفاده از هوش مصنوعی در تدوین",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "source": "Simon Willison RSS",
+   "label": "Simon Willison RSS",
+   "pool": "editorial",
+   "score": 0.22068,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-30T07:06:29.619238+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agent",
-    "cloudsmith",
-    "governance",
-    "launches",
-    "registry",
-    "skills"
-   ],
-   "at": "2026-12-12T10:05:13.279613+00:00",
-   "url": "infoq.com/news/2026/12/cloudsmith-ai-skill-registry"
-  },
   {
    "sig": [
     "24.04",
@@ -10941,17 +10941,38 @@
    ],
    "at": "2026-12-30T06:05:07.345503+00:00",
    "url": "nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook"
+  },
+  {
+   "sig": [
+    "5.6",
+    "advent",
+    "astra",
+    "calendar",
+    "claude",
+    "datasette",
+    "dec",
+    "editing",
+    "ethical",
+    "gpt-6.3",
+    "including",
+    "judgments",
+    "notes",
+    "opus",
+    "own",
+    "project",
+    "published",
+    "retrospective",
+    "sabotaged",
+    "silently",
+    "simonwillison.net",
+    "using",
+    "video"
+   ],
+   "at": "2026-12-30T07:06:29.619238+00:00",
+   "url": "simonwillison.net/2026/dec/29/advent-calendar-retrospective"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135108": [
-   151,
-   "2026-12-23T10:54:18.238698+00:00"
-  ],
-  "hn:51015316": [
-   95,
-   "2026-12-23T10:54:18.238698+00:00"
-  ],
   "hn:51015578": [
    110,
    "2026-12-23T10:54:18.238698+00:00"
@@ -13160,54 +13181,6 @@
    33,
    "2026-12-30T04:54:12.093392+00:00"
   ],
-  "gh:thisnick/agent-wechat": [
-   1877,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "gh:shinyobjectz/raea": [
-   295,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   280,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   561,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "hn:51111927": [
-   253,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "hn:51110905": [
-   1038,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "hn:51109732": [
-   164,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "hn:51109633": [
-   94,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "hn:51109563": [
-   129,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "hn:51109304": [
-   268,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "hn:51108351": [
-   255,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "hn:51108219": [
-   127,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
   "hn:51108037": [
    105,
    "2026-12-30T05:54:08.460537+00:00"
@@ -13236,113 +13209,169 @@
    162,
    "2026-12-30T05:54:08.460537+00:00"
   ],
-  "tg:hacker_news_feed/135340": [
-   186,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "tg:hacker_news_feed/135341": [
-   168,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "tg:hacker_news_feed/135342": [
-   188,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "tg:hacker_news_feed/135343": [
-   165,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "tg:hacker_news_feed/135344": [
-   166,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "tg:hacker_news_feed/135345": [
-   155,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "tg:hacker_news_feed/135347": [
-   150,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "tg:hacker_news_feed/135348": [
-   169,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "tg:hacker_news_feed/135350": [
-   172,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "tg:hacker_news_feed/135351": [
-   152,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "tg:hacker_news_feed/135352": [
-   156,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5tmu6gf7e2g": [
-   971,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5tjitlma32a": [
-   385,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5tifu6ke22y": [
-   41,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5tr6ffjas2g": [
-   96,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5txpai2v22x": [
-   11,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tsvywmg22x": [
-   51,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tkbxvabs2b": [
-   7,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5tgy737hc2g": [
-   17,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "tg:hacker_news_feed/135354": [
-   155,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "tg:hacker_news_feed/135355": [
-   165,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "tg:hacker_news_feed/135356": [
-   162,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "hn:51113632": [
-   190,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
-  "tg:hacker_news_feed/135357": [
-   157,
-   "2026-12-30T05:54:08.460537+00:00"
-  ],
   "hn:51114340": [
    168,
    "2026-12-30T05:54:08.460537+00:00"
   ],
+  "gh:thisnick/agent-wechat": [
+   1877,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "gh:shinyobjectz/raea": [
+   295,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   280,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "gh:pbakaus/impeccable": [
+   561,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "hn:51111927": [
+   279,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "hn:51110905": [
+   1120,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "hn:51109732": [
+   168,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "hn:51109633": [
+   94,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "hn:51109563": [
+   129,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "hn:51109304": [
+   286,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "hn:51108351": [
+   274,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "hn:51108219": [
+   127,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135340": [
+   186,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135341": [
+   168,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135342": [
+   188,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135343": [
+   165,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135344": [
+   167,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135345": [
+   155,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135347": [
+   150,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135348": [
+   170,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135350": [
+   172,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135351": [
+   152,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135352": [
+   156,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5tmu6gf7e2g": [
+   999,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5tjitlma32a": [
+   390,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5tifu6ke22y": [
+   41,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5tr6ffjas2g": [
+   98,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5txpai2v22x": [
+   11,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tsvywmg22x": [
+   53,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tkbxvabs2b": [
+   7,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5tgy737hc2g": [
+   17,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135354": [
+   156,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135355": [
+   168,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135356": [
+   162,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "hn:51113632": [
+   224,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "tg:hacker_news_feed/135357": [
+   158,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
   "tg:hacker_news_feed/135359": [
    150,
-   "2026-12-30T05:54:08.460537+00:00"
+   "2026-12-30T06:54:03.355441+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
-   148,
-   "2026-12-30T05:54:08.460537+00:00"
+   184,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "hn:51114459": [
+   260,
+   "2026-12-30T06:54:03.355441+00:00"
+  ],
+  "hn:51114179": [
+   134,
+   "2026-12-30T06:54:03.355441+00:00"
   ]
  },
  "skips": {
@@ -13400,7 +13429,7 @@
   "Android Police": 22,
   "Ars Technica": 2,
   "Simon Willison": 9,
-  "Simon Willison RSS": 10,
+  "Simon Willison RSS": 11,
   "vc.ru": 18,
   "SecurityWeek": 18,
   "Hi-Tech Mail": 55,
@@ -13446,7 +13475,7 @@
   "Android Police": "2026-12-26T14:05:13.024191+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-23T13:05:43.980666+00:00",
-  "Simon Willison RSS": "2026-12-30T03:04:53.692657+00:00",
+  "Simon Willison RSS": "2026-12-30T07:06:29.619387+00:00",
   "vc.ru": "2026-12-28T16:05:00.740097+00:00",
   "SecurityWeek": "2026-11-13T15:54:47.415043+00:00",
   "Hi-Tech Mail": "2026-12-28T10:05:03.153554+00:00",
@@ -13466,20 +13495,6 @@
   "Hacker News Feed": "2026-12-30T02:05:08.525370+00:00"
  },
  "posts": {
-  "222": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "OPENSOURCE"
-   ],
-   "title": "عرضه‌ی قالب متن‌باز CRM برای مدیریت پیام‌های واتس‌اپ",
-   "url": "https://github.com/ArnasDon/wacrm",
-   "at": "2026-12-06T11:54:02.856799+00:00",
-   "votes": {},
-   "message_id": 1829,
-   "chat_id": -1004399820759
-  },
   "223": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19077,8 +19092,21 @@
    "votes": {},
    "message_id": 2231,
    "chat_id": -1004399820759
+  },
+  "622": {
+   "label": "Simon Willison RSS",
+   "pool": "editorial",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "بررسی پروژه‌ی تقویم ویدیویی Datasette و تجربه‌ی استفاده از هوش مصنوعی در تدوین",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "at": "2026-12-30T06:55:20.484950+00:00",
+   "votes": {},
+   "message_id": 2232,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 622,
+ "next_post_id": 623,
  "last_update_id": 276814760
 }
