@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50335341",
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3mzdgpm5fcl2t",
   "lobsters:maqsgl",
   "hn:50337439",
@@ -2999,18 +2998,19 @@
   "hn:51114340",
   "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
   "hn:51114459",
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5tifu6ke22y"
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5tifu6ke22y",
+  "tg:hacker_news_feed/135361"
  ],
  "posted": {
-  "viral": 1248,
+  "viral": 1249,
   "editorial": 1251
  },
  "recent_labels": [
-  "Simon Willison RSS",
   "404 Media",
   "Neowin",
   "Hacker News",
-  "Simon Willison RSS"
+  "Simon Willison RSS",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5577,23 +5577,22 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-30T07:06:29.619238+00:00"
+  },
+  {
+   "title": "خطرات امنیتی و باگ‌های ناشی از دستکاری رشته‌ها در برنامه‌نویسی",
+   "url": "https://boppreh.com/strings",
+   "source": "BoppreH.com",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 1.61119,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "at": "2026-12-30T08:05:24.342896+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "24.04",
-    "bring",
-    "canonical",
-    "cryptography",
-    "lts",
-    "post-quantum",
-    "ubuntu",
-    "working"
-   ],
-   "at": "2026-12-12T11:04:55.863913+00:00",
-   "url": "phoronix.com/news/ubuntu-24.04-lts-pqc-preview"
-  },
   {
    "sig": [
     "point",
@@ -10970,21 +10969,18 @@
    ],
    "at": "2026-12-30T07:06:29.619238+00:00",
    "url": "simonwillison.net/2026/dec/29/advent-calendar-retrospective"
+  },
+  {
+   "sig": [
+    "evil",
+    "operations",
+    "string"
+   ],
+   "at": "2026-12-30T08:05:24.342896+00:00",
+   "url": "boppreh.com/strings"
   }
  ],
  "snapshots": {
-  "hn:51015578": [
-   110,
-   "2026-12-23T10:54:18.238698+00:00"
-  ],
-  "hn:51016151": [
-   62,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "hn:51016262": [
-   155,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
   "gh:vitejs/vite": [
    291,
    "2026-12-23T11:54:17.073097+00:00"
@@ -13213,46 +13209,6 @@
    168,
    "2026-12-30T05:54:08.460537+00:00"
   ],
-  "gh:thisnick/agent-wechat": [
-   1877,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "gh:shinyobjectz/raea": [
-   295,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   280,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   561,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "hn:51111927": [
-   279,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "hn:51110905": [
-   1120,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "hn:51109732": [
-   168,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "hn:51109633": [
-   94,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "hn:51109563": [
-   129,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "hn:51109304": [
-   286,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
   "hn:51108351": [
    274,
    "2026-12-30T06:54:03.355441+00:00"
@@ -13277,101 +13233,153 @@
    165,
    "2026-12-30T06:54:03.355441+00:00"
   ],
-  "tg:hacker_news_feed/135344": [
-   167,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "tg:hacker_news_feed/135345": [
-   155,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "tg:hacker_news_feed/135347": [
-   150,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "tg:hacker_news_feed/135348": [
-   170,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "tg:hacker_news_feed/135350": [
-   172,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "tg:hacker_news_feed/135351": [
-   152,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "tg:hacker_news_feed/135352": [
-   156,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5tmu6gf7e2g": [
-   999,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5tjitlma32a": [
-   390,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5tifu6ke22y": [
    41,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5tr6ffjas2g": [
-   98,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5txpai2v22x": [
-   11,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tsvywmg22x": [
-   53,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tkbxvabs2b": [
-   7,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5tgy737hc2g": [
-   17,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "tg:hacker_news_feed/135354": [
-   156,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "tg:hacker_news_feed/135355": [
-   168,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "tg:hacker_news_feed/135356": [
-   162,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "hn:51113632": [
-   224,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "tg:hacker_news_feed/135357": [
-   158,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "tg:hacker_news_feed/135359": [
-   150,
-   "2026-12-30T06:54:03.355441+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
-   184,
    "2026-12-30T06:54:03.355441+00:00"
   ],
   "hn:51114459": [
    260,
    "2026-12-30T06:54:03.355441+00:00"
   ],
+  "gh:thisnick/agent-wechat": [
+   1877,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "gh:shinyobjectz/raea": [
+   295,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   280,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "gh:pbakaus/impeccable": [
+   561,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "hn:51111927": [
+   293,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "hn:51110905": [
+   1196,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "hn:51109732": [
+   167,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "hn:51109633": [
+   95,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "hn:51109563": [
+   129,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "hn:51109304": [
+   299,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135344": [
+   167,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135345": [
+   155,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135347": [
+   150,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135348": [
+   173,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135350": [
+   175,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135351": [
+   153,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135352": [
+   159,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5tmu6gf7e2g": [
+   1046,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5tjitlma32a": [
+   397,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5tr6ffjas2g": [
+   100,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5txpai2v22x": [
+   11,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tsvywmg22x": [
+   54,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tkbxvabs2b": [
+   7,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5tgy737hc2g": [
+   17,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135354": [
+   157,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135355": [
+   171,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135356": [
+   166,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "hn:51113632": [
+   261,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135357": [
+   162,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135359": [
+   150,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
+   221,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
   "hn:51114179": [
-   134,
-   "2026-12-30T06:54:03.355441+00:00"
+   168,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135361": [
+   152,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135362": [
+   153,
+   "2026-12-30T07:54:10.182880+00:00"
+  ],
+  "tg:hacker_news_feed/135363": [
+   151,
+   "2026-12-30T07:54:10.182880+00:00"
   ]
  },
  "skips": {
@@ -13446,7 +13454,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 64,
-  "Hacker News Feed": 161
+  "Hacker News Feed": 162
  },
  "last_post": {
   "Engadget": "2026-12-29T18:05:21.767777+00:00",
@@ -13492,23 +13500,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-29T11:06:22.632502+00:00",
-  "Hacker News Feed": "2026-12-30T02:05:08.525370+00:00"
+  "Hacker News Feed": "2026-12-30T08:05:24.343030+00:00"
  },
  "posts": {
-  "223": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "انتقال دانش میان مدل‌های زبانی با استفاده از چرخش و مقیاس‌بندی",
-   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-   "at": "2026-12-06T12:53:47.943865+00:00",
-   "votes": {},
-   "message_id": 1830,
-   "chat_id": -1004399820759
-  },
   "224": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19105,8 +19099,22 @@
    "votes": {},
    "message_id": 2232,
    "chat_id": -1004399820759
+  },
+  "623": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "title": "خطرات امنیتی و باگ‌های ناشی از دستکاری رشته‌ها در برنامه‌نویسی",
+   "url": "https://boppreh.com/strings",
+   "at": "2026-12-30T07:54:12.591405+00:00",
+   "votes": {},
+   "message_id": 2233,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 623,
+ "next_post_id": 624,
  "last_update_id": 276814760
 }
