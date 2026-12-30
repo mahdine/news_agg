@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50338728",
   "hn:50339221",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mzdt7me33w2r",
   "hn:50340088",
@@ -2999,18 +2998,19 @@
   "hn:51117176",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vezgkc4a2c",
   "https://www.theregister.com/a/5318595",
-  "gh:physicsdolphin/nv-uefi-unlocker"
+  "gh:physicsdolphin/nv-uefi-unlocker",
+  "tg:hacker_news_feed/135369"
  ],
  "posted": {
-  "viral": 1253,
+  "viral": 1254,
   "editorial": 1254
  },
  "recent_labels": [
-  "TechSpot",
   "GitHub Trending",
   "TechRadar",
   "Hacker News",
-  "GitHub Trending"
+  "GitHub Trending",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5679,21 +5679,21 @@
     "HARDWARE"
    ],
    "at": "2026-12-30T15:06:02.905557+00:00"
+  },
+  {
+   "title": "ابزار Trapman برای به دام انداختن عامل‌های هوش مصنوعی مهاجم",
+   "url": "https://github.com/colombo-77/trapman",
+   "source": "GitHub",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.51934,
+   "topics": [
+    "SECURITY"
+   ],
+   "at": "2026-12-30T16:05:37.653966+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "major",
-    "openai",
-    "reportedly",
-    "revenue",
-    "sees",
-    "slowdown"
-   ],
-   "at": "2026-12-13T02:04:41.473156+00:00",
-   "url": "techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown"
-  },
   {
    "sig": [
     "10-15",
@@ -11082,21 +11082,24 @@
    ],
    "at": "2026-12-30T15:06:02.905557+00:00",
    "url": "github.com/physicsdolphin/nv-uefi-unlocker"
+  },
+  {
+   "sig": [
+    "agents",
+    "artex",
+    "attack",
+    "endless",
+    "honeypot",
+    "like",
+    "maze",
+    "show",
+    "trapman"
+   ],
+   "at": "2026-12-30T16:05:37.653966+00:00",
+   "url": "github.com/colombo-77/trapman"
   }
  ],
  "snapshots": {
-  "lobsters:z1mpzo": [
-   38,
-   "2026-12-23T16:54:18.116918+00:00"
-  ],
-  "hn:51022690": [
-   556,
-   "2026-12-23T16:54:18.116918+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5dsqsqet222": [
-   681,
-   "2026-12-23T16:54:18.116918+00:00"
-  ],
   "tg:hacker_news_feed/135126": [
    180,
    "2026-12-23T16:54:18.116918+00:00"
@@ -13397,22 +13400,6 @@
    271,
    "2026-12-30T13:54:06.078066+00:00"
   ],
-  "gh:yushui2022/Moltskin-Browser": [
-   480,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "gh:thisnick/agent-wechat": [
-   978,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   626,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   1077,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
   "tg:hacker_news_feed/135354": [
    160,
    "2026-12-30T14:54:37.764628+00:00"
@@ -13425,65 +13412,93 @@
    182,
    "2026-12-30T14:54:37.764628+00:00"
   ],
-  "tg:hacker_news_feed/135357": [
-   165,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "tg:hacker_news_feed/135359": [
-   153,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
-   338,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "hn:51114179": [
-   204,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "tg:hacker_news_feed/135362": [
-   159,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "tg:hacker_news_feed/135363": [
-   157,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "hn:51115743": [
-   338,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "tg:hacker_news_feed/135365": [
-   166,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "hn:51115843": [
-   215,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "hn:51114644": [
-   186,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "gh:coreyhaines31/marketingskills": [
-   375,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
   "gh:physicsdolphin/nv-uefi-unlocker": [
    1217,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "tg:hacker_news_feed/135368": [
-   151,
-   "2026-12-30T14:54:37.764628+00:00"
-  ],
-  "tg:hacker_news_feed/135369": [
-   153,
    "2026-12-30T14:54:37.764628+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vezgkc4a2c": [
    100,
    "2026-12-30T14:54:37.764628+00:00"
+  ],
+  "gh:yushui2022/Moltskin-Browser": [
+   600,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   978,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   626,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "gh:pbakaus/impeccable": [
+   1077,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "tg:hacker_news_feed/135357": [
+   165,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "tg:hacker_news_feed/135359": [
+   153,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
+   354,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "hn:51114179": [
+   204,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "tg:hacker_news_feed/135362": [
+   160,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "tg:hacker_news_feed/135363": [
+   157,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "hn:51115743": [
+   340,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "tg:hacker_news_feed/135365": [
+   167,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "hn:51115843": [
+   235,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "hn:51114644": [
+   211,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "gh:coreyhaines31/marketingskills": [
+   375,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "tg:hacker_news_feed/135368": [
+   152,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "tg:hacker_news_feed/135369": [
+   157,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "lobsters:iylyjo": [
+   34,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "tg:hacker_news_feed/135371": [
+   150,
+   "2026-12-30T15:54:22.161532+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vgydq5dk2u": [
+   153,
+   "2026-12-30T15:54:22.161532+00:00"
   ]
  },
  "skips": {
@@ -13558,7 +13573,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 66,
-  "Hacker News Feed": 163
+  "Hacker News Feed": 164
  },
  "last_post": {
   "Engadget": "2026-12-29T18:05:21.767777+00:00",
@@ -13604,23 +13619,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-30T15:06:02.905665+00:00",
-  "Hacker News Feed": "2026-12-30T10:05:24.041143+00:00"
+  "Hacker News Feed": "2026-12-30T16:05:37.654084+00:00"
  },
  "posts": {
-  "231": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "تغییر خودسرانه دستورالعمل‌های تجاری توسط مدل‌های هوش مصنوعی",
-   "url": "https://x.com/rohanpaul_ai/status/2128994665320079536",
-   "at": "2026-12-07T03:54:01.216292+00:00",
-   "votes": {},
-   "message_id": 1838,
-   "chat_id": -1004399820759
-  },
   "232": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -19215,8 +19216,21 @@
    "votes": {},
    "message_id": 2240,
    "chat_id": -1004399820759
+  },
+  "631": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY"
+   ],
+   "title": "ابزار Trapman برای به دام انداختن عامل‌های هوش مصنوعی مهاجم",
+   "url": "https://github.com/colombo-77/trapman",
+   "at": "2026-12-30T15:54:25.450449+00:00",
+   "votes": {},
+   "message_id": 2241,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 631,
+ "next_post_id": 632,
  "last_update_id": 276814760
 }
