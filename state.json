@@ -1,7 +1,5 @@
 {
  "seen": [
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mzdmwy3etk2f",
-  "hn:50338747",
   "hn:50334372",
   "lobsters:saskzi",
   "hn:50336518",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/135366",
   "https://www.techspot.com/article/3211-linux-gaming-os/",
   "https://www.phoronix.com/review/intel-jay-linux",
-  "gh:OpenBMB/VoxCPM"
+  "gh:OpenBMB/VoxCPM",
+  "Rhnaq7Xca98c5CtzvSBnbb",
+  "hn:51113632"
  ],
  "posted": {
   "viral": 1251,
-  "editorial": 1253
+  "editorial": 1254
  },
  "recent_labels": [
-  "Hacker News Feed",
   "SecurityWeek",
   "Hacker News Feed",
   "TechSpot",
-  "GitHub Trending"
+  "GitHub Trending",
+  "TechRadar"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5642,24 +5642,21 @@
     "LLM"
    ],
    "at": "2026-12-30T12:05:03.675837+00:00"
+  },
+  {
+   "title": "کاهش چشمگیر شنوندگان موسیقی‌های تولید شده با هوش مصنوعی در Spotify",
+   "url": "https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months",
+   "source": "TechRadar",
+   "label": "TechRadar",
+   "pool": "editorial",
+   "score": 0.8621,
+   "topics": [
+    "AI"
+   ],
+   "at": "2026-12-30T13:04:58.275231+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "apple",
-    "auto-renewing",
-    "consent",
-    "customers",
-    "employees",
-    "sign",
-    "store",
-    "trial",
-    "without"
-   ],
-   "at": "2026-12-12T16:04:47.012018+00:00",
-   "url": "consumerrights.wiki/w/apple_store_subscription_trial_sign-ups"
-  },
   {
    "sig": [
     "40-70",
@@ -11026,13 +11023,26 @@
    ],
    "at": "2026-12-30T12:05:03.675837+00:00",
    "url": "github.com/openbmb/voxcpm"
+  },
+  {
+   "sig": [
+    "acts",
+    "artist",
+    "artists",
+    "biggest",
+    "crash",
+    "listeners",
+    "lose",
+    "lost",
+    "months",
+    "spotify",
+    "two-thirds"
+   ],
+   "at": "2026-12-30T13:04:58.275231+00:00",
+   "url": "techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months"
   }
  ],
  "snapshots": {
-  "hn:51018481": [
-   79,
-   "2026-12-23T15:54:33.430062+00:00"
-  ],
   "lobsters:u6lrzv": [
    40,
    "2026-12-23T15:54:33.430062+00:00"
@@ -13325,109 +13335,113 @@
    57,
    "2026-12-30T10:54:53.376466+00:00"
   ],
-  "gh:yushui2022/Moltskin-Browser": [
-   480,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "gh:thisnick/agent-wechat": [
-   1877,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   280,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   561,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
   "tg:hacker_news_feed/135350": [
    178,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "tg:hacker_news_feed/135351": [
-   153,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "tg:hacker_news_feed/135352": [
-   166,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5txpai2v22x": [
-   12,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "tg:hacker_news_feed/135354": [
-   160,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "tg:hacker_news_feed/135355": [
-   179,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "tg:hacker_news_feed/135356": [
-   176,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "hn:51113632": [
-   317,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "tg:hacker_news_feed/135357": [
-   165,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "tg:hacker_news_feed/135359": [
-   153,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
-   290,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "hn:51114179": [
-   198,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "tg:hacker_news_feed/135362": [
-   159,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "tg:hacker_news_feed/135363": [
-   157,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "hn:51115743": [
-   282,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "tg:hacker_news_feed/135365": [
-   163,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "hn:51115843": [
-   129,
-   "2026-12-30T11:54:07.287292+00:00"
-  ],
-  "hn:51114644": [
-   109,
    "2026-12-30T11:54:07.287292+00:00"
   ],
   "gh:OpenBMB/VoxCPM": [
    864,
    "2026-12-30T11:54:07.287292+00:00"
   ],
+  "gh:yushui2022/Moltskin-Browser": [
+   480,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   978,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   626,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "gh:pbakaus/impeccable": [
+   1077,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "tg:hacker_news_feed/135351": [
+   153,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "tg:hacker_news_feed/135352": [
+   167,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5txpai2v22x": [
+   12,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "tg:hacker_news_feed/135354": [
+   160,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "tg:hacker_news_feed/135355": [
+   180,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "tg:hacker_news_feed/135356": [
+   178,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "hn:51113632": [
+   320,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "tg:hacker_news_feed/135357": [
+   165,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "tg:hacker_news_feed/135359": [
+   153,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
+   309,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "hn:51114179": [
+   201,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "tg:hacker_news_feed/135362": [
+   159,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "tg:hacker_news_feed/135363": [
+   157,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "hn:51115743": [
+   312,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "tg:hacker_news_feed/135365": [
+   165,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "hn:51115843": [
+   160,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "hn:51114644": [
+   128,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
   "gh:coreyhaines31/marketingskills": [
    375,
-   "2026-12-30T11:54:07.287292+00:00"
+   "2026-12-30T12:54:02.173253+00:00"
   ],
   "gh:physicsdolphin/nv-uefi-unlocker": [
    541,
-   "2026-12-30T11:54:07.287292+00:00"
+   "2026-12-30T12:54:02.173253+00:00"
   ],
   "hn:51117176": [
-   95,
-   "2026-12-30T11:54:07.287292+00:00"
+   204,
+   "2026-12-30T12:54:02.173253+00:00"
+  ],
+  "tg:hacker_news_feed/135368": [
+   150,
+   "2026-12-30T12:54:02.173253+00:00"
   ]
  },
  "skips": {
@@ -13462,7 +13476,7 @@
   "Engadget": 57,
   "Neowin": 33,
   "Wired": 32,
-  "TechRadar": 42,
+  "TechRadar": 43,
   "Slashdot": 52,
   "404 Media": 89,
   "Xe Iaso": 6,
@@ -13508,7 +13522,7 @@
   "Engadget": "2026-12-29T18:05:21.767777+00:00",
   "Neowin": "2026-12-30T04:54:13.614033+00:00",
   "Wired": "2026-12-28T07:04:43.793159+00:00",
-  "TechRadar": "2026-12-29T12:04:48.707037+00:00",
+  "TechRadar": "2026-12-30T13:04:58.275364+00:00",
   "Slashdot": "2026-12-29T06:54:15.497942+00:00",
   "404 Media": "2026-12-30T04:04:51.995855+00:00",
   "Xe Iaso": "2026-12-08T06:54:14.149190+00:00",
@@ -13551,19 +13565,6 @@
   "Hacker News Feed": "2026-12-30T10:05:24.041143+00:00"
  },
  "posts": {
-  "228": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "AI"
-   ],
-   "title": "مدیر مالی OpenAI درباره نرخ درآمد تبلیغاتی سه میلیارد دلاری شفاف‌سازی کرد",
-   "url": "https://x.com/ns123abc/status/2128911006709457268",
-   "at": "2026-12-06T17:53:58.643384+00:00",
-   "votes": {},
-   "message_id": 1835,
-   "chat_id": -1004399820759
-  },
   "229": {
    "label": "404 Media",
    "pool": "viral",
@@ -19160,8 +19161,21 @@
    "votes": {},
    "message_id": 2237,
    "chat_id": -1004399820759
+  },
+  "628": {
+   "label": "TechRadar",
+   "pool": "editorial",
+   "topics": [
+    "AI"
+   ],
+   "title": "کاهش چشمگیر شنوندگان موسیقی‌های تولید شده با هوش مصنوعی در Spotify",
+   "url": "https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months",
+   "at": "2026-12-30T12:54:04.671369+00:00",
+   "votes": {},
+   "message_id": 2238,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 628,
+ "next_post_id": 629,
  "last_update_id": 276814760
 }
