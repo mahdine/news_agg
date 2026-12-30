@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معرفی مدل هوش مصنوعی VoxCPM2 برای تولید گفتار چندزبانه با کیفیت استودیویی</title>
+<meta name="description" content="VoxCPM2: سیستم تبدیل متن به گفتار بدون توکنایزر برای تولید گفتار چندزبانه، طراحی صدای خلاقانه و شبیه‌سازی واقع‌گرایانه صدا">
+<meta property="og:type" content="article">
+<meta property="og:title" content="معرفی مدل هوش مصنوعی VoxCPM2 برای تولید گفتار چندزبانه با کیفیت استودیویی">
+<meta property="og:description" content="VoxCPM2: سیستم تبدیل متن به گفتار بدون توکنایزر برای تولید گفتار چندزبانه، طراحی صدای خلاقانه و شبیه‌سازی واقع‌گرایانه صدا">
+<meta property="og:url" content="https://github.com/OpenBMB/VoxCPM">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/565a0fd38ae1eeddc7d8b7bf362f3f92bee52797fa0f52fc5db81ef84b6d10b7/OpenBMB/VoxCPM">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="معرفی مدل هوش مصنوعی VoxCPM2 برای تولید گفتار چندزبانه با کیفیت استودیویی">
+<meta name="twitter:description" content="VoxCPM2: سیستم تبدیل متن به گفتار بدون توکنایزر برای تولید گفتار چندزبانه، طراحی صدای خلاقانه و شبیه‌سازی واقع‌گرایانه صدا">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/565a0fd38ae1eeddc7d8b7bf362f3f92bee52797fa0f52fc5db81ef84b6d10b7/OpenBMB/VoxCPM">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/565a0fd38ae1eeddc7d8b7bf362f3f92bee52797fa0f52fc5db81ef84b6d10b7/OpenBMB/VoxCPM" alt="" loading="lazy">
+<h1>معرفی مدل هوش مصنوعی VoxCPM2 برای تولید گفتار چندزبانه با کیفیت استودیویی</h1>
+<p class="meta">GitHub Trending  ·  2026-12-30</p>
+<p>VoxCPM2: سیستم تبدیل متن به گفتار بدون توکنایزر برای تولید گفتار چندزبانه، طراحی صدای خلاقانه و شبیه‌سازی واقع‌گرایانه صدا</p>
+<p>VoxCPM یک سیستم تبدیل متن به گفتار (TTS) بدون توکنایزر است که بازنمایی‌های گفتار پیوسته را مستقیماً از طریق یک معماری انتشار خودرگرسیو (autoregressive) سرتاسری تولید می‌کند و با دور زدن توکنایزر گسسته، به سنتزی بسیار طبیعی و رسا دست می‌یابد.</p>
+<p>VoxCPM2 جدیدترین نسخه اصلی این سیستم است؛ مدلی با ۲ میلیارد پارامتر که بر روی بیش از ۲ میلیون ساعت داده گفتاری چندزبانه آموزش دیده و اکنون از ۳۰ زبان، طراحی صدا، شبیه‌سازی صدای قابل کنترل و خروجی صوتی با کیفیت استودیویی ۴۸ کیلوهرتز پشتیبانی می‌کند. این مدل بر پایه MiniCPM-4 ساخته شده است.</p>
+<p>- 🌍 پشتیبانی از ۳۰ زبان چندزبانه — متن ورودی را به هر یک از ۳۰ زبان پشتیبانی‌شده وارد کنید و مستقیماً سنتز کنید؛ نیازی به برچسب زبان نیست.</p>
+<p>- 🎨 طراحی صدا — یک صدای کاملاً جدید را تنها با توصیف به زبان طبیعی (جنسیت، سن، لحن، احساس، سرعت و ...) ایجاد کنید؛ بدون نیاز به هیچ‌گونه فایل صوتی مرجع.</p>
+<p>- 🎛️ شبیه‌سازی قابل کنترل — هر صدایی را از یک کلیپ مرجع کوتاه شبیه‌سازی کنید، با امکان استفاده از راهنمای سبک برای هدایت احساس، سرعت و بیان، در حالی که طنین اصلی صدا حفظ می‌شود.</p>
+<p>- 🎙️ شبیه‌سازی نهایی — بازتولید تمام ظرافت‌های آوایی: با ارائه فایل صوتی مرجع و متن آن، مدل به‌طور یکپارچه از همان نقطه ادامه می‌دهد و تمام جزئیات آوایی شامل طنین، ریتم، احساس و سبک را با وفاداری کامل حفظ می‌کند (مشابه VoxCPM1.5).</p>
+<p>- 🔊 صدای باکیفیت ۴۸ کیلوهرتز — این مدل فایل صوتی مرجع ۱۶ کیلوهرتزی را می‌پذیرد و مستقیماً خروجی ۴۸ کیلوهرتزی با کیفیت استودیویی را از طریق طراحی رمزگذاری/رمزگشایی نامتقارن AudioVAE V2 با قابلیت سوپر رزولوشن داخلی ارائه می‌دهد؛ بدون نیاز به هیچ‌گونه افزایش‌دهنده نرخ نمونه‌برداری خارجی.</p>
+<p>- 🧠 سنتز آگاه از متن — به‌طور خودکار لحن و رسایی مناسب را از محتوای متن استنباط می‌کند.</p>
+<p>- ⚡ استریمینگ بلادرنگ — نرخ RTF تا حدود ۰.۳ روی NVIDIA RTX 4090 و حدود ۰.۱۳ با شتاب‌دهنده Nano-vLLM یا vLLM-Omni؛ ارائه سرویس رسمی vLLM omni-modal برای VoxCPM2 با قابلیت PagedAttention و API سازگار با OpenAI.</p>
+<p>- 📜 کاملاً متن‌باز و آماده برای استفاده تجاری — وزن‌ها و کدها تحت مجوز Apache-2.0 منتشر شده‌اند و برای استفاده تجاری رایگان هستند.</p>
+<p>🌍 زبان‌های پشتیبانی‌شده (۳۰ زبان)</p>
+<p>عربی، برمه‌ای، چینی، دانمارکی، هلندی، انگلیسی، فنلاندی، فرانسوی، آلمانی، یونانی، عبری، هندی، اندونزیایی، ایتالیایی، ژاپنی، خمری، کره‌ای، لائوسی، مالایی، نروژی، لهستانی، پرتغالی، روسی، اسپانیایی، سواحیلی، سوئدی، تاگالوگ، تایلندی، ترکی، ویتنامی</p>
+<p>گویش‌های چینی:四川话 (سیچوانی)، 粤语 (کانتونی)، 吴语 (وو)، 东北话 (دونگ‌بی)، 河南话 (هنانی)، 陕西话 (شانشی)، 山东话 (شاندونگ)، 天津话 (تیانجینی)، 闽南话 (مین‌نان)</p>
+<p>- [2026.04] 🔥 انتشار VoxCPM2 — با ۲ میلیارد پارامتر، ۳۰ زبان، طراحی صدا و شبیه‌سازی قابل کنترل، خروجی صوتی ۴۸ کیلوهرتز!</p>
+<p>- [2025.12] 🎉 متن‌باز کردن وزن‌های VoxCPM1.5 با قابلیت SFT و تنظیم دقیق LoRA. (رتبه ۱ ترند گیت‌هاب)</p>
+<p>- [2025.09] 🔥 انتشار گزارش فنی VoxCPM.</p>
+<p>- [2025.09] 🎉 متن‌باز کردن وزن‌های VoxCPM-0.5B (رتبه ۱ ترند HuggingFace)</p>
+<p>نصب:</p>
+<p>pip install voxcpm</p>
+<p>نیازمندی‌ها: Python ≥ 3.10 (&lt;3.13)، PyTorch ≥ 2.5.0، CUDA ≥ 12.0. برای جزئیات به مستندات شروع سریع مراجعه کنید.</p>
+<p>کد نمونه برای استفاده از مدل:</p>
+<p>from voxcpm import VoxCPM</p>
+<p>import soundfile as sf</p>
+<p>model = VoxCPM.from_pretrained(</p>
+<p>&quot;openbmb/VoxCPM2&quot;,</p>
+<p>load_denoiser=False,</p>
+<p>)</p>
+<p>wav = model.generate(</p>
+<p>text=&quot;VoxCPM2 is the current recommended release for realistic multilingual speech synthesis.&quot;,</p>
+<p>cfg_value=2.0,</p>
+<p>inference_timesteps=10,</p>
+<p>seed=42,</p>
+<p>)</p>
+<p>sf.write(&quot;demo.wav&quot;, wav, model.tts_model.sample_rate)</p>
+<p>print(&quot;saved: demo.wav&quot;)</p>
+<p>اگر ترجیح می‌دهید ابتدا از ModelScope دانلود کنید:</p>
+<p>pip install modelscope</p>
+<p>from modelscope import snapshot_download</p>
+<p>snapshot_download(&quot;OpenBMB/VoxCPM2&quot;, local_dir=&#x27;./pretrained_models/VoxCPM2&#x27;)</p>
+<p>from voxcpm import VoxCPM</p>
+<p>import soundfile as sf</p>
+<p>model = VoxCPM.from_pretrained(&quot;./pretrained_models/VoxCPM2&quot;, load_denoiser=False)</p>
+<p>wav = model.generate(</p>
+<p>text=&quot;VoxCPM2 is the current recommended release for realistic multilingual speech synthesis.&quot;,</p>
+<p>cfg_value=2.0,</p>
+<p>inference_timesteps=10,</p>
+<p>seed=42,</p>
+<p>)</p>
+<p>sf.write(&quot;demo.wav&quot;, wav, model.tts_model.sample_rate)</p>
+<p>طراحی صدا از طریق توصیف به زبان طبیعی (بدون نیاز به فایل صوتی مرجع):</p>
+<p>wav = model.generate(</p>
+<p>text=&quot;(A young woman, gentle and sweet voice)Hello, welcome to VoxCPM2!&quot;,</p>
+<p>cfg_value=2.0,</p>
+<p>inference_timesteps=10,</p>
+<p>seed=42,</p>
+<p>)</p>
+<p>sf.write(&quot;voice_design.wav&quot;, wav, model.tts_model.sample_rate)</p>
+<p>شبیه‌سازی صدا با فایل مرجع:</p>
+<p>wav = model.generate(</p>
+<p>text=&quot;This is a cloned voice generated by VoxCPM2.&quot;,</p>
+<p>reference_wav_path=&quot;path/to/voice.wav&quot;,</p>
+<p>)</p>
+<p>sf.write(&quot;clone.wav&quot;, wav, model.tts_model.sample_rate)</p>
+<p>wav = model.generate(</p>
+<p>text=&quot;(slightly faster, cheerful tone)This is a cloned voice with style control.&quot;,</p>
+<p>reference_wav_path=&quot;path/to/voice.wav&quot;,</p>
+<p>cfg_value=2.0,</p>
+<p>inference_timesteps=10,</p>
+<p>)</p>
+<p>sf.write(&quot;controllable_clone.wav&quot;, wav, model.tts_model.sample_rate)</p>
+<p>شبیه‌سازی نهایی با ارائه فایل مرجع و متن دقیق آن:</p>
+<p>wav = model.generate(</p>
+<p>text=&quot;This is an ultimate cloning demonstration using VoxCPM2.&quot;,</p>
+<p>prompt_wav_path=&quot;path/to/voice.wav&quot;,</p>
+<p>prompt_text=&quot;The transcript of the reference audio.&quot;,</p>
+<p>reference_wav_path=&quot;path/to/voice.wav&quot;,</p>
+<p>)</p>
+<p>sf.write(&quot;hifi_clone.wav&quot;, wav, model.tts_model.sample_rate)</p>
+<p>🔄 API استریمینگ</p>
+<p>import numpy as np</p>
+<p>chunks = []</p>
+<p>for chunk in model.generate_streaming(</p>
+<p>text=&quot;Streaming text to speech is easy with VoxCPM!&quot;,</p>
+<p>):</p>
+<p>chunks.append(chunk)</p>
+<p>wav = np.concatenate(chunks)</p>
+<p>sf.write(&quot;streaming.wav&quot;, wav, model.tts_model.sample_rate)</p>
+<p>دستورات خط فرمان (CLI):</p>
+<p># طراحی صدا</p>
+<p>voxcpm design --text &quot;VoxCPM2 brings studio-quality multilingual speech synthesis.&quot; --output out.wav</p>
+<p># شبیه‌سازی قابل کنترل</p>
+<p>voxcpm design --text &quot;VoxCPM2 brings studio-quality multilingual speech synthesis.&quot; --control &quot;Young female voice, warm and gentle, slightly smiling&quot; --seed 42 --output out.wav</p>
+<p># شبیه‌سازی صدا</p>
+<p>voxcpm clone --text &quot;This is a voice cloning demo.&quot; --reference-audio path/to/voice.wav --output out.wav</p>
+<p># شبیه‌سازی نهایی</p>
+<p>voxcpm clone --text &quot;This is a voice cloning demo.&quot; --prompt-audio path/to/voice.wav --prompt-text &quot;reference transcript&quot; --reference-audio path/to/voice.wav --output out.wav</p>
+<p># پردازش دسته‌ای</p>
+<p>voxcpm batch --input examples/input.txt --output-dir outs</p>
+<p># دریافت تایم‌استمپ (Timestamp) با استفاده از stable-ts</p>
+<p>pip install &quot;voxcpm[timestamps]&quot;</p>
+<p>voxcpm design --text &quot;VoxCPM2 brings studio-quality multilingual speech synthesis.&quot; --output out.wav --timestamps --timestamp-level word --timestamp-language en</p>
+<p># تایم‌استمپ کاراکتری</p>
+<p>voxcpm design --text &quot;欢迎使用 VoxCPM2。&quot; --output out.wav --timestamps --timestamp-level char --timestamp-language zh</p>
+<p># راهنما</p>
+<p>voxcpm --help</p>
+<p>اجرای رابط کاربری وب:</p>
+<p>python app.py --port 8808 # سپس در مرورگر باز کنید: http://localhost:8808</p>
+<p>استفاده از --device برای انتخاب سخت‌افزار:</p>
+<p>python app.py --device auto</p>
+<p>مقادیر پشتیبانی‌شده شامل auto، cpu، mps، cuda و cuda:N هستند. در مک‌های با تراشه Apple Silicon، گزینه auto در صورت در دسترس بودن از MPS استفاده می‌کند.</p>
+<p>برای سرویس‌دهی با توان عملیاتی بالا، از Nano-vLLM-VoxCPM استفاده کنید؛ یک موتور استنتاج اختصاصی ساخته‌شده بر پایه Nano-vLLM با پشتیبانی از درخواست‌های همزمان و API غیرهمگام (async).</p>
+<p>pip install nano-vllm-voxcpm</p>
+<p>from nanovllm_voxcpm import VoxCPM</p>
+<p>import numpy as np, soundfile as sf</p>
+<p>server = VoxCPM.from_pretrained(model=&quot;/path/to/VoxCPM&quot;, devices=[0])</p>
+<p>chunks = list(server.generate(target_text=&quot;Hello from VoxCPM!&quot;))</p>
+<p>sf.write(&quot;out.wav&quot;, np.concatenate(chunks), 48000)</p>
+<p>server.stop()</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/OpenBMB/VoxCPM">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
