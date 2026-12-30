@@ -1,6 +1,5 @@
 {
  "seen": [
-  "lobsters:maqsgl",
   "hn:50337439",
   "hn:50337725",
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3mzdm5ibtv223",
@@ -2999,18 +2998,19 @@
   "hn:51114459",
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5tifu6ke22y",
   "tg:hacker_news_feed/135361",
-  "https://www.securityweek.com/?p=51776"
+  "https://www.securityweek.com/?p=51776",
+  "tg:hacker_news_feed/135366"
  ],
  "posted": {
-  "viral": 1249,
+  "viral": 1250,
   "editorial": 1252
  },
  "recent_labels": [
-  "Neowin",
   "Hacker News",
   "Simon Willison RSS",
   "Hacker News Feed",
-  "SecurityWeek"
+  "SecurityWeek",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5603,29 +5603,22 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-30T09:05:10.182635+00:00"
+  },
+  {
+   "title": "بررسی سنسور حضور mmWave ارزان‌قیمت با قابلیت تشخیص حرکت از پشت در",
+   "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+   "source": "shkspr.mobi",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 1.26688,
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "at": "2026-12-30T10:05:24.041025+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "abandoned",
-    "arctic",
-    "centers",
-    "coal",
-    "convert",
-    "data",
-    "help",
-    "mines",
-    "put",
-    "putin",
-    "seeking",
-    "tech",
-    "underground",
-    "wants"
-   ],
-   "at": "2026-12-12T12:53:54.696488+00:00",
-   "url": "news.slashdot.org/story/26/12/10/2357232/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us"
-  },
   {
    "sig": [
     "fix",
@@ -10991,21 +10984,23 @@
    ],
    "at": "2026-12-30T09:05:10.182635+00:00",
    "url": "securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks"
+  },
+  {
+   "sig": [
+    "closed",
+    "detects",
+    "door",
+    "motion",
+    "people",
+    "radar",
+    "sensor",
+    "through"
+   ],
+   "at": "2026-12-30T10:05:24.041025+00:00",
+   "url": "shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601"
   }
  ],
  "snapshots": {
-  "gh:vitejs/vite": [
-   291,
-   "2026-12-23T11:54:17.073097+00:00"
-  ],
-  "tg:hacker_news_feed/135112": [
-   168,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
-  "hn:51016887": [
-   196,
-   "2026-12-23T12:54:06.264864+00:00"
-  ],
   "hn:51016989": [
    119,
    "2026-12-23T12:54:06.264864+00:00"
@@ -13254,30 +13249,6 @@
    260,
    "2026-12-30T06:54:03.355441+00:00"
   ],
-  "gh:thisnick/agent-wechat": [
-   1877,
-   "2026-12-30T08:54:16.029647+00:00"
-  ],
-  "gh:shinyobjectz/raea": [
-   295,
-   "2026-12-30T08:54:16.029647+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   280,
-   "2026-12-30T08:54:16.029647+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   561,
-   "2026-12-30T08:54:16.029647+00:00"
-  ],
-  "hn:51111927": [
-   307,
-   "2026-12-30T08:54:16.029647+00:00"
-  ],
-  "hn:51110905": [
-   1267,
-   "2026-12-30T08:54:16.029647+00:00"
-  ],
   "hn:51109732": [
    167,
    "2026-12-30T07:54:10.182880+00:00"
@@ -13302,97 +13273,133 @@
    155,
    "2026-12-30T07:54:10.182880+00:00"
   ],
-  "tg:hacker_news_feed/135347": [
-   150,
-   "2026-12-30T08:54:16.029647+00:00"
-  ],
-  "tg:hacker_news_feed/135348": [
-   173,
-   "2026-12-30T08:54:16.029647+00:00"
-  ],
-  "tg:hacker_news_feed/135350": [
-   175,
-   "2026-12-30T08:54:16.029647+00:00"
-  ],
-  "tg:hacker_news_feed/135351": [
-   153,
-   "2026-12-30T08:54:16.029647+00:00"
-  ],
-  "tg:hacker_news_feed/135352": [
-   161,
-   "2026-12-30T08:54:16.029647+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5tmu6gf7e2g": [
-   1099,
-   "2026-12-30T08:54:16.029647+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5tjitlma32a": [
    397,
    "2026-12-30T07:54:10.182880+00:00"
   ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5tr6ffjas2g": [
-   103,
-   "2026-12-30T08:54:16.029647+00:00"
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5tgy737hc2g": [
+   17,
+   "2026-12-30T07:54:10.182880+00:00"
   ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5txpai2v22x": [
-   12,
-   "2026-12-30T08:54:16.029647+00:00"
+  "tg:hacker_news_feed/135361": [
+   152,
+   "2026-12-30T07:54:10.182880+00:00"
   ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tsvywmg22x": [
-   54,
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5tmu6gf7e2g": [
+   1099,
    "2026-12-30T08:54:16.029647+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tkbxvabs2b": [
    7,
    "2026-12-30T08:54:16.029647+00:00"
   ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5tgy737hc2g": [
-   17,
-   "2026-12-30T07:54:10.182880+00:00"
+  "gh:thisnick/agent-wechat": [
+   1877,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "gh:shinyobjectz/raea": [
+   295,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   280,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "gh:pbakaus/impeccable": [
+   561,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "hn:51111927": [
+   323,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "hn:51110905": [
+   1323,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "tg:hacker_news_feed/135347": [
+   150,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "tg:hacker_news_feed/135348": [
+   175,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "tg:hacker_news_feed/135350": [
+   178,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "tg:hacker_news_feed/135351": [
+   153,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "tg:hacker_news_feed/135352": [
+   163,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5tr6ffjas2g": [
+   103,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5txpai2v22x": [
+   12,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5tsvywmg22x": [
+   56,
+   "2026-12-30T09:54:11.864640+00:00"
   ],
   "tg:hacker_news_feed/135354": [
    157,
-   "2026-12-30T08:54:16.029647+00:00"
+   "2026-12-30T09:54:11.864640+00:00"
   ],
   "tg:hacker_news_feed/135355": [
-   174,
-   "2026-12-30T08:54:16.029647+00:00"
+   176,
+   "2026-12-30T09:54:11.864640+00:00"
   ],
   "tg:hacker_news_feed/135356": [
-   166,
-   "2026-12-30T08:54:16.029647+00:00"
+   171,
+   "2026-12-30T09:54:11.864640+00:00"
   ],
   "hn:51113632": [
-   288,
-   "2026-12-30T08:54:16.029647+00:00"
+   296,
+   "2026-12-30T09:54:11.864640+00:00"
   ],
   "tg:hacker_news_feed/135357": [
    165,
-   "2026-12-30T08:54:16.029647+00:00"
+   "2026-12-30T09:54:11.864640+00:00"
   ],
   "tg:hacker_news_feed/135359": [
-   150,
-   "2026-12-30T08:54:16.029647+00:00"
+   151,
+   "2026-12-30T09:54:11.864640+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
-   243,
-   "2026-12-30T08:54:16.029647+00:00"
+   256,
+   "2026-12-30T09:54:11.864640+00:00"
   ],
   "hn:51114179": [
-   192,
-   "2026-12-30T08:54:16.029647+00:00"
-  ],
-  "tg:hacker_news_feed/135361": [
-   152,
-   "2026-12-30T07:54:10.182880+00:00"
+   195,
+   "2026-12-30T09:54:11.864640+00:00"
   ],
   "tg:hacker_news_feed/135362": [
-   156,
-   "2026-12-30T08:54:16.029647+00:00"
+   157,
+   "2026-12-30T09:54:11.864640+00:00"
   ],
   "tg:hacker_news_feed/135363": [
-   153,
-   "2026-12-30T08:54:16.029647+00:00"
+   155,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "hn:51115743": [
+   149,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "tg:hacker_news_feed/135365": [
+   159,
+   "2026-12-30T09:54:11.864640+00:00"
+  ],
+  "tg:hacker_news_feed/135366": [
+   155,
+   "2026-12-30T09:54:11.864640+00:00"
   ]
  },
  "skips": {
@@ -13467,7 +13474,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 64,
-  "Hacker News Feed": 162
+  "Hacker News Feed": 163
  },
  "last_post": {
   "Engadget": "2026-12-29T18:05:21.767777+00:00",
@@ -13513,23 +13520,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-29T11:06:22.632502+00:00",
-  "Hacker News Feed": "2026-12-30T08:05:24.343030+00:00"
+  "Hacker News Feed": "2026-12-30T10:05:24.041143+00:00"
  },
  "posts": {
-  "225": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "بلوغ مدل‌های هوش مصنوعی محلی برای اجرای آفلاین",
-   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-   "at": "2026-12-06T14:54:00.451122+00:00",
-   "votes": {},
-   "message_id": 1832,
-   "chat_id": -1004399820759
-  },
   "226": {
    "label": "Lobsters",
    "pool": "viral",
@@ -19125,8 +19118,22 @@
    "votes": {},
    "message_id": 2234,
    "chat_id": -1004399820759
+  },
+  "625": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "HARDWARE"
+   ],
+   "title": "بررسی سنسور حضور mmWave ارزان‌قیمت با قابلیت تشخیص حرکت از پشت در",
+   "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+   "at": "2026-12-30T09:54:16.088391+00:00",
+   "votes": {},
+   "message_id": 2235,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 625,
+ "next_post_id": 626,
  "last_update_id": 276814760
 }
