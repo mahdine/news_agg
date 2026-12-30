@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>آسیب‌پذیری بحرانی در عامل هوش مصنوعی UI-TARS شرکت ByteDance</title>
+<meta name="description" content="عوامل تهدید از یک آسیب‌پذیری با حداکثر شدت در UI-TARS، یک عامل هوش مصنوعی متن‌باز که توسط شرکت مادر TikTok یعنی ByteDance توسعه یافته، سوءاستفاده می‌ک…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="آسیب‌پذیری بحرانی در عامل هوش مصنوعی UI-TARS شرکت ByteDance">
+<meta property="og:description" content="عوامل تهدید از یک آسیب‌پذیری با حداکثر شدت در UI-TARS، یک عامل هوش مصنوعی متن‌باز که توسط شرکت مادر TikTok یعنی ByteDance توسعه یافته، سوءاستفاده می‌ک…">
+<meta property="og:url" content="https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://www.securityweek.com/wp-content/uploads/2026/10/php-exploit-code.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="آسیب‌پذیری بحرانی در عامل هوش مصنوعی UI-TARS شرکت ByteDance">
+<meta name="twitter:description" content="عوامل تهدید از یک آسیب‌پذیری با حداکثر شدت در UI-TARS، یک عامل هوش مصنوعی متن‌باز که توسط شرکت مادر TikTok یعنی ByteDance توسعه یافته، سوءاستفاده می‌ک…">
+<meta name="twitter:image" content="https://www.securityweek.com/wp-content/uploads/2026/10/php-exploit-code.webp">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://www.securityweek.com/wp-content/uploads/2026/10/php-exploit-code.webp" alt="" loading="lazy">
+<h1>آسیب‌پذیری بحرانی در عامل هوش مصنوعی UI-TARS شرکت ByteDance</h1>
+<p class="meta">SecurityWeek  ·  2026-12-30</p>
+<p>عوامل تهدید از یک آسیب‌پذیری با حداکثر شدت در UI-TARS، یک عامل هوش مصنوعی متن‌باز که توسط شرکت مادر TikTok یعنی ByteDance توسعه یافته، سوءاستفاده می‌کنند؛ بسته‌های NPM آسیب‌دیده این پروژه همچنان بدون وصله باقی مانده‌اند.</p>
+<p>UI-TARS خانواده‌ای از عوامل رابط کاربری (GUI) مبتنی بر بینایی-زبان است که می‌توانند با خواندن صفحه نمایش، رایانه‌ها را کنترل کنند. این پروژه متن‌باز شامل مدل‌های چندوجهی، یک اپلیکیشن دسکتاپ چندپلتفرمی، یک عامل خط فرمان و سرورهای MCP است.</p>
+<p>این آسیب‌پذیری که با شناسه CVE-2026-81735 (با امتیاز CVSS ۱۰) ردیابی می‌شود، یک مشکل عدم احراز هویت است که می‌تواند منجر به اجرای دستورات بدون نیاز به احراز هویت شود.</p>
+<p>این مشکل به این دلیل وجود دارد که وقتی سرورهای MCP در حالت HTTP اجرا می‌شوند، مؤلفه startServer.ts برخلاف مستندات پروژه، به‌جای اتصال به localhost، به‌طور پیش‌فرض به تمام رابط‌های شبکه گوش می‌دهد.</p>
+<p>علاوه بر این، سرور فرمان، ابزارهایی را در دسترس قرار می‌دهد که به هر کسی که بتواند متصل شود، اجازه می‌دهد دستورات shell را اجرا کند. سرور سیستم فایل نیز تحت تأثیر قرار گرفته و به مهاجم اجازه می‌دهد فایل‌های داخل پوشه‌های مجاز را فهرست، مطالعه و ویرایش کند.</p>
+<p>برای سوءاستفاده از این نقص نیازی به احراز هویت نیست، زیرا کتابخانه زیرساختی آن یک هوک میان‌افزار احراز هویت اختیاری پیاده‌سازی کرده که هیچ‌کدام از سرورهای آسیب‌پذیر از آن استفاده نمی‌کنند. سرور مرورگر نیز از همین مؤلفه آسیب‌پذیر استفاده می‌کند.</p>
+<p>این تنظیمات پیش‌فرض ناامن در یک کامیت در ژوئن ۲۰۲۵ معرفی شد و در ۸ ژوئن ۲۰۲۶ توسط Pluto Security به‌صورت خصوصی گزارش گردید. در ۱ ژوئیه، ByteDance این تنظیمات پیش‌فرض را بازگرداند و آدرس گوش‌دهی را دوباره روی localhost تنظیم کرد.</p>
+<p>با این حال، این شرکت اصلاحیه را در GitHub ادغام کرد اما هرگز آن را به NPM ارسال نکرد. در ۹ نوامبر ۲۰۲۶، مخزن پروژه آرشیو و به حالت «فقط خواندنی» درآمد.</p>
+<p>بسته‌های NPM آسیب‌دیده شامل mcp-http-server 1.2.4، @agent-infra/mcp-server-commands 1.2.29 و @agent-infra/mcp-server-filesystem 1.2.29 هستند.</p>
+<p>Pluto خاطرنشان می‌کند: «افراد همچنان در حال نصب این بسته‌ها هستند. بین زمان انتشار CVE در ۲۷ اوت و ۲۶ دسامبر، NPM تعداد ۱۱,۴۸۱ دانلود برای سرور فرمان و ۱۲,۷۲۱ دانلود برای سرور سیستم فایل ثبت کرده است.»</p>
+<p>این شرکت امنیتی اشاره می‌کند که تمام کاربرانی که UI-TARS را از NPM دانلود می‌کنند، نسخه آسیب‌پذیر را دریافت می‌کنند. تنها کسانی که کد منبع را از GitHub دریافت می‌کنند، نسخه وصله‌شده را در اختیار دارند.</p>
+<p>علاوه بر این، Pluto می‌گوید حتی نسخه‌های وصله‌شده نیز در معرض حمله DNS rebinding (شناسه GHSA-h392-jwjc-v348) قرار دارند؛ نوعی حمله که در آن عامل تهدید یک صفحه تحت کنترل خود را ارائه می‌دهد و سپس رکورد DNS دامنه را تغییر می‌دهد تا به localhost اشاره کند.</p>
+<p>Pluto اشاره می‌کند که UI-TARS دارای محافظت‌هایی در برابر این حمله است، اما این محافظت‌ها تنها برای سرورهایی که با یک تابع کمکی جدید ساخته شده‌اند، به‌طور پیش‌فرض فعال هستند. افزونه‌های مخرب نیز می‌توانند از این نقص سوءاستفاده کنند.</p>
+<p>Pluto می‌گوید که این دو ضعف امنیتی را با هم ترکیب کرده تا کنترل لپ‌تاپی را که در برابر CVE-2026-81735 وصله شده بود، به دست بگیرد. در یک محیط آزمایشگاهی، این شرکت یک سرور آسیب‌پذیر را هدف قرار داد و یک صفحه وب روی آن قرار داد. هنگامی که لپ‌تاپ به آن صفحه دسترسی پیدا کرد، از DNS rebinding برای اجرای یک دستور روی رایانه استفاده شد.</p>
+<p>با این حال، این شرکت امنیتی خاطرنشان می‌کند که نسخه‌های فعلی Chrome و Firefox حملات راه‌اندازی‌شده از یک وب‌سایت عمومی را مسدود می‌کنند، اما حملات از یک شبکه خصوصی با دسترسی به localhost را مجاز می‌دانند. نسخه‌های قدیمی‌تر مرورگر ممکن است حملات از دامنه‌های عمومی را نیز ممکن سازند.</p>
+<p>در ۲۶ دسامبر، VulnCheck شناسه CVE-2026-81735 را به‌عنوان «مورد سوءاستفاده قرار گرفته» علامت‌گذاری کرد و این باگ را به لیست KEV خود افزود، بدون اینکه جزئیاتی از سوءاستفاده‌های مشاهده‌شده یا هویت مهاجمان به اشتراک بگذارد. این ضعف امنیتی هنوز به کاتالوگ KEV سازمان CISA اضافه نشده است.</p>
+<p>Pluto در ۲۸ دسامبر گزارش خود را منتشر کرد و هشدار داد که NPM همچنان نسخه آسیب‌پذیر UI-TARS (1.2.4) را ارائه می‌دهد.</p>
+<p>Pluto می‌گوید: «بین زمان انتشار CVE در ۲۷ اوت و ۲۶ دسامبر، npm تعداد ۸۶,۶۰۳ دانلود برای mcp-http-server ثبت کرده است؛ کتابخانه UI-TARS که شامل هر دو باگ است و همراه با دستور نصب می‌شود.»</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
