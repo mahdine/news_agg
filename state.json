@@ -1,8 +1,5 @@
 {
  "seen": [
-  "hn:50340088",
-  "lobsters:qvdatp",
-  "hn:50341174",
   "hn:50341462",
   "hn:50341502",
   "hn:50341616",
@@ -2999,18 +2996,21 @@
   "gh:physicsdolphin/nv-uefi-unlocker",
   "tg:hacker_news_feed/135369",
   "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-  "cf46gGKbwavDdPVbZDftnc"
+  "cf46gGKbwavDdPVbZDftnc",
+  "SZRn5EJAvHfX3pUuVqazMK",
+  "e4Lty3tcpDkQLPmy7B3gu6",
+  "https://www.techspot.com/news/115155-anthropic-openai-google-meta-post-200000-jobs-win.html"
  ],
  "posted": {
   "viral": 1254,
-  "editorial": 1255
+  "editorial": 1256
  },
  "recent_labels": [
-  "TechRadar",
   "Hacker News",
   "GitHub Trending",
   "Hacker News Feed",
-  "The Hacker News"
+  "The Hacker News",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5705,25 +5705,22 @@
     "MOBILE"
    ],
    "at": "2026-12-30T17:05:46.330828+00:00"
+  },
+  {
+   "title": "استخدام مدیران روابط عمومی برای کاهش مخالفت‌ها با مراکز داده هوش مصنوعی",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.43165,
+   "topics": [
+    "AI",
+    "CLOUD"
+   ],
+   "at": "2026-12-30T18:05:29.260016+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "demand",
-    "hdd",
-    "next",
-    "prices",
-    "raising",
-    "seagate",
-    "sold",
-    "supply",
-    "test",
-    "years"
-   ],
-   "at": "2026-12-13T04:05:04.255836+00:00",
-   "url": "tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
-  },
   {
    "sig": [
     "6.3",
@@ -11104,33 +11101,42 @@
    ],
    "at": "2026-12-30T17:05:46.330828+00:00",
    "url": "thehackernews.com/2026/12/thousands-of-iphones-infected-with"
+  },
+  {
+   "sig": [
+    "anthropic",
+    "areas",
+    "big",
+    "centers",
+    "community",
+    "companies",
+    "data",
+    "giants",
+    "google",
+    "huge",
+    "jobs",
+    "local",
+    "look",
+    "manager",
+    "managers",
+    "meta",
+    "near",
+    "offer",
+    "offering",
+    "offers",
+    "openai",
+    "post",
+    "residents",
+    "salaries",
+    "tech",
+    "win",
+    "year"
+   ],
+   "at": "2026-12-30T18:05:29.260016+00:00",
+   "url": "tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums"
   }
  ],
  "snapshots": {
-  "hn:51019239": [
-   162,
-   "2026-12-23T17:53:59.213919+00:00"
-  ],
-  "hn:51019090": [
-   164,
-   "2026-12-23T17:53:59.213919+00:00"
-  ],
-  "tg:hacker_news_feed/135121": [
-   165,
-   "2026-12-23T17:53:59.213919+00:00"
-  ],
-  "gh:twbs/bootstrap": [
-   310,
-   "2026-12-23T17:53:59.213919+00:00"
-  ],
-  "gh:Jakubantalik/transitions.dev": [
-   495,
-   "2026-12-23T17:53:59.213919+00:00"
-  ],
-  "hn:51022760": [
-   515,
-   "2026-12-23T17:53:59.213919+00:00"
-  ],
   "hn:51022703": [
    657,
    "2026-12-23T17:53:59.213919+00:00"
@@ -13427,22 +13433,6 @@
    157,
    "2026-12-30T15:54:22.161532+00:00"
   ],
-  "gh:yushui2022/Moltskin-Browser": [
-   600,
-   "2026-12-30T16:54:49.145172+00:00"
-  ],
-  "gh:thisnick/agent-wechat": [
-   978,
-   "2026-12-30T16:54:49.145172+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   626,
-   "2026-12-30T16:54:49.145172+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   1077,
-   "2026-12-30T16:54:49.145172+00:00"
-  ],
   "tg:hacker_news_feed/135359": [
    155,
    "2026-12-30T16:54:49.145172+00:00"
@@ -13451,61 +13441,101 @@
    364,
    "2026-12-30T16:54:49.145172+00:00"
   ],
-  "tg:hacker_news_feed/135362": [
-   162,
-   "2026-12-30T16:54:49.145172+00:00"
-  ],
-  "tg:hacker_news_feed/135363": [
-   157,
-   "2026-12-30T16:54:49.145172+00:00"
-  ],
-  "hn:51115743": [
-   344,
-   "2026-12-30T16:54:49.145172+00:00"
-  ],
-  "tg:hacker_news_feed/135365": [
-   167,
-   "2026-12-30T16:54:49.145172+00:00"
-  ],
-  "hn:51115843": [
-   263,
-   "2026-12-30T16:54:49.145172+00:00"
-  ],
   "hn:51114644": [
    221,
    "2026-12-30T16:54:49.145172+00:00"
   ],
+  "gh:yushui2022/Moltskin-Browser": [
+   600,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   978,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   626,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
+  "gh:pbakaus/impeccable": [
+   1077,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
+  "tg:hacker_news_feed/135362": [
+   163,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
+  "tg:hacker_news_feed/135363": [
+   160,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
+  "hn:51115743": [
+   350,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
+  "tg:hacker_news_feed/135365": [
+   168,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
+  "hn:51115843": [
+   284,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
   "gh:coreyhaines31/marketingskills": [
-   375,
-   "2026-12-30T16:54:49.145172+00:00"
+   409,
+   "2026-12-30T17:54:15.893374+00:00"
   ],
   "tg:hacker_news_feed/135368": [
-   154,
-   "2026-12-30T16:54:49.145172+00:00"
+   156,
+   "2026-12-30T17:54:15.893374+00:00"
   ],
   "lobsters:iylyjo": [
-   48,
-   "2026-12-30T16:54:49.145172+00:00"
+   59,
+   "2026-12-30T17:54:15.893374+00:00"
   ],
   "tg:hacker_news_feed/135371": [
-   155,
-   "2026-12-30T16:54:49.145172+00:00"
+   156,
+   "2026-12-30T17:54:15.893374+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vgydq5dk2u": [
-   282,
-   "2026-12-30T16:54:49.145172+00:00"
+   327,
+   "2026-12-30T17:54:15.893374+00:00"
   ],
   "hn:51119124": [
-   266,
-   "2026-12-30T16:54:49.145172+00:00"
+   511,
+   "2026-12-30T17:54:15.893374+00:00"
   ],
   "hn:51118740": [
-   140,
-   "2026-12-30T16:54:49.145172+00:00"
+   182,
+   "2026-12-30T17:54:15.893374+00:00"
   ],
   "tg:hacker_news_feed/135372": [
-   150,
-   "2026-12-30T16:54:49.145172+00:00"
+   153,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
+  "hn:51120999": [
+   487,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
+  "hn:51120884": [
+   148,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
+  "hn:51119282": [
+   163,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
+  "hn:51117896": [
+   99,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
+  "tg:hacker_news_feed/135373": [
+   181,
+   "2026-12-30T17:54:15.893374+00:00"
+  ],
+  "tg:hacker_news_feed/135374": [
+   191,
+   "2026-12-30T17:54:15.893374+00:00"
   ]
  },
  "skips": {
@@ -13548,7 +13578,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 21,
   "Lobsters": 37,
-  "Tom's Hardware": 59,
+  "Tom's Hardware": 60,
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
@@ -13594,7 +13624,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-23T15:06:06.697859+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-29T08:04:57.115607+00:00",
+  "Tom's Hardware": "2026-12-30T18:05:29.260131+00:00",
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
@@ -13629,21 +13659,6 @@
   "Hacker News Feed": "2026-12-30T16:05:37.654084+00:00"
  },
  "posts": {
-  "233": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "LINUX",
-    "OPENSOURCE"
-   ],
-   "title": "عرضه‌ی فریم‌ور متن‌باز برای کارت‌های شبکه‌ی وای‌فای MediaTek MT7601U",
-   "url": "https://github.com/matu6968/open-mt7601u-fw",
-   "at": "2026-12-07T05:54:10.192116+00:00",
-   "votes": {},
-   "message_id": 1840,
-   "chat_id": -1004399820759
-  },
   "234": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19237,8 +19252,22 @@
    "votes": {},
    "message_id": 2242,
    "chat_id": -1004399820759
+  },
+  "633": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "CLOUD"
+   ],
+   "title": "استخدام مدیران روابط عمومی برای کاهش مخالفت‌ها با مراکز داده هوش مصنوعی",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums",
+   "at": "2026-12-30T17:54:19.116853+00:00",
+   "votes": {},
+   "message_id": 2243,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 633,
+ "next_post_id": 634,
  "last_update_id": 276814760
 }
