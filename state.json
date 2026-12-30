@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50339221",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3mzdt7me33w2r",
   "hn:50340088",
   "lobsters:qvdatp",
   "hn:50341174",
@@ -2999,18 +2997,20 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vezgkc4a2c",
   "https://www.theregister.com/a/5318595",
   "gh:physicsdolphin/nv-uefi-unlocker",
-  "tg:hacker_news_feed/135369"
+  "tg:hacker_news_feed/135369",
+  "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+  "cf46gGKbwavDdPVbZDftnc"
  ],
  "posted": {
   "viral": 1254,
-  "editorial": 1254
+  "editorial": 1255
  },
  "recent_labels": [
-  "GitHub Trending",
   "TechRadar",
   "Hacker News",
   "GitHub Trending",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5691,37 +5691,23 @@
     "SECURITY"
    ],
    "at": "2026-12-30T16:05:37.653966+00:00"
+  },
+  {
+   "title": "بدافزار P7 با پنهان‌سازی آدرس‌های سرور در تصاویر لوگو آیفون‌ها را آلوده می‌کند",
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 0.39123,
+   "topics": [
+    "SECURITY",
+    "APPLE",
+    "MOBILE"
+   ],
+   "at": "2026-12-30T17:05:46.330828+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "10-15",
-    "amodei",
-    "book",
-    "books",
-    "buy",
-    "central",
-    "cost",
-    "described",
-    "involved",
-    "lawsuit",
-    "legally",
-    "much",
-    "ongoing",
-    "openai",
-    "people",
-    "per",
-    "pricing",
-    "times-person",
-    "train",
-    "wanted",
-    "would",
-    "www.404media.co"
-   ],
-   "at": "2026-12-13T03:05:02.739005+00:00",
-   "url": "404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin"
-  },
   {
    "sig": [
     "demand",
@@ -11097,21 +11083,30 @@
    ],
    "at": "2026-12-30T16:05:37.653966+00:00",
    "url": "github.com/colombo-77/trapman"
+  },
+  {
+   "sig": [
+    "able",
+    "addresses",
+    "brand",
+    "devious",
+    "hidden",
+    "hide",
+    "images",
+    "infected",
+    "iphones",
+    "logo",
+    "logos",
+    "malware",
+    "reads",
+    "server",
+    "thousands"
+   ],
+   "at": "2026-12-30T17:05:46.330828+00:00",
+   "url": "thehackernews.com/2026/12/thousands-of-iphones-infected-with"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135126": [
-   180,
-   "2026-12-23T16:54:18.116918+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5dxnbgp3m2c": [
-   132,
-   "2026-12-23T16:54:18.116918+00:00"
-  ],
-  "gh:1jehuang/jcode": [
-   269,
-   "2026-12-23T17:53:59.213919+00:00"
-  ],
   "hn:51019239": [
    162,
    "2026-12-23T17:53:59.213919+00:00"
@@ -13420,85 +13415,97 @@
    100,
    "2026-12-30T14:54:37.764628+00:00"
   ],
-  "gh:yushui2022/Moltskin-Browser": [
-   600,
-   "2026-12-30T15:54:22.161532+00:00"
-  ],
-  "gh:thisnick/agent-wechat": [
-   978,
-   "2026-12-30T15:54:22.161532+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   626,
-   "2026-12-30T15:54:22.161532+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   1077,
-   "2026-12-30T15:54:22.161532+00:00"
-  ],
   "tg:hacker_news_feed/135357": [
    165,
-   "2026-12-30T15:54:22.161532+00:00"
-  ],
-  "tg:hacker_news_feed/135359": [
-   153,
-   "2026-12-30T15:54:22.161532+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
-   354,
    "2026-12-30T15:54:22.161532+00:00"
   ],
   "hn:51114179": [
    204,
    "2026-12-30T15:54:22.161532+00:00"
   ],
-  "tg:hacker_news_feed/135362": [
-   160,
-   "2026-12-30T15:54:22.161532+00:00"
-  ],
-  "tg:hacker_news_feed/135363": [
-   157,
-   "2026-12-30T15:54:22.161532+00:00"
-  ],
-  "hn:51115743": [
-   340,
-   "2026-12-30T15:54:22.161532+00:00"
-  ],
-  "tg:hacker_news_feed/135365": [
-   167,
-   "2026-12-30T15:54:22.161532+00:00"
-  ],
-  "hn:51115843": [
-   235,
-   "2026-12-30T15:54:22.161532+00:00"
-  ],
-  "hn:51114644": [
-   211,
-   "2026-12-30T15:54:22.161532+00:00"
-  ],
-  "gh:coreyhaines31/marketingskills": [
-   375,
-   "2026-12-30T15:54:22.161532+00:00"
-  ],
-  "tg:hacker_news_feed/135368": [
-   152,
-   "2026-12-30T15:54:22.161532+00:00"
-  ],
   "tg:hacker_news_feed/135369": [
    157,
    "2026-12-30T15:54:22.161532+00:00"
   ],
+  "gh:yushui2022/Moltskin-Browser": [
+   600,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   978,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   626,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "gh:pbakaus/impeccable": [
+   1077,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "tg:hacker_news_feed/135359": [
+   155,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5ufyqdjij24": [
+   364,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "tg:hacker_news_feed/135362": [
+   162,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "tg:hacker_news_feed/135363": [
+   157,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "hn:51115743": [
+   344,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "tg:hacker_news_feed/135365": [
+   167,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "hn:51115843": [
+   263,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "hn:51114644": [
+   221,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "gh:coreyhaines31/marketingskills": [
+   375,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "tg:hacker_news_feed/135368": [
+   154,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
   "lobsters:iylyjo": [
-   34,
-   "2026-12-30T15:54:22.161532+00:00"
+   48,
+   "2026-12-30T16:54:49.145172+00:00"
   ],
   "tg:hacker_news_feed/135371": [
-   150,
-   "2026-12-30T15:54:22.161532+00:00"
+   155,
+   "2026-12-30T16:54:49.145172+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vgydq5dk2u": [
-   153,
-   "2026-12-30T15:54:22.161532+00:00"
+   282,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "hn:51119124": [
+   266,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "hn:51118740": [
+   140,
+   "2026-12-30T16:54:49.145172+00:00"
+  ],
+  "tg:hacker_news_feed/135372": [
+   150,
+   "2026-12-30T16:54:49.145172+00:00"
   ]
  },
  "skips": {
@@ -13547,7 +13554,7 @@
   "EFF": 4,
   "Hacker News": 276,
   "TechSpot": 31,
-  "The Hacker News": 55,
+  "The Hacker News": 56,
   "Latent Space": 8,
   "InfoQ": 23,
   "The Register": 37,
@@ -13593,7 +13600,7 @@
   "EFF": "2026-12-23T03:10:21.961365+00:00",
   "Hacker News": "2026-12-30T14:05:04.403118+00:00",
   "TechSpot": "2026-12-30T11:05:50.924807+00:00",
-  "The Hacker News": "2026-12-29T09:05:16.044831+00:00",
+  "The Hacker News": "2026-12-30T17:05:46.330950+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-27T07:05:38.593199+00:00",
   "The Register": "2026-12-29T10:05:07.112602+00:00",
@@ -13622,20 +13629,6 @@
   "Hacker News Feed": "2026-12-30T16:05:37.654084+00:00"
  },
  "posts": {
-  "232": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "PYTHON"
-   ],
-   "title": "معرفی ابزار icm-architect برای سازمان‌دهی ساختار پروژه‌های هوش مصنوعی",
-   "url": "https://github.com/RinDig/icm-architect",
-   "at": "2026-12-07T04:54:03.609311+00:00",
-   "votes": {},
-   "message_id": 1839,
-   "chat_id": -1004399820759
-  },
   "233": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19229,8 +19222,23 @@
    "votes": {},
    "message_id": 2241,
    "chat_id": -1004399820759
+  },
+  "632": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "APPLE",
+    "MOBILE"
+   ],
+   "title": "بدافزار P7 با پنهان‌سازی آدرس‌های سرور در تصاویر لوگو آیفون‌ها را آلوده می‌کند",
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "at": "2026-12-30T16:54:52.757226+00:00",
+   "votes": {},
+   "message_id": 2242,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 632,
+ "next_post_id": 633,
  "last_update_id": 276814760
 }
