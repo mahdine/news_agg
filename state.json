@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.techspot.com/news/114414-apple-warning-iphone-users-110-countries-about-mercenary.html",
-  "https://9to5mac.com/?p=1077118",
-  "lobsters:s1btqo",
   "hn:50344224",
   "https://tech.slashdot.org/story/26/11/02/2047236/snap-reaches-settlement-in-social-media-addiction-lawsuit-ahead-of-trial?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.engadget.com/2304464/snap-settles-social-media-addiction-lawsuit-to-avoid-trial/",
@@ -2999,18 +2996,21 @@
   "1488251",
   "RnvmbMwvFciFdi5TwF4vkB",
   "tg:hacker_news_feed/135401",
-  "hn:51130327"
+  "hn:51130327",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5xrclcwpm2h",
+  "g7bbcQH57Rah8HxvEWtFGQ",
+  "https://www.phoronix.com/review/nvidia-nouveau-eoy2026"
  ],
  "posted": {
   "viral": 1260,
-  "editorial": 1262
+  "editorial": 1263
  },
  "recent_labels": [
-  "Hacker News Feed",
   "9to5Mac",
   "SecurityWeek",
   "ZDNet",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5874,25 +5874,23 @@
     "CHATBOT"
    ],
    "at": "2026-12-31T13:04:54.871166+00:00"
+  },
+  {
+   "title": "افزایش کارایی درایور متن‌باز Nouveau برای کارت‌های گرافیک Nvidia",
+   "url": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.35826,
+   "topics": [
+    "TECH",
+    "LINUX",
+    "OPENSOURCE"
+   ],
+   "at": "2026-12-31T14:04:52.971828+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "experiment",
-    "lets",
-    "linux",
-    "macos",
-    "pro",
-    "risking",
-    "vmware",
-    "windows",
-    "without",
-    "workstation"
-   ],
-   "at": "2026-12-13T17:04:55.224182+00:00",
-   "url": "techspot.com/downloads/189-vmware-workstation-for-windows"
-  },
   {
    "sig": [
     "cyberattacks",
@@ -11242,21 +11240,31 @@
    ],
    "at": "2026-12-31T13:04:54.871166+00:00",
    "url": "tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+  },
+  {
+   "sig": [
+    "around",
+    "binary",
+    "bump",
+    "driver",
+    "gamers",
+    "linux",
+    "news",
+    "nouveau",
+    "nvidia",
+    "nvk",
+    "open-source",
+    "performance",
+    "reaches",
+    "speed",
+    "welcome",
+    "year-on-year"
+   ],
+   "at": "2026-12-31T14:04:52.971828+00:00",
+   "url": "tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135155": [
-   172,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "hn:51034855": [
-   163,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "hn:51034783": [
-   405,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
   "hn:51035653": [
    287,
    "2026-12-24T17:54:01.545850+00:00"
@@ -13545,105 +13553,117 @@
    26,
    "2026-12-31T11:54:06.292929+00:00"
   ],
-  "gh:shinyobjectz/raea": [
-   1489,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "tg:hacker_news_feed/135389": [
-   197,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "tg:hacker_news_feed/135390": [
-   153,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "tg:hacker_news_feed/135392": [
-   160,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "tg:hacker_news_feed/135393": [
-   181,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "tg:hacker_news_feed/135394": [
-   151,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
-   27,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "tg:hacker_news_feed/135396": [
-   155,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "hn:51129195": [
-   516,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "tg:hacker_news_feed/135398": [
-   154,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "hn:51129875": [
-   207,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "tg:hacker_news_feed/135399": [
-   159,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "hn:51130763": [
-   353,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
   "hn:51130327": [
    668,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "hn:51129748": [
-   102,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   178,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "gh:bytedance/deer-flow": [
-   329,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "gh:OpenBMB/MiniCPM-o": [
-   208,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5xgro2eys2a": [
-   12,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "hn:51129845": [
-   98,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "hn:51129807": [
-   138,
-   "2026-12-31T12:54:01.148837+00:00"
-  ],
-  "hn:51127867": [
-   65,
    "2026-12-31T12:54:01.148837+00:00"
   ],
   "tg:hacker_news_feed/135401": [
    156,
    "2026-12-31T12:54:01.148837+00:00"
   ],
+  "gh:shinyobjectz/raea": [
+   1489,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "tg:hacker_news_feed/135389": [
+   199,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "tg:hacker_news_feed/135390": [
+   154,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "tg:hacker_news_feed/135392": [
+   160,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "tg:hacker_news_feed/135393": [
+   182,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "tg:hacker_news_feed/135394": [
+   151,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
+   29,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "tg:hacker_news_feed/135396": [
+   156,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "hn:51129195": [
+   570,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "tg:hacker_news_feed/135398": [
+   156,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "hn:51129875": [
+   238,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "tg:hacker_news_feed/135399": [
+   161,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "hn:51130763": [
+   492,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "hn:51129748": [
+   102,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   178,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "gh:bytedance/deer-flow": [
+   329,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "gh:OpenBMB/MiniCPM-o": [
+   208,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5xgro2eys2a": [
+   13,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "hn:51129845": [
+   137,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "hn:51129807": [
+   191,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "hn:51127867": [
+   73,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
   "hn:51131263": [
-   89,
-   "2026-12-31T12:54:01.148837+00:00"
+   138,
+   "2026-12-31T13:53:59.041771+00:00"
   ],
   "tg:hacker_news_feed/135403": [
-   154,
-   "2026-12-31T12:54:01.148837+00:00"
+   165,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "hn:51130541": [
+   171,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "lobsters:0fidy2": [
+   33,
+   "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5xrclcwpm2h": [
+   157,
+   "2026-12-31T13:53:59.041771+00:00"
   ]
  },
  "skips": {
@@ -13654,7 +13674,7 @@
   "Lobsters": 11,
   "Hacker News": 98,
   "The Next Web": 2,
-  "404 Media": 45,
+  "404 Media": 46,
   "Emily M. Bender": 13,
   "Simon Willison": 4,
   "Xe Iaso": 10,
@@ -13686,7 +13706,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 21,
   "Lobsters": 37,
-  "Tom's Hardware": 60,
+  "Tom's Hardware": 61,
   "ZDNet": 9,
   "9to5Mac": 29,
   "EFF": 4,
@@ -13732,7 +13752,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-23T15:06:06.697859+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-30T18:05:29.260131+00:00",
+  "Tom's Hardware": "2026-12-31T14:04:52.971929+00:00",
   "ZDNet": "2026-12-31T12:05:01.870101+00:00",
   "9to5Mac": "2026-12-31T10:05:15.470452+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
@@ -13767,21 +13787,6 @@
   "Hacker News Feed": "2026-12-31T13:04:54.871315+00:00"
  },
  "posts": {
-  "246": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "LINUX",
-    "VULNERABILITY"
-   ],
-   "title": "شناسایی حفره امنیتی در هسته لینوکس برای ربودن پورت‌های TCP",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-   "at": "2026-12-08T01:54:08.765210+00:00",
-   "votes": {},
-   "message_id": 1853,
-   "chat_id": -1004399820759
-  },
   "247": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19370,8 +19375,23 @@
    "votes": {},
    "message_id": 2255,
    "chat_id": -1004399820759
+  },
+  "646": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "LINUX",
+    "OPENSOURCE"
+   ],
+   "title": "افزایش کارایی درایور متن‌باز Nouveau برای کارت‌های گرافیک Nvidia",
+   "url": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
+   "at": "2026-12-31T13:54:01.760529+00:00",
+   "votes": {},
+   "message_id": 2256,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 646,
+ "next_post_id": 647,
  "last_update_id": 276814760
 }
