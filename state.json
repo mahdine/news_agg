@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.engadget.com/2304464/snap-settles-social-media-addiction-lawsuit-to-avoid-trial/",
-  "TheNextWeb=bc4889855ae4d3f33938fbd0342cacaa",
-  "hn:50347683",
   "https://techcrunch.com/?p=3184353",
   "https://tech.slashdot.org/story/26/11/03/0243238/byd-sold-more-evs-last-month-than-the-us-did-all-quarter?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://thehackernews.com/2026/11/google-disrupts-13-million-device.html",
@@ -2999,18 +2996,21 @@
   "g7bbcQH57Rah8HxvEWtFGQ",
   "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
   "tg:hacker_news_feed/135405",
-  "hn:51129875"
+  "hn:51129875",
+  "https://www.techspot.com/news/115183-trump-signs-first-prediction-market-restrictions-law-banning.html",
+  "hn:51133483",
+  "gh:shinyobjectz/raea"
  ],
  "posted": {
-  "viral": 1261,
+  "viral": 1262,
   "editorial": 1263
  },
  "recent_labels": [
-  "SecurityWeek",
   "ZDNet",
   "Hacker News Feed",
   "Tom's Hardware",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5902,18 +5902,21 @@
     "PRIVACY"
    ],
    "at": "2026-12-31T15:04:51.926834+00:00"
+  },
+  {
+   "title": "موتور رندرینگ raea برای تولید محتوای گرافیکی و ویدئویی با هوش مصنوعی",
+   "url": "https://github.com/shinyobjectz/raea",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 1.24528,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2026-12-31T16:05:18.784416+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "decentralize",
-    "needs",
-    "rust"
-   ],
-   "at": "2026-12-14T02:05:17.973778+00:00",
-   "url": "jyn.dev/rust-needs-to-decentralize"
-  },
   {
    "sig": [
     "again",
@@ -11274,49 +11277,37 @@
    ],
    "at": "2026-12-31T15:04:51.926834+00:00",
    "url": "reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+  },
+  {
+   "sig": [
+    "anything",
+    "engine",
+    "games",
+    "gpu",
+    "graphics",
+    "linux",
+    "macos",
+    "motion",
+    "own",
+    "raea",
+    "render",
+    "rendered",
+    "shinyobjectz",
+    "solid",
+    "stars",
+    "tell",
+    "three.js",
+    "today",
+    "total",
+    "typescript",
+    "videos",
+    "windows"
+   ],
+   "at": "2026-12-31T16:05:18.784416+00:00",
+   "url": "github.com/shinyobjectz/raea"
   }
  ],
  "snapshots": {
-  "hn:51036911": [
-   666,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "lobsters:s0q0jc": [
-   64,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "hn:51036536": [
-   201,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "lobsters:wtxxgm": [
-   27,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "tg:hacker_news_feed/135170": [
-   153,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "tg:hacker_news_feed/135162": [
-   169,
-   "2026-12-25T01:54:13.483418+00:00"
-  ],
-  "tg:hacker_news_feed/135163": [
-   191,
-   "2026-12-25T01:54:13.483418+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5gd7si5pj2p": [
-   191,
-   "2026-12-25T01:54:13.483418+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5gcf6p4222z": [
-   66,
-   "2026-12-25T01:54:13.483418+00:00"
-  ],
-  "hn:51043296": [
-   244,
-   "2026-12-25T01:54:13.483418+00:00"
-  ],
   "tg:hacker_news_feed/135180": [
    153,
    "2026-12-25T01:54:13.483418+00:00"
@@ -13569,10 +13560,6 @@
    157,
    "2026-12-31T13:53:59.041771+00:00"
   ],
-  "gh:shinyobjectz/raea": [
-   430,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
   "tg:hacker_news_feed/135390": [
    154,
    "2026-12-31T14:53:58.219607+00:00"
@@ -13581,101 +13568,145 @@
    160,
    "2026-12-31T14:53:58.219607+00:00"
   ],
-  "tg:hacker_news_feed/135393": [
-   182,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "tg:hacker_news_feed/135394": [
-   151,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
-   30,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "tg:hacker_news_feed/135396": [
-   157,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "hn:51129195": [
-   621,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "tg:hacker_news_feed/135398": [
-   156,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
   "hn:51129875": [
    285,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "tg:hacker_news_feed/135399": [
-   162,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "hn:51130763": [
-   593,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "hn:51129748": [
-   104,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   178,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "gh:bytedance/deer-flow": [
-   329,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "gh:OpenBMB/MiniCPM-o": [
-   208,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5xgro2eys2a": [
-   13,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "hn:51129845": [
-   162,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "hn:51129807": [
-   235,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "hn:51131263": [
-   172,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "tg:hacker_news_feed/135403": [
-   169,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "hn:51130541": [
-   221,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "lobsters:0fidy2": [
-   37,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "hn:51131916": [
-   547,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "hn:51131794": [
-   181,
-   "2026-12-31T14:53:58.219607+00:00"
-  ],
-  "hn:51130664": [
-   98,
    "2026-12-31T14:53:58.219607+00:00"
   ],
   "tg:hacker_news_feed/135405": [
    158,
    "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "gh:shinyobjectz/raea": [
+   430,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "tg:hacker_news_feed/135393": [
+   184,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "tg:hacker_news_feed/135394": [
+   151,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
+   30,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "tg:hacker_news_feed/135396": [
+   158,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "hn:51129195": [
+   664,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "tg:hacker_news_feed/135398": [
+   157,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "tg:hacker_news_feed/135399": [
+   163,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "hn:51130763": [
+   672,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "hn:51129748": [
+   106,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   178,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "gh:bytedance/deer-flow": [
+   403,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "gh:OpenBMB/MiniCPM-o": [
+   208,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5xgro2eys2a": [
+   14,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "hn:51129845": [
+   181,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "hn:51129807": [
+   280,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "hn:51131263": [
+   205,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "tg:hacker_news_feed/135403": [
+   171,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "hn:51130541": [
+   241,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "lobsters:0fidy2": [
+   42,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "hn:51131916": [
+   839,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "hn:51131794": [
+   257,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "hn:51130664": [
+   107,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "hn:51133672": [
+   378,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "hn:51133483": [
+   113,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "hn:51132881": [
+   116,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "hn:51132740": [
+   180,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "lobsters:xgv2np": [
+   26,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "tg:hacker_news_feed/135407": [
+   156,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "tg:hacker_news_feed/135408": [
+   161,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "tg:hacker_news_feed/135409": [
+   152,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "tg:hacker_news_feed/135410": [
+   163,
+   "2026-12-31T15:54:21.307723+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5xwoe2kqc2u": [
+   152,
+   "2026-12-31T15:54:21.307723+00:00"
   ]
  },
  "skips": {
@@ -13698,7 +13729,7 @@
   "The Register": 16,
   "Google AI": 1,
   "Neowin": 3,
-  "TechSpot": 2,
+  "TechSpot": 3,
   "9to5Mac": 12,
   "Engadget": 6,
   "antirez": 2,
@@ -13749,7 +13780,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 67,
+  "GitHub Trending": 68,
   "Hacker News Feed": 168
  },
  "last_post": {
@@ -13795,24 +13826,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-31T06:05:42.575044+00:00",
+  "GitHub Trending": "2026-12-31T16:05:18.784526+00:00",
   "Hacker News Feed": "2026-12-31T15:04:51.926952+00:00"
  },
  "posts": {
-  "248": {
-   "label": "Lobsters",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "RUST"
-   ],
-   "title": "استفاده از زبان C و اسمبلی برای رمزنگاری دیگر توجیه‌پذیر نیست",
-   "url": "https://kerkour.com/rust-fast-cryptography",
-   "at": "2026-12-08T03:54:17.158895+00:00",
-   "votes": {},
-   "message_id": 1855,
-   "chat_id": -1004399820759
-  },
   "249": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19402,8 +19419,21 @@
    "votes": {},
    "message_id": 2257,
    "chat_id": -1004399820759
+  },
+  "648": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "موتور رندرینگ raea برای تولید محتوای گرافیکی و ویدئویی با هوش مصنوعی",
+   "url": "https://github.com/shinyobjectz/raea",
+   "at": "2026-12-31T15:54:24.581916+00:00",
+   "votes": {},
+   "message_id": 2258,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 648,
+ "next_post_id": 649,
  "last_update_id": 276814760
 }
