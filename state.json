@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50343515",
-  "hn:50346153",
   "hn:50346164",
   "hn:50346849",
   "hn:50346981",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/135397",
   "https://9to5mac.com/?p=1092261",
   "b71c237bbe7893118b54ea9f46307185",
-  "https://9to5mac.com/?p=1092141"
+  "https://9to5mac.com/?p=1092141",
+  "tg:hacker_news_feed/135400",
+  "https://www.securityweek.com/?p=51799"
  ],
  "posted": {
   "viral": 1259,
-  "editorial": 1260
+  "editorial": 1261
  },
  "recent_labels": [
-  "GitHub Trending",
   "The Hacker News",
   "Hacker News",
   "Hacker News Feed",
-  "9to5Mac"
+  "9to5Mac",
+  "SecurityWeek"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5834,21 +5834,22 @@
     "APPLE"
    ],
    "at": "2026-12-31T10:05:15.470330+00:00"
+  },
+  {
+   "title": "مجموعه‌ای از حملات سایبری و آسیب‌پذیری‌های مهم در حوزه‌ی امنیت فناوری",
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "source": "SecurityWeek",
+   "label": "SecurityWeek",
+   "pool": "editorial",
+   "score": 0.27059,
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "at": "2026-12-31T11:05:21.805531+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "duo-like",
-    "experience",
-    "give",
-    "ipad",
-    "iphone",
-    "update"
-   ],
-   "at": "2026-12-13T14:04:53.537236+00:00",
-   "url": "engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update"
-  },
   {
    "sig": [
     "amodei",
@@ -11186,41 +11187,25 @@
    ],
    "at": "2026-12-31T10:05:15.470330+00:00",
    "url": "9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year"
+  },
+  {
+   "sig": [
+    "100k",
+    "anthropic",
+    "backdoor",
+    "cyberattacks",
+    "foils",
+    "hack",
+    "linux",
+    "news",
+    "other",
+    "starlink"
+   ],
+   "at": "2026-12-31T11:05:21.805531+00:00",
+   "url": "securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135158": [
-   158,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "tg:hacker_news_feed/135159": [
-   164,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "gh:stablyai/orca": [
-   3007,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "gh:pingdotgg/t3code": [
-   1050,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "hn:51036098": [
-   302,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "tg:hacker_news_feed/135161": [
-   162,
-   "2026-12-24T13:54:11.433073+00:00"
-  ],
-  "tg:hacker_news_feed/135149": [
-   162,
-   "2026-12-24T15:54:08.673225+00:00"
-  ],
-  "tg:hacker_news_feed/135150": [
-   182,
-   "2026-12-24T15:54:08.673225+00:00"
-  ],
   "tg:hacker_news_feed/135152": [
    158,
    "2026-12-24T15:54:08.673225+00:00"
@@ -13133,10 +13118,6 @@
    7,
    "2026-12-30T08:54:16.029647+00:00"
   ],
-  "gh:shinyobjectz/raea": [
-   295,
-   "2026-12-30T09:54:11.864640+00:00"
-  ],
   "hn:51110905": [
    1323,
    "2026-12-30T09:54:11.864640+00:00"
@@ -13497,10 +13478,6 @@
    313,
    "2026-12-31T09:54:22.328402+00:00"
   ],
-  "hn:51125868": [
-   158,
-   "2026-12-31T09:54:22.328402+00:00"
-  ],
   "hn:51125724": [
    1311,
    "2026-12-31T09:54:22.328402+00:00"
@@ -13517,77 +13494,117 @@
    151,
    "2026-12-31T09:54:22.328402+00:00"
   ],
-  "tg:hacker_news_feed/135386": [
-   181,
-   "2026-12-31T09:54:22.328402+00:00"
-  ],
-  "tg:hacker_news_feed/135387": [
-   175,
-   "2026-12-31T09:54:22.328402+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wc3pr36227": [
-   26,
-   "2026-12-31T09:54:22.328402+00:00"
-  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wb2kduis2v": [
    9,
-   "2026-12-31T09:54:22.328402+00:00"
-  ],
-  "hn:51126021": [
-   196,
-   "2026-12-31T09:54:22.328402+00:00"
-  ],
-  "tg:hacker_news_feed/135389": [
-   186,
    "2026-12-31T09:54:22.328402+00:00"
   ],
   "hn:51125610": [
    237,
    "2026-12-31T09:54:22.328402+00:00"
   ],
+  "gh:shinyobjectz/raea": [
+   1489,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
+  "hn:51125868": [
+   159,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
+  "tg:hacker_news_feed/135386": [
+   183,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
+  "tg:hacker_news_feed/135387": [
+   175,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wc3pr36227": [
+   26,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
+  "hn:51126021": [
+   199,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
+  "tg:hacker_news_feed/135389": [
+   190,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
   "tg:hacker_news_feed/135390": [
    151,
-   "2026-12-31T09:54:22.328402+00:00"
+   "2026-12-31T10:54:10.187441+00:00"
   ],
   "tg:hacker_news_feed/135392": [
-   158,
-   "2026-12-31T09:54:22.328402+00:00"
+   159,
+   "2026-12-31T10:54:10.187441+00:00"
   ],
   "lobsters:qx84tq": [
-   54,
-   "2026-12-31T09:54:22.328402+00:00"
+   64,
+   "2026-12-31T10:54:10.187441+00:00"
   ],
   "tg:hacker_news_feed/135393": [
-   177,
-   "2026-12-31T09:54:22.328402+00:00"
+   178,
+   "2026-12-31T10:54:10.187441+00:00"
   ],
   "tg:hacker_news_feed/135394": [
    151,
-   "2026-12-31T09:54:22.328402+00:00"
+   "2026-12-31T10:54:10.187441+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
-   22,
-   "2026-12-31T09:54:22.328402+00:00"
+   24,
+   "2026-12-31T10:54:10.187441+00:00"
   ],
   "tg:hacker_news_feed/135396": [
    155,
-   "2026-12-31T09:54:22.328402+00:00"
+   "2026-12-31T10:54:10.187441+00:00"
   ],
   "hn:51129195": [
-   303,
-   "2026-12-31T09:54:22.328402+00:00"
+   413,
+   "2026-12-31T10:54:10.187441+00:00"
   ],
   "tg:hacker_news_feed/135398": [
    154,
-   "2026-12-31T09:54:22.328402+00:00"
+   "2026-12-31T10:54:10.187441+00:00"
   ],
   "hn:51129875": [
-   106,
-   "2026-12-31T09:54:22.328402+00:00"
+   153,
+   "2026-12-31T10:54:10.187441+00:00"
   ],
   "tg:hacker_news_feed/135399": [
-   156,
-   "2026-12-31T09:54:22.328402+00:00"
+   159,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
+  "hn:51130763": [
+   76,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
+  "hn:51130327": [
+   144,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
+  "hn:51129748": [
+   83,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
+  "tg:hacker_news_feed/135400": [
+   175,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   178,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
+  "gh:bytedance/deer-flow": [
+   329,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
+  "gh:OpenBMB/MiniCPM-o": [
+   208,
+   "2026-12-31T10:54:10.187441+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5xgro2eys2a": [
+   9,
+   "2026-12-31T10:54:10.187441+00:00"
   ]
  },
  "skips": {
@@ -13647,7 +13664,7 @@
   "Simon Willison": 9,
   "Simon Willison RSS": 11,
   "vc.ru": 18,
-  "SecurityWeek": 19,
+  "SecurityWeek": 20,
   "Hi-Tech Mail": 55,
   "MIT Tech Review": 1,
   "Filippo Valsorda": 7,
@@ -13693,7 +13710,7 @@
   "Simon Willison": "2026-12-23T13:05:43.980666+00:00",
   "Simon Willison RSS": "2026-12-30T07:06:29.619387+00:00",
   "vc.ru": "2026-12-28T16:05:00.740097+00:00",
-  "SecurityWeek": "2026-12-30T09:05:10.182779+00:00",
+  "SecurityWeek": "2026-12-31T11:05:21.805649+00:00",
   "Hi-Tech Mail": "2026-12-28T10:05:03.153554+00:00",
   "MIT Tech Review": "2026-11-02T13:54:53.911216+00:00",
   "Filippo Valsorda": "2026-12-31T03:05:19.580277+00:00",
@@ -13711,20 +13728,6 @@
   "Hacker News Feed": "2026-12-31T09:05:16.338755+00:00"
  },
  "posts": {
-  "243": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "BREACH"
-   ],
-   "title": "افشای اطلاعات ۲۷۴ میلیون حساب کاربری در هک DoorDash",
-   "url": "https://news.ycombinator.com/item?id=50795410",
-   "at": "2026-12-07T15:54:45.214263+00:00",
-   "votes": {},
-   "message_id": 1850,
-   "chat_id": -1004399820759
-  },
   "244": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19313,8 +19316,22 @@
    "votes": {},
    "message_id": 2252,
    "chat_id": -1004399820759
+  },
+  "643": {
+   "label": "SecurityWeek",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "VULNERABILITY"
+   ],
+   "title": "مجموعه‌ای از حملات سایبری و آسیب‌پذیری‌های مهم در حوزه‌ی امنیت فناوری",
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "at": "2026-12-31T10:54:13.997340+00:00",
+   "votes": {},
+   "message_id": 2253,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 643,
+ "next_post_id": 644,
  "last_update_id": 276814760
 }
