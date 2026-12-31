@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50344222",
   "hn:50340159",
   "hn:50341736",
   "hn:50342424",
@@ -2999,18 +2998,19 @@
   "hn:51129158",
   "tg:hacker_news_feed/135395",
   "https://slashdot.org/story/26/12/29/1636241/anthropic-removes-claude-feature-that-silently-scanned-your-devices?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "hn:51128534"
+  "hn:51128534",
+  "tg:hacker_news_feed/135397"
  ],
  "posted": {
-  "viral": 1258,
+  "viral": 1259,
   "editorial": 1259
  },
  "recent_labels": [
-  "The Hacker News",
   "Hacker News Feed",
   "GitHub Trending",
   "The Hacker News",
-  "Hacker News"
+  "Hacker News",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5807,33 +5807,23 @@
     "LLM"
    ],
    "at": "2026-12-31T08:05:32.748227+00:00"
+  },
+  {
+   "title": "دسترسی به یک محیط لینوکسی ابری از طریق کلید SSH",
+   "url": "https://computerplease.dev/",
+   "source": "computerplease.dev",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.24435,
+   "topics": [
+    "PROGRAMMING",
+    "LINUX",
+    "CLOUD"
+   ],
+   "at": "2026-12-31T09:05:16.338638+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agents",
-    "ai-powered",
-    "aws",
-    "burn",
-    "cyberattacks",
-    "defenders",
-    "disrupted",
-    "frogger",
-    "giving",
-    "hacking",
-    "hours",
-    "nethack",
-    "playing",
-    "pong",
-    "respond",
-    "tetris",
-    "time",
-    "traps"
-   ],
-   "at": "2026-12-13T12:04:40.265198+00:00",
-   "url": "tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent"
-  },
   {
    "sig": [
     "agencies",
@@ -11166,17 +11156,24 @@
    ],
    "at": "2026-12-31T08:05:32.748227+00:00",
    "url": "galshaya.com/sci-fi"
+  },
+  {
+   "sig": [
+    "computer",
+    "disk",
+    "key",
+    "linux",
+    "opens",
+    "please",
+    "same",
+    "small",
+    "ssh"
+   ],
+   "at": "2026-12-31T09:05:16.338638+00:00",
+   "url": "computerplease.dev"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135146": [
-   178,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
-  "hn:51036267": [
-   171,
-   "2026-12-24T12:54:01.395541+00:00"
-  ],
   "hn:51036197": [
    263,
    "2026-12-24T12:54:01.395541+00:00"
@@ -13425,38 +13422,6 @@
    155,
    "2026-12-31T06:54:23.991789+00:00"
   ],
-  "gh:yushui2022/Moltskin-Browser": [
-   520,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "gh:thisnick/agent-wechat": [
-   1024,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   635,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "gh:coreyhaines31/marketingskills": [
-   313,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "hn:51125868": [
-   154,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "hn:51125724": [
-   1192,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "hn:51125566": [
-   205,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "hn:51125003": [
-   364,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
   "hn:51123733": [
    595,
    "2026-12-31T07:54:22.195588+00:00"
@@ -13477,30 +13442,6 @@
    150,
    "2026-12-31T07:54:22.195588+00:00"
   ],
-  "tg:hacker_news_feed/135382": [
-   152,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "tg:hacker_news_feed/135383": [
-   173,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "tg:hacker_news_feed/135384": [
-   175,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "tg:hacker_news_feed/135385": [
-   150,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "tg:hacker_news_feed/135386": [
-   180,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "tg:hacker_news_feed/135387": [
-   174,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vzybppic2c": [
    408,
    "2026-12-31T07:54:22.195588+00:00"
@@ -13509,65 +13450,129 @@
    182,
    "2026-12-31T07:54:22.195588+00:00"
   ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wc3pr36227": [
-   26,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wb2kduis2v": [
-   9,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5vyzv4whk2w": [
    39,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "hn:51126021": [
-   192,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "tg:hacker_news_feed/135389": [
-   177,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "hn:51125610": [
-   202,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "tg:hacker_news_feed/135390": [
-   151,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "tg:hacker_news_feed/135392": [
-   156,
-   "2026-12-31T07:54:22.195588+00:00"
-  ],
-  "lobsters:qx84tq": [
-   42,
    "2026-12-31T07:54:22.195588+00:00"
   ],
   "hn:51128534": [
    235,
    "2026-12-31T07:54:22.195588+00:00"
   ],
+  "gh:yushui2022/Moltskin-Browser": [
+   520,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   1024,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   635,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "gh:coreyhaines31/marketingskills": [
+   313,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "hn:51125868": [
+   154,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "hn:51125724": [
+   1246,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "hn:51125566": [
+   208,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "hn:51125003": [
+   369,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "tg:hacker_news_feed/135382": [
+   152,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "tg:hacker_news_feed/135383": [
+   175,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "tg:hacker_news_feed/135384": [
+   175,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "tg:hacker_news_feed/135385": [
+   150,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "tg:hacker_news_feed/135386": [
+   180,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "tg:hacker_news_feed/135387": [
+   175,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wc3pr36227": [
+   26,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wb2kduis2v": [
+   9,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "hn:51126021": [
+   194,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "tg:hacker_news_feed/135389": [
+   183,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "hn:51125610": [
+   219,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "tg:hacker_news_feed/135390": [
+   151,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "tg:hacker_news_feed/135392": [
+   158,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "lobsters:qx84tq": [
+   49,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
   "tg:hacker_news_feed/135393": [
-   173,
-   "2026-12-31T07:54:22.195588+00:00"
+   177,
+   "2026-12-31T08:54:24.943773+00:00"
   ],
   "tg:hacker_news_feed/135394": [
    151,
-   "2026-12-31T07:54:22.195588+00:00"
+   "2026-12-31T08:54:24.943773+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
-   14,
-   "2026-12-31T07:54:22.195588+00:00"
+   21,
+   "2026-12-31T08:54:24.943773+00:00"
   ],
   "tg:hacker_news_feed/135396": [
    155,
-   "2026-12-31T07:54:22.195588+00:00"
+   "2026-12-31T08:54:24.943773+00:00"
   ],
   "tg:hacker_news_feed/135397": [
    158,
-   "2026-12-31T07:54:22.195588+00:00"
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "hn:51129195": [
+   184,
+   "2026-12-31T08:54:24.943773+00:00"
+  ],
+  "tg:hacker_news_feed/135398": [
+   153,
+   "2026-12-31T08:54:24.943773+00:00"
   ]
  },
  "skips": {
@@ -13642,7 +13647,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 67,
-  "Hacker News Feed": 165
+  "Hacker News Feed": 166
  },
  "last_post": {
   "Engadget": "2026-12-29T18:05:21.767777+00:00",
@@ -13688,26 +13693,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-31T06:05:42.575044+00:00",
-  "Hacker News Feed": "2026-12-31T04:55:03.334307+00:00"
+  "Hacker News Feed": "2026-12-31T09:05:16.338755+00:00"
  },
  "posts": {
-  "241": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "RUST",
-    "OPENSOURCE",
-    "LINUX",
-    "WINDOWS"
-   ],
-   "title": "معرفی کلاینت ایمیل سبک و بومی Flectar Mail",
-   "url": "https://github.com/flectar/mail",
-   "at": "2026-12-07T13:58:11.121561+00:00",
-   "votes": {},
-   "message_id": 1848,
-   "chat_id": -1004399820759
-  },
   "242": {
    "label": "Lobsters",
    "pool": "viral",
@@ -19296,8 +19284,23 @@
    "votes": {},
    "message_id": 2250,
    "chat_id": -1004399820759
+  },
+  "641": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING",
+    "LINUX",
+    "CLOUD"
+   ],
+   "title": "دسترسی به یک محیط لینوکسی ابری از طریق کلید SSH",
+   "url": "https://computerplease.dev/",
+   "at": "2026-12-31T08:54:26.063168+00:00",
+   "votes": {},
+   "message_id": 2251,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 641,
+ "next_post_id": 642,
  "last_update_id": 276814760
 }
