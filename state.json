@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50344224",
-  "https://tech.slashdot.org/story/26/11/02/2047236/snap-reaches-settlement-in-social-media-addiction-lawsuit-ahead-of-trial?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.engadget.com/2304464/snap-settles-social-media-addiction-lawsuit-to-avoid-trial/",
   "TheNextWeb=bc4889855ae4d3f33938fbd0342cacaa",
   "hn:50347683",
@@ -2999,18 +2997,20 @@
   "hn:51130327",
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5xrclcwpm2h",
   "g7bbcQH57Rah8HxvEWtFGQ",
-  "https://www.phoronix.com/review/nvidia-nouveau-eoy2026"
+  "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+  "tg:hacker_news_feed/135405",
+  "hn:51129875"
  ],
  "posted": {
-  "viral": 1260,
+  "viral": 1261,
   "editorial": 1263
  },
  "recent_labels": [
-  "9to5Mac",
   "SecurityWeek",
   "ZDNet",
   "Hacker News Feed",
-  "Tom's Hardware"
+  "Tom's Hardware",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5888,24 +5888,23 @@
     "OPENSOURCE"
    ],
    "at": "2026-12-31T14:04:52.971828+00:00"
+  },
+  {
+   "title": "قانون جدید کالیفرنیا برای اجباری‌سازی واترمارک در ابزارهای هوش مصنوعی",
+   "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+   "source": "Reclaim The Net: Free Speech, Privacy, Digital Rights",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.41948,
+   "topics": [
+    "AI",
+    "LLM",
+    "PRIVACY"
+   ],
+   "at": "2026-12-31T15:04:51.926834+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "cyberattacks",
-    "derailed",
-    "found",
-    "games",
-    "hinder",
-    "like",
-    "researchers",
-    "tetris",
-    "video"
-   ],
-   "at": "2026-12-13T18:04:46.455175+00:00",
-   "url": "theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-  },
   {
    "sig": [
     "decentralize",
@@ -11262,25 +11261,22 @@
    ],
    "at": "2026-12-31T14:04:52.971828+00:00",
    "url": "tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers"
+  },
+  {
+   "sig": [
+    "california",
+    "free",
+    "outlaws",
+    "pictures",
+    "tag",
+    "tools",
+    "won"
+   ],
+   "at": "2026-12-31T15:04:51.926834+00:00",
+   "url": "reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
   }
  ],
  "snapshots": {
-  "hn:51035653": [
-   287,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "hn:51034426": [
-   183,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "lobsters:w6ry5b": [
-   39,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "hn:51035998": [
-   266,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
   "hn:51036911": [
    666,
    "2026-12-24T17:54:01.545850+00:00"
@@ -13561,109 +13557,125 @@
    156,
    "2026-12-31T12:54:01.148837+00:00"
   ],
-  "gh:shinyobjectz/raea": [
-   1489,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
   "tg:hacker_news_feed/135389": [
    199,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "tg:hacker_news_feed/135390": [
-   154,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "tg:hacker_news_feed/135392": [
-   160,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "tg:hacker_news_feed/135393": [
-   182,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "tg:hacker_news_feed/135394": [
-   151,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
-   29,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "tg:hacker_news_feed/135396": [
-   156,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "hn:51129195": [
-   570,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "tg:hacker_news_feed/135398": [
-   156,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "hn:51129875": [
-   238,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "tg:hacker_news_feed/135399": [
-   161,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "hn:51130763": [
-   492,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "hn:51129748": [
-   102,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   178,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "gh:bytedance/deer-flow": [
-   329,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "gh:OpenBMB/MiniCPM-o": [
-   208,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5xgro2eys2a": [
-   13,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "hn:51129845": [
-   137,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "hn:51129807": [
-   191,
    "2026-12-31T13:53:59.041771+00:00"
   ],
   "hn:51127867": [
    73,
    "2026-12-31T13:53:59.041771+00:00"
   ],
-  "hn:51131263": [
-   138,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "tg:hacker_news_feed/135403": [
-   165,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "hn:51130541": [
-   171,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
-  "lobsters:0fidy2": [
-   33,
-   "2026-12-31T13:53:59.041771+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5xrclcwpm2h": [
    157,
    "2026-12-31T13:53:59.041771+00:00"
+  ],
+  "gh:shinyobjectz/raea": [
+   430,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "tg:hacker_news_feed/135390": [
+   154,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "tg:hacker_news_feed/135392": [
+   160,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "tg:hacker_news_feed/135393": [
+   182,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "tg:hacker_news_feed/135394": [
+   151,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
+   30,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "tg:hacker_news_feed/135396": [
+   157,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "hn:51129195": [
+   621,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "tg:hacker_news_feed/135398": [
+   156,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "hn:51129875": [
+   285,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "tg:hacker_news_feed/135399": [
+   162,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "hn:51130763": [
+   593,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "hn:51129748": [
+   104,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   178,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "gh:bytedance/deer-flow": [
+   329,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "gh:OpenBMB/MiniCPM-o": [
+   208,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5xgro2eys2a": [
+   13,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "hn:51129845": [
+   162,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "hn:51129807": [
+   235,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "hn:51131263": [
+   172,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "tg:hacker_news_feed/135403": [
+   169,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "hn:51130541": [
+   221,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "lobsters:0fidy2": [
+   37,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "hn:51131916": [
+   547,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "hn:51131794": [
+   181,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "hn:51130664": [
+   98,
+   "2026-12-31T14:53:58.219607+00:00"
+  ],
+  "tg:hacker_news_feed/135405": [
+   158,
+   "2026-12-31T14:53:58.219607+00:00"
   ]
  },
  "skips": {
@@ -13738,7 +13750,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 67,
-  "Hacker News Feed": 167
+  "Hacker News Feed": 168
  },
  "last_post": {
   "Engadget": "2026-12-29T18:05:21.767777+00:00",
@@ -13784,24 +13796,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-31T06:05:42.575044+00:00",
-  "Hacker News Feed": "2026-12-31T13:04:54.871315+00:00"
+  "Hacker News Feed": "2026-12-31T15:04:51.926952+00:00"
  },
  "posts": {
-  "247": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "LINUX",
-    "VULNERABILITY"
-   ],
-   "title": "آسیب‌پذیری ۲۱ ساله در هسته لینوکس و دور زدن فایروال‌های IPv6",
-   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-   "at": "2026-12-08T02:56:04.687263+00:00",
-   "votes": {},
-   "message_id": 1854,
-   "chat_id": -1004399820759
-  },
   "248": {
    "label": "Lobsters",
    "pool": "viral",
@@ -19390,8 +19387,23 @@
    "votes": {},
    "message_id": 2256,
    "chat_id": -1004399820759
+  },
+  "647": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM",
+    "PRIVACY"
+   ],
+   "title": "قانون جدید کالیفرنیا برای اجباری‌سازی واترمارک در ابزارهای هوش مصنوعی",
+   "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+   "at": "2026-12-31T14:53:59.708727+00:00",
+   "votes": {},
+   "message_id": 2257,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 647,
+ "next_post_id": 648,
  "last_update_id": 276814760
 }
