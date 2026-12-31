@@ -1,6 +1,5 @@
 {
  "seen": [
-  "hn:50341334",
   "hn:50344222",
   "hn:50340159",
   "hn:50341736",
@@ -2999,18 +2998,19 @@
   "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
   "hn:51129158",
   "tg:hacker_news_feed/135395",
-  "https://slashdot.org/story/26/12/29/1636241/anthropic-removes-claude-feature-that-silently-scanned-your-devices?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+  "https://slashdot.org/story/26/12/29/1636241/anthropic-removes-claude-feature-that-silently-scanned-your-devices?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "hn:51128534"
  ],
  "posted": {
-  "viral": 1257,
+  "viral": 1258,
   "editorial": 1259
  },
  "recent_labels": [
-  "Filippo Valsorda",
   "The Hacker News",
   "Hacker News Feed",
   "GitHub Trending",
-  "The Hacker News"
+  "The Hacker News",
+  "Hacker News"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5794,36 +5794,22 @@
     "PRIVACY"
    ],
    "at": "2026-12-31T07:05:34.859323+00:00"
+  },
+  {
+   "title": "تغییرات ملموس هوش مصنوعی در زندگی روزمره و فرآیند خلاقیت",
+   "url": "https://galshaya.com/sci-fi",
+   "source": "galshaya.com",
+   "label": "Hacker News",
+   "pool": "viral",
+   "score": 0.30929,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2026-12-31T08:05:32.748227+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agent",
-    "agents",
-    "anyone",
-    "computer",
-    "framework",
-    "fully",
-    "highly",
-    "mervinpraison",
-    "offline",
-    "open-source",
-    "own",
-    "praisonai",
-    "private",
-    "python",
-    "regulated",
-    "runs",
-    "stars",
-    "teams",
-    "today",
-    "total",
-    "wants"
-   ],
-   "at": "2026-12-13T11:05:14.084995+00:00",
-   "url": "github.com/mervinpraison/praisonai"
-  },
   {
    "sig": [
     "agents",
@@ -11169,17 +11155,20 @@
    ],
    "at": "2026-12-31T07:05:34.859323+00:00",
    "url": "thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop"
+  },
+  {
+   "sig": [
+    "live",
+    "movie",
+    "poorly",
+    "sci-fi",
+    "written"
+   ],
+   "at": "2026-12-31T08:05:32.748227+00:00",
+   "url": "galshaya.com/sci-fi"
   }
  ],
  "snapshots": {
-  "hn:51031390": [
-   163,
-   "2026-12-24T11:53:59.398536+00:00"
-  ],
-  "tg:hacker_news_feed/135156": [
-   153,
-   "2026-12-24T11:53:59.398536+00:00"
-  ],
   "tg:hacker_news_feed/135146": [
    178,
    "2026-12-24T12:54:01.395541+00:00"
@@ -13392,46 +13381,6 @@
    179,
    "2026-12-31T05:54:45.199789+00:00"
   ],
-  "gh:yushui2022/Moltskin-Browser": [
-   520,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "gh:thisnick/agent-wechat": [
-   1024,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   635,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "gh:coreyhaines31/marketingskills": [
-   313,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "hn:51125868": [
-   152,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "hn:51125724": [
-   1124,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "hn:51125566": [
-   200,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "hn:51125003": [
-   360,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "hn:51123733": [
-   592,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "hn:51123718": [
-   680,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
   "hn:51123175": [
    219,
    "2026-12-31T06:54:23.991789+00:00"
@@ -13456,121 +13405,169 @@
    200,
    "2026-12-31T06:54:23.991789+00:00"
   ],
-  "tg:hacker_news_feed/135379": [
-   192,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "tg:hacker_news_feed/135380": [
-   153,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "tg:hacker_news_feed/135381": [
-   150,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "tg:hacker_news_feed/135382": [
-   152,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "tg:hacker_news_feed/135383": [
-   173,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "tg:hacker_news_feed/135384": [
-   174,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "tg:hacker_news_feed/135385": [
-   150,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "tg:hacker_news_feed/135386": [
-   178,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "tg:hacker_news_feed/135387": [
-   173,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vzybppic2c": [
-   408,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vvvns35227": [
    363,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5vxeavfns2z": [
-   178,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wc3pr36227": [
-   26,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wb2kduis2v": [
-   9,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5vyzv4whk2w": [
-   39,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "hn:51126021": [
-   191,
    "2026-12-31T06:54:23.991789+00:00"
   ],
   "hn:51122670": [
    525,
    "2026-12-31T06:54:23.991789+00:00"
   ],
-  "tg:hacker_news_feed/135389": [
-   170,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "hn:51125610": [
-   188,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
   "hn:51122603": [
    145,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "tg:hacker_news_feed/135390": [
-   151,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "tg:hacker_news_feed/135392": [
-   156,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "lobsters:qx84tq": [
-   40,
    "2026-12-31T06:54:23.991789+00:00"
   ],
   "hn:51129158": [
    220,
    "2026-12-31T06:54:23.991789+00:00"
   ],
-  "hn:51128534": [
-   175,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "tg:hacker_news_feed/135393": [
-   169,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
-  "tg:hacker_news_feed/135394": [
-   151,
-   "2026-12-31T06:54:23.991789+00:00"
-  ],
   "tg:hacker_news_feed/135395": [
    155,
    "2026-12-31T06:54:23.991789+00:00"
   ],
+  "gh:yushui2022/Moltskin-Browser": [
+   520,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   1024,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   635,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "gh:coreyhaines31/marketingskills": [
+   313,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "hn:51125868": [
+   154,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "hn:51125724": [
+   1192,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "hn:51125566": [
+   205,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "hn:51125003": [
+   364,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "hn:51123733": [
+   595,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "hn:51123718": [
+   697,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135379": [
+   192,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135380": [
+   153,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135381": [
+   150,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135382": [
+   152,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135383": [
+   173,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135384": [
+   175,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135385": [
+   150,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135386": [
+   180,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135387": [
+   174,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vzybppic2c": [
+   408,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5vxeavfns2z": [
+   182,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wc3pr36227": [
+   26,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wb2kduis2v": [
+   9,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5vyzv4whk2w": [
+   39,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "hn:51126021": [
+   192,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135389": [
+   177,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "hn:51125610": [
+   202,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135390": [
+   151,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135392": [
+   156,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "lobsters:qx84tq": [
+   42,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "hn:51128534": [
+   235,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135393": [
+   173,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135394": [
+   151,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
-   7,
-   "2026-12-31T06:54:23.991789+00:00"
+   14,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135396": [
+   155,
+   "2026-12-31T07:54:22.195588+00:00"
+  ],
+  "tg:hacker_news_feed/135397": [
+   158,
+   "2026-12-31T07:54:22.195588+00:00"
   ]
  },
  "skips": {
@@ -13617,7 +13614,7 @@
   "ZDNet": 8,
   "9to5Mac": 28,
   "EFF": 4,
-  "Hacker News": 276,
+  "Hacker News": 277,
   "TechSpot": 31,
   "The Hacker News": 58,
   "Latent Space": 8,
@@ -13663,7 +13660,7 @@
   "ZDNet": "2026-12-20T15:04:55.229342+00:00",
   "9to5Mac": "2026-12-24T07:05:24.307781+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
-  "Hacker News": "2026-12-30T14:05:04.403118+00:00",
+  "Hacker News": "2026-12-31T08:05:32.748351+00:00",
   "TechSpot": "2026-12-30T11:05:50.924807+00:00",
   "The Hacker News": "2026-12-31T07:05:34.859446+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
@@ -13694,20 +13691,6 @@
   "Hacker News Feed": "2026-12-31T04:55:03.334307+00:00"
  },
  "posts": {
-  "240": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "NETWORK",
-    "PYTHON"
-   ],
-   "title": "راه‌اندازی ارتباط سه کیلومتری با فناوری LoRa و ESP32",
-   "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-   "at": "2026-12-07T12:54:03.879861+00:00",
-   "votes": {},
-   "message_id": 1847,
-   "chat_id": -1004399820759
-  },
   "241": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -19299,8 +19282,22 @@
    "votes": {},
    "message_id": 2249,
    "chat_id": -1004399820759
+  },
+  "640": {
+   "label": "Hacker News",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "تغییرات ملموس هوش مصنوعی در زندگی روزمره و فرآیند خلاقیت",
+   "url": "https://galshaya.com/sci-fi",
+   "at": "2026-12-31T07:54:23.827770+00:00",
+   "votes": {},
+   "message_id": 2250,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 640,
+ "next_post_id": 641,
  "last_update_id": 276814760
 }
