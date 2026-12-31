@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3184353",
-  "https://tech.slashdot.org/story/26/11/03/0243238/byd-sold-more-evs-last-month-than-the-us-did-all-quarter?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://thehackernews.com/2026/11/google-disrupts-13-million-device.html",
   "https://www.theverge.com/?p=1024807",
   "https://www.theregister.com/a/5307045",
@@ -2999,18 +2997,20 @@
   "hn:51129875",
   "https://www.techspot.com/news/115183-trump-signs-first-prediction-market-restrictions-law-banning.html",
   "hn:51133483",
-  "gh:shinyobjectz/raea"
+  "gh:shinyobjectz/raea",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5xwoe2kqc2u",
+  "https://www.techspot.com/news/115179-playstation-portal-can-now-run-android-15-but.html"
  ],
  "posted": {
   "viral": 1262,
-  "editorial": 1263
+  "editorial": 1264
  },
  "recent_labels": [
-  "ZDNet",
   "Hacker News Feed",
   "Tom's Hardware",
   "Hacker News Feed",
-  "GitHub Trending"
+  "GitHub Trending",
+  "TechSpot"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5914,26 +5914,22 @@
     "PROGRAMMING"
    ],
    "at": "2026-12-31T16:05:18.784416+00:00"
+  },
+  {
+   "title": "اجرای اندروید ۱۵ روی کنسول دستی PlayStation Portal با ابزار Q-HEN",
+   "url": "https://www.techspot.com/news/115179-playstation-portal-can-now-run-android-15-but.html",
+   "source": "TechSpot",
+   "label": "TechSpot",
+   "pool": "editorial",
+   "score": 0.225,
+   "topics": [
+    "TECH",
+    "ANDROID"
+   ],
+   "at": "2026-12-31T17:05:11.091227+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "again",
-    "azure",
-    "broken",
-    "cloud",
-    "downstream",
-    "dozen",
-    "microsoft",
-    "own",
-    "services",
-    "storage",
-    "time"
-   ],
-   "at": "2026-12-14T03:05:08.385986+00:00",
-   "url": "theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
-  },
   {
    "sig": [
     "air",
@@ -11305,17 +11301,21 @@
    ],
    "at": "2026-12-31T16:05:18.784416+00:00",
    "url": "github.com/shinyobjectz/raea"
+  },
+  {
+   "sig": [
+    "android",
+    "firmware",
+    "older",
+    "playstation",
+    "portal",
+    "run"
+   ],
+   "at": "2026-12-31T17:05:11.091227+00:00",
+   "url": "techspot.com/news/115179-playstation-portal-can-now-run-android-15-but"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135180": [
-   153,
-   "2026-12-25T01:54:13.483418+00:00"
-  ],
-  "tg:hacker_news_feed/135181": [
-   158,
-   "2026-12-25T01:54:13.483418+00:00"
-  ],
   "tg:hacker_news_feed/135182": [
    155,
    "2026-12-25T01:54:13.483418+00:00"
@@ -13580,133 +13580,141 @@
    430,
    "2026-12-31T15:54:21.307723+00:00"
   ],
-  "tg:hacker_news_feed/135393": [
-   184,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "tg:hacker_news_feed/135394": [
-   151,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
-   30,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "tg:hacker_news_feed/135396": [
-   158,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "hn:51129195": [
-   664,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "tg:hacker_news_feed/135398": [
-   157,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "tg:hacker_news_feed/135399": [
-   163,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "hn:51130763": [
-   672,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "hn:51129748": [
-   106,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   178,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "gh:bytedance/deer-flow": [
-   403,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "gh:OpenBMB/MiniCPM-o": [
-   208,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5xgro2eys2a": [
-   14,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "hn:51129845": [
-   181,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "hn:51129807": [
-   280,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "hn:51131263": [
-   205,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "tg:hacker_news_feed/135403": [
-   171,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "hn:51130541": [
-   241,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "lobsters:0fidy2": [
-   42,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "hn:51131916": [
-   839,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "hn:51131794": [
-   257,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "hn:51130664": [
-   107,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
-  "hn:51133672": [
-   378,
-   "2026-12-31T15:54:21.307723+00:00"
-  ],
   "hn:51133483": [
    113,
    "2026-12-31T15:54:21.307723+00:00"
   ],
+  "tg:hacker_news_feed/135393": [
+   185,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "tg:hacker_news_feed/135394": [
+   151,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
+   31,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "tg:hacker_news_feed/135396": [
+   160,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "hn:51129195": [
+   693,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "tg:hacker_news_feed/135398": [
+   157,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "tg:hacker_news_feed/135399": [
+   164,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "hn:51130763": [
+   762,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "hn:51129748": [
+   107,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   178,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "gh:bytedance/deer-flow": [
+   403,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "gh:OpenBMB/MiniCPM-o": [
+   208,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5xgro2eys2a": [
+   14,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "hn:51129845": [
+   201,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "hn:51129807": [
+   306,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "hn:51131263": [
+   227,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "tg:hacker_news_feed/135403": [
+   174,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "hn:51130541": [
+   262,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "lobsters:0fidy2": [
+   48,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "hn:51131916": [
+   1065,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "hn:51131794": [
+   281,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "hn:51130664": [
+   113,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "hn:51133672": [
+   875,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
   "hn:51132881": [
-   116,
-   "2026-12-31T15:54:21.307723+00:00"
+   226,
+   "2026-12-31T16:54:12.044988+00:00"
   ],
   "hn:51132740": [
-   180,
-   "2026-12-31T15:54:21.307723+00:00"
+   215,
+   "2026-12-31T16:54:12.044988+00:00"
   ],
   "lobsters:xgv2np": [
-   26,
-   "2026-12-31T15:54:21.307723+00:00"
+   43,
+   "2026-12-31T16:54:12.044988+00:00"
   ],
   "tg:hacker_news_feed/135407": [
-   156,
-   "2026-12-31T15:54:21.307723+00:00"
+   160,
+   "2026-12-31T16:54:12.044988+00:00"
   ],
   "tg:hacker_news_feed/135408": [
-   161,
-   "2026-12-31T15:54:21.307723+00:00"
+   168,
+   "2026-12-31T16:54:12.044988+00:00"
   ],
   "tg:hacker_news_feed/135409": [
    152,
-   "2026-12-31T15:54:21.307723+00:00"
+   "2026-12-31T16:54:12.044988+00:00"
   ],
   "tg:hacker_news_feed/135410": [
-   163,
-   "2026-12-31T15:54:21.307723+00:00"
+   179,
+   "2026-12-31T16:54:12.044988+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5xwoe2kqc2u": [
-   152,
-   "2026-12-31T15:54:21.307723+00:00"
+   209,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "hn:51133791": [
+   214,
+   "2026-12-31T16:54:12.044988+00:00"
+  ],
+  "hn:51133521": [
+   115,
+   "2026-12-31T16:54:12.044988+00:00"
   ]
  },
  "skips": {
@@ -13754,7 +13762,7 @@
   "9to5Mac": 29,
   "EFF": 4,
   "Hacker News": 277,
-  "TechSpot": 31,
+  "TechSpot": 32,
   "The Hacker News": 58,
   "Latent Space": 8,
   "InfoQ": 23,
@@ -13800,7 +13808,7 @@
   "9to5Mac": "2026-12-31T10:05:15.470452+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
   "Hacker News": "2026-12-31T08:05:32.748351+00:00",
-  "TechSpot": "2026-12-30T11:05:50.924807+00:00",
+  "TechSpot": "2026-12-31T17:05:11.091349+00:00",
   "The Hacker News": "2026-12-31T07:05:34.859446+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-27T07:05:38.593199+00:00",
@@ -13830,21 +13838,6 @@
   "Hacker News Feed": "2026-12-31T15:04:51.926952+00:00"
  },
  "posts": {
-  "249": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM",
-    "STARTUP"
-   ],
-   "title": "حباب مالی هوش مصنوعی و اقتصاد چرخشی سرمایه‌گذاری",
-   "url": "https://ai-circular-economy.com/",
-   "at": "2026-12-08T04:54:14.952653+00:00",
-   "votes": {},
-   "message_id": 1856,
-   "chat_id": -1004399820759
-  },
   "250": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19432,8 +19425,22 @@
    "votes": {},
    "message_id": 2258,
    "chat_id": -1004399820759
+  },
+  "649": {
+   "label": "TechSpot",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "ANDROID"
+   ],
+   "title": "اجرای اندروید ۱۵ روی کنسول دستی PlayStation Portal با ابزار Q-HEN",
+   "url": "https://www.techspot.com/news/115179-playstation-portal-can-now-run-android-15-but.html",
+   "at": "2026-12-31T16:54:18.762885+00:00",
+   "votes": {},
+   "message_id": 2259,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 649,
+ "next_post_id": 650,
  "last_update_id": 276814760
 }
