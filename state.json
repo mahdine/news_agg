@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50346981",
-  "hn:50339913",
   "https://www.techspot.com/news/114414-apple-warning-iphone-users-110-countries-about-mercenary.html",
   "https://9to5mac.com/?p=1077118",
   "lobsters:s1btqo",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/135400",
   "https://www.securityweek.com/?p=51799",
   "1488251",
-  "RnvmbMwvFciFdi5TwF4vkB"
+  "RnvmbMwvFciFdi5TwF4vkB",
+  "tg:hacker_news_feed/135401",
+  "hn:51130327"
  ],
  "posted": {
-  "viral": 1259,
+  "viral": 1260,
   "editorial": 1262
  },
  "recent_labels": [
-  "Hacker News",
   "Hacker News Feed",
   "9to5Mac",
   "SecurityWeek",
-  "ZDNet"
+  "ZDNet",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5861,20 +5861,22 @@
     "ANDROID"
    ],
    "at": "2026-12-31T12:05:01.869974+00:00"
+  },
+  {
+   "title": "آموزش تولید محتوای نفرت‌پراکن با هوش مصنوعی در سری‌لانکا",
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "source": "Tamilguardian",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.36566,
+   "topics": [
+    "AI",
+    "CHATBOT"
+   ],
+   "at": "2026-12-31T13:04:54.871166+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "apple",
-    "error",
-    "offline",
-    "password",
-    "reset"
-   ],
-   "at": "2026-12-13T15:54:03.053001+00:00",
-   "url": "iforgot.apple.com"
-  },
   {
    "sig": [
     "experiment",
@@ -11225,17 +11227,24 @@
    ],
    "at": "2026-12-31T12:05:01.869974+00:00",
    "url": "zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones"
+  },
+  {
+   "sig": [
+    "academy",
+    "ai-generated",
+    "britain",
+    "flood",
+    "hate",
+    "hundreds",
+    "lankan",
+    "sri",
+    "trains"
+   ],
+   "at": "2026-12-31T13:04:54.871166+00:00",
+   "url": "tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135154": [
-   155,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
-  "hn:51033885": [
-   1212,
-   "2026-12-24T17:54:01.545850+00:00"
-  ],
   "tg:hacker_news_feed/135155": [
    172,
    "2026-12-24T17:54:01.545850+00:00"
@@ -13524,109 +13533,117 @@
    175,
    "2026-12-31T10:54:10.187441+00:00"
   ],
-  "gh:shinyobjectz/raea": [
-   1489,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
   "tg:hacker_news_feed/135387": [
    175,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "tg:hacker_news_feed/135389": [
-   195,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "tg:hacker_news_feed/135390": [
-   153,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "tg:hacker_news_feed/135392": [
-   160,
    "2026-12-31T11:54:06.292929+00:00"
   ],
   "lobsters:qx84tq": [
    73,
    "2026-12-31T11:54:06.292929+00:00"
   ],
-  "tg:hacker_news_feed/135393": [
-   179,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "tg:hacker_news_feed/135394": [
-   151,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
-   24,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "tg:hacker_news_feed/135396": [
-   155,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "hn:51129195": [
-   473,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "tg:hacker_news_feed/135398": [
-   154,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "hn:51129875": [
-   178,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "tg:hacker_news_feed/135399": [
-   159,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "hn:51130763": [
-   192,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "hn:51130327": [
-   406,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "hn:51129748": [
-   89,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "gh:KeygraphHQ/shannon": [
-   178,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "gh:bytedance/deer-flow": [
-   329,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "gh:OpenBMB/MiniCPM-o": [
-   208,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5xgro2eys2a": [
-   11,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "hn:51129845": [
-   71,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "hn:51129807": [
-   87,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
-  "hn:51127867": [
-   59,
-   "2026-12-31T11:54:06.292929+00:00"
-  ],
   "lobsters:pos6bh": [
    26,
    "2026-12-31T11:54:06.292929+00:00"
   ],
+  "gh:shinyobjectz/raea": [
+   1489,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "tg:hacker_news_feed/135389": [
+   197,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "tg:hacker_news_feed/135390": [
+   153,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "tg:hacker_news_feed/135392": [
+   160,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "tg:hacker_news_feed/135393": [
+   181,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "tg:hacker_news_feed/135394": [
+   151,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
+   27,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "tg:hacker_news_feed/135396": [
+   155,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "hn:51129195": [
+   516,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "tg:hacker_news_feed/135398": [
+   154,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "hn:51129875": [
+   207,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "tg:hacker_news_feed/135399": [
+   159,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "hn:51130763": [
+   353,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "hn:51130327": [
+   668,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "hn:51129748": [
+   102,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "gh:KeygraphHQ/shannon": [
+   178,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "gh:bytedance/deer-flow": [
+   329,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "gh:OpenBMB/MiniCPM-o": [
+   208,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5xgro2eys2a": [
+   12,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "hn:51129845": [
+   98,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "hn:51129807": [
+   138,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "hn:51127867": [
+   65,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
   "tg:hacker_news_feed/135401": [
    156,
-   "2026-12-31T11:54:06.292929+00:00"
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "hn:51131263": [
+   89,
+   "2026-12-31T12:54:01.148837+00:00"
+  ],
+  "tg:hacker_news_feed/135403": [
+   154,
+   "2026-12-31T12:54:01.148837+00:00"
   ]
  },
  "skips": {
@@ -13701,7 +13718,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 67,
-  "Hacker News Feed": 166
+  "Hacker News Feed": 167
  },
  "last_post": {
   "Engadget": "2026-12-29T18:05:21.767777+00:00",
@@ -13747,24 +13764,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2026-12-31T06:05:42.575044+00:00",
-  "Hacker News Feed": "2026-12-31T09:05:16.338755+00:00"
+  "Hacker News Feed": "2026-12-31T13:04:54.871315+00:00"
  },
  "posts": {
-  "245": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "APPLE",
-    "PRIVACY"
-   ],
-   "title": "بررسی ویژگی‌های هوش مصنوعی اپل واچ توسط دادستان‌های کل آمریکا",
-   "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
-   "at": "2026-12-07T17:56:22.658564+00:00",
-   "votes": {},
-   "message_id": 1852,
-   "chat_id": -1004399820759
-  },
   "246": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19354,8 +19356,22 @@
    "votes": {},
    "message_id": 2254,
    "chat_id": -1004399820759
+  },
+  "645": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "CHATBOT"
+   ],
+   "title": "آموزش تولید محتوای نفرت‌پراکن با هوش مصنوعی در سری‌لانکا",
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "at": "2026-12-31T12:54:02.611754+00:00",
+   "votes": {},
+   "message_id": 2255,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 645,
+ "next_post_id": 646,
  "last_update_id": 276814760
 }
