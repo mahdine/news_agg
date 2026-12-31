@@ -1,7 +1,5 @@
 {
  "seen": [
-  "hn:50346164",
-  "hn:50346849",
   "hn:50346981",
   "hn:50339913",
   "https://www.techspot.com/news/114414-apple-warning-iphone-users-110-countries-about-mercenary.html",
@@ -2999,18 +2997,20 @@
   "b71c237bbe7893118b54ea9f46307185",
   "https://9to5mac.com/?p=1092141",
   "tg:hacker_news_feed/135400",
-  "https://www.securityweek.com/?p=51799"
+  "https://www.securityweek.com/?p=51799",
+  "1488251",
+  "RnvmbMwvFciFdi5TwF4vkB"
  ],
  "posted": {
   "viral": 1259,
-  "editorial": 1261
+  "editorial": 1262
  },
  "recent_labels": [
-  "The Hacker News",
   "Hacker News",
   "Hacker News Feed",
   "9to5Mac",
-  "SecurityWeek"
+  "SecurityWeek",
+  "ZDNet"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5847,23 +5847,23 @@
     "VULNERABILITY"
    ],
    "at": "2026-12-31T11:05:21.805531+00:00"
+  },
+  {
+   "title": "هفت قابلیت کاربردی و کمتر شناخته‌شده در گوشی‌های Google Pixel",
+   "url": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
+   "source": "ZDNet",
+   "label": "ZDNet",
+   "pool": "editorial",
+   "score": 0.45098,
+   "topics": [
+    "TECH",
+    "GOOGLE",
+    "ANDROID"
+   ],
+   "at": "2026-12-31T12:05:01.869974+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "amodei",
-    "answers",
-    "call",
-    "huang",
-    "humility",
-    "jab",
-    "microsoft",
-    "suleyman"
-   ],
-   "at": "2026-12-13T15:04:51.696931+00:00",
-   "url": "thenextweb.com/news/suleyman-amodei-humility-huang-zuckerberg-60-minutes"
-  },
   {
    "sig": [
     "apple",
@@ -11203,29 +11203,31 @@
    ],
    "at": "2026-12-31T11:05:21.805531+00:00",
    "url": "securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor"
+  },
+  {
+   "sig": [
+    "big",
+    "camera",
+    "certain",
+    "decade",
+    "feature",
+    "features",
+    "gone",
+    "good",
+    "google",
+    "left",
+    "lose",
+    "month",
+    "phones",
+    "pixel",
+    "swear",
+    "underrated"
+   ],
+   "at": "2026-12-31T12:05:01.869974+00:00",
+   "url": "zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135152": [
-   158,
-   "2026-12-24T15:54:08.673225+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fawgmpwkeh": [
-   61,
-   "2026-12-24T15:54:08.673225+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5gc7oawdp2h": [
-   561,
-   "2026-12-24T15:54:08.673225+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5fd5rjfi22z": [
-   705,
-   "2026-12-24T16:54:02.321796+00:00"
-  ],
-  "hn:51033607": [
-   313,
-   "2026-12-24T16:54:02.321796+00:00"
-  ],
   "tg:hacker_news_feed/135154": [
    155,
    "2026-12-24T17:54:01.545850+00:00"
@@ -13502,20 +13504,12 @@
    237,
    "2026-12-31T09:54:22.328402+00:00"
   ],
-  "gh:shinyobjectz/raea": [
-   1489,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
   "hn:51125868": [
    159,
    "2026-12-31T10:54:10.187441+00:00"
   ],
   "tg:hacker_news_feed/135386": [
    183,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "tg:hacker_news_feed/135387": [
-   175,
    "2026-12-31T10:54:10.187441+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wc3pr36227": [
@@ -13526,85 +13520,113 @@
    199,
    "2026-12-31T10:54:10.187441+00:00"
   ],
-  "tg:hacker_news_feed/135389": [
-   190,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "tg:hacker_news_feed/135390": [
-   151,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "tg:hacker_news_feed/135392": [
-   159,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "lobsters:qx84tq": [
-   64,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "tg:hacker_news_feed/135393": [
-   178,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "tg:hacker_news_feed/135394": [
-   151,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
-   24,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "tg:hacker_news_feed/135396": [
-   155,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "hn:51129195": [
-   413,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "tg:hacker_news_feed/135398": [
-   154,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "hn:51129875": [
-   153,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "tg:hacker_news_feed/135399": [
-   159,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "hn:51130763": [
-   76,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "hn:51130327": [
-   144,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
-  "hn:51129748": [
-   83,
-   "2026-12-31T10:54:10.187441+00:00"
-  ],
   "tg:hacker_news_feed/135400": [
    175,
    "2026-12-31T10:54:10.187441+00:00"
   ],
+  "gh:shinyobjectz/raea": [
+   1489,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "tg:hacker_news_feed/135387": [
+   175,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "tg:hacker_news_feed/135389": [
+   195,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "tg:hacker_news_feed/135390": [
+   153,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "tg:hacker_news_feed/135392": [
+   160,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "lobsters:qx84tq": [
+   73,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "tg:hacker_news_feed/135393": [
+   179,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "tg:hacker_news_feed/135394": [
+   151,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
+   24,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "tg:hacker_news_feed/135396": [
+   155,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "hn:51129195": [
+   473,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "tg:hacker_news_feed/135398": [
+   154,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "hn:51129875": [
+   178,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "tg:hacker_news_feed/135399": [
+   159,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "hn:51130763": [
+   192,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "hn:51130327": [
+   406,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "hn:51129748": [
+   89,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
   "gh:KeygraphHQ/shannon": [
    178,
-   "2026-12-31T10:54:10.187441+00:00"
+   "2026-12-31T11:54:06.292929+00:00"
   ],
   "gh:bytedance/deer-flow": [
    329,
-   "2026-12-31T10:54:10.187441+00:00"
+   "2026-12-31T11:54:06.292929+00:00"
   ],
   "gh:OpenBMB/MiniCPM-o": [
    208,
-   "2026-12-31T10:54:10.187441+00:00"
+   "2026-12-31T11:54:06.292929+00:00"
   ],
   "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n5xgro2eys2a": [
-   9,
-   "2026-12-31T10:54:10.187441+00:00"
+   11,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "hn:51129845": [
+   71,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "hn:51129807": [
+   87,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "hn:51127867": [
+   59,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "lobsters:pos6bh": [
+   26,
+   "2026-12-31T11:54:06.292929+00:00"
+  ],
+  "tg:hacker_news_feed/135401": [
+   156,
+   "2026-12-31T11:54:06.292929+00:00"
   ]
  },
  "skips": {
@@ -13648,7 +13670,7 @@
   "TechCrunch AI": 21,
   "Lobsters": 37,
   "Tom's Hardware": 60,
-  "ZDNet": 8,
+  "ZDNet": 9,
   "9to5Mac": 29,
   "EFF": 4,
   "Hacker News": 277,
@@ -13694,7 +13716,7 @@
   "TechCrunch AI": "2026-12-23T15:06:06.697859+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
   "Tom's Hardware": "2026-12-30T18:05:29.260131+00:00",
-  "ZDNet": "2026-12-20T15:04:55.229342+00:00",
+  "ZDNet": "2026-12-31T12:05:01.870101+00:00",
   "9to5Mac": "2026-12-31T10:05:15.470452+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
   "Hacker News": "2026-12-31T08:05:32.748351+00:00",
@@ -13728,19 +13750,6 @@
   "Hacker News Feed": "2026-12-31T09:05:16.338755+00:00"
  },
  "posts": {
-  "244": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "TECH"
-   ],
-   "title": "طراحی رابط کاربری با الهام از Final Fantasy VII برای React",
-   "url": "https://www.materia-ui.com/",
-   "at": "2026-12-07T16:54:46.748774+00:00",
-   "votes": {},
-   "message_id": 1851,
-   "chat_id": -1004399820759
-  },
   "245": {
    "label": "404 Media",
    "pool": "viral",
@@ -19330,8 +19339,23 @@
    "votes": {},
    "message_id": 2253,
    "chat_id": -1004399820759
+  },
+  "644": {
+   "label": "ZDNet",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "GOOGLE",
+    "ANDROID"
+   ],
+   "title": "هفت قابلیت کاربردی و کمتر شناخته‌شده در گوشی‌های Google Pixel",
+   "url": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
+   "at": "2026-12-31T11:54:07.824339+00:00",
+   "votes": {},
+   "message_id": 2254,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 644,
+ "next_post_id": 645,
  "last_update_id": 276814760
 }
