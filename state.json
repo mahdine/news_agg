@@ -1,9 +1,5 @@
 {
  "seen": [
-  "hn:50339224",
-  "hn:50340619",
-  "hn:50340992",
-  "hn:50341028",
   "hn:50341334",
   "hn:50344222",
   "hn:50340159",
@@ -2999,18 +2995,22 @@
   "hn:51127182",
   "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
   "https://www.theverge.com/?p=1063637",
-  "gh:pbakaus/impeccable"
+  "gh:pbakaus/impeccable",
+  "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+  "hn:51129158",
+  "tg:hacker_news_feed/135395",
+  "https://slashdot.org/story/26/12/29/1636241/anthropic-removes-claude-feature-that-silently-scanned-your-devices?utm_source=rss1.0mainlinkanon&utm_medium=feed"
  ],
  "posted": {
   "viral": 1257,
-  "editorial": 1258
+  "editorial": 1259
  },
  "recent_labels": [
-  "Slashdot",
   "Filippo Valsorda",
   "The Hacker News",
   "Hacker News Feed",
-  "GitHub Trending"
+  "GitHub Trending",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5781,38 +5781,22 @@
     "AI"
    ],
    "at": "2026-12-31T06:05:42.574955+00:00"
+  },
+  {
+   "title": "حذف ماژول جاسوسی از اپلیکیشن‌های Claude توسط شرکت Anthropic",
+   "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "source": "The Hacker News",
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "score": 0.23605,
+   "topics": [
+    "AI",
+    "PRIVACY"
+   ],
+   "at": "2026-12-31T07:05:34.859323+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "again",
-    "ago",
-    "big-tech",
-    "centers",
-    "chance",
-    "coal",
-    "data",
-    "dead",
-    "drooling",
-    "easy",
-    "half-century",
-    "industry",
-    "law",
-    "left",
-    "making",
-    "microgrids",
-    "recent",
-    "state",
-    "time",
-    "virginia",
-    "west",
-    "west-virgini",
-    "www.404media.co"
-   ],
-   "at": "2026-12-13T10:04:52.619710+00:00",
-   "url": "404media.co/west-virginia-is-building-americas-data-center-dystopia"
-  },
   {
    "sig": [
     "agent",
@@ -11159,33 +11143,35 @@
    ],
    "at": "2026-12-31T06:05:42.574955+00:00",
    "url": "github.com/pbakaus/impeccable"
+  },
+  {
+   "sig": [
+    "action",
+    "android",
+    "anthropic",
+    "class",
+    "claude",
+    "code",
+    "complaint",
+    "desktop",
+    "devices",
+    "disables",
+    "feature",
+    "fingerprinting",
+    "hidden",
+    "ios",
+    "module",
+    "privacy",
+    "removes",
+    "scanned",
+    "silently",
+    "similar"
+   ],
+   "at": "2026-12-31T07:05:34.859323+00:00",
+   "url": "thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135142": [
-   150,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "hn:51034665": [
-   166,
-   "2026-12-24T09:54:09.168180+00:00"
-  ],
-  "hn:51030873": [
-   978,
-   "2026-12-24T10:54:06.109498+00:00"
-  ],
-  "tg:hacker_news_feed/135143": [
-   203,
-   "2026-12-24T10:54:06.109498+00:00"
-  ],
-  "tg:hacker_news_feed/135144": [
-   159,
-   "2026-12-24T10:54:06.109498+00:00"
-  ],
-  "gh:ruvnet/RuView": [
-   649,
-   "2026-12-24T10:54:06.109498+00:00"
-  ],
   "hn:51031390": [
    163,
    "2026-12-24T11:53:59.398536+00:00"
@@ -13362,26 +13348,6 @@
    723,
    "2026-12-31T03:54:43.012626+00:00"
   ],
-  "gh:yushui2022/Moltskin-Browser": [
-   520,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "gh:thisnick/agent-wechat": [
-   1024,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "gh:infiniflow/ragflow": [
-   635,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "gh:pbakaus/impeccable": [
-   1065,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "gh:coreyhaines31/marketingskills": [
-   313,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
   "tg:hacker_news_feed/135373": [
    208,
    "2026-12-31T04:54:57.739067+00:00"
@@ -13389,54 +13355,6 @@
   "tg:hacker_news_feed/135374": [
    202,
    "2026-12-31T04:54:57.739067+00:00"
-  ],
-  "hn:51125868": [
-   144,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "hn:51125724": [
-   1079,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "hn:51125566": [
-   197,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "hn:51125003": [
-   356,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "hn:51123733": [
-   587,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "hn:51123718": [
-   660,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "hn:51123175": [
-   216,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "hn:51122864": [
-   116,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "hn:51122861": [
-   113,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "hn:51122825": [
-   293,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "hn:51121966": [
-   267,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "hn:51121955": [
-   1312,
-   "2026-12-31T05:54:45.199789+00:00"
   ],
   "hn:51121758": [
    763,
@@ -13450,117 +13368,209 @@
    371,
    "2026-12-31T04:54:57.739067+00:00"
   ],
-  "tg:hacker_news_feed/135375": [
-   179,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "tg:hacker_news_feed/135377": [
-   161,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "tg:hacker_news_feed/135378": [
-   199,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "tg:hacker_news_feed/135379": [
-   191,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "tg:hacker_news_feed/135380": [
-   153,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "tg:hacker_news_feed/135381": [
-   150,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "tg:hacker_news_feed/135382": [
-   152,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "tg:hacker_news_feed/135383": [
-   172,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "tg:hacker_news_feed/135384": [
-   174,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "tg:hacker_news_feed/135385": [
-   150,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "tg:hacker_news_feed/135386": [
-   177,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "tg:hacker_news_feed/135387": [
-   172,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vzybppic2c": [
-   405,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vvvns35227": [
-   357,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5vxeavfns2z": [
-   171,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wc3pr36227": [
-   26,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wb2kduis2v": [
-   9,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5vyzv4whk2w": [
-   38,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
   "hn:51127182": [
    390,
    "2026-12-31T04:54:57.739067+00:00"
-  ],
-  "hn:51126021": [
-   188,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "hn:51122670": [
-   514,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "tg:hacker_news_feed/135389": [
-   169,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "hn:51125610": [
-   164,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "hn:51122603": [
-   132,
-   "2026-12-31T05:54:45.199789+00:00"
-  ],
-  "tg:hacker_news_feed/135390": [
-   151,
-   "2026-12-31T05:54:45.199789+00:00"
   ],
   "tg:hacker_news_feed/135391": [
    162,
    "2026-12-31T04:54:57.739067+00:00"
   ],
-  "tg:hacker_news_feed/135392": [
-   154,
+  "gh:pbakaus/impeccable": [
+   1065,
    "2026-12-31T05:54:45.199789+00:00"
   ],
-  "lobsters:qx84tq": [
-   31,
+  "hn:51121966": [
+   267,
    "2026-12-31T05:54:45.199789+00:00"
+  ],
+  "hn:51121955": [
+   1312,
+   "2026-12-31T05:54:45.199789+00:00"
+  ],
+  "tg:hacker_news_feed/135375": [
+   179,
+   "2026-12-31T05:54:45.199789+00:00"
+  ],
+  "gh:yushui2022/Moltskin-Browser": [
+   520,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "gh:thisnick/agent-wechat": [
+   1024,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "gh:infiniflow/ragflow": [
+   635,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "gh:coreyhaines31/marketingskills": [
+   313,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51125868": [
+   152,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51125724": [
+   1124,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51125566": [
+   200,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51125003": [
+   360,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51123733": [
+   592,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51123718": [
+   680,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51123175": [
+   219,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51122864": [
+   116,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51122861": [
+   115,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51122825": [
+   295,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135377": [
+   161,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135378": [
+   200,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135379": [
+   192,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135380": [
+   153,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135381": [
+   150,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135382": [
+   152,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135383": [
+   173,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135384": [
+   174,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135385": [
+   150,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135386": [
+   178,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135387": [
+   173,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vzybppic2c": [
+   408,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5vvvns35227": [
+   363,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5vxeavfns2z": [
+   178,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wc3pr36227": [
+   26,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5wb2kduis2v": [
+   9,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5vyzv4whk2w": [
+   39,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51126021": [
+   191,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51122670": [
+   525,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135389": [
+   170,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51125610": [
+   188,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51122603": [
+   145,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135390": [
+   151,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135392": [
+   156,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "lobsters:qx84tq": [
+   40,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51129158": [
+   220,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "hn:51128534": [
+   175,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135393": [
+   169,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135394": [
+   151,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "tg:hacker_news_feed/135395": [
+   155,
+   "2026-12-31T06:54:23.991789+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5x2ed4has2g": [
+   7,
+   "2026-12-31T06:54:23.991789+00:00"
   ]
  },
  "skips": {
@@ -13609,7 +13619,7 @@
   "EFF": 4,
   "Hacker News": 276,
   "TechSpot": 31,
-  "The Hacker News": 57,
+  "The Hacker News": 58,
   "Latent Space": 8,
   "InfoQ": 23,
   "The Register": 37,
@@ -13655,7 +13665,7 @@
   "EFF": "2026-12-23T03:10:21.961365+00:00",
   "Hacker News": "2026-12-30T14:05:04.403118+00:00",
   "TechSpot": "2026-12-30T11:05:50.924807+00:00",
-  "The Hacker News": "2026-12-31T04:05:35.440976+00:00",
+  "The Hacker News": "2026-12-31T07:05:34.859446+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-27T07:05:38.593199+00:00",
   "The Register": "2026-12-29T10:05:07.112602+00:00",
@@ -13684,20 +13694,6 @@
   "Hacker News Feed": "2026-12-31T04:55:03.334307+00:00"
  },
  "posts": {
-  "239": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "PHISHING"
-   ],
-   "title": "نفوذ مهاجمان به شبکه‌های سازمانی از طریق سرویس Microsoft 365",
-   "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
-   "at": "2026-12-07T11:54:18.189926+00:00",
-   "votes": {},
-   "message_id": 1846,
-   "chat_id": -1004399820759
-  },
   "240": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19289,8 +19285,22 @@
    "votes": {},
    "message_id": 2248,
    "chat_id": -1004399820759
+  },
+  "639": {
+   "label": "The Hacker News",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "PRIVACY"
+   ],
+   "title": "حذف ماژول جاسوسی از اپلیکیشن‌های Claude توسط شرکت Anthropic",
+   "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "at": "2026-12-31T06:54:26.724021+00:00",
+   "votes": {},
+   "message_id": 2249,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 639,
+ "next_post_id": 640,
  "last_update_id": 276814760
 }
