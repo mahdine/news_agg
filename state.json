@@ -1,7 +1,5 @@
 {
  "seen": [
-  "lobsters:7fcuxz",
-  "hn:50349155",
   "https://www.theregister.com/a/5307105",
   "https://www.cnews.ru/news/line/2026-11-03_rt-tehpriemka_vnedrila",
   "https://www.cnews.ru/news/line/2026-11-03_bank_v_armenii_vnedril_ii",
@@ -2999,18 +2997,20 @@
   "https://9to5mac.com/?p=1092378",
   "https://tech.slashdot.org/story/26/12/30/047213/in-2026-top-asian-automakers-outsold-americas-big-3-in-us-markets-for-the-first-time?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.techspot.com/news/115190-toyota-honda-hyundai-track-outsell-america-big-three.html",
-  "gh:DavidHDev/react-bits"
+  "gh:DavidHDev/react-bits",
+  "tg:hacker_news_feed/135447",
+  "TheNextWeb=b6bd0d81c3f46c161017d1c0b1218f89"
  ],
  "posted": {
   "viral": 1271,
-  "editorial": 1271
+  "editorial": 1272
  },
  "recent_labels": [
-  "Phoronix",
   "Tom's Hardware",
   "Hacker News Feed",
   "Tom's Hardware",
-  "GitHub Trending"
+  "GitHub Trending",
+  "The Next Web"
  ],
  "last_digest": "2027-01-01",
  "history": [
@@ -4599,26 +4599,22 @@
     "OPENSOURCE"
    ],
    "at": "2027-01-01T16:05:21.106451+00:00"
+  },
+  {
+   "title": "توافق ۱۵۰ میلیون دلاری متا با تگزاس بر سر رسوایی کمبریج آنالیتیکا",
+   "url": "https://thenextweb.com/news/meta-cambridge-analytica-texas-150m-settlement",
+   "source": "The Next Web",
+   "label": "The Next Web",
+   "pool": "editorial",
+   "score": 0.15403,
+   "topics": [
+    "SECURITY",
+    "PRIVACY"
+   ],
+   "at": "2027-01-01T17:04:46.266314+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "achievement",
-    "containing",
-    "exploit",
-    "gta",
-    "moderation",
-    "players",
-    "profanity",
-    "suspended",
-    "trolls",
-    "unlocking",
-    "xbox"
-   ],
-   "at": "2026-12-15T03:54:10.245128+00:00",
-   "url": "games.slashdot.org/story/26/12/14/230212/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement"
-  },
   {
    "sig": [
     "access",
@@ -9983,33 +9979,25 @@
    ],
    "at": "2027-01-01T16:05:21.106451+00:00",
    "url": "github.com/davidhdev/react-bits"
+  },
+  {
+   "sig": [
+    "150m",
+    "25b",
+    "analytica",
+    "below",
+    "cambridge",
+    "far",
+    "meta",
+    "mexico",
+    "pays",
+    "texas"
+   ],
+   "at": "2027-01-01T17:04:46.266314+00:00",
+   "url": "thenextweb.com/news/meta-cambridge-analytica-texas-150m-settlement"
   }
  ],
  "snapshots": {
-  "hn:51052363": [
-   181,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
-  "hn:51051998": [
-   184,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
-  "hn:51051982": [
-   96,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
-  "tg:hacker_news_feed/135200": [
-   174,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
-  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n5j7yzanpc2c": [
-   230,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
-  "hn:51052017": [
-   72,
-   "2026-12-26T05:54:12.819437+00:00"
-  ],
   "tg:hacker_news_feed/135202": [
    161,
    "2026-12-26T06:54:30.443642+00:00"
@@ -12282,109 +12270,133 @@
    153,
    "2027-01-01T13:53:56.471647+00:00"
   ],
-  "gh:OpenBMB/MiniCPM-o": [
-   365,
-   "2027-01-01T15:54:26.984662+00:00"
-  ],
-  "gh:soxoj/maigret": [
-   683,
-   "2027-01-01T15:54:26.984662+00:00"
-  ],
   "tg:hacker_news_feed/135431": [
    163,
-   "2027-01-01T15:54:26.984662+00:00"
-  ],
-  "tg:hacker_news_feed/135433": [
-   209,
    "2027-01-01T15:54:26.984662+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
    14,
    "2027-01-01T15:54:26.984662+00:00"
   ],
-  "tg:hacker_news_feed/135434": [
-   189,
-   "2027-01-01T15:54:26.984662+00:00"
-  ],
-  "hn:51143406": [
-   646,
-   "2027-01-01T15:54:26.984662+00:00"
-  ],
-  "tg:hacker_news_feed/135436": [
-   152,
-   "2027-01-01T15:54:26.984662+00:00"
-  ],
-  "hn:51143884": [
-   1245,
-   "2027-01-01T15:54:26.984662+00:00"
-  ],
-  "tg:hacker_news_feed/135438": [
-   180,
-   "2027-01-01T15:54:26.984662+00:00"
-  ],
-  "tg:hacker_news_feed/135439": [
-   167,
-   "2027-01-01T15:54:26.984662+00:00"
-  ],
-  "gh:t8y2/motty": [
-   160,
-   "2027-01-01T15:54:26.984662+00:00"
-  ],
-  "gh:google/osv-scanner": [
-   160,
-   "2027-01-01T15:54:26.984662+00:00"
-  ],
-  "gh:LadybirdBrowser/ladybird": [
-   168,
-   "2027-01-01T15:54:26.984662+00:00"
-  ],
-  "gh:NVIDIA/SkillEvaluator": [
-   153,
-   "2027-01-01T15:54:26.984662+00:00"
-  ],
   "gh:DavidHDev/react-bits": [
    374,
    "2027-01-01T15:54:26.984662+00:00"
   ],
+  "gh:OpenBMB/MiniCPM-o": [
+   365,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "gh:soxoj/maigret": [
+   683,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "tg:hacker_news_feed/135433": [
+   212,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "tg:hacker_news_feed/135434": [
+   190,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "hn:51143406": [
+   737,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "tg:hacker_news_feed/135436": [
+   153,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "hn:51143884": [
+   1366,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "tg:hacker_news_feed/135438": [
+   183,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "tg:hacker_news_feed/135439": [
+   169,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "gh:t8y2/motty": [
+   160,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "gh:google/osv-scanner": [
+   160,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "gh:LadybirdBrowser/ladybird": [
+   168,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "gh:NVIDIA/SkillEvaluator": [
+   153,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
   "hn:51144680": [
-   209,
-   "2027-01-01T15:54:26.984662+00:00"
+   218,
+   "2027-01-01T16:53:54.030220+00:00"
   ],
   "tg:hacker_news_feed/135441": [
-   161,
-   "2027-01-01T15:54:26.984662+00:00"
+   162,
+   "2027-01-01T16:53:54.030220+00:00"
   ],
   "gh:hatchet-dev/hatchet": [
    313,
-   "2027-01-01T15:54:26.984662+00:00"
+   "2027-01-01T16:53:54.030220+00:00"
   ],
   "tg:hacker_news_feed/135442": [
-   156,
-   "2027-01-01T15:54:26.984662+00:00"
+   158,
+   "2027-01-01T16:53:54.030220+00:00"
   ],
   "hn:51146184": [
-   513,
-   "2027-01-01T15:54:26.984662+00:00"
+   666,
+   "2027-01-01T16:53:54.030220+00:00"
   ],
   "hn:51145835": [
-   546,
-   "2027-01-01T15:54:26.984662+00:00"
+   678,
+   "2027-01-01T16:53:54.030220+00:00"
   ],
   "tg:hacker_news_feed/135444": [
    150,
-   "2027-01-01T15:54:26.984662+00:00"
+   "2027-01-01T16:53:54.030220+00:00"
   ],
   "tg:hacker_news_feed/135445": [
-   177,
-   "2027-01-01T15:54:26.984662+00:00"
+   178,
+   "2027-01-01T16:53:54.030220+00:00"
   ],
   "hn:51145206": [
-   83,
-   "2027-01-01T15:54:26.984662+00:00"
+   116,
+   "2027-01-01T16:53:54.030220+00:00"
   ],
   "lobsters:wptag8": [
-   29,
-   "2027-01-01T15:54:26.984662+00:00"
+   42,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "hn:51147905": [
+   173,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "hn:51147603": [
+   95,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "hn:51147592": [
+   75,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "hn:51147543": [
+   326,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "tg:hacker_news_feed/135447": [
+   156,
+   "2027-01-01T16:53:54.030220+00:00"
+  ],
+  "tg:hacker_news_feed/135448": [
+   167,
+   "2027-01-01T16:53:54.030220+00:00"
   ]
  },
  "skips": {
@@ -12412,7 +12424,7 @@
   "Engadget": 6,
   "antirez": 2,
   "The Verge": 3,
-  "Hacker News Feed": 75,
+  "Hacker News Feed": 76,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -12438,7 +12450,7 @@
   "InfoQ": 23,
   "The Register": 37,
   "Phoronix": 37,
-  "The Next Web": 41,
+  "The Next Web": 42,
   "Android Police": 22,
   "Ars Technica": 2,
   "Simon Willison": 9,
@@ -12484,7 +12496,7 @@
   "InfoQ": "2026-12-27T07:05:38.593199+00:00",
   "The Register": "2026-12-29T10:05:07.112602+00:00",
   "Phoronix": "2027-01-01T12:05:12.307039+00:00",
-  "The Next Web": "2026-12-29T16:04:55.477980+00:00",
+  "The Next Web": "2027-01-01T17:04:46.266434+00:00",
   "Android Police": "2026-12-26T14:05:13.024191+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-23T13:05:43.980666+00:00",
@@ -12508,20 +12520,6 @@
   "Hacker News Feed": "2027-01-01T14:04:54.844295+00:00"
  },
  "posts": {
-  "266": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "هشدار برنده جایزه نوبل درباره خطرات هوش مصنوعی در سیستم‌های نظامی",
-   "url": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
-   "at": "2026-12-09T04:54:18.094360+00:00",
-   "votes": {},
-   "message_id": 1873,
-   "chat_id": -1004399820759
-  },
   "267": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -18108,8 +18106,22 @@
    "votes": {},
    "message_id": 2276,
    "chat_id": -1004399820759
+  },
+  "666": {
+   "label": "The Next Web",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "PRIVACY"
+   ],
+   "title": "توافق ۱۵۰ میلیون دلاری متا با تگزاس بر سر رسوایی کمبریج آنالیتیکا",
+   "url": "https://thenextweb.com/news/meta-cambridge-analytica-texas-150m-settlement",
+   "at": "2027-01-01T16:53:55.932112+00:00",
+   "votes": {},
+   "message_id": 2277,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 666,
+ "next_post_id": 667,
  "last_update_id": 276814760
 }
