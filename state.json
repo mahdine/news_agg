@@ -1,7 +1,5 @@
 {
  "seen": [
-  "66eb00ad83cd4f2fbb17d4a2",
-  "671bc281433273bdc6e673bc",
   "672d41fcd6406683ec9bfd2e",
   "0ad9445e8d64943b7d79299f231871a2",
   "https://www.techspot.com/news/114419-refrigerator-cyberattack-spreads-many-european-countries-spoiling-food.html",
@@ -2999,18 +2997,20 @@
   "gh:KeygraphHQ/shannon",
   "tg:hacker_news_feed/135435",
   "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-  "tg:hacker_news_feed/135437"
+  "tg:hacker_news_feed/135437",
+  "https://www.neowin.net/reports/5-best-local-ai-models-of-2026-you-can-run-on-your-pc/",
+  "gh:unslothai/unsloth"
  ],
  "posted": {
   "viral": 1269,
-  "editorial": 1267
+  "editorial": 1268
  },
  "recent_labels": [
   "GitHub Trending",
-  "GitHub Trending",
   "Hacker News Feed",
   "The Hacker News",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Neowin"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -6056,23 +6056,22 @@
     "PRIVACY"
    ],
    "at": "2027-01-01T10:04:42.141912+00:00"
+  },
+  {
+   "title": "بهترین مدل‌های هوش مصنوعی سال ۲۰۲۶ برای اجرا روی سیستم‌های شخصی",
+   "url": "https://www.neowin.net/reports/5-best-local-ai-models-of-2026-you-can-run-on-your-pc/?utm_source=rss",
+   "source": "Neowin",
+   "label": "Neowin",
+   "pool": "editorial",
+   "score": 1.21691,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2027-01-01T10:54:02.404674+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "3.5h",
-    "antigravity",
-    "background",
-    "cli",
-    "google",
-    "log",
-    "task",
-    "written"
-   ],
-   "at": "2026-12-14T15:05:26.174737+00:00",
-   "url": "github.com/google-antigravity/antigravity-cli/issues/1641"
-  },
   {
    "sig": [
     "approved",
@@ -11421,45 +11420,36 @@
    ],
    "at": "2027-01-01T10:04:42.141912+00:00",
    "url": "media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co"
+  },
+  {
+   "sig": [
+    "best",
+    "deepseek-v4.1",
+    "diffusion",
+    "flux",
+    "gemma",
+    "gguf",
+    "llms",
+    "local",
+    "locally",
+    "mlx",
+    "models",
+    "python",
+    "qwen4",
+    "run",
+    "stars",
+    "supports",
+    "today",
+    "total",
+    "train",
+    "unsloth",
+    "unslothai"
+   ],
+   "at": "2027-01-01T10:54:02.404674+00:00",
+   "url": "neowin.net/reports/5-best-local-ai-models-of-2026-you-can-run-on-your-pc"
   }
  ],
  "snapshots": {
-  "hn:51050669": [
-   113,
-   "2026-12-25T17:54:21.300134+00:00"
-  ],
-  "hn:51049698": [
-   230,
-   "2026-12-26T01:54:07.657623+00:00"
-  ],
-  "hn:51049653": [
-   70,
-   "2026-12-26T01:54:07.657623+00:00"
-  ],
-  "hn:51050196": [
-   1373,
-   "2026-12-26T02:53:57.841871+00:00"
-  ],
-  "hn:51050198": [
-   95,
-   "2026-12-26T02:53:57.841871+00:00"
-  ],
-  "hn:51053188": [
-   508,
-   "2026-12-26T02:53:57.841871+00:00"
-  ],
-  "lobsters:uxh33q": [
-   56,
-   "2026-12-26T02:53:57.841871+00:00"
-  ],
-  "tg:hacker_news_feed/135205": [
-   171,
-   "2026-12-26T02:53:57.841871+00:00"
-  ],
-  "tg:hacker_news_feed/135197": [
-   172,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
   "hn:51051252": [
    119,
    "2026-12-26T03:53:58.551927+00:00"
@@ -13712,14 +13702,6 @@
    105,
    "2027-01-01T08:53:51.097549+00:00"
   ],
-  "gh:OpenBMB/MiniCPM-o": [
-   213,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
-  "hn:51140488": [
-   387,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
   "hn:51139671": [
    1456,
    "2027-01-01T09:53:48.977693+00:00"
@@ -13748,81 +13730,125 @@
    203,
    "2027-01-01T09:53:48.977693+00:00"
   ],
-  "tg:hacker_news_feed/135425": [
-   166,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
-  "tg:hacker_news_feed/135427": [
-   153,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
-  "tg:hacker_news_feed/135429": [
-   162,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
-  "gh:soxoj/maigret": [
-   152,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5yqer4j2b26": [
    738,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
-  "hn:51141318": [
-   252,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
-  "hn:51141956": [
-   75,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
-  "hn:51140829": [
-   159,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
-  "tg:hacker_news_feed/135431": [
-   161,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
-  "hn:51141224": [
-   181,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
-  "tg:hacker_news_feed/135433": [
-   189,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
-   13,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
-  "tg:hacker_news_feed/135434": [
-   179,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
-  "hn:51143406": [
-   218,
    "2027-01-01T09:53:48.977693+00:00"
   ],
   "hn:51139410": [
    80,
    "2027-01-01T09:53:48.977693+00:00"
   ],
-  "tg:hacker_news_feed/135436": [
-   150,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
-  "hn:51143884": [
-   357,
-   "2027-01-01T09:53:48.977693+00:00"
-  ],
   "tg:hacker_news_feed/135437": [
    150,
    "2027-01-01T09:53:48.977693+00:00"
   ],
+  "gh:OpenBMB/MiniCPM-o": [
+   213,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "hn:51140488": [
+   392,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "tg:hacker_news_feed/135425": [
+   166,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "tg:hacker_news_feed/135427": [
+   154,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "tg:hacker_news_feed/135429": [
+   162,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "gh:soxoj/maigret": [
+   152,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "hn:51141318": [
+   259,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "hn:51141956": [
+   75,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "hn:51140829": [
+   159,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "tg:hacker_news_feed/135431": [
+   161,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "hn:51141224": [
+   203,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "tg:hacker_news_feed/135433": [
+   194,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
+   14,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "tg:hacker_news_feed/135434": [
+   180,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "hn:51143406": [
+   284,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "tg:hacker_news_feed/135436": [
+   150,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "hn:51143884": [
+   508,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
   "tg:hacker_news_feed/135438": [
-   158,
-   "2027-01-01T09:53:48.977693+00:00"
+   162,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "hn:51144190": [
+   91,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "lobsters:aosbir": [
+   28,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "tg:hacker_news_feed/135439": [
+   159,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "gh:t8y2/motty": [
+   271,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "gh:google/osv-scanner": [
+   358,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "gh:LadybirdBrowser/ladybird": [
+   303,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "gh:unslothai/unsloth": [
+   336,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "gh:NVIDIA/SkillEvaluator": [
+   153,
+   "2027-01-01T10:53:59.471018+00:00"
+  ],
+  "gh:DavidHDev/react-bits": [
+   374,
+   "2027-01-01T10:53:59.471018+00:00"
   ]
  },
  "skips": {
@@ -13855,7 +13881,7 @@
  },
  "posts_by_label": {
   "Engadget": 58,
-  "Neowin": 33,
+  "Neowin": 34,
   "Wired": 32,
   "TechRadar": 43,
   "Slashdot": 53,
@@ -13901,7 +13927,7 @@
  },
  "last_post": {
   "Engadget": "2027-01-01T05:04:56.115134+00:00",
-  "Neowin": "2026-12-30T04:54:13.614033+00:00",
+  "Neowin": "2027-01-01T10:54:02.404796+00:00",
   "Wired": "2026-12-28T07:04:43.793159+00:00",
   "TechRadar": "2026-12-30T13:04:58.275364+00:00",
   "Slashdot": "2026-12-31T01:54:40.980305+00:00",
@@ -13946,21 +13972,6 @@
   "Hacker News Feed": "2027-01-01T10:04:42.142043+00:00"
  },
  "posts": {
-  "260": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "OPENSOURCE",
-    "RUST"
-   ],
-   "title": "اجرای مدل‌های هوش مصنوعی روی سخت‌افزارهای معمولی با موتور Magnitude",
-   "url": "https://github.com/magnitudedev/magnitude",
-   "at": "2026-12-08T15:54:44.852154+00:00",
-   "votes": {},
-   "message_id": 1867,
-   "chat_id": -1004399820759
-  },
   "261": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19548,8 +19559,22 @@
    "votes": {},
    "message_id": 2269,
    "chat_id": -1004399820759
+  },
+  "660": {
+   "label": "Neowin",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "بهترین مدل‌های هوش مصنوعی سال ۲۰۲۶ برای اجرا روی سیستم‌های شخصی",
+   "url": "https://www.neowin.net/reports/5-best-local-ai-models-of-2026-you-can-run-on-your-pc/?utm_source=rss",
+   "at": "2027-01-01T10:54:01.813208+00:00",
+   "votes": {},
+   "message_id": 2270,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 660,
+ "next_post_id": 661,
  "last_update_id": 276814760
 }
