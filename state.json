@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.techspot.com/news/114419-refrigerator-cyberattack-spreads-many-european-countries-spoiling-food.html",
-  "a80a77977a75359032d153771e2c0c31",
-  "abc88be27281c6a50db0fbf1f82513ac",
   "a53fffec0e2bd04c4a2a4605fec01935",
   "57e405521f84dbd8ca1acf7f21e4886b",
   "https://www.androidpolice.com/quick-share-direct-android-and-ios/",
@@ -2999,18 +2996,21 @@
   "https://www.neowin.net/reports/5-best-local-ai-models-of-2026-you-can-run-on-your-pc/",
   "gh:unslothai/unsloth",
   "6b10767cd43386ec85df7475",
-  "https://www.phoronix.com/news/Felix86-83p-Native-Performance"
+  "https://www.phoronix.com/news/Felix86-83p-Native-Performance",
+  "JcgK6k2gZLLzVMrKN5tkbY",
+  "tg:hacker_news_feed/135440",
+  "sCMhZkQRKWvNtyUVNczLqU"
  ],
  "posted": {
   "viral": 1269,
-  "editorial": 1269
+  "editorial": 1270
  },
  "recent_labels": [
-  "Hacker News Feed",
   "The Hacker News",
   "Hacker News Feed",
   "Neowin",
-  "Phoronix"
+  "Phoronix",
+  "Tom's Hardware"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -6082,20 +6082,21 @@
     "OPENSOURCE"
    ],
    "at": "2027-01-01T12:05:12.306879+00:00"
+  },
+  {
+   "title": "نفوذ به شبکه بات‌های اسپم و سرقت ۹۶۰ دلار ارز دیجیتال",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.22973,
+   "topics": [
+    "AI"
+   ],
+   "at": "2027-01-01T13:04:58.232590+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "never",
-    "should",
-    "turn",
-    "update",
-    "windows"
-   ],
-   "at": "2026-12-14T17:05:07.523235+00:00",
-   "url": "engadget.com/2339503/why-you-should-never-turn-off-pc-during-windows-update"
-  },
   {
    "sig": [
     "apple",
@@ -11452,13 +11453,31 @@
    ],
    "at": "2027-01-01T12:05:12.306879+00:00",
    "url": "phoronix.com/news/felix86-83p-native-performance"
+  },
+  {
+   "sig": [
+    "admin",
+    "bot",
+    "conning",
+    "crypto",
+    "details",
+    "key",
+    "later",
+    "leaking",
+    "login",
+    "posing",
+    "spambots",
+    "thanked",
+    "thief",
+    "three",
+    "times",
+    "user"
+   ],
+   "at": "2027-01-01T13:04:58.232590+00:00",
+   "url": "tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135199": [
-   169,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
   "hn:51052301": [
    314,
    "2026-12-26T04:54:28.957140+00:00"
@@ -13739,128 +13758,132 @@
    336,
    "2027-01-01T10:53:59.471018+00:00"
   ],
-  "gh:OpenBMB/MiniCPM-o": [
-   365,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
   "hn:51140488": [
    395,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
-  "tg:hacker_news_feed/135427": [
-   155,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
-  "tg:hacker_news_feed/135429": [
-   163,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
-  "gh:soxoj/maigret": [
-   683,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
-  "hn:51141318": [
-   260,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
-  "hn:51141956": [
-   76,
    "2027-01-01T11:54:20.315113+00:00"
   ],
   "hn:51140829": [
    164,
    "2027-01-01T11:54:20.315113+00:00"
   ],
-  "tg:hacker_news_feed/135431": [
-   163,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
-  "hn:51141224": [
-   237,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
-  "tg:hacker_news_feed/135433": [
-   201,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
-   14,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
-  "tg:hacker_news_feed/135434": [
-   183,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
-  "hn:51143406": [
-   349,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
-  "tg:hacker_news_feed/135436": [
-   151,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
-  "hn:51143884": [
-   680,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
-  "tg:hacker_news_feed/135438": [
-   169,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
-  "hn:51144190": [
-   130,
-   "2027-01-01T11:54:20.315113+00:00"
-  ],
   "lobsters:aosbir": [
    31,
    "2027-01-01T11:54:20.315113+00:00"
   ],
-  "tg:hacker_news_feed/135439": [
+  "gh:OpenBMB/MiniCPM-o": [
+   365,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "tg:hacker_news_feed/135427": [
+   155,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "tg:hacker_news_feed/135429": [
    163,
-   "2027-01-01T11:54:20.315113+00:00"
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "gh:soxoj/maigret": [
+   683,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "hn:51141318": [
+   264,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "hn:51141956": [
+   78,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "tg:hacker_news_feed/135431": [
+   163,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "hn:51141224": [
+   278,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "tg:hacker_news_feed/135433": [
+   206,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
+   14,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "tg:hacker_news_feed/135434": [
+   186,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "hn:51143406": [
+   403,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "tg:hacker_news_feed/135436": [
+   151,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "hn:51143884": [
+   808,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "tg:hacker_news_feed/135438": [
+   173,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "hn:51144190": [
+   180,
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "tg:hacker_news_feed/135439": [
+   164,
+   "2027-01-01T12:54:00.225498+00:00"
   ],
   "gh:t8y2/motty": [
    271,
-   "2027-01-01T11:54:20.315113+00:00"
+   "2027-01-01T12:54:00.225498+00:00"
   ],
   "gh:google/osv-scanner": [
    358,
-   "2027-01-01T11:54:20.315113+00:00"
+   "2027-01-01T12:54:00.225498+00:00"
   ],
   "gh:LadybirdBrowser/ladybird": [
    303,
-   "2027-01-01T11:54:20.315113+00:00"
+   "2027-01-01T12:54:00.225498+00:00"
   ],
   "gh:NVIDIA/SkillEvaluator": [
    153,
-   "2027-01-01T11:54:20.315113+00:00"
+   "2027-01-01T12:54:00.225498+00:00"
   ],
   "gh:DavidHDev/react-bits": [
    374,
-   "2027-01-01T11:54:20.315113+00:00"
+   "2027-01-01T12:54:00.225498+00:00"
   ],
   "hn:51144680": [
-   163,
-   "2027-01-01T11:54:20.315113+00:00"
+   189,
+   "2027-01-01T12:54:00.225498+00:00"
   ],
   "tg:hacker_news_feed/135440": [
    153,
-   "2027-01-01T11:54:20.315113+00:00"
+   "2027-01-01T12:54:00.225498+00:00"
   ],
   "tg:hacker_news_feed/135441": [
-   155,
-   "2027-01-01T11:54:20.315113+00:00"
+   156,
+   "2027-01-01T12:54:00.225498+00:00"
   ],
   "gh:hatchet-dev/hatchet": [
    313,
-   "2027-01-01T11:54:20.315113+00:00"
+   "2027-01-01T12:54:00.225498+00:00"
+  ],
+  "tg:hacker_news_feed/135442": [
+   152,
+   "2027-01-01T12:54:00.225498+00:00"
   ]
  },
  "skips": {
   "Tom's Hardware": 14,
   "Article 19": 2,
   "Wired": 42,
-  "TechRadar": 12,
+  "TechRadar": 13,
   "Lobsters": 11,
   "Hacker News": 98,
   "The Next Web": 2,
@@ -13896,7 +13919,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 21,
   "Lobsters": 37,
-  "Tom's Hardware": 61,
+  "Tom's Hardware": 62,
   "ZDNet": 9,
   "9to5Mac": 29,
   "EFF": 4,
@@ -13942,7 +13965,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-23T15:06:06.697859+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2026-12-31T14:04:52.971929+00:00",
+  "Tom's Hardware": "2027-01-01T13:04:58.232745+00:00",
   "ZDNet": "2026-12-31T12:05:01.870101+00:00",
   "9to5Mac": "2026-12-31T10:05:15.470452+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
@@ -13977,21 +14000,6 @@
   "Hacker News Feed": "2027-01-01T10:04:42.142043+00:00"
  },
  "posts": {
-  "262": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "title": "پرداخت غرامت سنگین Anthropic به ناشران کتاب به دلیل نقض کپی‌رایت",
-   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-   "at": "2026-12-08T17:54:56.104799+00:00",
-   "votes": {},
-   "message_id": 1869,
-   "chat_id": -1004399820759
-  },
   "263": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19578,8 +19586,21 @@
    "votes": {},
    "message_id": 2271,
    "chat_id": -1004399820759
+  },
+  "662": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "AI"
+   ],
+   "title": "نفوذ به شبکه بات‌های اسپم و سرقت ۹۶۰ دلار ارز دیجیتال",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief",
+   "at": "2027-01-01T12:54:02.329365+00:00",
+   "votes": {},
+   "message_id": 2272,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 662,
+ "next_post_id": 663,
  "last_update_id": 276814760
 }
