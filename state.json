@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.theregister.com/a/5307105",
-  "https://www.cnews.ru/news/line/2026-11-03_rt-tehpriemka_vnedrila",
   "https://www.cnews.ru/news/line/2026-11-03_bank_v_armenii_vnedril_ii",
   "3232732",
   "https://www.cnews.ru/news/line/2026-11-03_rusal_meditsinskij_tsentr",
@@ -2999,18 +2997,20 @@
   "https://www.techspot.com/news/115190-toyota-honda-hyundai-track-outsell-america-big-three.html",
   "gh:DavidHDev/react-bits",
   "tg:hacker_news_feed/135447",
-  "TheNextWeb=b6bd0d81c3f46c161017d1c0b1218f89"
+  "TheNextWeb=b6bd0d81c3f46c161017d1c0b1218f89",
+  "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+  "https://9to5mac.com/?p=1092408"
  ],
  "posted": {
   "viral": 1271,
-  "editorial": 1272
+  "editorial": 1273
  },
  "recent_labels": [
-  "Tom's Hardware",
   "Hacker News Feed",
   "Tom's Hardware",
   "GitHub Trending",
-  "The Next Web"
+  "The Next Web",
+  "Engadget"
  ],
  "last_digest": "2027-01-01",
  "history": [
@@ -4612,22 +4612,23 @@
     "PRIVACY"
    ],
    "at": "2027-01-01T17:04:46.266314+00:00"
+  },
+  {
+   "title": "نشت داده‌های صوتی و متنی کاربران در پلتفرم Plaud",
+   "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+   "source": "Engadget",
+   "label": "Engadget",
+   "pool": "editorial",
+   "score": 0.28672,
+   "topics": [
+    "SECURITY",
+    "BREACH",
+    "CLOUD"
+   ],
+   "at": "2027-01-01T18:05:04.899048+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "access",
-    "finance",
-    "france",
-    "information",
-    "ministry",
-    "system",
-    "unauthorized"
-   ],
-   "at": "2026-12-15T05:05:09.640569+00:00",
-   "url": "presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor"
-  },
   {
    "sig": [
     "always",
@@ -9995,29 +9996,26 @@
    ],
    "at": "2027-01-01T17:04:46.266314+00:00",
    "url": "thenextweb.com/news/meta-cambridge-analytica-texas-150m-settlement"
+  },
+  {
+   "sig": [
+    "accessed",
+    "breach",
+    "data",
+    "discloses",
+    "plaud",
+    "recent",
+    "recordings",
+    "summaries",
+    "transcriptions",
+    "users",
+    "were"
+   ],
+   "at": "2027-01-01T18:05:04.899048+00:00",
+   "url": "engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135202": [
-   161,
-   "2026-12-26T06:54:30.443642+00:00"
-  ],
-  "gh:google-gemini/demolab": [
-   870,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "hn:51053961": [
-   107,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "tg:hacker_news_feed/135219": [
-   150,
-   "2026-12-26T08:53:58.648660+00:00"
-  ],
-  "gh:Gamer92000/echo-dot-assist": [
-   281,
-   "2026-12-26T09:54:32.396003+00:00"
-  ],
   "gh:BerriAI/litellm": [
    271,
    "2026-12-26T09:54:32.396003+00:00"
@@ -12282,121 +12280,141 @@
    374,
    "2027-01-01T15:54:26.984662+00:00"
   ],
-  "gh:OpenBMB/MiniCPM-o": [
-   365,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "gh:soxoj/maigret": [
-   683,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
   "tg:hacker_news_feed/135433": [
    212,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "tg:hacker_news_feed/135434": [
-   190,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "hn:51143406": [
-   737,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "tg:hacker_news_feed/135436": [
-   153,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "hn:51143884": [
-   1366,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "tg:hacker_news_feed/135438": [
-   183,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "tg:hacker_news_feed/135439": [
-   169,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "gh:t8y2/motty": [
-   160,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "gh:google/osv-scanner": [
-   160,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "gh:LadybirdBrowser/ladybird": [
-   168,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "gh:NVIDIA/SkillEvaluator": [
-   153,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "hn:51144680": [
-   218,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "tg:hacker_news_feed/135441": [
-   162,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "gh:hatchet-dev/hatchet": [
-   313,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "tg:hacker_news_feed/135442": [
-   158,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "hn:51146184": [
-   666,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "hn:51145835": [
-   678,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "tg:hacker_news_feed/135444": [
-   150,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "tg:hacker_news_feed/135445": [
-   178,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "hn:51145206": [
-   116,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "lobsters:wptag8": [
-   42,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "hn:51147905": [
-   173,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "hn:51147603": [
-   95,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "hn:51147592": [
-   75,
-   "2027-01-01T16:53:54.030220+00:00"
-  ],
-  "hn:51147543": [
-   326,
    "2027-01-01T16:53:54.030220+00:00"
   ],
   "tg:hacker_news_feed/135447": [
    156,
    "2027-01-01T16:53:54.030220+00:00"
   ],
+  "gh:OpenBMB/MiniCPM-o": [
+   365,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "gh:soxoj/maigret": [
+   683,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "tg:hacker_news_feed/135434": [
+   194,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "hn:51143406": [
+   807,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "tg:hacker_news_feed/135436": [
+   154,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "hn:51143884": [
+   960,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "tg:hacker_news_feed/135438": [
+   186,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "tg:hacker_news_feed/135439": [
+   170,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "gh:t8y2/motty": [
+   160,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "gh:google/osv-scanner": [
+   160,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "gh:LadybirdBrowser/ladybird": [
+   168,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "gh:NVIDIA/SkillEvaluator": [
+   153,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "hn:51144680": [
+   223,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "tg:hacker_news_feed/135441": [
+   163,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "gh:hatchet-dev/hatchet": [
+   313,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "tg:hacker_news_feed/135442": [
+   160,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "hn:51146184": [
+   806,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "hn:51145835": [
+   795,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "tg:hacker_news_feed/135444": [
+   150,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "tg:hacker_news_feed/135445": [
+   182,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "hn:51145206": [
+   133,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "lobsters:wptag8": [
+   47,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "hn:51147905": [
+   345,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "hn:51147603": [
+   145,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "hn:51147592": [
+   120,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "hn:51147543": [
+   671,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
   "tg:hacker_news_feed/135448": [
-   167,
-   "2027-01-01T16:53:54.030220+00:00"
+   176,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "hn:51147917": [
+   195,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "hn:51146328": [
+   271,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "lobsters:zremyf": [
+   26,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "tg:hacker_news_feed/135449": [
+   152,
+   "2027-01-01T17:53:58.947229+00:00"
+  ],
+  "tg:hacker_news_feed/135450": [
+   157,
+   "2027-01-01T17:53:58.947229+00:00"
   ]
  },
  "skips": {
@@ -12428,7 +12446,7 @@
   "GitHub Trending": 4
  },
  "posts_by_label": {
-  "Engadget": 58,
+  "Engadget": 59,
   "Neowin": 34,
   "Wired": 32,
   "TechRadar": 43,
@@ -12474,7 +12492,7 @@
   "Hacker News Feed": 172
  },
  "last_post": {
-  "Engadget": "2027-01-01T05:04:56.115134+00:00",
+  "Engadget": "2027-01-01T18:05:04.899182+00:00",
   "Neowin": "2027-01-01T10:54:02.404796+00:00",
   "Wired": "2026-12-28T07:04:43.793159+00:00",
   "TechRadar": "2026-12-30T13:04:58.275364+00:00",
@@ -12520,20 +12538,6 @@
   "Hacker News Feed": "2027-01-01T14:04:54.844295+00:00"
  },
  "posts": {
-  "267": {
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "JAVASCRIPT"
-   ],
-   "title": "تبدیل وب‌سایت‌ها به رابط خط فرمان برای عامل‌های هوش مصنوعی",
-   "url": "https://github.com/jackwener/OpenCLI",
-   "at": "2026-12-09T05:54:11.599006+00:00",
-   "votes": {},
-   "message_id": 1874,
-   "chat_id": -1004399820759
-  },
   "268": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18120,8 +18124,23 @@
    "votes": {},
    "message_id": 2277,
    "chat_id": -1004399820759
+  },
+  "667": {
+   "label": "Engadget",
+   "pool": "editorial",
+   "topics": [
+    "SECURITY",
+    "BREACH",
+    "CLOUD"
+   ],
+   "title": "نشت داده‌های صوتی و متنی کاربران در پلتفرم Plaud",
+   "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+   "at": "2027-01-01T17:54:00.064473+00:00",
+   "votes": {},
+   "message_id": 2278,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 667,
+ "next_post_id": 668,
  "last_update_id": 276814760
 }
