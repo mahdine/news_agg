@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.cnews.ru/news/line/2026-11-03_rosel_rasshiryaet_proizvodstvo",
-  "3232529",
-  "https://www.cnews.ru/news/line/2026-11-03_tatarstan_voshel_v_chislo_naibolee",
   "lobsters:7fcuxz",
   "hn:50349155",
   "https://www.theregister.com/a/5307105",
@@ -2999,18 +2996,21 @@
   "https://www.theverge.com/?p=1063572",
   "bpETFRuuibca7L3bMexQSe",
   "https://www.neowin.net/news/15-inch-macbook-pro-2019-is-now-considered-obsolete-by-apple/",
-  "https://9to5mac.com/?p=1092378"
+  "https://9to5mac.com/?p=1092378",
+  "https://tech.slashdot.org/story/26/12/30/047213/in-2026-top-asian-automakers-outsold-americas-big-3-in-us-markets-for-the-first-time?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.techspot.com/news/115190-toyota-honda-hyundai-track-outsell-america-big-three.html",
+  "gh:DavidHDev/react-bits"
  ],
  "posted": {
-  "viral": 1270,
+  "viral": 1271,
   "editorial": 1271
  },
  "recent_labels": [
-  "Neowin",
   "Phoronix",
   "Tom's Hardware",
   "Hacker News Feed",
-  "Tom's Hardware"
+  "Tom's Hardware",
+  "GitHub Trending"
  ],
  "last_digest": "2027-01-01",
  "history": [
@@ -4586,41 +4586,22 @@
     "APPLE"
    ],
    "at": "2027-01-01T15:05:04.775970+00:00"
+  },
+  {
+   "title": "کتابخانه‌ی React Bits برای توسعه‌دهندگان وب و ایجنت‌های هوش مصنوعی",
+   "url": "https://github.com/DavidHDev/react-bits",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 1.22368,
+   "topics": [
+    "PROGRAMMING",
+    "OPENSOURCE"
+   ],
+   "at": "2027-01-01T16:05:21.106451+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "adds",
-    "advent",
-    "alpha",
-    "columns",
-    "datasette",
-    "day",
-    "demo",
-    "denormalized",
-    "extract",
-    "extracting",
-    "feature",
-    "foreign",
-    "here",
-    "key",
-    "landed",
-    "refactoring",
-    "relationship",
-    "released",
-    "separate",
-    "several",
-    "table",
-    "tables",
-    "today",
-    "tool",
-    "which",
-    "yet"
-   ],
-   "at": "2026-12-15T03:05:09.120921+00:00",
-   "url": "datasette.io/videos/day-14-extract-columns"
-  },
   {
    "sig": [
     "achievement",
@@ -9973,17 +9954,38 @@
    ],
    "at": "2027-01-01T15:05:04.775970+00:00",
    "url": "tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads"
+  },
+  {
+   "sig": [
+    "agents",
+    "animated",
+    "building",
+    "built",
+    "components",
+    "customizable",
+    "davidhdev",
+    "experiences",
+    "humans",
+    "interactive",
+    "javascript",
+    "largest",
+    "library",
+    "next.js",
+    "open-source",
+    "products",
+    "react",
+    "react-bits",
+    "standout",
+    "stars",
+    "today",
+    "total",
+    "web"
+   ],
+   "at": "2027-01-01T16:05:21.106451+00:00",
+   "url": "github.com/davidhdev/react-bits"
   }
  ],
  "snapshots": {
-  "hn:51051727": [
-   61,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "tg:hacker_news_feed/135211": [
-   150,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
   "hn:51052363": [
    181,
    "2026-12-26T05:54:12.819437+00:00"
@@ -12282,99 +12284,107 @@
   ],
   "gh:OpenBMB/MiniCPM-o": [
    365,
-   "2027-01-01T14:54:10.685092+00:00"
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "gh:soxoj/maigret": [
    683,
-   "2027-01-01T14:54:10.685092+00:00"
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "tg:hacker_news_feed/135431": [
    163,
-   "2027-01-01T14:54:10.685092+00:00"
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "tg:hacker_news_feed/135433": [
    209,
-   "2027-01-01T14:54:10.685092+00:00"
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
    14,
-   "2027-01-01T14:54:10.685092+00:00"
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "tg:hacker_news_feed/135434": [
    189,
-   "2027-01-01T14:54:10.685092+00:00"
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "hn:51143406": [
-   562,
-   "2027-01-01T14:54:10.685092+00:00"
+   646,
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "tg:hacker_news_feed/135436": [
-   151,
-   "2027-01-01T14:54:10.685092+00:00"
+   152,
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "hn:51143884": [
-   1070,
-   "2027-01-01T14:54:10.685092+00:00"
+   1245,
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "tg:hacker_news_feed/135438": [
-   176,
-   "2027-01-01T14:54:10.685092+00:00"
+   180,
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "tg:hacker_news_feed/135439": [
-   166,
-   "2027-01-01T14:54:10.685092+00:00"
+   167,
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "gh:t8y2/motty": [
    160,
-   "2027-01-01T14:54:10.685092+00:00"
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "gh:google/osv-scanner": [
    160,
-   "2027-01-01T14:54:10.685092+00:00"
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "gh:LadybirdBrowser/ladybird": [
    168,
-   "2027-01-01T14:54:10.685092+00:00"
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "gh:NVIDIA/SkillEvaluator": [
    153,
-   "2027-01-01T14:54:10.685092+00:00"
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "gh:DavidHDev/react-bits": [
    374,
-   "2027-01-01T14:54:10.685092+00:00"
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "hn:51144680": [
-   206,
-   "2027-01-01T14:54:10.685092+00:00"
+   209,
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "tg:hacker_news_feed/135441": [
-   159,
-   "2027-01-01T14:54:10.685092+00:00"
+   161,
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "gh:hatchet-dev/hatchet": [
    313,
-   "2027-01-01T14:54:10.685092+00:00"
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "tg:hacker_news_feed/135442": [
-   154,
-   "2027-01-01T14:54:10.685092+00:00"
+   156,
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "hn:51146184": [
-   299,
-   "2027-01-01T14:54:10.685092+00:00"
+   513,
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "hn:51145835": [
-   359,
-   "2027-01-01T14:54:10.685092+00:00"
+   546,
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "tg:hacker_news_feed/135444": [
    150,
-   "2027-01-01T14:54:10.685092+00:00"
+   "2027-01-01T15:54:26.984662+00:00"
   ],
   "tg:hacker_news_feed/135445": [
-   171,
-   "2027-01-01T14:54:10.685092+00:00"
+   177,
+   "2027-01-01T15:54:26.984662+00:00"
+  ],
+  "hn:51145206": [
+   83,
+   "2027-01-01T15:54:26.984662+00:00"
+  ],
+  "lobsters:wptag8": [
+   29,
+   "2027-01-01T15:54:26.984662+00:00"
   ]
  },
  "skips": {
@@ -12393,7 +12403,7 @@
   "CNews": 25,
   "vc.ru": 4,
   "Hi-Tech Mail": 14,
-  "Slashdot": 9,
+  "Slashdot": 10,
   "The Register": 17,
   "Google AI": 1,
   "Neowin": 3,
@@ -12448,7 +12458,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 70,
+  "GitHub Trending": 71,
   "Hacker News Feed": 172
  },
  "last_post": {
@@ -12494,24 +12504,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2027-01-01T07:04:55.700817+00:00",
+  "GitHub Trending": "2027-01-01T16:05:21.106566+00:00",
   "Hacker News Feed": "2027-01-01T14:04:54.844295+00:00"
  },
  "posts": {
-  "265": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "تأثیر مخرب هوش مصنوعی بر انگیزه و سلامت روان برنامه‌نویسان",
-   "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
-   "at": "2026-12-09T03:54:10.510345+00:00",
-   "votes": {},
-   "message_id": 1872,
-   "chat_id": -1004399820759
-  },
   "266": {
    "label": "404 Media",
    "pool": "viral",
@@ -18098,8 +18094,22 @@
    "votes": {},
    "message_id": 2275,
    "chat_id": -1004399820759
+  },
+  "665": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING",
+    "OPENSOURCE"
+   ],
+   "title": "کتابخانه‌ی React Bits برای توسعه‌دهندگان وب و ایجنت‌های هوش مصنوعی",
+   "url": "https://github.com/DavidHDev/react-bits",
+   "at": "2027-01-01T15:54:29.119331+00:00",
+   "votes": {},
+   "message_id": 2276,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 665,
+ "next_post_id": 666,
  "last_update_id": 276814760
 }
