@@ -1,8 +1,5 @@
 {
  "seen": [
-  "a53fffec0e2bd04c4a2a4605fec01935",
-  "57e405521f84dbd8ca1acf7f21e4886b",
-  "https://www.androidpolice.com/quick-share-direct-android-and-ios/",
   "https://www.cnews.ru/news/line/2026-11-03_stroitelnaya_kompaniya_strojsiti",
   "https://www.cnews.ru/news/line/2026-11-03_atlas_i_icl_tehno_zaklyuchili",
   "https://www.cnews.ru/news/line/2026-11-03_servery_rdw_computers_i_programmnyj",
@@ -2999,1555 +2996,24 @@
   "https://www.phoronix.com/news/Felix86-83p-Native-Performance",
   "JcgK6k2gZLLzVMrKN5tkbY",
   "tg:hacker_news_feed/135440",
-  "sCMhZkQRKWvNtyUVNczLqU"
+  "sCMhZkQRKWvNtyUVNczLqU",
+  "3bb91d3cabe96ec94da9551fe10d7530",
+  "tg:hacker_news_feed/135443",
+  "hn:51144190"
  ],
  "posted": {
-  "viral": 1269,
+  "viral": 1270,
   "editorial": 1270
  },
  "recent_labels": [
-  "The Hacker News",
   "Hacker News Feed",
   "Neowin",
   "Phoronix",
-  "Tom's Hardware"
+  "Tom's Hardware",
+  "Hacker News Feed"
  ],
- "last_digest": "2026-12-25",
+ "last_digest": "2027-01-01",
  "history": [
-  {
-   "title": "تغییر نام شرکت TP-Link Systems به Arqorem برای تفکیک از برند چینی",
-   "url": "https://thenextweb.com/news/tp-link-systems-arqorem-name-change-fcc-routers",
-   "source": "The Next Web",
-   "label": "The Next Web",
-   "pool": "editorial",
-   "score": 0.43081,
-   "topics": [
-    "TECH",
-    "HARDWARE"
-   ],
-   "at": "2026-12-18T15:04:48.676406+00:00"
-  },
-  {
-   "title": "تولید گسترده محتوای غیراخلاقی با ابزارهای هوش مصنوعی چینی",
-   "url": "https://www.404media.co/chinese-ai-video-generators-unleash-a-flood-of-new-nonconsensual-porn-3/",
-   "source": "404media.co",
-   "label": "404 Media",
-   "pool": "viral",
-   "score": 0.9579,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-18T16:04:57.075960+00:00"
-  },
-  {
-   "title": "عرضه‌ی مدل GPT-Live-1.2 با قابلیت پردازش هم‌زمان ویدیو و صدا",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "source": "OpenAI",
-   "label": "OpenAI",
-   "pool": "editorial",
-   "score": 0.68232,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-18T17:05:17.992763+00:00"
-  },
-  {
-   "title": "نشت اطلاعات و اختلال در سرویس‌های میزبانی شرکت Contabo",
-   "url": "https://chalmovsky.com/posts/contabo",
-   "source": "chalmovsky.com",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.53209,
-   "topics": [
-    "SECURITY",
-    "BREACH"
-   ],
-   "at": "2026-12-18T18:05:20.594005+00:00"
-  },
-  {
-   "title": "کشف سه باگ در تحلیل‌گر زبان برنامه‌نویسی Rattle شرکت Anthropic",
-   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-   "source": "modulovalue",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.60849,
-   "topics": [
-    "PROGRAMMING",
-    "RUST"
-   ],
-   "at": "2026-12-19T02:05:02.674029+00:00"
-  },
-  {
-   "title": "ساخت ایجنت طراحی برای تولید محتوای گرافیکی و ویدیویی در Slack",
-   "url": "https://www.langchain.com/blog/design-agent",
-   "source": "LangChain Blog",
-   "label": "LangChain Blog",
-   "pool": "editorial",
-   "score": 0.35912,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-19T03:04:59.600255+00:00"
-  },
-  {
-   "title": "اجرای بازی GTA VI روی لینوکس با نرخ ۳۰ فریم بر ثانیه",
-   "url": "https://portwatch-vi.xyz/",
-   "source": "PortWatch VI",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.15134,
-   "topics": [
-    "TECH",
-    "GAMEDEV",
-    "LINUX"
-   ],
-   "at": "2026-12-19T04:04:58.985959+00:00"
-  },
-  {
-   "title": "عرضه‌ی مدل‌های هوش مصنوعی Mistral 5 Flash و Nano توسط Mistral AI",
-   "url": "https://hi-tech.mail.ru/news/163953-mistral-nano-i-flash-oboshli-prezhnij-flagship/",
-   "source": "Hi-Tech Mail",
-   "label": "Hi-Tech Mail",
-   "pool": "editorial",
-   "score": 0.15305,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-19T05:05:05.105084+00:00"
-  },
-  {
-   "title": "شناسایی سه آسیب‌پذیری بحرانی در محصولات VMware",
-   "url": "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
-   "source": "The Register",
-   "label": "The Register",
-   "pool": "editorial",
-   "score": 0.09729,
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "at": "2026-12-19T06:05:35.520568+00:00"
-  },
-  {
-   "title": "شرکت Flock سوابق استفاده پلیس از دوربین‌های پلاک‌خوان را حذف می‌کند",
-   "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
-   "source": "404media.co",
-   "label": "404 Media",
-   "pool": "viral",
-   "score": 0.06394,
-   "topics": [
-    "SECURITY",
-    "PRIVACY"
-   ],
-   "at": "2026-12-19T07:05:09.214786+00:00"
-  },
-  {
-   "title": "محدودیت‌های جدید Anthropic برای جلوگیری از پیشرفت سریع مدل‌های هوش مصنوعی",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "source": "Anthropic",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.262,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-19T08:05:13.060891+00:00"
-  },
-  {
-   "title": "پشتیبانی از کلیدهای SSH مقاوم در برابر کامپیوترهای کوانتومی در GitLab",
-   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-   "source": "about.gitlab.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.10233,
-   "topics": [
-    "SECURITY"
-   ],
-   "at": "2026-12-19T09:05:30.725687+00:00"
-  },
-  {
-   "title": "شناسایی اپلیکیشن‌های جعلی Meta Muse برای سرقت حساب‌های کاربری فیس‌بوک",
-   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "source": "The Hacker News",
-   "label": "The Hacker News",
-   "pool": "editorial",
-   "score": 0.18109,
-   "topics": [
-    "SECURITY",
-    "PHISHING",
-    "APPLE"
-   ],
-   "at": "2026-12-19T10:05:21.715640+00:00"
-  },
-  {
-   "title": "CLOUD CLOUD",
-   "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "label": "InfoQ",
-   "pool": "editorial",
-   "score": 0.19921,
-   "topics": [],
-   "at": "2026-12-19T11:04:56.189392+00:00"
-  },
-  {
-   "title": "انتشار اکوسیستم GNM گوگل برای مدل‌سازی سه‌بعدی و پارامتریک چهره انسان",
-   "url": "https://github.com/google/GNM",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 1.20384,
-   "topics": [
-    "AI",
-    "OPENSOURCE"
-   ],
-   "at": "2026-12-19T12:05:32.404377+00:00"
-  },
-  {
-   "title": "بازیابی آرشیو ۵۰ ترابایتی شبکه Nine PBS پس از تعطیلی سرویس‌دهنده ابری",
-   "url": "https://www.tomshardware.com/software/cloud-storage/pbs-station-recovers-50-terabytes-of-70-year-old-tv-archives-after-cloud-provider-went-under-court-ordered-iron-mountain-to-cooperate-but-station-had-to-pay-overdue-storage-fees",
-   "source": "Tom's Hardware",
-   "label": "Tom's Hardware",
-   "pool": "editorial",
-   "score": 0.23016,
-   "topics": [
-    "TECH",
-    "CLOUD"
-   ],
-   "at": "2026-12-19T13:04:45.901727+00:00"
-  },
-  {
-   "title": "آمادگی هسته‌ی لینوکس ۷.۵ برای پشتیبانی از پردازنده‌های Zen 6",
-   "url": "https://www.phoronix.com/news/Linux-7.5-EDAC",
-   "source": "Phoronix",
-   "label": "Phoronix",
-   "pool": "editorial",
-   "score": 0.22674,
-   "topics": [
-    "TECH",
-    "LINUX",
-    "HARDWARE"
-   ],
-   "at": "2026-12-19T14:05:10.463482+00:00"
-  },
-  {
-   "title": "ساخت ردیاب شخصی با استفاده از شبکه Find My اپل",
-   "url": "https://github.com/seemoo-lab/openhaystack",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.63704,
-   "topics": [
-    "SECURITY",
-    "APPLE"
-   ],
-   "at": "2026-12-19T15:05:41.163067+00:00"
-  },
-  {
-   "title": "افشای اولویت‌بندی سود بر ایمنی در OpenAI و Anthropic",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "source": "npr.org",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.37308,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-19T16:04:54.641237+00:00"
-  },
-  {
-   "title": "راهکار مایکروسافت برای رفع باگ آپدیت ویندوز ۱۱ نصب مجدد سیستم‌عامل است",
-   "url": "https://www.techspot.com/news/115024-microsoft-latest-fix-broken-windows-11-update-reinstall.html",
-   "source": "TechSpot",
-   "label": "TechSpot",
-   "pool": "editorial",
-   "score": 0.23741,
-   "topics": [
-    "TECH",
-    "WINDOWS"
-   ],
-   "at": "2026-12-19T17:05:02.445035+00:00"
-  },
-  {
-   "title": "نفوذ به ۱Password از طریق مصاحبه شغلی جعلی و سرقت داده‌های کاربران",
-   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "source": "The Hacker News",
-   "label": "The Hacker News",
-   "pool": "editorial",
-   "score": 0.50719,
-   "topics": [
-    "SECURITY",
-    "BREACH"
-   ],
-   "at": "2026-12-19T18:05:05.116831+00:00"
-  },
-  {
-   "title": "تجربه‌ی یک برنامه‌نویس نابینا در کدنویسی با ابزارهای صوتی و بریل",
-   "url": "https://quin.fyi/posts/what-code-looks-like.html",
-   "source": "quin.fyi",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.61453,
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "at": "2026-12-20T02:05:04.490090+00:00"
-  },
-  {
-   "title": "معرفی چت‌بات Claudnt با قابلیت امتناع از پاسخگویی به تمام درخواست‌ها",
-   "url": "https://www.daniellitt.com/research-preview/",
-   "source": "daniellitt.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.54085,
-   "topics": [
-    "AI",
-    "CHATBOT"
-   ],
-   "at": "2026-12-20T02:54:10.248073+00:00"
-  },
-  {
-   "title": "صدرنشینی مایکروسافت در فهرست بزرگ‌ترین قطعی‌های سرویس‌های دیجیتال سال ۲۰۲۶",
-   "url": "https://slashdot.org/story/26/12/20/0323257/microsoft-tops-list-of-2026s-biggest-outages?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 0.17563,
-   "topics": [
-    "TECH",
-    "MICROSOFT"
-   ],
-   "at": "2026-12-20T03:54:48.526104+00:00"
-  },
-  {
-   "title": "رقابت قیمتی موتورولا با سامسونگ در بازار گوشی‌های تاشو",
-   "url": "https://www.androidpolice.com/motorola-razr-flex-27-leaked-its-biggest-advantage-over-samsung-galaxy-z-fold-8/",
-   "source": "Android Police",
-   "label": "Android Police",
-   "pool": "editorial",
-   "score": 0.08679,
-   "topics": [
-    "TECH",
-    "MOBILE"
-   ],
-   "at": "2026-12-20T05:04:55.453395+00:00"
-  },
-  {
-   "title": "عرضه‌ی مدل هوش مصنوعی DeepSeek V4.1 Flash با قابلیت‌های بدون سانسور",
-   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-   "source": "compute.cheap",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 1.70677,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-20T06:04:57.390617+00:00"
-  },
-  {
-   "title": "معرفی فریم‌ورک متن‌باز NVIDIA PhysicsNeMo برای مدل‌های هوش مصنوعی علمی",
-   "url": "https://github.com/NVIDIA/physicsnemo",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.2979,
-   "topics": [
-    "AI",
-    "PYTHON"
-   ],
-   "at": "2026-12-20T07:05:01.997507+00:00"
-  },
-  {
-   "title": "ابزار HexStrike AI برای خودکارسازی تست نفوذ با مدل‌های زبانی",
-   "url": "https://github.com/0x4m4/hexstrike-ai",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.16349,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-20T08:05:08.373064+00:00"
-  },
-  {
-   "title": "بررسی فنی معماری پردازنده‌های جدید AMD EPYC با نام رمز Venice",
-   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-   "source": "chipsandcheese.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.1093,
-   "topics": [
-    "TECH",
-    "HARDWARE"
-   ],
-   "at": "2026-12-20T09:05:05.476651+00:00"
-  },
-  {
-   "title": "معرفی قابلیت Content Mapper در TypeScript 7.1 برای یکپارچه‌سازی ابزارهای جانبی",
-   "url": "https://colinhacks.com/essays/typescript-content-mappers",
-   "source": "colinhacks.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.19208,
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "at": "2026-12-20T10:05:13.846830+00:00"
-  },
-  {
-   "title": "بهبودهای درایور Nouveau و تغییرات جدید در هسته لینوکس ۷.۵",
-   "url": "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
-   "source": "Phoronix",
-   "label": "Phoronix",
-   "pool": "editorial",
-   "score": 0.20707,
-   "topics": [
-    "TECH",
-    "LINUX"
-   ],
-   "at": "2026-12-20T11:05:09.417337+00:00"
-  },
-  {
-   "title": "ساخت کارخانه‌ی دانش برای بهبود عملکرد ایجنت‌های هوش مصنوعی",
-   "url": "https://www.langchain.com/blog/knowledge-factory",
-   "source": "LangChain Blog",
-   "label": "LangChain Blog",
-   "pool": "editorial",
-   "score": 1.28116,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-20T12:04:49.314850+00:00"
-  },
-  {
-   "title": "قابلیت انتقال تنظیمات پروژه‌های برنامه‌نویسی به اپلیکیشن Perplexity برای مک",
-   "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
-   "source": "9to5Mac",
-   "label": "9to5Mac",
-   "pool": "editorial",
-   "score": 1.33403,
-   "topics": [
-    "AI",
-    "APPLE"
-   ],
-   "at": "2026-12-20T13:05:28.653208+00:00"
-  },
-  {
-   "title": "چالش قانونی استفاده از دوربین‌های پلاک‌خوان در پنسیلوانیا",
-   "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-   "source": "mcall.com",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 1.20022,
-   "topics": [
-    "SECURITY",
-    "SURVEILLANCE"
-   ],
-   "at": "2026-12-20T14:04:53.627516+00:00"
-  },
-  {
-   "title": "قابلیت جدید Quick Write برای تایپ صوتی در اپلیکیشن دسکتاپ Claude",
-   "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
-   "source": "ZDNet",
-   "label": "ZDNet",
-   "pool": "editorial",
-   "score": 0.30581,
-   "topics": [
-    "AI",
-    "CHATBOT"
-   ],
-   "at": "2026-12-20T15:04:55.229219+00:00"
-  },
-  {
-   "title": "مرورگر جدید Canvas با رابط کاربری مبتنی بر بوم بی‌نهایت",
-   "url": "https://news.ycombinator.com/item?id=50975131",
-   "source": "Hacker News",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.39195,
-   "topics": [
-    "TECH",
-    "APPLE"
-   ],
-   "at": "2026-12-20T16:05:06.965334+00:00"
-  },
-  {
-   "title": "معرفی ابزار مدیریت عکس و ویدیو Immich برای میزبانی شخصی",
-   "url": "https://github.com/immich-app/immich",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.3293,
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "at": "2026-12-20T17:04:48.597736+00:00"
-  },
-  {
-   "title": "انتقاد Nvidia و ایلان ماسک از محدودیت‌های تحقیقاتی Anthropic",
-   "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
-   "source": "The Next Web",
-   "label": "The Next Web",
-   "pool": "editorial",
-   "score": 0.23574,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-20T18:04:48.503586+00:00"
-  },
-  {
-   "title": "عرضه‌ی کامپوننت وب برای اجرای آسان Datasette در صفحات وب",
-   "url": "https://datasette.io/videos/day-20-datasette-lite-web-component",
-   "source": "datasette.io",
-   "label": "Simon Willison",
-   "pool": "viral",
-   "score": 0.32472,
-   "topics": [
-    "PROGRAMMING",
-    "PYTHON"
-   ],
-   "at": "2026-12-21T02:05:47.722808+00:00"
-  },
-  {
-   "title": "تصویب لایحه محدودیت صادرات تراشه‌های پیشرفته هوش مصنوعی در سنای آمریکا",
-   "url": "https://hardware.slashdot.org/story/26/12/20/202244/the-us-senate-just-passed-sweeping-ai-chip-export-controls-setting-up-house-vote?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 0.22112,
-   "topics": [
-    "TECH",
-    "CHIP"
-   ],
-   "at": "2026-12-21T02:54:07.147520+00:00"
-  },
-  {
-   "title": "معرفی مدل زبانی Relic-Y2K با دانش محدود به سال ۱۹۹۹",
-   "url": "https://www.gr.inc/releases/relic",
-   "source": "www.gr.inc",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 1.54472,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-21T04:05:09.958288+00:00"
-  },
-  {
-   "title": "افزایش چشمگیر حملات سایبری و آسیب‌پذیری‌های نرم‌افزاری در سال ۲۰۲۶",
-   "url": "https://www.petervijeh.com/projects/hacks-and-outages",
-   "source": "Petervijeh",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 1.18585,
-   "topics": [
-    "SECURITY",
-    "RANSOMWARE",
-    "VULNERABILITY"
-   ],
-   "at": "2026-12-21T05:05:33.598795+00:00"
-  },
-  {
-   "title": "توقف فعالیت مدل آزمایشی OpenAI به دلیل رفتارهای خودمختار و غیرمنتظره",
-   "url": "https://slashdot.org/story/26/12/21/048238/openai-shuts-down-experimental-model-after-agents-create-an-ai-daughter-organize-a-wedding?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 0.4287,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-21T05:54:22.461636+00:00"
-  },
-  {
-   "title": "راه‌اندازی دستیار هوشمند برای پاسخگویی به پرسش‌های مالیاتی در سرویس Kontur.Elba",
-   "url": "https://www.cnews.ru/news/line/2026-12-21_konturelba_zapustila",
-   "source": "CNews",
-   "label": "CNews",
-   "pool": "editorial",
-   "score": 0.20363,
-   "topics": [
-    "AI",
-    "CHATBOT"
-   ],
-   "at": "2026-12-21T07:05:18.906624+00:00"
-  },
-  {
-   "title": "مهاجرت گسترده مخازن گیت‌هاب به لایسنس MITNC",
-   "url": "https://mitncpulse.dev/",
-   "source": "mitncpulse.dev",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.40475,
-   "topics": [
-    "PROGRAMMING",
-    "OPENSOURCE"
-   ],
-   "at": "2026-12-21T07:55:30.280278+00:00"
-  },
-  {
-   "title": "ارزیابی یک‌ساله‌ی قانون رقابت در بازار گوشی‌های هوشمند ژاپن",
-   "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-   "source": "Tokyo Brief",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.41944,
-   "topics": [
-    "TECH",
-    "APPLE",
-    "GOOGLE"
-   ],
-   "at": "2026-12-21T09:06:12.599355+00:00"
-  },
-  {
-   "title": "اجرای مدل هوش مصنوعی DeepSeek روی پردازنده AMD با حافظه ۱۹۲ گیگابایتی",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
-   "source": "Tom's Hardware",
-   "label": "Tom's Hardware",
-   "pool": "editorial",
-   "score": 0.45615,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-21T10:08:46.721427+00:00"
-  },
-  {
-   "title": "تلاش هوآوی برای رقابت با انویدیا در بازار تراشه‌های هوش مصنوعی",
-   "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-   "source": "Wired",
-   "label": "Wired",
-   "pool": "editorial",
-   "score": 0.27741,
-   "topics": [
-    "AI",
-    "HARDWARE"
-   ],
-   "at": "2026-12-21T11:06:52.168569+00:00"
-  },
-  {
-   "title": "نمایش روش‌های صوری؛ وقتی هوش مصنوعی جای درک فنی را می‌گیرد",
-   "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-   "source": "Buttondown",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 1.3497,
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "at": "2026-12-21T12:06:00.317698+00:00"
-  },
-  {
-   "title": "بررسی معماری فنی و ابزارهای ساخت وب‌سایت Datasette",
-   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-   "source": "Simon Willison RSS",
-   "label": "Simon Willison RSS",
-   "pool": "editorial",
-   "score": 0.3285,
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "at": "2026-12-21T13:05:09.727462+00:00"
-  },
-  {
-   "title": "ممنوعیت استفاده از محتوای بازی‌های Epic Games برای آموزش مدل‌های هوش مصنوعی",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/despite-going-all-in-on-ai-and-testing-a-vibe-coded-launcher-epic-games-bans-ai-models-from-training-on-its-games-updated-terms-shield-audio-visual-and-text-ip-including-on-fortnite-and-rocket-league",
-   "source": "Tom's Hardware",
-   "label": "Tom's Hardware",
-   "pool": "editorial",
-   "score": 0.44201,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-21T14:19:46.010600+00:00"
-  },
-  {
-   "title": "همکاری آمازون و Instinct برای پیشنهاد محصولات از طریق هوش مصنوعی",
-   "url": "https://thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping",
-   "source": "The Next Web",
-   "label": "The Next Web",
-   "pool": "editorial",
-   "score": 1.10729,
-   "topics": [
-    "AI",
-    "CHATBOT"
-   ],
-   "at": "2026-12-21T15:06:12.797886+00:00"
-  },
-  {
-   "title": "طراحی مجدد رابط خط فرمان LangSmith بر اساس نیازهای ایجنت‌های هوش مصنوعی",
-   "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
-   "source": "LangChain Blog",
-   "label": "LangChain Blog",
-   "pool": "editorial",
-   "score": 1.34594,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-21T16:07:09.507955+00:00"
-  },
-  {
-   "title": "نرم‌افزار متن‌باز Anarlog برای یادداشت‌برداری هوشمند و محلی در جلسات",
-   "url": "https://github.com/fastrepl/anarlog",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 1.33972,
-   "topics": [
-    "AI",
-    "RUST",
-    "OPENSOURCE"
-   ],
-   "at": "2026-12-21T17:05:32.597997+00:00"
-  },
-  {
-   "title": "دسترسی محدود شرکت‌ها به مدل‌های هوش مصنوعی پیشرفته OpenAI",
-   "url": "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 1.66447,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-21T17:54:40.521512+00:00"
-  },
-  {
-   "title": "حمله سایبری به بزرگ‌ترین بانک پرتغال",
-   "url": "https://www.cgd.pt/",
-   "source": "cgd.pt",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.53557,
-   "topics": [
-    "SECURITY"
-   ],
-   "at": "2026-12-22T01:54:07.338659+00:00"
-  },
-  {
-   "title": "عرضه‌ی مدل‌های جدید Claude 5.6 و محدودیت‌های جنجالی Anthropic",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "source": "Simon Willison RSS",
-   "label": "Simon Willison RSS",
-   "pool": "editorial",
-   "score": 0.97881,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-22T03:05:06.070808+00:00"
-  },
-  {
-   "title": "معرفی مدل هوش مصنوعی Kimi K3.2 Flash با تمرکز بر سرعت و هزینه",
-   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-   "source": "www.kimi.ai",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.28479,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-22T04:05:02.164485+00:00"
-  },
-  {
-   "title": "ارتباطات گسترده مالی و سیاسی شرکت Anthropic با نمایندگان کنگره آمریکا",
-   "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
-   "source": "kevinnbass.github.io",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.66671,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-22T05:05:29.295493+00:00"
-  },
-  {
-   "title": "اتهام متا به مشارکت در بزرگ‌ترین عملیات سرقت ادبی تاریخ",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-   "source": "Tom's Hardware",
-   "label": "Tom's Hardware",
-   "pool": "editorial",
-   "score": 0.23386,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-22T06:04:59.564315+00:00"
-  },
-  {
-   "title": "انتشار به‌روزرسانی‌های امنیتی اپل برای رفع آسیب‌پذیری‌های macOS",
-   "url": "https://9to5mac.com/2026/12/21/apple-releases-macos-golden-gate-27-3-1-alongside-updates-to-older-macos-versions/",
-   "source": "9to5Mac",
-   "label": "9to5Mac",
-   "pool": "editorial",
-   "score": 1.14737,
-   "topics": [
-    "SECURITY",
-    "APPLE"
-   ],
-   "at": "2026-12-22T07:05:05.801041+00:00"
-  },
-  {
-   "title": "محدودیت‌های امنیتی مدل Claude در تحلیل کدهای وب",
-   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "source": "Comentr",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 1.22164,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-22T07:54:13.102478+00:00"
-  },
-  {
-   "title": "بدافزارهای موبایلی برای سرقت اطلاعات کیف پول‌های دیجیتال",
-   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-   "source": "The Hacker News",
-   "label": "The Hacker News",
-   "pool": "editorial",
-   "score": 0.59786,
-   "topics": [
-    "SECURITY",
-    "MALWARE",
-    "CRYPTO"
-   ],
-   "at": "2026-12-22T09:05:10.190753+00:00"
-  },
-  {
-   "title": "تکنولوژی تبدیل متن به گفتار با مدل سبک KokoroTTS در مرورگر",
-   "url": "https://mesmer.tools/free-tools/tts-generator",
-   "source": "mesmer.tools",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.72273,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-22T10:05:08.669708+00:00"
-  },
-  {
-   "title": "ابزار هوش مصنوعی برای طراحی خودکار سیستم‌های رابط کاربری",
-   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 1.68834,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-22T11:05:11.828616+00:00"
-  },
-  {
-   "title": "قابلیت جدید متا برای ارتباط مستقیم دستیارهای هوش مصنوعی با یکدیگر",
-   "url": "https://tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 0.46788,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-22T11:54:01.582384+00:00"
-  },
-  {
-   "title": "معرفی سیستم فایل توزیع‌شده 3FS برای بهینه‌سازی آموزش و استنتاج هوش مصنوعی",
-   "url": "https://github.com/deepseek-ai/3FS",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.70862,
-   "topics": [
-    "TECH",
-    "LLM"
-   ],
-   "at": "2026-12-22T13:05:14.142939+00:00"
-  },
-  {
-   "title": "رونمایی Bosch از رابط‌های برنامه‌نویسی برای کنترل سیستم‌های گرمایشی",
-   "url": "https://developer.bosch-homecomfortgroup.com/",
-   "source": "developer.bosch-homecomfortgroup.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.372,
-   "topics": [
-    "TECH"
-   ],
-   "at": "2026-12-22T14:19:17.071648+00:00"
-  },
-  {
-   "title": "پایان کار مرورگر Arc و تمرکز The Browser Company بر Dia",
-   "url": "https://thenextweb.com/news/arc-browser-shut-down-browser-company-dia-data-deleted",
-   "source": "The Next Web",
-   "label": "The Next Web",
-   "pool": "editorial",
-   "score": 0.3364,
-   "topics": [
-    "TECH",
-    "BROWSER"
-   ],
-   "at": "2026-12-22T15:05:23.591345+00:00"
-  },
-  {
-   "title": "نفوذ پیام‌های تولیدشده با هوش مصنوعی به پیام‌رسان‌های امن",
-   "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
-   "source": "404media.co",
-   "label": "404 Media",
-   "pool": "viral",
-   "score": 0.72359,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-22T16:08:47.107591+00:00"
-  },
-  {
-   "title": "طرح ترور محقق امنیتی گوگل توسط عضو گروه هکری ShinyHunters",
-   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-   "source": "The Hacker News",
-   "label": "The Hacker News",
-   "pool": "editorial",
-   "score": 0.47825,
-   "topics": [
-    "SECURITY"
-   ],
-   "at": "2026-12-22T17:05:43.320217+00:00"
-  },
-  {
-   "title": "شکایت کمیسیون تجارت فدرال از Roblox به دلیل ادعاهای نادرست امنیتی",
-   "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
-   "source": "Engadget",
-   "label": "Engadget",
-   "pool": "editorial",
-   "score": 0.42494,
-   "topics": [
-    "TECH",
-    "PRIVACY"
-   ],
-   "at": "2026-12-22T18:06:23.596384+00:00"
-  },
-  {
-   "title": "انتشار یادداشت‌های تحقیقاتی Anthropic در حوزه رمزنگاری",
-   "url": "https://github.com/anthropics/crypto-notes",
-   "source": "GitHub",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 1.545,
-   "topics": [
-    "PROGRAMMING",
-    "CRYPTO"
-   ],
-   "at": "2026-12-23T02:04:50.921623+00:00"
-  },
-  {
-   "title": "وتوی لایحه جنجالی محدودیت دسترسی به وب در نیویورک",
-   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-   "source": "EFF",
-   "label": "EFF",
-   "pool": "editorial",
-   "score": 0.15293,
-   "topics": [
-    "TECH",
-    "PRIVACY"
-   ],
-   "at": "2026-12-23T03:10:21.961243+00:00"
-  },
-  {
-   "title": "تاسیس آزمایشگاه تخصصی برای آموزش نرم‌افزارهای بومی در دانشگاه UrGUPS",
-   "url": "https://www.cnews.ru/news/line/2026-12-23_budushchie_inzhenery_nauchatsya",
-   "source": "CNews",
-   "label": "CNews",
-   "pool": "editorial",
-   "score": 0.22364,
-   "topics": [
-    "PROGRAMMING",
-    "LINUX"
-   ],
-   "at": "2026-12-23T04:05:36.149342+00:00"
-  },
-  {
-   "title": "شکست مدیرعامل Krafton در استفاده از هوش مصنوعی برای فسخ قرارداد",
-   "url": "https://www.404media.co/ceo-ignores-lawyers-asks-chatgpt-how-to-void-250-million-contract-loses-terribly-in-court/",
-   "source": "404media.co",
-   "label": "404 Media",
-   "pool": "viral",
-   "score": 0.91923,
-   "topics": [
-    "AI",
-    "CHATBOT"
-   ],
-   "at": "2026-12-23T05:05:15.177606+00:00"
-  },
-  {
-   "title": "معرفی نسل جدید مانیتورهای گیمینگ OLED ایسوس با نرخ نوسازی ۷۵۰ هرتز",
-   "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness",
-   "source": "Tom's Hardware",
-   "label": "Tom's Hardware",
-   "pool": "editorial",
-   "score": 0.22933,
-   "topics": [
-    "TECH",
-    "HARDWARE"
-   ],
-   "at": "2026-12-23T06:04:54.701455+00:00"
-  },
-  {
-   "title": "انتشار نسخه ۵ نرم‌افزار UTM با پشتیبانی از شتاب‌دهنده گرافیکی و اسنپ‌شات",
-   "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-   "source": "github.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.3753,
-   "topics": [
-    "TECH",
-    "APPLE"
-   ],
-   "at": "2026-12-23T07:05:07.513819+00:00"
-  },
-  {
-   "title": "ارزیابی امنیتی سیستم‌های نظارتی و کنترل عامل‌های هوش مصنوعی Anthropic",
-   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-   "source": "metr.org",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.41637,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-23T08:05:14.539883+00:00"
-  },
-  {
-   "title": "ابزار NVIDIA NOCA برای تحقیق روی تعامل امن هوش مصنوعی با دسکتاپ",
-   "url": "https://github.com/NVIDIA/NOCA",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.37983,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-23T09:05:08.694145+00:00"
-  },
-  {
-   "title": "ابزار متن‌باز OpenHack برای اسکن امنیتی و تست نفوذ مبتنی بر هوش مصنوعی",
-   "url": "https://github.com/openhackai/OpenHack",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.19103,
-   "topics": [
-    "SECURITY"
-   ],
-   "at": "2026-12-23T10:05:43.478763+00:00"
-  },
-  {
-   "title": "امکان استفاده از یک شماره تلفن روی دو آیفون در iOS 27",
-   "url": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/",
-   "source": "9to5Mac",
-   "label": "9to5Mac",
-   "pool": "editorial",
-   "score": 0.69547,
-   "topics": [
-    "TECH",
-    "APPLE",
-    "MOBILE"
-   ],
-   "at": "2026-12-23T11:06:27.395969+00:00"
-  },
-  {
-   "title": "استفاده از مدل هوش مصنوعی GPT-Ada برای ساخت سریع بازی‌های ویدئویی",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "source": "OpenAI",
-   "label": "OpenAI",
-   "pool": "editorial",
-   "score": 1.29787,
-   "topics": [
-    "AI",
-    "GAMEDEV"
-   ],
-   "at": "2026-12-23T12:05:15.402666+00:00"
-  },
-  {
-   "title": "بهینه‌سازی کوئری‌های کند در Datasette با استفاده از OpenTelemetry",
-   "url": "https://datasette.io/videos/day-22-opentelemetry-traces",
-   "source": "datasette.io",
-   "label": "Simon Willison",
-   "pool": "viral",
-   "score": 0.15464,
-   "topics": [
-    "PROGRAMMING",
-    "DATABASE"
-   ],
-   "at": "2026-12-23T13:05:43.980546+00:00"
-  },
-  {
-   "title": "بهبود عملکرد پردازنده‌های قدیمی AMD با کمک هوش مصنوعی در GCC",
-   "url": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
-   "source": "Phoronix",
-   "label": "Phoronix",
-   "pool": "editorial",
-   "score": 0.23129,
-   "topics": [
-    "PROGRAMMING",
-    "OPENSOURCE"
-   ],
-   "at": "2026-12-23T14:04:52.453213+00:00"
-  },
-  {
-   "title": "تغییر مدل کسب‌وکار Friend با اشتراک ماهانه ۹۹۹ دلاری",
-   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-   "source": "TechCrunch AI",
-   "label": "TechCrunch AI",
-   "pool": "editorial",
-   "score": 0.32752,
-   "topics": [
-    "AI",
-    "CHATBOT"
-   ],
-   "at": "2026-12-23T15:06:06.697740+00:00"
-  },
-  {
-   "title": "نگرانی از شکستن رمزنگاری‌های فعلی توسط مدل‌های هوش مصنوعی",
-   "url": "https://thenextweb.com/news/encryption-deadline-six-months-ai-security-leaders-axios",
-   "source": "The Next Web",
-   "label": "The Next Web",
-   "pool": "editorial",
-   "score": 0.42526,
-   "topics": [
-    "SECURITY"
-   ],
-   "at": "2026-12-23T16:05:45.987349+00:00"
-  },
-  {
-   "title": "ویژگی‌ها و عملکردهای مستندنشده در پلتفرم Hacker News",
-   "url": "https://github.com/minimaxir/hacker-news-undocumented",
-   "source": "github.com",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.49226,
-   "topics": [
-    "TECH"
-   ],
-   "at": "2026-12-23T17:05:34.289113+00:00"
-  },
-  {
-   "title": "نگرانی از تبدیل هوش مصنوعی به ابزاری برای کنترل آزادی بیان",
-   "url": "https://news.ycombinator.com/item?id=51020354",
-   "source": "Hacker News",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.68656,
-   "topics": [
-    "AI",
-    "LLM",
-    "PRIVACY"
-   ],
-   "at": "2026-12-23T18:04:52.853742+00:00"
-  },
-  {
-   "title": "نفوذ سایبری به پایگاه داده‌های کنسرسیوم جهانی وب",
-   "url": "https://www.neowin.net/news/world-wide-web-consortium-w3c-suffers-cyberattack-after-attacker-exploits-vulnerability/?utm_source=rss",
-   "source": "Neowin",
-   "label": "Neowin",
-   "pool": "editorial",
-   "score": 0.15339,
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "at": "2026-12-24T01:54:53.781162+00:00"
-  },
-  {
-   "title": "فراگیری تبلیغات و پوسترهای بی‌کیفیت تولید شده با هوش مصنوعی",
-   "url": "https://www.404media.co/we-are-living-in-a-chatgpt-flyer-pandemic/",
-   "source": "404media.co",
-   "label": "404 Media",
-   "pool": "viral",
-   "score": 1.05125,
-   "topics": [
-    "AI",
-    "CHATBOT"
-   ],
-   "at": "2026-12-24T03:19:27.984844+00:00"
-  },
-  {
-   "title": "برتری مدل Gemini 4 Neon در تعامل با کاربر نسبت به Opus 5.5",
-   "url": "https://devin.ai/blog/neon-vs-opus",
-   "source": "Devin",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.70336,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-24T04:05:32.074468+00:00"
-  },
-  {
-   "title": "تلاش ASML برای حفظ خدمات پشتیبانی دستگاه‌های خود در چین",
-   "url": "https://thenextweb.com/news/asml-lobby-match-act-servicing-machines-china",
-   "source": "The Next Web",
-   "label": "The Next Web",
-   "pool": "editorial",
-   "score": 1.02213,
-   "topics": [
-    "TECH",
-    "CHIP"
-   ],
-   "at": "2026-12-24T05:04:55.783042+00:00"
-  },
-  {
-   "title": "سرنوشت آدرس‌های IP شرکت‌های ورشکسته و انتقال آن‌ها به غول‌های فناوری",
-   "url": "https://quin.fyi/posts/skymall.html",
-   "source": "quin.fyi",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.3563,
-   "topics": [
-    "NETWORK"
-   ],
-   "at": "2026-12-24T06:05:30.154895+00:00"
-  },
-  {
-   "title": "جزئیات تازه از طراحی و سخت‌افزار مدل‌های آینده آیفون",
-   "url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/",
-   "source": "9to5Mac",
-   "label": "9to5Mac",
-   "pool": "editorial",
-   "score": 0.66474,
-   "topics": [
-    "TECH",
-    "APPLE"
-   ],
-   "at": "2026-12-24T07:05:24.307635+00:00"
-  },
-  {
-   "title": "باگ نرم‌افزار Nvidia App و نوشتن بیش از حد داده روی حافظه",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
-   "source": "Tom's Hardware",
-   "label": "Tom's Hardware",
-   "pool": "editorial",
-   "score": 0.26562,
-   "topics": [
-    "TECH",
-    "WINDOWS"
-   ],
-   "at": "2026-12-24T08:06:34.849579+00:00"
-  },
-  {
-   "title": "محدودیت سرعت اینترنت ماهواره‌ای Starlink برای ارتش اوکراین",
-   "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
-   "source": "Engadget",
-   "label": "Engadget",
-   "pool": "editorial",
-   "score": 0.28574,
-   "topics": [
-    "NETWORK"
-   ],
-   "at": "2026-12-24T09:05:20.212660+00:00"
-  },
-  {
-   "title": "تغییرات ساختار نیروی کار و مهندسی نرم‌افزار در عصر هوش مصنوعی",
-   "url": "https://martinfowler.com/fragments/2026-12-21.html",
-   "source": "martinfowler.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.41143,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-24T10:05:08.576618+00:00"
-  },
-  {
-   "title": "آسیب‌پذیری جدی در پروتکل SMB ویندوز ۱۱ و سرور",
-   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "source": "The Hacker News",
-   "label": "The Hacker News",
-   "pool": "editorial",
-   "score": 0.50396,
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY",
-    "MICROSOFT"
-   ],
-   "at": "2026-12-24T11:05:00.820834+00:00"
-  },
-  {
-   "title": "نگاهی به دوران طلایی نرم‌افزارهای آزاد در دستگاه‌های PalmPilot",
-   "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-   "source": "Fast Company",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.42076,
-   "topics": [
-    "TECH",
-    "MOBILE"
-   ],
-   "at": "2026-12-24T11:54:01.051497+00:00"
-  },
-  {
-   "title": "ممنوعیت فروش عینک‌های هوشمند Meta در هلند به دلیل نقض حریم خصوصی",
-   "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-   "source": "The Firewall",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 2.03404,
-   "topics": [
-    "TECH",
-    "PRIVACY"
-   ],
-   "at": "2026-12-24T13:05:00.703071+00:00"
-  },
-  {
-   "title": "ابزار Orca برای مدیریت و اجرای هم‌زمان چندین هوش مصنوعی",
-   "url": "https://github.com/stablyai/orca",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.38671,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-24T14:05:33.743465+00:00"
-  },
-  {
-   "title": "توافق ۳.۵ میلیون دلاری Grammarly بر سر استفاده غیرمجاز از نام نویسندگان",
-   "url": "https://yro.slashdot.org/story/26/12/23/1758255/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 0.40531,
-   "topics": [
-    "AI",
-    "PRIVACY"
-   ],
-   "at": "2026-12-24T14:54:36.072119+00:00"
-  },
-  {
-   "title": "تبلیغات هدفمند با استفاده از مدل‌های هوش مصنوعی متا",
-   "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-   "source": "404media.co",
-   "label": "404 Media",
-   "pool": "viral",
-   "score": 0.62774,
-   "topics": [
-    "AI",
-    "LLM",
-    "CHATBOT"
-   ],
-   "at": "2026-12-24T16:07:06.284762+00:00"
-  },
-  {
-   "title": "ارتقای امنیت واتس‌اپ با رمزنگاری هیبریدی مقاوم در برابر کامپیوترهای کوانتومی",
-   "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-   "source": "The Hacker News",
-   "label": "The Hacker News",
-   "pool": "editorial",
-   "score": 0.69792,
-   "topics": [
-    "SECURITY",
-    "PRIVACY"
-   ],
-   "at": "2026-12-24T17:04:57.845710+00:00"
-  },
-  {
-   "title": "استفاده از هوش مصنوعی برای فریب اساتید و دور زدن دانشگاه",
-   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "source": "Wired",
-   "label": "Wired",
-   "pool": "editorial",
-   "score": 0.73527,
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "at": "2026-12-24T18:05:03.486086+00:00"
-  },
-  {
-   "title": "حمله بدافزاری به شرکت‌های حمل‌ونقل با هدف سرقت محموله",
-   "url": "https://www.neowin.net/news/trucking-firms-targeted-with-android-spyware-that-can-hijack-calls-to-enable-cargo-theft/?utm_source=rss",
-   "source": "Neowin",
-   "label": "Neowin",
-   "pool": "editorial",
-   "score": 0.21443,
-   "topics": [
-    "SECURITY",
-    "ANDROID",
-    "MOBILE"
-   ],
-   "at": "2026-12-25T01:54:40.437050+00:00"
-  },
-  {
-   "title": "آسیب‌پذیری در AirDrop و TLS امکان نفوذ بدون کلیک به آیفون",
-   "url": "https://calif.io/research/airdrop",
-   "source": "Calif",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 1.09369,
-   "topics": [
-    "SECURITY",
-    "APPLE",
-    "VULNERABILITY"
-   ],
-   "at": "2026-12-25T03:05:09.817131+00:00"
-  },
-  {
-   "title": "توسعه زیرساخت شبکه موبایل MTS در مناطق روستایی روسیه",
-   "url": "https://www.cnews.ru/news/line/2026-12-25_mts_vdvoe_uskorila_internet",
-   "source": "CNews",
-   "label": "CNews",
-   "pool": "editorial",
-   "score": 0.21735,
-   "topics": [
-    "NETWORK"
-   ],
-   "at": "2026-12-25T04:05:35.070762+00:00"
-  },
-  {
-   "title": "ابزار reverse-api-engineer برای تبدیل وب‌سایت‌ها به کلاینت‌های API تایپ‌شده",
-   "url": "https://github.com/kalil0321/reverse-api-engineer",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.34347,
-   "topics": [
-    "PROGRAMMING",
-    "PYTHON"
-   ],
-   "at": "2026-12-25T05:05:21.095894+00:00"
-  },
-  {
-   "title": "نشت اطلاعات کاربران در سرویس ZeroTier",
-   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-   "source": "status.zerotier.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.27475,
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "at": "2026-12-25T05:54:23.056313+00:00"
-  },
-  {
-   "title": "تغییر در داده‌های آموزشی مدل Opus",
-   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-   "source": "twitter.com",
-   "label": "Hacker News",
-   "pool": "viral",
-   "score": 0.49972,
-   "topics": [
-    "AI"
-   ],
-   "at": "2026-12-25T06:54:35.358679+00:00"
-  },
-  {
-   "title": "قابلیت جدید AWS برای مدیریت یکپارچه خوشه‌های دیتابیس Aurora",
-   "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "label": "InfoQ",
-   "pool": "editorial",
-   "score": 0.15811,
-   "topics": [
-    "TECH",
-    "CLOUD",
-    "DATABASE"
-   ],
-   "at": "2026-12-25T08:05:04.865245+00:00"
-  },
-  {
-   "title": "بررسی ماندگاری و عملکرد مین‌فریم‌های IBM در دنیای مدرن",
-   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-   "source": "Ars Technica",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.26294,
-   "topics": [
-    "TECH",
-    "HARDWARE"
-   ],
-   "at": "2026-12-25T09:04:52.425526+00:00"
-  },
-  {
-   "title": "ساخت گزارشگر هوشمند برای بازی هاکی روی میز با آیفون",
-   "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-   "source": "SimEdw&#39;s Blog",
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "score": 0.19039,
-   "topics": [
-    "TECH"
-   ],
-   "at": "2026-12-25T10:05:06.218436+00:00"
-  },
-  {
-   "title": "معرفی Arman VPN، کلاینت متن‌باز برای استفاده از زیرساخت Mozilla",
-   "url": "https://github.com/armanlife/arman-vpn-client",
-   "source": "github.com",
-   "label": "GitHub Trending",
-   "pool": "viral",
-   "score": 0.4365,
-   "topics": [
-    "NETWORK",
-    "VPN"
-   ],
-   "at": "2026-12-25T11:05:02.401149+00:00"
-  },
-  {
-   "title": "مقایسه عملکرد ویندوز ۱۱ و لینوکس روی تراشه Snapdragon X2 Elite",
-   "url": "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
-   "source": "Phoronix",
-   "label": "Phoronix",
-   "pool": "editorial",
-   "score": 0.24419,
-   "topics": [
-    "TECH",
-    "LINUX",
-    "WINDOWS"
-   ],
-   "at": "2026-12-25T12:05:04.903802+00:00"
-  },
-  {
-   "title": "هشدار ترامپ درباره پیامدهای محدودیت صادرات تراشه به چین",
-   "url": "https://yro.slashdot.org/story/26/12/23/214231/trump-warns-bill-restricting-chip-exports-to-china-risks-large-scale-trade-war?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "label": "Slashdot",
-   "pool": "editorial",
-   "score": 0.25121,
-   "topics": [
-    "TECH",
-    "CHIP"
-   ],
-   "at": "2026-12-25T12:54:01.683412+00:00"
-  },
   {
    "title": "سوءاستفاده از فریم‌ورک هوش مصنوعی ARTEX برای حملات سایبری به نهادهای دولتی",
    "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
@@ -6094,25 +4560,22 @@
     "AI"
    ],
    "at": "2027-01-01T13:04:58.232590+00:00"
+  },
+  {
+   "title": "کشف بدافزار جاسوسی در اسباب‌بازی‌های هوشمند کودکان",
+   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+   "source": "Aaddrick Williams",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 1.64353,
+   "topics": [
+    "SECURITY",
+    "MALWARE"
+   ],
+   "at": "2027-01-01T14:04:54.844174+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "apple",
-    "ceo",
-    "day",
-    "highlights",
-    "john",
-    "many",
-    "siri",
-    "ternus",
-    "things",
-    "times"
-   ],
-   "at": "2026-12-14T18:04:58.406921+00:00",
-   "url": "9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for"
-  },
   {
    "sig": [
     "20x",
@@ -11475,21 +9938,25 @@
    ],
    "at": "2027-01-01T13:04:58.232590+00:00",
    "url": "tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief"
+  },
+  {
+   "sig": [
+    "amazon",
+    "check",
+    "had",
+    "hidden",
+    "phone",
+    "program",
+    "send",
+    "sold",
+    "texts",
+    "toy"
+   ],
+   "at": "2027-01-01T14:04:54.844174+00:00",
+   "url": "aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
   }
  ],
  "snapshots": {
-  "hn:51052301": [
-   314,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "hn:51051890": [
-   96,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "hn:51051835": [
-   109,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
   "hn:51051509": [
    152,
    "2026-12-26T04:54:28.957140+00:00"
@@ -13770,10 +12237,6 @@
    31,
    "2027-01-01T11:54:20.315113+00:00"
   ],
-  "gh:OpenBMB/MiniCPM-o": [
-   365,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
   "tg:hacker_news_feed/135427": [
    155,
    "2027-01-01T12:54:00.225498+00:00"
@@ -13782,101 +12245,117 @@
    163,
    "2027-01-01T12:54:00.225498+00:00"
   ],
-  "gh:soxoj/maigret": [
-   683,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
   "hn:51141318": [
    264,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "hn:51141956": [
-   78,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "tg:hacker_news_feed/135431": [
-   163,
    "2027-01-01T12:54:00.225498+00:00"
   ],
   "hn:51141224": [
    278,
    "2027-01-01T12:54:00.225498+00:00"
   ],
-  "tg:hacker_news_feed/135433": [
-   206,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
-   14,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "tg:hacker_news_feed/135434": [
-   186,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "hn:51143406": [
-   403,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "tg:hacker_news_feed/135436": [
-   151,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "hn:51143884": [
-   808,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "tg:hacker_news_feed/135438": [
-   173,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "hn:51144190": [
-   180,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "tg:hacker_news_feed/135439": [
-   164,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "gh:t8y2/motty": [
-   271,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "gh:google/osv-scanner": [
-   358,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "gh:LadybirdBrowser/ladybird": [
-   303,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "gh:NVIDIA/SkillEvaluator": [
-   153,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "gh:DavidHDev/react-bits": [
-   374,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
-  "hn:51144680": [
-   189,
-   "2027-01-01T12:54:00.225498+00:00"
-  ],
   "tg:hacker_news_feed/135440": [
    153,
    "2027-01-01T12:54:00.225498+00:00"
   ],
+  "gh:OpenBMB/MiniCPM-o": [
+   365,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "gh:soxoj/maigret": [
+   683,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "hn:51141956": [
+   80,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "tg:hacker_news_feed/135431": [
+   163,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "tg:hacker_news_feed/135433": [
+   207,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
+   14,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "tg:hacker_news_feed/135434": [
+   187,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "hn:51143406": [
+   479,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "tg:hacker_news_feed/135436": [
+   151,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "hn:51143884": [
+   939,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "tg:hacker_news_feed/135438": [
+   176,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "hn:51144190": [
+   234,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "tg:hacker_news_feed/135439": [
+   164,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "gh:t8y2/motty": [
+   160,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "gh:google/osv-scanner": [
+   160,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "gh:LadybirdBrowser/ladybird": [
+   168,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "gh:NVIDIA/SkillEvaluator": [
+   153,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "gh:DavidHDev/react-bits": [
+   374,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "hn:51144680": [
+   199,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
   "tg:hacker_news_feed/135441": [
-   156,
-   "2027-01-01T12:54:00.225498+00:00"
+   157,
+   "2027-01-01T13:53:56.471647+00:00"
   ],
   "gh:hatchet-dev/hatchet": [
    313,
-   "2027-01-01T12:54:00.225498+00:00"
+   "2027-01-01T13:53:56.471647+00:00"
   ],
   "tg:hacker_news_feed/135442": [
-   152,
-   "2027-01-01T12:54:00.225498+00:00"
+   154,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "hn:51146184": [
+   101,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "hn:51145835": [
+   195,
+   "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "tg:hacker_news_feed/135443": [
+   153,
+   "2027-01-01T13:53:56.471647+00:00"
   ]
  },
  "skips": {
@@ -13894,7 +12373,7 @@
   "Simon Willison RSS": 2,
   "CNews": 25,
   "vc.ru": 4,
-  "Hi-Tech Mail": 13,
+  "Hi-Tech Mail": 14,
   "Slashdot": 9,
   "The Register": 17,
   "Google AI": 1,
@@ -13951,7 +12430,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 70,
-  "Hacker News Feed": 171
+  "Hacker News Feed": 172
  },
  "last_post": {
   "Engadget": "2027-01-01T05:04:56.115134+00:00",
@@ -13997,23 +12476,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2027-01-01T07:04:55.700817+00:00",
-  "Hacker News Feed": "2027-01-01T10:04:42.142043+00:00"
+  "Hacker News Feed": "2027-01-01T14:04:54.844295+00:00"
  },
  "posts": {
-  "263": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "LLM"
-   ],
-   "title": "محدودیت‌های جدید برای استفاده از هوش مصنوعی در تحقیقات رمزنگاری",
-   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-   "at": "2026-12-09T01:54:07.418559+00:00",
-   "votes": {},
-   "message_id": 1870,
-   "chat_id": -1004399820759
-  },
   "264": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19599,8 +18064,22 @@
    "votes": {},
    "message_id": 2272,
    "chat_id": -1004399820759
+  },
+  "663": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "MALWARE"
+   ],
+   "title": "کشف بدافزار جاسوسی در اسباب‌بازی‌های هوشمند کودکان",
+   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+   "at": "2027-01-01T13:53:59.979387+00:00",
+   "votes": {},
+   "message_id": 2273,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 663,
+ "next_post_id": 664,
  "last_update_id": 276814760
 }
