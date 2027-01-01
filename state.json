@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3184048",
-  "6n6AocYkmWc9eJZSNcbBKW",
-  "https://slashdot.org/story/26/11/02/1940254/openai-might-rebrand-its-data-centers-as-ai-compute-campuses?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.techspot.com/news/114411-openai-plan-make-data-centers-less-hated-rename.html",
   "https://www.theregister.com/a/5307124",
   "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3mzezwpdhq22t",
@@ -2999,18 +2996,21 @@
   "tg:hacker_news_feed/135428",
   "hn:51135159",
   "hn:51141937",
-  "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
+  "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+  "https://www.theregister.com/a/5318731",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5zfawnhuk22",
+  "gh:bytedance/deer-flow"
  ],
  "posted": {
-  "viral": 1265,
+  "viral": 1266,
   "editorial": 1266
  },
  "recent_labels": [
-  "Hacker News",
   "Simon Willison RSS",
   "Hacker News Feed",
   "Hacker News",
-  "Engadget"
+  "Engadget",
+  "GitHub Trending"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -5990,29 +5990,22 @@
     "AI"
    ],
    "at": "2027-01-01T05:04:56.115010+00:00"
+  },
+  {
+   "title": "انتشار نسخه ۲.۰ ابزار متن‌باز DeerFlow برای مدیریت هوشمند ایجنت‌ها",
+   "url": "https://github.com/bytedance/deer-flow",
+   "source": "github.com",
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "score": 1.22451,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2027-01-01T06:04:56.703255+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "aims",
-    "chatgpt",
-    "foreign",
-    "free",
-    "korea",
-    "launches",
-    "lessen",
-    "like",
-    "reliance",
-    "rival",
-    "service",
-    "south",
-    "tech",
-    "tuesday"
-   ],
-   "at": "2026-12-14T10:05:19.992112+00:00",
-   "url": "thenextweb.com/news/south-korea-ai-for-all-free-service-launch"
-  },
   {
    "sig": [
     "any",
@@ -11355,33 +11348,44 @@
    ],
    "at": "2027-01-01T05:04:56.115010+00:00",
    "url": "engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
+  },
+  {
+   "sig": [
+    "bytedance",
+    "codes",
+    "could",
+    "creates",
+    "deer-flow",
+    "different",
+    "gateway",
+    "handles",
+    "harness",
+    "help",
+    "hours",
+    "levels",
+    "long-horizon",
+    "memories",
+    "message",
+    "minutes",
+    "open-source",
+    "python",
+    "researches",
+    "sandboxes",
+    "skill",
+    "stars",
+    "subagents",
+    "superagent",
+    "take",
+    "tasks",
+    "today",
+    "tools",
+    "total"
+   ],
+   "at": "2027-01-01T06:04:56.703255+00:00",
+   "url": "github.com/bytedance/deer-flow"
   }
  ],
  "snapshots": {
-  "hn:51048937": [
-   446,
-   "2026-12-25T14:53:59.288979+00:00"
-  ],
-  "tg:hacker_news_feed/135193": [
-   180,
-   "2026-12-25T14:53:59.288979+00:00"
-  ],
-  "hn:51046210": [
-   216,
-   "2026-12-25T15:53:54.191451+00:00"
-  ],
-  "hn:51048325": [
-   232,
-   "2026-12-25T15:53:54.191451+00:00"
-  ],
-  "lobsters:zkkjzg": [
-   29,
-   "2026-12-25T16:53:59.171883+00:00"
-  ],
-  "tg:hacker_news_feed/135195": [
-   153,
-   "2026-12-25T16:53:59.171883+00:00"
-  ],
   "tg:hacker_news_feed/135188": [
    154,
    "2026-12-25T17:54:21.300134+00:00"
@@ -13590,18 +13594,6 @@
    25,
    "2027-01-01T03:54:04.494170+00:00"
   ],
-  "gh:KeygraphHQ/shannon": [
-   207,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "gh:bytedance/deer-flow": [
-   376,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "gh:OpenBMB/MiniCPM-o": [
-   213,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
   "tg:hacker_news_feed/135412": [
    172,
    "2027-01-01T04:54:03.786769+00:00"
@@ -13610,153 +13602,189 @@
    162,
    "2027-01-01T04:54:03.786769+00:00"
   ],
-  "hn:51140488": [
-   356,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "hn:51139671": [
-   1023,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "hn:51139625": [
-   197,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "hn:51139488": [
-   124,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "hn:51139415": [
-   386,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "hn:51139409": [
-   515,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "hn:51138850": [
-   674,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "hn:51138194": [
-   91,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "hn:51137617": [
-   170,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "hn:51137603": [
-   202,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "hn:51137522": [
-   148,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "hn:51137223": [
-   666,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "hn:51136376": [
-   267,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
   "hn:51135704": [
    261,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "lobsters:ejjfrn": [
-   47,
    "2027-01-01T04:54:03.786769+00:00"
   ],
   "lobsters:yapdmp": [
    33,
    "2027-01-01T04:54:03.786769+00:00"
   ],
-  "tg:hacker_news_feed/135414": [
-   158,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "tg:hacker_news_feed/135416": [
-   179,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "tg:hacker_news_feed/135417": [
-   163,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "tg:hacker_news_feed/135418": [
-   156,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "tg:hacker_news_feed/135419": [
-   191,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "tg:hacker_news_feed/135420": [
-   188,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "tg:hacker_news_feed/135422": [
-   195,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "tg:hacker_news_feed/135423": [
-   151,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "tg:hacker_news_feed/135424": [
-   191,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "tg:hacker_news_feed/135425": [
-   162,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "tg:hacker_news_feed/135427": [
-   150,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "tg:hacker_news_feed/135429": [
-   160,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "gh:soxoj/maigret": [
-   152,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5yqer4j2b26": [
-   697,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5yc2ysrjv27": [
-   399,
-   "2027-01-01T04:54:03.786769+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5yasxlsdm2a": [
    840,
    "2027-01-01T04:54:03.786769+00:00"
   ],
+  "gh:KeygraphHQ/shannon": [
+   207,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "gh:bytedance/deer-flow": [
+   376,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "gh:OpenBMB/MiniCPM-o": [
+   213,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51140488": [
+   360,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51139671": [
+   1083,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51139625": [
+   214,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51139488": [
+   126,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51139415": [
+   401,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51139409": [
+   561,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51138850": [
+   680,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51138194": [
+   91,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51137617": [
+   170,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51137603": [
+   225,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51137522": [
+   148,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51137223": [
+   666,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51136376": [
+   268,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "lobsters:ejjfrn": [
+   49,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "tg:hacker_news_feed/135414": [
+   158,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "tg:hacker_news_feed/135416": [
+   179,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "tg:hacker_news_feed/135417": [
+   163,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "tg:hacker_news_feed/135418": [
+   157,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "tg:hacker_news_feed/135419": [
+   191,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "tg:hacker_news_feed/135420": [
+   188,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "tg:hacker_news_feed/135422": [
+   196,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "tg:hacker_news_feed/135423": [
+   151,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "tg:hacker_news_feed/135424": [
+   194,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "tg:hacker_news_feed/135425": [
+   162,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "tg:hacker_news_feed/135427": [
+   150,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "tg:hacker_news_feed/135429": [
+   161,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "gh:soxoj/maigret": [
+   152,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5yqer4j2b26": [
+   705,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5yc2ysrjv27": [
+   402,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
   "hn:51141318": [
-   217,
-   "2027-01-01T04:54:03.786769+00:00"
+   224,
+   "2027-01-01T05:53:59.622866+00:00"
   ],
   "hn:51141956": [
-   69,
-   "2027-01-01T04:54:03.786769+00:00"
+   70,
+   "2027-01-01T05:53:59.622866+00:00"
   ],
   "hn:51140829": [
-   131,
-   "2027-01-01T04:54:03.786769+00:00"
+   143,
+   "2027-01-01T05:53:59.622866+00:00"
   ],
   "tg:hacker_news_feed/135431": [
-   155,
-   "2027-01-01T04:54:03.786769+00:00"
+   160,
+   "2027-01-01T05:53:59.622866+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5zfawnhuk22": [
-   70,
-   "2027-01-01T04:54:03.786769+00:00"
+   188,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51141224": [
+   80,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51137492": [
+   158,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "hn:51137210": [
+   138,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "tg:hacker_news_feed/135433": [
+   162,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5zhpo46w22y": [
+   96,
+   "2027-01-01T05:53:59.622866+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
+   11,
+   "2027-01-01T05:53:59.622866+00:00"
   ]
  },
  "skips": {
@@ -13776,7 +13804,7 @@
   "vc.ru": 4,
   "Hi-Tech Mail": 13,
   "Slashdot": 9,
-  "The Register": 16,
+  "The Register": 17,
   "Google AI": 1,
   "Neowin": 3,
   "TechSpot": 3,
@@ -13830,7 +13858,7 @@
   "Google AI": 3,
   "Rest of World": 1,
   "LangChain Blog": 5,
-  "GitHub Trending": 68,
+  "GitHub Trending": 69,
   "Hacker News Feed": 169
  },
  "last_post": {
@@ -13876,24 +13904,10 @@
   "Google AI": "2026-12-16T18:05:37.560584+00:00",
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
-  "GitHub Trending": "2026-12-31T16:05:18.784526+00:00",
+  "GitHub Trending": "2027-01-01T06:04:56.703379+00:00",
   "Hacker News Feed": "2027-01-01T03:05:34.603343+00:00"
  },
  "posts": {
-  "255": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "OPENSOURCE"
-   ],
-   "title": "نیاز به ابزارهای مدرن برای مدیریت جمعی اسپم در GitHub",
-   "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-   "at": "2026-12-08T10:54:00.455887+00:00",
-   "votes": {},
-   "message_id": 1862,
-   "chat_id": -1004399820759
-  },
   "256": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -19481,8 +19495,22 @@
    "votes": {},
    "message_id": 2264,
    "chat_id": -1004399820759
+  },
+  "655": {
+   "label": "GitHub Trending",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "انتشار نسخه ۲.۰ ابزار متن‌باز DeerFlow برای مدیریت هوشمند ایجنت‌ها",
+   "url": "https://github.com/bytedance/deer-flow",
+   "at": "2027-01-01T05:54:03.489358+00:00",
+   "votes": {},
+   "message_id": 2265,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 655,
+ "next_post_id": 656,
  "last_update_id": 276814760
 }
