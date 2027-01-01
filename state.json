@@ -1,6 +1,5 @@
 {
  "seen": [
-  "67bccc2de807ab74e8f0139a",
   "66eb00ad83cd4f2fbb17d4a2",
   "671bc281433273bdc6e673bc",
   "672d41fcd6406683ec9bfd2e",
@@ -2999,18 +2998,19 @@
   "68a74f4bac61cbbb255166f7",
   "gh:KeygraphHQ/shannon",
   "tg:hacker_news_feed/135435",
-  "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+  "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+  "tg:hacker_news_feed/135437"
  ],
  "posted": {
-  "viral": 1268,
+  "viral": 1269,
   "editorial": 1267
  },
  "recent_labels": [
-  "Engadget",
   "GitHub Trending",
   "GitHub Trending",
   "Hacker News Feed",
-  "The Hacker News"
+  "The Hacker News",
+  "Hacker News Feed"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -6043,24 +6043,22 @@
     "VULNERABILITY"
    ],
    "at": "2027-01-01T09:04:43.900179+00:00"
+  },
+  {
+   "title": "آسیب‌پذیری‌های امنیتی و حریم خصوصی در پیام‌رسان‌های رمزنگاری‌شده",
+   "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+   "source": "media.ccc.de",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.70288,
+   "topics": [
+    "SECURITY",
+    "PRIVACY"
+   ],
+   "at": "2027-01-01T10:04:42.141912+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "devs",
-    "dollars",
-    "github",
-    "open",
-    "paying",
-    "source",
-    "sponsors",
-    "still",
-    "thousands"
-   ],
-   "at": "2026-12-14T14:06:09.226767+00:00",
-   "url": "tadhglewis.dev/github-sponsors-not-paid"
-  },
   {
    "sig": [
     "3.5h",
@@ -11410,17 +11408,22 @@
    ],
    "at": "2027-01-01T09:04:43.900179+00:00",
    "url": "thehackernews.com/2027/01/foxit-confirms-admin-console-breach"
+  },
+  {
+   "sig": [
+    "encryption",
+    "end",
+    "end-to-end",
+    "signal",
+    "story",
+    "video",
+    "whatsapp"
+   ],
+   "at": "2027-01-01T10:04:42.141912+00:00",
+   "url": "media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5izhl3j5s24": [
-   370,
-   "2026-12-25T17:54:21.300134+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n5ix7jc7622i": [
-   56,
-   "2026-12-25T17:54:21.300134+00:00"
-  ],
   "hn:51050669": [
    113,
    "2026-12-25T17:54:21.300134+00:00"
@@ -13693,40 +13696,8 @@
    154,
    "2027-01-01T07:54:10.147743+00:00"
   ],
-  "gh:OpenBMB/MiniCPM-o": [
-   213,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "hn:51140488": [
-   381,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "hn:51139671": [
-   1332,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "hn:51139625": [
-   255,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "hn:51139488": [
-   137,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "hn:51139415": [
-   451,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "hn:51139409": [
-   695,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
   "hn:51138850": [
    692,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "lobsters:ejjfrn": [
-   56,
    "2027-01-01T08:53:51.097549+00:00"
   ],
   "tg:hacker_news_feed/135422": [
@@ -13737,81 +13708,121 @@
    151,
    "2027-01-01T08:53:51.097549+00:00"
   ],
-  "tg:hacker_news_feed/135424": [
-   200,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "tg:hacker_news_feed/135425": [
-   166,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "tg:hacker_news_feed/135427": [
-   151,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "tg:hacker_news_feed/135429": [
-   161,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "gh:soxoj/maigret": [
-   152,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5yqer4j2b26": [
-   734,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "hn:51141318": [
-   246,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "hn:51141956": [
-   73,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "hn:51140829": [
-   154,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "tg:hacker_news_feed/135431": [
-   161,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "hn:51141224": [
-   166,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "tg:hacker_news_feed/135433": [
-   179,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
-   13,
-   "2027-01-01T08:53:51.097549+00:00"
-  ],
   "hn:51139122": [
    105,
    "2027-01-01T08:53:51.097549+00:00"
   ],
+  "gh:OpenBMB/MiniCPM-o": [
+   213,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "hn:51140488": [
+   387,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "hn:51139671": [
+   1456,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "hn:51139625": [
+   264,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "hn:51139488": [
+   140,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "hn:51139415": [
+   469,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "hn:51139409": [
+   747,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "lobsters:ejjfrn": [
+   62,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "tg:hacker_news_feed/135424": [
+   203,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "tg:hacker_news_feed/135425": [
+   166,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "tg:hacker_news_feed/135427": [
+   153,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "tg:hacker_news_feed/135429": [
+   162,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "gh:soxoj/maigret": [
+   152,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5yqer4j2b26": [
+   738,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "hn:51141318": [
+   252,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "hn:51141956": [
+   75,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "hn:51140829": [
+   159,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "tg:hacker_news_feed/135431": [
+   161,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "hn:51141224": [
+   181,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "tg:hacker_news_feed/135433": [
+   189,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
+   13,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
   "tg:hacker_news_feed/135434": [
-   176,
-   "2027-01-01T08:53:51.097549+00:00"
+   179,
+   "2027-01-01T09:53:48.977693+00:00"
   ],
   "hn:51143406": [
-   158,
-   "2027-01-01T08:53:51.097549+00:00"
+   218,
+   "2027-01-01T09:53:48.977693+00:00"
   ],
   "hn:51139410": [
-   75,
-   "2027-01-01T08:53:51.097549+00:00"
+   80,
+   "2027-01-01T09:53:48.977693+00:00"
   ],
   "tg:hacker_news_feed/135436": [
    150,
-   "2027-01-01T08:53:51.097549+00:00"
+   "2027-01-01T09:53:48.977693+00:00"
   ],
   "hn:51143884": [
-   120,
-   "2027-01-01T08:53:51.097549+00:00"
+   357,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "tg:hacker_news_feed/135437": [
+   150,
+   "2027-01-01T09:53:48.977693+00:00"
+  ],
+  "tg:hacker_news_feed/135438": [
+   158,
+   "2027-01-01T09:53:48.977693+00:00"
   ]
  },
  "skips": {
@@ -13886,7 +13897,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 70,
-  "Hacker News Feed": 170
+  "Hacker News Feed": 171
  },
  "last_post": {
   "Engadget": "2027-01-01T05:04:56.115134+00:00",
@@ -13932,24 +13943,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2027-01-01T07:04:55.700817+00:00",
-  "Hacker News Feed": "2027-01-01T07:54:12.392542+00:00"
+  "Hacker News Feed": "2027-01-01T10:04:42.142043+00:00"
  },
  "posts": {
-  "259": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "AI",
-    "CHATBOT",
-    "STARTUP"
-   ],
-   "title": "عوامل هوش مصنوعی استارتاپ iLands به اسپم کردن نویسندگان و درخواست پول مشغولند",
-   "url": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
-   "at": "2026-12-08T14:55:54.825359+00:00",
-   "votes": {},
-   "message_id": 1866,
-   "chat_id": -1004399820759
-  },
   "260": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -19538,8 +19534,22 @@
    "votes": {},
    "message_id": 2268,
    "chat_id": -1004399820759
+  },
+  "659": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "SECURITY",
+    "PRIVACY"
+   ],
+   "title": "آسیب‌پذیری‌های امنیتی و حریم خصوصی در پیام‌رسان‌های رمزنگاری‌شده",
+   "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+   "at": "2027-01-01T09:53:51.762314+00:00",
+   "votes": {},
+   "message_id": 2269,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 659,
+ "next_post_id": 660,
  "last_update_id": 276814760
 }
