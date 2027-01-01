@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.cnews.ru/news/line/2026-11-03_stroitelnaya_kompaniya_strojsiti",
-  "https://www.cnews.ru/news/line/2026-11-03_atlas_i_icl_tehno_zaklyuchili",
-  "https://www.cnews.ru/news/line/2026-11-03_servery_rdw_computers_i_programmnyj",
-  "https://www.cnews.ru/news/line/2026-11-03_ao_novomet-perm_povyshaet",
   "https://www.cnews.ru/news/line/2026-11-03_rosel_rasshiryaet_proizvodstvo",
   "3232529",
   "https://www.cnews.ru/news/line/2026-11-03_tatarstan_voshel_v_chislo_naibolee",
@@ -2999,18 +2995,22 @@
   "sCMhZkQRKWvNtyUVNczLqU",
   "3bb91d3cabe96ec94da9551fe10d7530",
   "tg:hacker_news_feed/135443",
-  "hn:51144190"
+  "hn:51144190",
+  "https://www.theverge.com/?p=1063572",
+  "bpETFRuuibca7L3bMexQSe",
+  "https://www.neowin.net/news/15-inch-macbook-pro-2019-is-now-considered-obsolete-by-apple/",
+  "https://9to5mac.com/?p=1092378"
  ],
  "posted": {
   "viral": 1270,
-  "editorial": 1270
+  "editorial": 1271
  },
  "recent_labels": [
-  "Hacker News Feed",
   "Neowin",
   "Phoronix",
   "Tom's Hardware",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "Tom's Hardware"
  ],
  "last_digest": "2027-01-01",
  "history": [
@@ -4573,38 +4573,22 @@
     "MALWARE"
    ],
    "at": "2027-01-01T14:04:54.844174+00:00"
+  },
+  {
+   "title": "افزایش چشمگیر قدرت پردازشی MacBook Air M4 با درایور متن‌باز Windfall",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.34762,
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "at": "2027-01-01T15:05:04.775970+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "20x",
-    "chatgpt",
-    "computer",
-    "control",
-    "faster",
-    "give",
-    "guide",
-    "instructions",
-    "launches",
-    "lets",
-    "mac",
-    "openai",
-    "operate",
-    "real",
-    "see",
-    "skydive",
-    "tell",
-    "time",
-    "typed",
-    "voice",
-    "way",
-    "while",
-    "works"
-   ],
-   "at": "2026-12-15T02:05:13.933974+00:00",
-   "url": "techspot.com/news/114962-openai-skydive-chatgpt-operate-computer-but-time-20x"
-  },
   {
    "sig": [
     "adds",
@@ -9954,17 +9938,44 @@
    ],
    "at": "2027-01-01T14:04:54.844174+00:00",
    "url": "aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+  },
+  {
+   "sig": [
+    "15-inch",
+    "air",
+    "amd",
+    "apple",
+    "bar",
+    "considered",
+    "demoed",
+    "driver",
+    "egpu",
+    "every",
+    "gpus",
+    "mac",
+    "macbook",
+    "metal",
+    "nvidia",
+    "obsolete",
+    "open-source",
+    "pairing",
+    "performance",
+    "pro",
+    "rivaling",
+    "rtx",
+    "studio",
+    "supports",
+    "touch",
+    "ultra",
+    "using",
+    "windfall",
+    "workloads"
+   ],
+   "at": "2027-01-01T15:05:04.775970+00:00",
+   "url": "tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads"
   }
  ],
  "snapshots": {
-  "hn:51051509": [
-   152,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5j4qknqza2p": [
-   92,
-   "2026-12-26T04:54:28.957140+00:00"
-  ],
   "hn:51051727": [
    61,
    "2026-12-26T04:54:28.957140+00:00"
@@ -12257,105 +12268,113 @@
    153,
    "2027-01-01T12:54:00.225498+00:00"
   ],
-  "gh:OpenBMB/MiniCPM-o": [
-   365,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "gh:soxoj/maigret": [
-   683,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
   "hn:51141956": [
    80,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "tg:hacker_news_feed/135431": [
-   163,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "tg:hacker_news_feed/135433": [
-   207,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
-   14,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "tg:hacker_news_feed/135434": [
-   187,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "hn:51143406": [
-   479,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "tg:hacker_news_feed/135436": [
-   151,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "hn:51143884": [
-   939,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "tg:hacker_news_feed/135438": [
-   176,
    "2027-01-01T13:53:56.471647+00:00"
   ],
   "hn:51144190": [
    234,
    "2027-01-01T13:53:56.471647+00:00"
   ],
-  "tg:hacker_news_feed/135439": [
-   164,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "gh:t8y2/motty": [
-   160,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "gh:google/osv-scanner": [
-   160,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "gh:LadybirdBrowser/ladybird": [
-   168,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "gh:NVIDIA/SkillEvaluator": [
-   153,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "gh:DavidHDev/react-bits": [
-   374,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "hn:51144680": [
-   199,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "tg:hacker_news_feed/135441": [
-   157,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "gh:hatchet-dev/hatchet": [
-   313,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "tg:hacker_news_feed/135442": [
-   154,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "hn:51146184": [
-   101,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
-  "hn:51145835": [
-   195,
-   "2027-01-01T13:53:56.471647+00:00"
-  ],
   "tg:hacker_news_feed/135443": [
    153,
    "2027-01-01T13:53:56.471647+00:00"
+  ],
+  "gh:OpenBMB/MiniCPM-o": [
+   365,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "gh:soxoj/maigret": [
+   683,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "tg:hacker_news_feed/135431": [
+   163,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "tg:hacker_news_feed/135433": [
+   209,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
+   14,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "tg:hacker_news_feed/135434": [
+   189,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "hn:51143406": [
+   562,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "tg:hacker_news_feed/135436": [
+   151,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "hn:51143884": [
+   1070,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "tg:hacker_news_feed/135438": [
+   176,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "tg:hacker_news_feed/135439": [
+   166,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "gh:t8y2/motty": [
+   160,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "gh:google/osv-scanner": [
+   160,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "gh:LadybirdBrowser/ladybird": [
+   168,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "gh:NVIDIA/SkillEvaluator": [
+   153,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "gh:DavidHDev/react-bits": [
+   374,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "hn:51144680": [
+   206,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "tg:hacker_news_feed/135441": [
+   159,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "gh:hatchet-dev/hatchet": [
+   313,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "tg:hacker_news_feed/135442": [
+   154,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "hn:51146184": [
+   299,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "hn:51145835": [
+   359,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "tg:hacker_news_feed/135444": [
+   150,
+   "2027-01-01T14:54:10.685092+00:00"
+  ],
+  "tg:hacker_news_feed/135445": [
+   171,
+   "2027-01-01T14:54:10.685092+00:00"
   ]
  },
  "skips": {
@@ -12382,7 +12401,7 @@
   "9to5Mac": 12,
   "Engadget": 6,
   "antirez": 2,
-  "The Verge": 2,
+  "The Verge": 3,
   "Hacker News Feed": 75,
   "GitHub Trending": 4
  },
@@ -12398,7 +12417,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 21,
   "Lobsters": 37,
-  "Tom's Hardware": 62,
+  "Tom's Hardware": 63,
   "ZDNet": 9,
   "9to5Mac": 29,
   "EFF": 4,
@@ -12444,7 +12463,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-23T15:06:06.697859+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2027-01-01T13:04:58.232745+00:00",
+  "Tom's Hardware": "2027-01-01T15:05:04.776112+00:00",
   "ZDNet": "2026-12-31T12:05:01.870101+00:00",
   "9to5Mac": "2026-12-31T10:05:15.470452+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
@@ -12479,19 +12498,6 @@
   "Hacker News Feed": "2027-01-01T14:04:54.844295+00:00"
  },
  "posts": {
-  "264": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "AI"
-   ],
-   "title": "معرفی Copilot Fusion برای بهینه‌سازی هوشمند وظایف برنامه‌نویسی",
-   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-   "at": "2026-12-09T02:54:08.000376+00:00",
-   "votes": {},
-   "message_id": 1871,
-   "chat_id": -1004399820759
-  },
   "265": {
    "label": "Hacker News",
    "pool": "viral",
@@ -18078,8 +18084,22 @@
    "votes": {},
    "message_id": 2273,
    "chat_id": -1004399820759
+  },
+  "664": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "APPLE"
+   ],
+   "title": "افزایش چشمگیر قدرت پردازشی MacBook Air M4 با درایور متن‌باز Windfall",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+   "at": "2027-01-01T14:54:12.768455+00:00",
+   "votes": {},
+   "message_id": 2275,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 664,
+ "next_post_id": 665,
  "last_update_id": 276814760
 }
