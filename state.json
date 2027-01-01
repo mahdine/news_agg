@@ -1,7 +1,5 @@
 {
  "seen": [
-  "672d41fcd6406683ec9bfd2e",
-  "0ad9445e8d64943b7d79299f231871a2",
   "https://www.techspot.com/news/114419-refrigerator-cyberattack-spreads-many-european-countries-spoiling-food.html",
   "a80a77977a75359032d153771e2c0c31",
   "abc88be27281c6a50db0fbf1f82513ac",
@@ -2999,18 +2997,20 @@
   "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
   "tg:hacker_news_feed/135437",
   "https://www.neowin.net/reports/5-best-local-ai-models-of-2026-you-can-run-on-your-pc/",
-  "gh:unslothai/unsloth"
+  "gh:unslothai/unsloth",
+  "6b10767cd43386ec85df7475",
+  "https://www.phoronix.com/news/Felix86-83p-Native-Performance"
  ],
  "posted": {
   "viral": 1269,
-  "editorial": 1268
+  "editorial": 1269
  },
  "recent_labels": [
-  "GitHub Trending",
   "Hacker News Feed",
   "The Hacker News",
   "Hacker News Feed",
-  "Neowin"
+  "Neowin",
+  "Phoronix"
  ],
  "last_digest": "2026-12-25",
  "history": [
@@ -6069,31 +6069,22 @@
     "LLM"
    ],
    "at": "2027-01-01T10:54:02.404674+00:00"
+  },
+  {
+   "title": "انتشار نسخه جدید شبیه‌ساز Felix86 برای اجرای بازی‌های x86 روی RISC-V",
+   "url": "https://www.phoronix.com/news/Felix86-83p-Native-Performance",
+   "source": "Phoronix",
+   "label": "Phoronix",
+   "pool": "editorial",
+   "score": 0.25743,
+   "topics": [
+    "TECH",
+    "OPENSOURCE"
+   ],
+   "at": "2027-01-01T12:05:12.306879+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "approved",
-    "arizona",
-    "billion",
-    "center",
-    "cochise",
-    "community",
-    "construction",
-    "county",
-    "data",
-    "grueling",
-    "hour",
-    "meeting",
-    "nine",
-    "permit",
-    "project",
-    "spacex"
-   ],
-   "at": "2026-12-14T16:05:57.521219+00:00",
-   "url": "bsky.app/profile/404media.co/post/3n4n6ij4twc2h"
-  },
   {
    "sig": [
     "never",
@@ -11447,25 +11438,23 @@
    ],
    "at": "2027-01-01T10:54:02.404674+00:00",
    "url": "neowin.net/reports/5-best-local-ai-models-of-2026-you-can-run-on-your-pc"
+  },
+  {
+   "sig": [
+    "apps",
+    "emulator",
+    "felix86",
+    "games",
+    "native",
+    "performance",
+    "risc-v",
+    "x86"
+   ],
+   "at": "2027-01-01T12:05:12.306879+00:00",
+   "url": "phoronix.com/news/felix86-83p-native-performance"
   }
  ],
  "snapshots": {
-  "hn:51051252": [
-   119,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "hn:51051239": [
-   271,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "lobsters:fny2xq": [
-   38,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
-  "tg:hacker_news_feed/135210": [
-   151,
-   "2026-12-26T03:53:58.551927+00:00"
-  ],
   "tg:hacker_news_feed/135199": [
    169,
    "2026-12-26T04:54:28.957140+00:00"
@@ -13742,119 +13731,135 @@
    150,
    "2027-01-01T09:53:48.977693+00:00"
   ],
-  "gh:OpenBMB/MiniCPM-o": [
-   213,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "hn:51140488": [
-   392,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
   "tg:hacker_news_feed/135425": [
    166,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "tg:hacker_news_feed/135427": [
-   154,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "tg:hacker_news_feed/135429": [
-   162,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "gh:soxoj/maigret": [
-   152,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "hn:51141318": [
-   259,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "hn:51141956": [
-   75,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "hn:51140829": [
-   159,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "tg:hacker_news_feed/135431": [
-   161,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "hn:51141224": [
-   203,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "tg:hacker_news_feed/135433": [
-   194,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
-   14,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "tg:hacker_news_feed/135434": [
-   180,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "hn:51143406": [
-   284,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "tg:hacker_news_feed/135436": [
-   150,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "hn:51143884": [
-   508,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "tg:hacker_news_feed/135438": [
-   162,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "hn:51144190": [
-   91,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "lobsters:aosbir": [
-   28,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "tg:hacker_news_feed/135439": [
-   159,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "gh:t8y2/motty": [
-   271,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "gh:google/osv-scanner": [
-   358,
-   "2027-01-01T10:53:59.471018+00:00"
-  ],
-  "gh:LadybirdBrowser/ladybird": [
-   303,
    "2027-01-01T10:53:59.471018+00:00"
   ],
   "gh:unslothai/unsloth": [
    336,
    "2027-01-01T10:53:59.471018+00:00"
   ],
+  "gh:OpenBMB/MiniCPM-o": [
+   365,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "hn:51140488": [
+   395,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "tg:hacker_news_feed/135427": [
+   155,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "tg:hacker_news_feed/135429": [
+   163,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "gh:soxoj/maigret": [
+   683,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "hn:51141318": [
+   260,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "hn:51141956": [
+   76,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "hn:51140829": [
+   164,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "tg:hacker_news_feed/135431": [
+   163,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "hn:51141224": [
+   237,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "tg:hacker_news_feed/135433": [
+   201,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n5zfg22r3227": [
+   14,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "tg:hacker_news_feed/135434": [
+   183,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "hn:51143406": [
+   349,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "tg:hacker_news_feed/135436": [
+   151,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "hn:51143884": [
+   680,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "tg:hacker_news_feed/135438": [
+   169,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "hn:51144190": [
+   130,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "lobsters:aosbir": [
+   31,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "tg:hacker_news_feed/135439": [
+   163,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "gh:t8y2/motty": [
+   271,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "gh:google/osv-scanner": [
+   358,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "gh:LadybirdBrowser/ladybird": [
+   303,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
   "gh:NVIDIA/SkillEvaluator": [
    153,
-   "2027-01-01T10:53:59.471018+00:00"
+   "2027-01-01T11:54:20.315113+00:00"
   ],
   "gh:DavidHDev/react-bits": [
    374,
-   "2027-01-01T10:53:59.471018+00:00"
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "hn:51144680": [
+   163,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "tg:hacker_news_feed/135440": [
+   153,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "tg:hacker_news_feed/135441": [
+   155,
+   "2027-01-01T11:54:20.315113+00:00"
+  ],
+  "gh:hatchet-dev/hatchet": [
+   313,
+   "2027-01-01T11:54:20.315113+00:00"
   ]
  },
  "skips": {
   "Tom's Hardware": 14,
   "Article 19": 2,
-  "Wired": 41,
+  "Wired": 42,
   "TechRadar": 12,
   "Lobsters": 11,
   "Hacker News": 98,
@@ -13901,7 +13906,7 @@
   "Latent Space": 8,
   "InfoQ": 23,
   "The Register": 37,
-  "Phoronix": 36,
+  "Phoronix": 37,
   "The Next Web": 41,
   "Android Police": 22,
   "Ars Technica": 2,
@@ -13947,7 +13952,7 @@
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-27T07:05:38.593199+00:00",
   "The Register": "2026-12-29T10:05:07.112602+00:00",
-  "Phoronix": "2026-12-27T12:05:00.601845+00:00",
+  "Phoronix": "2027-01-01T12:05:12.307039+00:00",
   "The Next Web": "2026-12-29T16:04:55.477980+00:00",
   "Android Police": "2026-12-26T14:05:13.024191+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
@@ -13972,20 +13977,6 @@
   "Hacker News Feed": "2027-01-01T10:04:42.142043+00:00"
  },
  "posts": {
-  "261": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "BREACH"
-   ],
-   "title": "هک سازمان پست استرالیا و افشای اطلاعات میلیون‌ها کاربر",
-   "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
-   "at": "2026-12-08T16:54:20.158963+00:00",
-   "votes": {},
-   "message_id": 1868,
-   "chat_id": -1004399820759
-  },
   "262": {
    "label": "Hacker News",
    "pool": "viral",
@@ -19573,8 +19564,22 @@
    "votes": {},
    "message_id": 2270,
    "chat_id": -1004399820759
+  },
+  "661": {
+   "label": "Phoronix",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "OPENSOURCE"
+   ],
+   "title": "انتشار نسخه جدید شبیه‌ساز Felix86 برای اجرای بازی‌های x86 روی RISC-V",
+   "url": "https://www.phoronix.com/news/Felix86-83p-Native-Performance",
+   "at": "2027-01-01T11:54:22.607587+00:00",
+   "votes": {},
+   "message_id": 2271,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 661,
+ "next_post_id": 662,
  "last_update_id": 276814760
 }
