@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اجرای دستورات دلخواه از طریق کدهای کلیدی تنظیم‌شده در Modeline در نسخه‌های Vim کمتر از 9.2.1608</title>
+<meta name="description" content="این گزارش با کمک هوش مصنوعی ثبت شده است.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="اجرای دستورات دلخواه از طریق کدهای کلیدی تنظیم‌شده در Modeline در نسخه‌های Vim کمتر از 9.2.1608">
+<meta property="og:description" content="این گزارش با کمک هوش مصنوعی ثبت شده است.">
+<meta property="og:url" content="https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="اجرای دستورات دلخواه از طریق کدهای کلیدی تنظیم‌شده در Modeline در نسخه‌های Vim کمتر از 9.2.1608">
+<meta name="twitter:description" content="این گزارش با کمک هوش مصنوعی ثبت شده است.">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh" alt="" loading="lazy">
+<h1>اجرای دستورات دلخواه از طریق کدهای کلیدی تنظیم‌شده در Modeline در نسخه‌های Vim کمتر از 9.2.1608</h1>
+<p class="meta">Hacker News Feed  ·  2027-01-02</p>
+<p>این گزارش با کمک هوش مصنوعی ثبت شده است.</p>
+<p>بسته: Vim</p>
+<p>نسخه‌های تحت تأثیر: کمتر از 9.2.1608</p>
+<p>نسخه‌های اصلاح‌شده: 9.2.1608</p>
+<p>شرح: اجرای دستورات دلخواه از طریق کدهای کلیدی تنظیم‌شده در Modeline در نسخه‌های Vim کمتر از 9.2.1608</p>
+<p>تاریخ: 27.12.2026</p>
+<p>شدت: بالا</p>
+<p>CVE: CVE-2026-160591</p>
+<p>CWE: خنثی‌سازی نامناسب عناصر ویژه استفاده‌شده در یک دستور سیستم‌عامل (&#x27;تزریق دستور سیستم‌عامل&#x27;) (CWE-78)</p>
+<p>خلاصه</p>
+<p>یک Modeline می‌تواند کدهای کلیدی ترمینال را تنظیم کند، مانند set &lt;F9&gt;=... یا set &lt;Char-nr&gt;=...، حتی زمانی که &#x27;modelinestrict&#x27; فعال باشد. این کار باعث می‌شود پاسخ‌هایی که ترمینال به‌طور خودکار ارسال می‌کند (برای مثال پاسخ به درخواست موقعیت مکان‌نما)، به فشردن کلید تبدیل شوند؛ امری که می‌تواند دستوراتی را از فایل بازشده، بدون نیاز به فشردن هیچ کلیدی توسط کاربر، اجرا کند.</p>
+<p>شرح</p>
+<p>هنگامی که یک گزینه تنظیم می‌شود، تابع validate_opt_idx() در فایل src/option.c محدودیت‌های مربوط به Modelineها و Sandbox را اعمال می‌کند. برای یک کد کلیدی (t_xx یا یک نام &lt;key&gt;)، ایندکس گزینه منفی است و کد کلیدی هیچ‌کدام از پرچم‌های (flags) گزینه را حمل نمی‌کند، بنابراین هم بررسی Modeline و هم بررسی Sandbox نادیده گرفته می‌شوند:</p>
+<p>- در یک Modeline، بررسی تنها گزینه‌های دارای پرچم P_SECURE یا P_NO_ML را رد می‌کند و فقط برای ایندکس‌های غیرمنفیِ گزینه به لیست سفید &#x27;modelinestrict&#x27; مراجعه می‌کند، بنابراین یک کد کلیدی همیشه پذیرفته می‌شود؛</p>
+<p>- در Sandbox، بررسی تنها گزینه‌های دارای پرچم P_SECURE را رد می‌کند، بنابراین در آنجا نیز یک کد کلیدی پذیرفته می‌شود.</p>
+<p>این موضوع همچنین با راهنمای :help :set-termcap در تضاد است که بیان می‌کند گزینه‌های t_xx نمی‌توانند از طریق Modeline یا در Sandbox تنظیم شوند.</p>
+<p>با نگاشت بایت‌های پاسخ ترمینال به کاراکترها، برای مثال &lt;Esc&gt;[2 از گزارش موقعیت مکان‌نما که در هنگام راه‌اندازی درخواست می‌شود، یک Modeline در یک فایل متنی معمولی می‌تواند دستوری مانند Y@&quot; را ترکیب کند که یک خط را کپی (yank) کرده و اجرا می‌کند؛ بنابراین باز کردن فایل، دستوری به انتخاب نویسنده را اجرا می‌کند. همین امر در مورد پاسخ‌های گزارش فوکوس در یک Vim در حال اجرا و همچنین از طریق شکاف Sandbox، در مورد دستورات موجود در یک فایل tags حتی با وجود &#x27;nomodeline&#x27; نیز صدق می‌کند.</p>
+<p>این مشکل با رد کردن هرگونه تلاش برای تنظیم کد کلیدی از طریق Modeline و در Sandbox برطرف شده است.</p>
+<p>تأثیر</p>
+<p>شخصی که یک فایل متنی از یک منبع غیرقابل اعتماد را با هر نامی مانند README.md یا Makefile باز می‌کند، دستورات سیستم‌عامل انتخاب‌شده توسط نویسنده فایل را با دسترسی‌های خود اجرا می‌کند. بهره‌برداری از این آسیب‌پذیری نیازمند موارد زیر است:</p>
+<p>- اجرای Vim بر روی یک سیستم شبه‌-یونیکس در ترمینالی که به درخواست موقعیت مکان‌نما پاسخ می‌دهد،</p>
+<p>- فعال بودن &#x27;modeline&#x27; که برای کاربران غیر ریشه (non-root) تنظیمات پیش‌فرض است،</p>
+<p>- باز کردن فایل توسط قربانی.</p>
+<p>این آسیب‌پذیری در پیکربندی پیش‌فرض Vim ترمینالی کار می‌کند و نسخه GUI تحت تأثیر قرار نمی‌گیرد.</p>
+<p>سپاسگزاری</p>
+<p>پروژه Vim از raster0x2a برای گزارش این مشکل تشکر می‌کند.</p>
+<p>منابع</p>
+<p>این مشکل در وصله v9.2.1608 نرم‌افزار Vim برطرف شده است.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
