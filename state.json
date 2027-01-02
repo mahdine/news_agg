@@ -1,9 +1,5 @@
 {
  "seen": [
-  "e8e052f78cf9d577aae502e72d6625c9",
-  "hn:50347552",
-  "https://www.engadget.com/2305059/nasas-swift-observatory-is-expected-to-re-enter-earth-on-november-4/",
-  "https://www.techspot.com/news/114412-nasa-swift-space-telescope-set-crash-back-earth.html",
   "https://9to5mac.com/?p=1077132",
   "6B2QEQx3auRQkuGnrSqd6",
   "https://9to5mac.com/?p=1076999",
@@ -2999,18 +2995,22 @@
   "TheNextWeb=5b7f58b8f30f356cf4844c42ef298abd",
   "https://www.neowin.net/news/eu-to-rewrite-copyright-law-so-creators-get-paid-for-ai-training/",
   "hn:51159124",
-  "yW7cBA8yD8zdyqWBEVhpcR"
+  "yW7cBA8yD8zdyqWBEVhpcR",
+  "jFENotA3ktWAYDMsUcFzb4",
+  "tg:hacker_news_feed/135481",
+  "tg:hacker_news_feed/135480",
+  "hn:51157653"
  ],
  "posted": {
-  "viral": 1279,
+  "viral": 1280,
   "editorial": 1278
  },
  "recent_labels": [
-  "Dan Luu",
   "Hacker News Feed",
   "The Next Web",
   "Hacker News",
-  "Tom's Hardware"
+  "Tom's Hardware",
+  "Hacker News Feed"
  ],
  "last_digest": "2027-01-01",
  "history": [
@@ -4796,23 +4796,22 @@
     "AI"
    ],
    "at": "2027-01-02T14:05:09.527260+00:00"
+  },
+  {
+   "title": "انتشار نسخه هشتم فونت متن‌باز Maple Mono با قابلیت‌های شخصی‌سازی",
+   "url": "https://font.subf.dev/?v=8",
+   "source": "Maple Mono",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 0.41898,
+   "topics": [
+    "TECH",
+    "OPENSOURCE"
+   ],
+   "at": "2027-01-02T15:04:47.190567+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "cheat",
-    "discovers",
-    "firmware",
-    "mentioning",
-    "name",
-    "rtings",
-    "testing",
-    "video"
-   ],
-   "at": "2026-12-16T02:54:40.482334+00:00",
-   "url": "youtube.com/watch"
-  },
   {
    "sig": [
     "ability",
@@ -10152,33 +10151,23 @@
    ],
    "at": "2027-01-02T14:05:09.527260+00:00",
    "url": "tomshardware.com/tech-industry/artificial-intelligence/limewire-offshoot-builds-a-bittorrent-client-for-ai-agents-defaults-to-searching-10-torrent-sites-including-the-pirate-bay-and-yts-leaving-copyright-checks-to-users"
+  },
+  {
+   "sig": [
+    "font",
+    "maple",
+    "mono",
+    "monospace",
+    "open-source",
+    "rounded",
+    "variable",
+    "weight"
+   ],
+   "at": "2027-01-02T15:04:47.190567+00:00",
+   "url": "font.subf.dev"
   }
  ],
  "snapshots": {
-  "hn:51066416": [
-   277,
-   "2026-12-27T07:54:41.394727+00:00"
-  ],
-  "hn:51066178": [
-   395,
-   "2026-12-27T07:54:41.394727+00:00"
-  ],
-  "lobsters:siyepb": [
-   67,
-   "2026-12-27T07:54:41.394727+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n5lyjxaoz22g": [
-   187,
-   "2026-12-27T07:54:41.394727+00:00"
-  ],
-  "hn:51065904": [
-   245,
-   "2026-12-27T07:54:41.394727+00:00"
-  ],
-  "tg:hacker_news_feed/135248": [
-   153,
-   "2026-12-27T07:54:41.394727+00:00"
-  ],
   "tg:hacker_news_feed/135249": [
    154,
    "2026-12-27T07:54:41.394727+00:00"
@@ -12479,22 +12468,6 @@
    89,
    "2027-01-02T12:54:03.670707+00:00"
   ],
-  "gh:t8y2/motty": [
-   644,
-   "2027-01-02T13:54:15.727779+00:00"
-  ],
-  "gh:LadybirdBrowser/ladybird": [
-   399,
-   "2027-01-02T13:54:15.727779+00:00"
-  ],
-  "gh:NVIDIA/SkillEvaluator": [
-   783,
-   "2027-01-02T13:54:15.727779+00:00"
-  ],
-  "gh:hatchet-dev/hatchet": [
-   403,
-   "2027-01-02T13:54:15.727779+00:00"
-  ],
   "hn:51155182": [
    757,
    "2027-01-02T13:54:15.727779+00:00"
@@ -12507,60 +12480,100 @@
    899,
    "2027-01-02T13:54:15.727779+00:00"
   ],
+  "gh:t8y2/motty": [
+   644,
+   "2027-01-02T14:53:54.249962+00:00"
+  ],
+  "gh:LadybirdBrowser/ladybird": [
+   399,
+   "2027-01-02T14:53:54.249962+00:00"
+  ],
+  "gh:NVIDIA/SkillEvaluator": [
+   783,
+   "2027-01-02T14:53:54.249962+00:00"
+  ],
+  "gh:hatchet-dev/hatchet": [
+   403,
+   "2027-01-02T14:53:54.249962+00:00"
+  ],
   "tg:hacker_news_feed/135469": [
    184,
-   "2027-01-02T13:54:15.727779+00:00"
+   "2027-01-02T14:53:54.249962+00:00"
   ],
   "tg:hacker_news_feed/135470": [
    165,
-   "2027-01-02T13:54:15.727779+00:00"
+   "2027-01-02T14:53:54.249962+00:00"
   ],
   "tg:hacker_news_feed/135471": [
    152,
-   "2027-01-02T13:54:15.727779+00:00"
+   "2027-01-02T14:53:54.249962+00:00"
   ],
   "lobsters:plbpv3": [
-   81,
-   "2027-01-02T13:54:15.727779+00:00"
+   95,
+   "2027-01-02T14:53:54.249962+00:00"
   ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n643inx7kc2e": [
-   57,
-   "2027-01-02T13:54:15.727779+00:00"
+   64,
+   "2027-01-02T14:53:54.249962+00:00"
   ],
   "hn:51157653": [
-   232,
-   "2027-01-02T13:54:15.727779+00:00"
+   272,
+   "2027-01-02T14:53:54.249962+00:00"
   ],
   "gh:anefzaoui/misterdownloadmanager": [
    383,
-   "2027-01-02T13:54:15.727779+00:00"
+   "2027-01-02T14:53:54.249962+00:00"
   ],
   "gh:storytold/craft-anything": [
    848,
-   "2027-01-02T13:54:15.727779+00:00"
+   "2027-01-02T14:53:54.249962+00:00"
   ],
   "hn:51156396": [
-   113,
-   "2027-01-02T13:54:15.727779+00:00"
+   119,
+   "2027-01-02T14:53:54.249962+00:00"
   ],
   "tg:hacker_news_feed/135477": [
    158,
-   "2027-01-02T13:54:15.727779+00:00"
+   "2027-01-02T14:53:54.249962+00:00"
   ],
   "tg:hacker_news_feed/135478": [
-   153,
-   "2027-01-02T13:54:15.727779+00:00"
+   154,
+   "2027-01-02T14:53:54.249962+00:00"
   ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n64s7t3wcj2c": [
-   61,
-   "2027-01-02T13:54:15.727779+00:00"
+   79,
+   "2027-01-02T14:53:54.249962+00:00"
+  ],
+  "hn:51159838": [
+   144,
+   "2027-01-02T14:53:54.249962+00:00"
+  ],
+  "hn:51159760": [
+   118,
+   "2027-01-02T14:53:54.249962+00:00"
+  ],
+  "hn:51159201": [
+   213,
+   "2027-01-02T14:53:54.249962+00:00"
+  ],
+  "lobsters:kujhxj": [
+   29,
+   "2027-01-02T14:53:54.249962+00:00"
+  ],
+  "tg:hacker_news_feed/135480": [
+   153,
+   "2027-01-02T14:53:54.249962+00:00"
+  ],
+  "tg:hacker_news_feed/135481": [
+   155,
+   "2027-01-02T14:53:54.249962+00:00"
   ]
  },
  "skips": {
   "Tom's Hardware": 14,
   "Article 19": 2,
   "Wired": 45,
-  "TechRadar": 13,
+  "TechRadar": 14,
   "Lobsters": 11,
   "Hacker News": 99,
   "The Next Web": 2,
@@ -12628,7 +12641,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 72,
-  "Hacker News Feed": 175
+  "Hacker News Feed": 176
  },
  "last_post": {
   "Engadget": "2027-01-01T18:05:04.899182+00:00",
@@ -12674,23 +12687,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2027-01-02T07:05:00.094278+00:00",
-  "Hacker News Feed": "2027-01-02T11:04:54.034163+00:00"
+  "Hacker News Feed": "2027-01-02T15:04:47.190675+00:00"
  },
  "posts": {
-  "281": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING",
-    "RUST"
-   ],
-   "title": "انتشار فریم‌ورک رابط کاربری GPUI در مخزنی مستقل",
-   "url": "https://zed.dev/blog/gpui-own-repository",
-   "at": "2026-12-10T02:54:22.297639+00:00",
-   "votes": {},
-   "message_id": 1888,
-   "chat_id": -1004399820759
-  },
   "282": {
    "label": "The Next Web",
    "pool": "editorial",
@@ -18284,8 +18283,22 @@
    "votes": {},
    "message_id": 2291,
    "chat_id": -1004399820759
+  },
+  "681": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "TECH",
+    "OPENSOURCE"
+   ],
+   "title": "انتشار نسخه هشتم فونت متن‌باز Maple Mono با قابلیت‌های شخصی‌سازی",
+   "url": "https://font.subf.dev/?v=8",
+   "at": "2027-01-02T14:53:56.112421+00:00",
+   "votes": {},
+   "message_id": 2292,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 681,
+ "next_post_id": 682,
  "last_update_id": 276814760
 }
