@@ -1,6 +1,5 @@
 {
  "seen": [
-  "6ae8c770fdca8a2bb1f7b369",
   "r8MRpfPbCQ4QpgZpcwmAdi",
   "xPQAGaxnxP4ikbg3wUkWpV",
   "hn:50349276",
@@ -2999,18 +2998,19 @@
   "gh:soxoj/maigret",
   "https://www.techspot.com/news/115177-firefox-has-3-us-market-but-mozilla-made.html",
   "nESKfZHcuiYZKVNgSynYGd",
-  "hn:51156787"
+  "hn:51156787",
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n64babt63c2s"
  ],
  "posted": {
-  "viral": 1276,
+  "viral": 1277,
   "editorial": 1276
  },
  "recent_labels": [
-  "Hacker News Feed",
   "9to5Mac",
   "GitHub Trending",
   "TechSpot",
-  "Hacker News"
+  "Hacker News",
+  "Dan Luu"
  ],
  "last_digest": "2027-01-01",
  "history": [
@@ -4732,20 +4732,21 @@
     "PROGRAMMING"
    ],
    "at": "2027-01-02T09:04:49.286193+00:00"
+  },
+  {
+   "title": "بحث پیرامون کارآمدی هوش مصنوعی در برنامه‌نویسی",
+   "url": "https://bsky.app/profile/danluu.com/post/3n64babt63c2s",
+   "source": "Dan Luu",
+   "label": "Dan Luu",
+   "pool": "viral",
+   "score": 0.27817,
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "at": "2027-01-02T09:54:11.148460+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "darlings",
-    "edge",
-    "kill",
-    "needs",
-    "network"
-   ],
-   "at": "2026-12-15T14:05:28.386861+00:00",
-   "url": "taggart-tech.com/edge"
-  },
   {
    "sig": [
     "27.3",
@@ -10096,13 +10097,25 @@
    ],
    "at": "2027-01-02T09:04:49.286193+00:00",
    "url": "gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
+  },
+  {
+   "sig": [
+    "debate",
+    "interesting",
+    "post",
+    "programming",
+    "see",
+    "summary",
+    "threads",
+    "top",
+    "useful",
+    "willison"
+   ],
+   "at": "2027-01-02T09:54:11.148460+00:00",
+   "url": "bsky.app/profile/danluu.com/post/3n64babt63c2s"
   }
  ],
  "snapshots": {
-  "lobsters:oirdib": [
-   25,
-   "2026-12-27T03:54:33.728546+00:00"
-  ],
   "tg:hacker_news_feed/135228": [
    178,
    "2026-12-27T04:54:27.588278+00:00"
@@ -12399,30 +12412,6 @@
    153,
    "2027-01-02T07:53:58.107681+00:00"
   ],
-  "gh:OpenBMB/MiniCPM-o": [
-   362,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "gh:LadybirdBrowser/ladybird": [
-   161,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "gh:NVIDIA/SkillEvaluator": [
-   177,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "gh:hatchet-dev/hatchet": [
-   309,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "hn:51153477": [
-   200,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "hn:51153027": [
-   385,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
   "hn:51152038": [
    290,
    "2027-01-02T08:53:51.881544+00:00"
@@ -12435,69 +12424,97 @@
    162,
    "2027-01-02T08:53:51.881544+00:00"
   ],
-  "tg:hacker_news_feed/135466": [
-   150,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n634lngziu2a": [
    588,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "hn:51155182": [
-   574,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "tg:hacker_news_feed/135467": [
-   156,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "hn:51154626": [
-   148,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "hn:51155532": [
-   623,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "tg:hacker_news_feed/135469": [
-   164,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "tg:hacker_news_feed/135470": [
-   161,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "tg:hacker_news_feed/135471": [
-   152,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "hn:51153896": [
-   131,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "hn:51154987": [
-   101,
    "2027-01-02T08:53:51.881544+00:00"
   ],
   "hn:51152617": [
    99,
    "2027-01-02T08:53:51.881544+00:00"
   ],
-  "lobsters:plbpv3": [
-   46,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n643inx7kc2e": [
-   45,
-   "2027-01-02T08:53:51.881544+00:00"
-  ],
   "hn:51156787": [
    180,
    "2027-01-02T08:53:51.881544+00:00"
   ],
+  "gh:OpenBMB/MiniCPM-o": [
+   362,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "gh:LadybirdBrowser/ladybird": [
+   161,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "gh:NVIDIA/SkillEvaluator": [
+   177,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "gh:hatchet-dev/hatchet": [
+   309,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "hn:51153477": [
+   210,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "hn:51153027": [
+   396,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "tg:hacker_news_feed/135466": [
+   150,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "hn:51155182": [
+   614,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "tg:hacker_news_feed/135467": [
+   157,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "hn:51154626": [
+   152,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "hn:51155532": [
+   688,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "tg:hacker_news_feed/135469": [
+   172,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "tg:hacker_news_feed/135470": [
+   163,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "tg:hacker_news_feed/135471": [
+   152,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "hn:51153896": [
+   143,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "hn:51154987": [
+   105,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "lobsters:plbpv3": [
+   47,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n643inx7kc2e": [
+   48,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
   "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n64babt63c2s": [
-   6,
-   "2027-01-02T08:53:51.881544+00:00"
+   22,
+   "2027-01-02T09:54:08.880812+00:00"
+  ],
+  "tg:hacker_news_feed/135474": [
+   157,
+   "2027-01-02T09:54:08.880812+00:00"
   ]
  },
  "skips": {
@@ -12561,7 +12578,7 @@
   "Hi-Tech Mail": 55,
   "MIT Tech Review": 1,
   "Filippo Valsorda": 7,
-  "Dan Luu": 2,
+  "Dan Luu": 3,
   "CNews": 55,
   "Emily M. Bender": 8,
   "antirez": 6,
@@ -12607,7 +12624,7 @@
   "Hi-Tech Mail": "2026-12-28T10:05:03.153554+00:00",
   "MIT Tech Review": "2026-11-02T13:54:53.911216+00:00",
   "Filippo Valsorda": "2026-12-31T03:05:19.580277+00:00",
-  "Dan Luu": "2026-12-29T04:54:07.310618+00:00",
+  "Dan Luu": "2027-01-02T09:54:11.148588+00:00",
   "CNews": "2026-12-25T04:05:35.070884+00:00",
   "Emily M. Bender": "2026-12-15T06:54:02.895575+00:00",
   "antirez": "2026-11-14T17:53:47.726773+00:00",
@@ -12621,19 +12638,6 @@
   "Hacker News Feed": "2027-01-02T05:05:21.686550+00:00"
  },
  "posts": {
-  "276": {
-   "label": "404 Media",
-   "pool": "viral",
-   "topics": [
-    "TECH"
-   ],
-   "title": "تلاش اسپیس‌اکس برای تغییر قوانین آفریقای جنوبی جهت ورود استارلینک",
-   "url": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
-   "at": "2026-12-09T13:54:11.818672+00:00",
-   "votes": {},
-   "message_id": 1883,
-   "chat_id": -1004399820759
-  },
   "277": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18226,8 +18230,21 @@
    "votes": {},
    "message_id": 2286,
    "chat_id": -1004399820759
+  },
+  "676": {
+   "label": "Dan Luu",
+   "pool": "viral",
+   "topics": [
+    "PROGRAMMING"
+   ],
+   "title": "بحث پیرامون کارآمدی هوش مصنوعی در برنامه‌نویسی",
+   "url": "https://bsky.app/profile/danluu.com/post/3n64babt63c2s",
+   "at": "2027-01-02T09:54:10.584689+00:00",
+   "votes": {},
+   "message_id": 2287,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 676,
+ "next_post_id": 677,
  "last_update_id": 276814760
 }
