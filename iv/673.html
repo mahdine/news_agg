@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maigret: ابزار متن‌باز جمع‌آوری اطلاعات (OSINT)</title>
+<meta name="description" content="Maigret تنها با استفاده از نام کاربری، پرونده‌ای از یک شخص جمع‌آوری می‌کند؛ این ابزار حساب‌های کاربری را در تعداد بسیار زیادی از سایت‌ها بررسی کرده و …">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Maigret: ابزار متن‌باز جمع‌آوری اطلاعات (OSINT)">
+<meta property="og:description" content="Maigret تنها با استفاده از نام کاربری، پرونده‌ای از یک شخص جمع‌آوری می‌کند؛ این ابزار حساب‌های کاربری را در تعداد بسیار زیادی از سایت‌ها بررسی کرده و …">
+<meta property="og:url" content="https://github.com/soxoj/maigret">
+<meta property="og:site_name" content="PersianTech">
+<meta property="og:image" content="https://repository-images.githubusercontent.com/275386910/d6d7e536-6597-40dc-a204-391431ce57db">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Maigret: ابزار متن‌باز جمع‌آوری اطلاعات (OSINT)">
+<meta name="twitter:description" content="Maigret تنها با استفاده از نام کاربری، پرونده‌ای از یک شخص جمع‌آوری می‌کند؛ این ابزار حساب‌های کاربری را در تعداد بسیار زیادی از سایت‌ها بررسی کرده و …">
+<meta name="twitter:image" content="https://repository-images.githubusercontent.com/275386910/d6d7e536-6597-40dc-a204-391431ce57db">
+<style>
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,'Segoe UI',Tahoma,'Vazirmatn',sans-serif;line-height:1.9;font-size:17px}
+article{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+.hero{width:100%;height:auto;border-radius:12px;margin:0 0 18px;display:block}
+h1{font-size:24px;line-height:1.5;margin:0 0 6px}
+p{margin:0 0 14px}
+.meta{color:#777;font-size:14px}
+.footer{color:#999;font-size:14px;border-top:1px solid #eee;margin-top:28px;padding-top:14px}
+a{color:#3466c4;text-decoration:none}
+</style>
+</head>
+<body>
+<article>
+<img class="hero" src="https://repository-images.githubusercontent.com/275386910/d6d7e536-6597-40dc-a204-391431ce57db" alt="" loading="lazy">
+<h1>Maigret: ابزار متن‌باز جمع‌آوری اطلاعات (OSINT)</h1>
+<p class="meta">GitHub Trending  ·  2027-01-02</p>
+<p>Maigret تنها با استفاده از نام کاربری، پرونده‌ای از یک شخص جمع‌آوری می‌کند؛ این ابزار حساب‌های کاربری را در تعداد بسیار زیادی از سایت‌ها بررسی کرده و تمام اطلاعات موجود را از صفحات وب گردآوری می‌کند. نیازی به API key نیست. دارای قابلیت پروفایل‌سازی با هوش مصنوعی (نسخه دمو).</p>
+<p>فراتر از شمارش حساب‌های کاربری بروید. WebVetted یک ایمیل یا نام کاربری را به یک تحقیق هویتی کامل با غنی‌سازی عمیق OSINT، اطلاعات نشت داده‌ها، تحلیل هوش مصنوعی و نمودار هویتی تعاملی تبدیل می‌کند.</p>
+<p>RapidProxy پروکسی‌های مسکونی (Residential) با کارایی بالا برای اسکرپینگ توییتر، اتوماسیون Selenium و استخراج داده‌های وب ارائه می‌دهد. بیش از ۹۰ میلیون IP، چرخش هوشمند، ضد مسدودسازی و ترافیک بدون انقضا.</p>
+<p>پیشنهاد ویژه: استفاده رایگان — شروع قیمت‌ها از ۰.۶۵ دلار به ازای هر گیگابایت. از کد RAPID10 برای ۱۰ درصد تخفیف استفاده کنید.</p>
+<p>Swiftproxy بیش از ۹۰ میلیون IP مسکونی تمیز در بیش از ۲۲۰ موقعیت مکانی ارائه می‌دهد که شامل پروکسی‌های چرخشی و ثابت برای تحقیقات OSINT بین‌منطقه‌ای و جستجوی نام کاربری در چندین سایت است. تست رایگان در دسترس است و با کد PROXY90 می‌توانید ۱۰ درصد تخفیف بگیرید.</p>
+<p>User Scanner: جستجوی ایمیل و اپراتور تلفن همراه، اطلاعات نشت داده‌ها و فعالیت‌های Google Maps.</p>
+<p>مطمئن شوید که Python 3.10 یا بالاتر دارید.</p>
+<p>pip install maigret</p>
+<p>maigret YOUR_USERNAME</p>
+<p>نصب نمی‌خواهید؟ ربات تلگرامی جامعه کاربری یا Cloud Shell را امتحان کنید.</p>
+<p>رابط کاربری وب می‌خواهید؟ نحوه راه‌اندازی آن را ببینید.</p>
+<p>همچنین ببینید: شروع سریع.</p>
+<p>- پشتیبانی از بیش از ۳۰,۰۰۰ سایت (لیست کامل را ببینید). اجرای پیش‌فرض، ۵۰۰ سایت برتر از نظر ترافیک را بررسی می‌کند؛ برای اسکن همه سایت‌ها از a- استفاده کنید یا برای محدود کردن بر اساس دسته‌بندی/کشور از tags-- استفاده کنید.</p>
+<p>- قابل تعبیه در پروژه‌های Python — می‌توانید maigret را import کرده و جستجوها را به صورت برنامه‌نویسی اجرا کنید (استفاده از کتابخانه را ببینید).</p>
+<p>- استخراج تمام اطلاعات موجود درباره مالک حساب از صفحات پروفایل و APIهای سایت، از جمله لینک به سایر حساب‌ها.</p>
+<p>- انجام جستجوی بازگشتی (Recursive) با استفاده از نام‌های کاربری کشف‌شده و سایر شناسه‌ها.</p>
+<p>- امکان فیلتر کردن بر اساس برچسب‌ها (دسته‌بندی سایت‌ها، کشورها).</p>
+<p>- شناسایی و دور زدن جزئی مسدودسازی‌ها، سانسور و CAPTCHA.</p>
+<p>- دریافت پایگاه داده سایت‌ها با به‌روزرسانی خودکار از GitHub در هر اجرا (یک بار در ۲۴ ساعت) و استفاده از پایگاه داده داخلی در صورت آفلاین بودن.</p>
+<p>- کار با وب‌سایت‌های Tor و I2P؛ قابلیت بررسی دامنه‌ها.</p>
+<p>- همراه با رابط کاربری وب برای مرور نتایج به صورت نمودار و دانلود گزارش‌ها در هر فرمتی از یک صفحه واحد.</p>
+<p>- حالت تحلیل هوش مصنوعی اختیاری (ai--) که یافته‌های خام را با استفاده از یک API سازگار با OpenAI به یک خلاصه تحقیق کوتاه تبدیل می‌کند.</p>
+<p>برای لیست کامل ویژگی‌ها، مستندات ویژگی‌ها را ببینید.</p>
+<p>Maigret یک ابزار خط فرمان است که می‌توانید به صورت دستی اجرا کنید و همچنین یک بلوک سازنده در بسیاری از ابزارهای OSINT متن‌باز و تجاری دیگر است:</p>
+<p>- بیش از ۷۵,۰۰۰ نصب در ماه از کتابخانه Python در PyPI توسط کاربران CLI و توسعه‌دهندگان.</p>
+<p>- بیش از ۱۰۰ پروژه متن‌باز عمومی در GitHub به Maigret وابسته هستند، از جمله Flowsint، Emploleaks توسط Infobyte و InfoHound توسط Fundació i2CAT.</p>
+<p>- بیش از ۱۵ سرویس و ابزار OSINT بر پایه پایگاه داده سایت‌ها و موتور بررسی Maigret اجرا می‌شوند، مانند Social Links، Noimosiny، WhatsMyName.io، FreeUsername و دیگران:</p>
+<p>- APIهای آنلاین در Apify و سایر پلتفرم‌ها</p>
+<p>- ربات‌های تلگرام و دیسکورد</p>
+<p>- اپلیکیشن‌های موبایل</p>
+<p>Maigret دارای مجوز MIT است. ما از ابزارهای شخص ثالثی که بر پایه آن ساخته شده‌اند، پشتیبانی نمی‌کنیم و آن‌ها را تایید نمی‌کنیم.</p>
+<p>مراحل یک‌دقیقه‌ای را انجام دادید؟ آماده‌اید. در زیر روش‌های جایگزین آمده است.</p>
+<p>نمی‌خواهید چیزی نصب کنید؟ از ربات تلگرامی جامعه کاربری استفاده کنید.</p>
+<p>فایل maigret_standalone.exe را از بخش Releases دانلود کنید. می‌توانید آن را به دو روش اجرا کنید:</p>
+<p>- دوبار کلیک روی آن — Maigret نام کاربری را می‌پرسد، جستجوی پیش‌فرض را اجرا می‌کند و در پایان منتظر می‌ماند تا لینک‌های گزارش قابل مشاهده باقی بمانند.</p>
+<p>- اجرا از ترمینال — Command Prompt (فشردن Win+R، تایپ cmd و زدن Enter) یا PowerShell را باز کنید تا گزینه‌های اضافی را وارد کنید:</p>
+<p>cd %USERPROFILE%\Downloads</p>
+<p>maigret_standalone.exe USERNAME</p>
+<p>maigret_standalone.exe USERNAME --html       :: ذخیره گزارش به صورت HTML</p>
+<p>maigret_standalone.exe --help                :: لیست تمام گزینه‌ها</p>
+<p>راهنمای ویدیویی: https://youtu.be/qIgwTZOmMmM.</p>
+<p>اجرای Maigret در مرورگر از طریق Cloud Shellها یا Jupyter notebookها:</p>
+<p>sudo snap install maigret</p>
+<p># استفاده</p>
+<p>maigret username</p>
+<p>موجود برای amd64 و arm64، بدون نیاز به Python. اسنپ (Snap) کاملاً محدود است و می‌تواند در دایرکتوری خانگی شما بنویسد، بنابراین آن را از همان‌جا اجرا کنید. برای درایوهای USB، رابط را یک بار با sudo snap connect maigret:removable-media متصل کنید.</p>
+<p># نصب از pypi</p>
+<p>pip3 install maigret</p>
+<p># استفاده</p>
+<p>maigret username</p>
+<p># یا کلون کردن و نصب دستی</p>
+<p>git clone https://github.com/soxoj/maigret &amp;&amp; cd maigret</p>
+<p># ساخت و نصب</p>
+<p>pip3 install .</p>
+<p># استفاده</p>
+<p>maigret username</p>
+<p>دو نوع ایمیج منتشر شده است:</p>
+<p>- soxoj/maigret:latest — حالت CLI (پیش‌فرض)</p>
+<p>- soxoj/maigret:web — اجرای خودکار رابط کاربری وب</p>
+<p># ایمیج رسمی (CLI)</p>
+<p>docker pull soxoj/maigret</p>
+<p># استفاده از CLI</p>
+<p>docker run -v /mydir:/app/reports soxoj/maigret:latest username --html</p>
+<p># رابط کاربری وب (باز کردن http://localhost:5000)</p>
+<p>docker run -p 127.0.0.1:5000:5000 soxoj/maigret:web</p>
+<p># رابط کاربری وب روی پورت سفارشی</p>
+<p>docker run -e PORT=8080 -p 127.0.0.1:8080:8080 soxoj/maigret:web</p>
+<p># ساخت دستی</p>
+<p>docker build -t maigret .                  # ایمیج CLI (هدف پیش‌فرض)</p>
+<p>docker build --target web -t maigret-web . # ایمیج رابط کاربری وب</p>
+<p>خطای ساخت؟ راهنمای عیب‌یابی را ببینید.</p>
+<p>گزارش‌های PDF (pdf--) یک امکان اضافی اختیاری هستند — با pip install &#x27;maigret[pdf]&#x27; نصب کنید. این گزارش‌ها به کتابخانه‌های گرافیکی در سطح سیستم در Linux/macOS نیاز دارند؛ بخش گزارش‌های PDF را برای مراحل نصب در هر سیستم‌عامل ببینید.</p>
+<p># ساخت گزارش‌های HTML، PDF و XMind</p>
+<p>maigret user --html</p>
+<p>maigret user --pdf</p>
+<p>maigret user --xmind # XML قدیمی با مانیفست برای خواننده‌های XMind 2022 به بعد</p>
+<p># خروجی‌های قابل خواندن توسط ماشین</p>
+<p>maigret user --json ndjson   # JSON با جداکننده خط جدید (همچنین: --json simple)</p>
+<p>maigret user --csv</p>
+<p>maigret user --txt</p>
+<p>maigret user --graph         # نمودار تعاملی D3 (HTML)</p>
+<p>maigret user --neo4j         # اسکریپت Neo4j Cypher (پایگاه داده نموداری)</p>
+<p># جستجو در سایت‌های دارای برچسب photo و dating</p>
+<p>maigret user --tags photo,dating</p>
+<p># جستجو در سایت‌های دارای برچسب us</p>
+<p>maigret user --tags us</p>
+<p># برجسته کردن سایت‌هایی که صفحه آن‌ها به کلمات کلیدی خاصی اشاره دارد</p>
+<p>maigret user --keywords python rust</p>
+<p># سایت‌های منطبق با کلمات کلیدی با &quot;[++]&quot; به رنگ سبز روشن نمایش داده می‌شوند</p>
+<p># جستجو برای سه نام کاربری در تمام سایت‌های موجود</p>
+<p>maigret user1 user2 user3 -a</p>
+<p># خلاصه تحقیق با کمک هوش مصنوعی (نیاز به OPENAI_API_KEY دارد)</p>
+<p>maigret user --ai</p>
+<p>neo4j-- یک اسکریپت *_neo4j.cypher از نمودار نتایج می‌نویسد؛ آن را با cypher-shell -u neo4j -p &lt;password&gt; &lt; report_user_neo4j.cypher وارد کنید یا در Neo4j Browser جای‌گذاری کنید. وارد کردن مجدد، Idempotent است. مستندات خروجی Neo4j را ببینید.</p>
+<p>برای مشاهده تمام گزینه‌ها maigret --help را اجرا کنید. مستندات: گزینه‌های CLI، مثال‌های بیشتر. با خطای 403 یا تایم‌اوت مواجه شدید؟ TROUBLESHOOTING.md را ببینید.</p>
+<p>Maigret دارای یک رابط کاربری وب داخلی با نمودار نتایج و گزارش‌های قابل دانلود است.</p>
+<p>نمی‌خواهید خودتان آن را اجرا کنید؟ ایمیج Docker منتشر شده soxoj/maigret:web را به عنوان یک اپلیکیشن میزبانی‌شده با یک کلیک مستقر کنید:</p>
+<p>روی لایه رایگان Render اجرا می‌شود (پس از ۱۵ دقیقه بیکاری متوقف شده و با درخواست بعدی دوباره فعال می‌شود). یک رمز عبور برای نمونه ایجاد می‌شود: MAIGRET_WEB_PASSWORD را از تب Environment در داشبورد Render کپی کنید. هر نام کاربری کار می‌کند.</p>
+<p>maigret --web 5000</p>
+<p>آدرس http://127.0.0.1:5000 را باز کنید، یک نام کاربری وارد کنید و نتایج را مشاهده کنید.</p>
+<p>برای یک برنامه یا یک عامل هوش مصنوعی، گزارش قابل خواندن توسط ماشین را بخواهید و فایل را بخوانید، نه ترمینال را:</p>
+<p>maigret user -J ndjson -fo ./out --no-color --no-progressbar</p>
+<p>نام کاربری یک آرگومان موقعیتی است (گزینه --username وجود ندارد)، اسکن پیش‌فرض ۵۰۰ سایت برتر را پوشش می‌دهد و print-errors-- یک بررسی مسدودشده را از یک عدم تطابق واقعی متمایز می‌کند. برای تست یک نتیجه از نظر مثبت کاذب، همان سایت را برای نامی که نمی‌تواند وجود داشته باشد جستجو کنید: maigret qzxvw93kfpl2 --site SiteName. جزئیات: اجرای Maigret از یک اسکریپت یا عامل هوش مصنوعی.</p>
+<p>Maigret می‌تواند در پروژه‌های Python خودتان تعبیه شود. CLI یک پوشش نازک روی یک تابع async است که می‌توانید مستقیماً آن را فراخوانی کنید — خط لوله‌های سفارشی بسازید، نتایج را به ابزارهای خودتان تزریق کنید یا آن را در یک جریان کاری بزرگتر OSINT اجرا کنید.</p>
+<p>راهنمای کامل استفاده از کتابخانه را برای یک مثال کاری، الگوهای async و نحوه فیلتر کردن سایت‌ها بر اساس برچسب ببینید.</p>
+<p>- parse URL--: تجزیه یک صفحه پروفایل، استخراج شناسه‌ها/نام‌های کاربری و استفاده از آن‌ها برای شروع یک جستجوی بازگشتی.</p>
+<p>- permute--: تولید انواع احتمالی نام کاربری از دو یا چند ورودی (مثلاً john doe → johndoe, j.doe, ...) و جستجو برای همه آن‌ها.</p>
+<p>- confidence--: برچسب‌گذاری هر مورد یافت شده.</p>
+<p class="footer">ترجمه‌ی کامل خودکار — <a href="https://github.com/soxoj/maigret">مقاله‌ی اصلی</a></p>
+</article>
+</body>
+</html>
