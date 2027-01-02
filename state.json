@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.phoronix.com/news/GCC-17-Merges-AVX10V1AUX",
-  "https://www.phoronix.com/news/SUSE-Layoffs-10p-AI",
   "6ae4dfc0620ab0559e381a7e",
   "6ae8c770fdca8a2bb1f7b369",
   "r8MRpfPbCQ4QpgZpcwmAdi",
@@ -2999,18 +2997,20 @@
   "671bc281433273bdc6e673bc",
   "673baed7f6930ddfb4e8d266",
   "67bccc2de807ab74e8f0139a",
-  "gh:soxoj/maigret"
+  "gh:soxoj/maigret",
+  "https://www.techspot.com/news/115177-firefox-has-3-us-market-but-mozilla-made.html",
+  "nESKfZHcuiYZKVNgSynYGd"
  ],
  "posted": {
   "viral": 1275,
-  "editorial": 1275
+  "editorial": 1276
  },
  "recent_labels": [
-  "Simon Willison RSS",
   "404 Media",
   "Hacker News Feed",
   "9to5Mac",
-  "GitHub Trending"
+  "GitHub Trending",
+  "TechSpot"
  ],
  "last_digest": "2027-01-01",
  "history": [
@@ -4706,52 +4706,23 @@
     "SECURITY"
    ],
    "at": "2027-01-02T07:05:00.094154+00:00"
+  },
+  {
+   "title": "درآمد ۷۸۳ میلیون دلاری موزیلا با وجود سهم اندک فایرفاکس از بازار",
+   "url": "https://www.techspot.com/news/115177-firefox-has-3-us-market-but-mozilla-made.html",
+   "source": "TechSpot",
+   "label": "TechSpot",
+   "pool": "editorial",
+   "score": 0.2338,
+   "topics": [
+    "TECH",
+    "BROWSER",
+    "GOOGLE"
+   ],
+   "at": "2027-01-02T08:05:04.770675+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "active",
-    "address",
-    "always-listening",
-    "apple",
-    "broader",
-    "community",
-    "continue",
-    "customers",
-    "delayed",
-    "delaying",
-    "delays",
-    "devices",
-    "features",
-    "feedback",
-    "intriguing",
-    "launch",
-    "let",
-    "live",
-    "models",
-    "newer",
-    "public",
-    "really",
-    "recap",
-    "refine",
-    "release",
-    "reveals",
-    "rewind",
-    "series",
-    "siri",
-    "spokesperson",
-    "study",
-    "turn",
-    "ultra",
-    "users",
-    "watch",
-    "while",
-    "would"
-   ],
-   "at": "2026-12-15T12:05:39.473948+00:00",
-   "url": "9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch"
-  },
   {
    "sig": [
     "discarding",
@@ -10089,13 +10060,35 @@
    ],
    "at": "2027-01-02T07:05:00.094154+00:00",
    "url": "github.com/soxoj/maigret"
+  },
+  {
+   "sig": [
+    "000-app",
+    "audit",
+    "extensions",
+    "finally",
+    "firefox",
+    "free",
+    "google",
+    "inside",
+    "market",
+    "million",
+    "mostly",
+    "mozilla",
+    "removal",
+    "safe",
+    "shady",
+    "still",
+    "techradar",
+    "upgrade",
+    "vpn",
+    "vpns"
+   ],
+   "at": "2027-01-02T08:05:04.770675+00:00",
+   "url": "techspot.com/news/115177-firefox-has-3-us-market-but-mozilla-made"
   }
  ],
  "snapshots": {
-  "hn:51063338": [
-   206,
-   "2026-12-27T03:54:33.728546+00:00"
-  ],
   "hn:51063238": [
    844,
    "2026-12-27T03:54:33.728546+00:00"
@@ -12372,125 +12365,129 @@
    75,
    "2027-01-02T05:54:26.381946+00:00"
   ],
-  "gh:OpenBMB/MiniCPM-o": [
-   362,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
   "gh:soxoj/maigret": [
    684,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
-  "gh:LadybirdBrowser/ladybird": [
-   161,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
-  "gh:NVIDIA/SkillEvaluator": [
-   177,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
-  "gh:hatchet-dev/hatchet": [
-   309,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
-  "hn:51153477": [
-   181,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
-  "hn:51153027": [
-   361,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
-  "hn:51152038": [
-   263,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
-  "hn:51151577": [
-   347,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
-  "hn:51151467": [
-   66,
    "2027-01-02T06:54:03.518070+00:00"
   ],
   "hn:51150910": [
    251,
    "2027-01-02T06:54:03.518070+00:00"
   ],
-  "tg:hacker_news_feed/135458": [
-   177,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
-  "tg:hacker_news_feed/135459": [
-   163,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
-  "tg:hacker_news_feed/135460": [
-   153,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
-  "tg:hacker_news_feed/135462": [
-   193,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
-  "tg:hacker_news_feed/135463": [
-   161,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
-  "tg:hacker_news_feed/135466": [
-   150,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n634lngziu2a": [
-   578,
-   "2027-01-02T06:54:03.518070+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n62vqsavns2r": [
    1397,
    "2027-01-02T06:54:03.518070+00:00"
   ],
+  "gh:OpenBMB/MiniCPM-o": [
+   362,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "gh:LadybirdBrowser/ladybird": [
+   161,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "gh:NVIDIA/SkillEvaluator": [
+   177,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "gh:hatchet-dev/hatchet": [
+   309,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "hn:51153477": [
+   183,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "hn:51153027": [
+   375,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "hn:51152038": [
+   273,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "hn:51151577": [
+   358,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "hn:51151467": [
+   66,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "tg:hacker_news_feed/135458": [
+   178,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "tg:hacker_news_feed/135459": [
+   163,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "tg:hacker_news_feed/135460": [
+   153,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "tg:hacker_news_feed/135462": [
+   193,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "tg:hacker_news_feed/135463": [
+   161,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "tg:hacker_news_feed/135466": [
+   150,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n634lngziu2a": [
+   587,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
   "hn:51155182": [
-   490,
-   "2027-01-02T06:54:03.518070+00:00"
+   527,
+   "2027-01-02T07:53:58.107681+00:00"
   ],
   "tg:hacker_news_feed/135467": [
    156,
-   "2027-01-02T06:54:03.518070+00:00"
+   "2027-01-02T07:53:58.107681+00:00"
   ],
   "hn:51154626": [
-   134,
-   "2027-01-02T06:54:03.518070+00:00"
+   141,
+   "2027-01-02T07:53:58.107681+00:00"
   ],
   "hn:51155532": [
-   467,
-   "2027-01-02T06:54:03.518070+00:00"
+   546,
+   "2027-01-02T07:53:58.107681+00:00"
   ],
   "tg:hacker_news_feed/135469": [
-   160,
-   "2027-01-02T06:54:03.518070+00:00"
+   162,
+   "2027-01-02T07:53:58.107681+00:00"
   ],
   "tg:hacker_news_feed/135470": [
    161,
-   "2027-01-02T06:54:03.518070+00:00"
+   "2027-01-02T07:53:58.107681+00:00"
   ],
   "tg:hacker_news_feed/135471": [
    152,
-   "2027-01-02T06:54:03.518070+00:00"
+   "2027-01-02T07:53:58.107681+00:00"
   ],
   "hn:51153896": [
-   119,
-   "2027-01-02T06:54:03.518070+00:00"
+   122,
+   "2027-01-02T07:53:58.107681+00:00"
   ],
   "hn:51154987": [
-   88,
-   "2027-01-02T06:54:03.518070+00:00"
+   98,
+   "2027-01-02T07:53:58.107681+00:00"
   ],
   "hn:51152617": [
-   68,
-   "2027-01-02T06:54:03.518070+00:00"
+   74,
+   "2027-01-02T07:53:58.107681+00:00"
   ],
   "lobsters:plbpv3": [
-   28,
-   "2027-01-02T06:54:03.518070+00:00"
+   31,
+   "2027-01-02T07:53:58.107681+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n643inx7kc2e": [
+   37,
+   "2027-01-02T07:53:58.107681+00:00"
   ]
  },
  "skips": {
@@ -12538,7 +12535,7 @@
   "9to5Mac": 30,
   "EFF": 4,
   "Hacker News": 279,
-  "TechSpot": 32,
+  "TechSpot": 33,
   "The Hacker News": 59,
   "Latent Space": 8,
   "InfoQ": 23,
@@ -12584,7 +12581,7 @@
   "9to5Mac": "2027-01-02T06:05:20.332777+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
   "Hacker News": "2027-01-01T04:04:57.610624+00:00",
-  "TechSpot": "2026-12-31T17:05:11.091349+00:00",
+  "TechSpot": "2027-01-02T08:05:04.770758+00:00",
   "The Hacker News": "2027-01-01T09:04:43.900258+00:00",
   "Latent Space": "2026-12-16T06:05:13.728192+00:00",
   "InfoQ": "2026-12-27T07:05:38.593199+00:00",
@@ -12614,20 +12611,6 @@
   "Hacker News Feed": "2027-01-02T05:05:21.686550+00:00"
  },
  "posts": {
-  "274": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "GOOGLE"
-   ],
-   "title": "ارتقای امنیت رمزنگاری در مرورگر کروم با الگوریتم‌های پساکوانتومی",
-   "url": "https://x.com/paulmillr/status/2129049156719427881",
-   "at": "2026-12-09T11:54:10.538867+00:00",
-   "votes": {},
-   "message_id": 1881,
-   "chat_id": -1004399820759
-  },
   "275": {
    "label": "GitHub Trending",
    "pool": "viral",
@@ -18218,8 +18201,23 @@
    "votes": {},
    "message_id": 2284,
    "chat_id": -1004399820759
+  },
+  "674": {
+   "label": "TechSpot",
+   "pool": "editorial",
+   "topics": [
+    "TECH",
+    "BROWSER",
+    "GOOGLE"
+   ],
+   "title": "درآمد ۷۸۳ میلیون دلاری موزیلا با وجود سهم اندک فایرفاکس از بازار",
+   "url": "https://www.techspot.com/news/115177-firefox-has-3-us-market-but-mozilla-made.html",
+   "at": "2027-01-02T07:53:59.294183+00:00",
+   "votes": {},
+   "message_id": 2285,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 674,
+ "next_post_id": 675,
  "last_update_id": 276814760
 }
