@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.techspot.com/news/114429-reddit-tells-australian-court-isnt-social-media-site.html",
-  "TheNextWeb=505bdf39c50df34959712d66507bac91",
   "qisyk8GScFrPtwp5FWsKuB",
   "https://www.engadget.com/2300355/samsung-galaxy-phones-bloatware-problem-easy-fix/",
   "e8e052f78cf9d577aae502e72d6625c9",
@@ -2999,18 +2997,20 @@
   "tg:hacker_news_feed/135474",
   "69b494517533a770a21ec074",
   "6b184e4d4bf8d97f31430e63",
-  "tg:hacker_news_feed/135476"
+  "tg:hacker_news_feed/135476",
+  "TheNextWeb=5b7f58b8f30f356cf4844c42ef298abd",
+  "https://www.neowin.net/news/eu-to-rewrite-copyright-law-so-creators-get-paid-for-ai-training/"
  ],
  "posted": {
   "viral": 1278,
-  "editorial": 1276
+  "editorial": 1277
  },
  "recent_labels": [
-  "GitHub Trending",
   "TechSpot",
   "Hacker News",
   "Dan Luu",
-  "Hacker News Feed"
+  "Hacker News Feed",
+  "The Next Web"
  ],
  "last_digest": "2027-01-01",
  "history": [
@@ -4758,39 +4758,22 @@
     "CHATBOT"
    ],
    "at": "2027-01-02T11:04:54.034057+00:00"
+  },
+  {
+   "title": "تلاش اتحادیه اروپا برای تغییر قوانین کپی‌رایت به نفع تولیدکنندگان محتوا",
+   "url": "https://thenextweb.com/news/eu-copyright-law-ai-companies-pay-creators",
+   "source": "The Next Web",
+   "label": "The Next Web",
+   "pool": "editorial",
+   "score": 0.26472,
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "at": "2027-01-02T12:04:45.143189+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "amid",
-    "business",
-    "cancels",
-    "china",
-    "chip",
-    "chips",
-    "export",
-    "faces",
-    "mounting",
-    "nvidia",
-    "pauses",
-    "permitted",
-    "planned",
-    "pro",
-    "reportedly",
-    "rtx",
-    "rules",
-    "scrutiny",
-    "servers",
-    "setback",
-    "several",
-    "shipments",
-    "suspends",
-    "under"
-   ],
-   "at": "2026-12-15T16:05:05.086940+00:00",
-   "url": "tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
-  },
   {
    "sig": [
     "difference",
@@ -10115,17 +10098,25 @@
    ],
    "at": "2027-01-02T11:04:54.034057+00:00",
    "url": "spacexsi.com/legal/terms-of-service"
+  },
+  {
+   "sig": [
+    "changes",
+    "companies",
+    "copyright",
+    "creators",
+    "help",
+    "law",
+    "paid",
+    "plans",
+    "rewrite",
+    "training"
+   ],
+   "at": "2027-01-02T12:04:45.143189+00:00",
+   "url": "thenextweb.com/news/eu-copyright-law-ai-companies-pay-creators"
   }
  ],
  "snapshots": {
-  "hn:51063812": [
-   629,
-   "2026-12-27T04:54:27.588278+00:00"
-  ],
-  "tg:hacker_news_feed/135233": [
-   176,
-   "2026-12-27T05:54:27.577911+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n5lpq3g7zp2l": [
    344,
    "2026-12-27T05:54:27.577911+00:00"
@@ -12206,10 +12197,6 @@
    170,
    "2027-01-01T17:53:58.947229+00:00"
   ],
-  "gh:t8y2/motty": [
-   160,
-   "2027-01-01T17:53:58.947229+00:00"
-  ],
   "gh:google/osv-scanner": [
    160,
    "2027-01-01T17:53:58.947229+00:00"
@@ -12434,89 +12421,101 @@
    22,
    "2027-01-02T09:54:08.880812+00:00"
   ],
-  "gh:LadybirdBrowser/ladybird": [
-   161,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
-  "gh:NVIDIA/SkillEvaluator": [
-   177,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
-  "gh:hatchet-dev/hatchet": [
-   309,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
   "hn:51153477": [
    218,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
-  "tg:hacker_news_feed/135466": [
-   150,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
-  "hn:51155182": [
-   660,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
-  "tg:hacker_news_feed/135467": [
-   157,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
-  "hn:51154626": [
-   157,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
-  "hn:51155532": [
-   742,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
-  "tg:hacker_news_feed/135469": [
-   177,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
-  "tg:hacker_news_feed/135470": [
-   163,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
-  "tg:hacker_news_feed/135471": [
-   152,
    "2027-01-02T10:53:56.080796+00:00"
   ],
   "hn:51153896": [
    162,
    "2027-01-02T10:53:56.080796+00:00"
   ],
-  "hn:51154987": [
-   112,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
-  "lobsters:plbpv3": [
-   54,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n643inx7kc2e": [
-   48,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
   "tg:hacker_news_feed/135474": [
    159,
-   "2027-01-02T10:53:56.080796+00:00"
-  ],
-  "hn:51157653": [
-   114,
    "2027-01-02T10:53:56.080796+00:00"
   ],
   "tg:hacker_news_feed/135476": [
    154,
    "2027-01-02T10:53:56.080796+00:00"
   ],
+  "gh:t8y2/motty": [
+   644,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "gh:LadybirdBrowser/ladybird": [
+   399,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "gh:NVIDIA/SkillEvaluator": [
+   783,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "gh:hatchet-dev/hatchet": [
+   403,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "tg:hacker_news_feed/135466": [
+   150,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "hn:51155182": [
+   686,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "tg:hacker_news_feed/135467": [
+   157,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "hn:51154626": [
+   164,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "hn:51155532": [
+   786,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "tg:hacker_news_feed/135469": [
+   180,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "tg:hacker_news_feed/135470": [
+   163,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "tg:hacker_news_feed/135471": [
+   152,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "hn:51154987": [
+   115,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "lobsters:plbpv3": [
+   68,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n643inx7kc2e": [
+   50,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "hn:51157653": [
+   154,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
   "gh:anefzaoui/misterdownloadmanager": [
    383,
-   "2027-01-02T10:53:56.080796+00:00"
+   "2027-01-02T11:53:51.911538+00:00"
   ],
   "gh:storytold/craft-anything": [
    848,
-   "2027-01-02T10:53:56.080796+00:00"
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "hn:51156396": [
+   104,
+   "2027-01-02T11:53:51.911538+00:00"
+  ],
+  "tg:hacker_news_feed/135477": [
+   153,
+   "2027-01-02T11:53:51.911538+00:00"
   ]
  },
  "skips": {
@@ -12570,7 +12569,7 @@
   "InfoQ": 23,
   "The Register": 37,
   "Phoronix": 37,
-  "The Next Web": 42,
+  "The Next Web": 43,
   "Android Police": 22,
   "Ars Technica": 2,
   "Simon Willison": 9,
@@ -12616,7 +12615,7 @@
   "InfoQ": "2026-12-27T07:05:38.593199+00:00",
   "The Register": "2026-12-29T10:05:07.112602+00:00",
   "Phoronix": "2027-01-01T12:05:12.307039+00:00",
-  "The Next Web": "2027-01-01T17:04:46.266434+00:00",
+  "The Next Web": "2027-01-02T12:04:45.143327+00:00",
   "Android Police": "2026-12-26T14:05:13.024191+00:00",
   "Ars Technica": "2026-11-11T17:53:47.755359+00:00",
   "Simon Willison": "2026-12-23T13:05:43.980666+00:00",
@@ -12640,20 +12639,6 @@
   "Hacker News Feed": "2027-01-02T11:04:54.034163+00:00"
  },
  "posts": {
-  "278": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "TECH",
-    "HARDWARE"
-   ],
-   "title": "طراحی و ساخت تراشه ASIC برای سوئیچ شبکه",
-   "url": "https://essenceia.github.io/projects/expresso/",
-   "at": "2026-12-09T15:54:31.137036+00:00",
-   "votes": {},
-   "message_id": 1885,
-   "chat_id": -1004399820759
-  },
   "279": {
    "label": "404 Media",
    "pool": "viral",
@@ -18247,8 +18232,22 @@
    "votes": {},
    "message_id": 2288,
    "chat_id": -1004399820759
+  },
+  "678": {
+   "label": "The Next Web",
+   "pool": "editorial",
+   "topics": [
+    "AI",
+    "LLM"
+   ],
+   "title": "تلاش اتحادیه اروپا برای تغییر قوانین کپی‌رایت به نفع تولیدکنندگان محتوا",
+   "url": "https://thenextweb.com/news/eu-copyright-law-ai-companies-pay-creators",
+   "at": "2027-01-02T11:53:53.386015+00:00",
+   "votes": {},
+   "message_id": 2289,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 678,
+ "next_post_id": 679,
  "last_update_id": 276814760
 }
