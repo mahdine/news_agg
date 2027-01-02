@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.engadget.com/2300355/samsung-galaxy-phones-bloatware-problem-easy-fix/",
   "e8e052f78cf9d577aae502e72d6625c9",
   "hn:50347552",
   "https://www.engadget.com/2305059/nasas-swift-observatory-is-expected-to-re-enter-earth-on-november-4/",
@@ -2999,18 +2998,19 @@
   "tg:hacker_news_feed/135476",
   "TheNextWeb=5b7f58b8f30f356cf4844c42ef298abd",
   "https://www.neowin.net/news/eu-to-rewrite-copyright-law-so-creators-get-paid-for-ai-training/",
-  "hn:51159124"
+  "hn:51159124",
+  "yW7cBA8yD8zdyqWBEVhpcR"
  ],
  "posted": {
   "viral": 1279,
-  "editorial": 1277
+  "editorial": 1278
  },
  "recent_labels": [
-  "Hacker News",
   "Dan Luu",
   "Hacker News Feed",
   "The Next Web",
-  "Hacker News"
+  "Hacker News",
+  "Tom's Hardware"
  ],
  "last_digest": "2027-01-01",
  "history": [
@@ -4784,21 +4784,21 @@
     "LLM"
    ],
    "at": "2027-01-02T13:04:56.013173+00:00"
+  },
+  {
+   "title": "ابزار جدید FrostWire برای دانلود خودکار تورنت توسط ایجنت‌های هوش مصنوعی",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/limewire-offshoot-builds-a-bittorrent-client-for-ai-agents-defaults-to-searching-10-torrent-sites-including-the-pirate-bay-and-yts-leaving-copyright-checks-to-users",
+   "source": "Tom's Hardware",
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "score": 0.20116,
+   "topics": [
+    "AI"
+   ],
+   "at": "2027-01-02T14:05:09.527260+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "artificial-analysi",
-    "artificialanalysis.ai",
-    "decision",
-    "evaluations",
-    "gemini",
-    "https"
-   ],
-   "at": "2026-12-16T02:04:20.856565+00:00",
-   "url": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2"
-  },
   {
    "sig": [
     "cheat",
@@ -10128,13 +10128,33 @@
    ],
    "at": "2027-01-02T13:04:56.013173+00:00",
    "url": "data.pewdiepie.com"
+  },
+  {
+   "sig": [
+    "agents",
+    "bay",
+    "bittorrent",
+    "builds",
+    "checks",
+    "client",
+    "copyright",
+    "defaults",
+    "including",
+    "leaving",
+    "limewire",
+    "offshoot",
+    "pirate",
+    "searching",
+    "sites",
+    "torrent",
+    "users",
+    "yts"
+   ],
+   "at": "2027-01-02T14:05:09.527260+00:00",
+   "url": "tomshardware.com/tech-industry/artificial-intelligence/limewire-offshoot-builds-a-bittorrent-client-for-ai-agents-defaults-to-searching-10-torrent-sites-including-the-pirate-bay-and-yts-leaving-copyright-checks-to-users"
   }
  ],
  "snapshots": {
-  "hn:51066798": [
-   231,
-   "2026-12-27T07:54:41.394727+00:00"
-  ],
   "hn:51066416": [
    277,
    "2026-12-27T07:54:41.394727+00:00"
@@ -12443,80 +12463,12 @@
    164,
    "2027-01-02T11:53:51.911538+00:00"
   ],
-  "gh:t8y2/motty": [
-   644,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "gh:LadybirdBrowser/ladybird": [
-   399,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "gh:NVIDIA/SkillEvaluator": [
-   783,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "gh:hatchet-dev/hatchet": [
-   403,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
   "tg:hacker_news_feed/135466": [
    150,
    "2027-01-02T12:54:03.670707+00:00"
   ],
-  "hn:51155182": [
-   732,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "tg:hacker_news_feed/135467": [
-   157,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "hn:51155532": [
-   835,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "tg:hacker_news_feed/135469": [
-   180,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "tg:hacker_news_feed/135470": [
-   164,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "tg:hacker_news_feed/135471": [
-   152,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
   "hn:51154987": [
    119,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "lobsters:plbpv3": [
-   72,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n643inx7kc2e": [
-   53,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "hn:51157653": [
-   204,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "gh:anefzaoui/misterdownloadmanager": [
-   383,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "gh:storytold/craft-anything": [
-   848,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "hn:51156396": [
-   110,
-   "2027-01-02T12:54:03.670707+00:00"
-  ],
-  "tg:hacker_news_feed/135477": [
-   156,
    "2027-01-02T12:54:03.670707+00:00"
   ],
   "hn:51159124": [
@@ -12527,9 +12479,81 @@
    89,
    "2027-01-02T12:54:03.670707+00:00"
   ],
-  "tg:hacker_news_feed/135478": [
+  "gh:t8y2/motty": [
+   644,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "gh:LadybirdBrowser/ladybird": [
+   399,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "gh:NVIDIA/SkillEvaluator": [
+   783,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "gh:hatchet-dev/hatchet": [
+   403,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "hn:51155182": [
+   757,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "tg:hacker_news_feed/135467": [
+   158,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "hn:51155532": [
+   899,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "tg:hacker_news_feed/135469": [
+   184,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "tg:hacker_news_feed/135470": [
+   165,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "tg:hacker_news_feed/135471": [
    152,
-   "2027-01-02T12:54:03.670707+00:00"
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "lobsters:plbpv3": [
+   81,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n643inx7kc2e": [
+   57,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "hn:51157653": [
+   232,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "gh:anefzaoui/misterdownloadmanager": [
+   383,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "gh:storytold/craft-anything": [
+   848,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "hn:51156396": [
+   113,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "tg:hacker_news_feed/135477": [
+   158,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "tg:hacker_news_feed/135478": [
+   153,
+   "2027-01-02T13:54:15.727779+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n64s7t3wcj2c": [
+   61,
+   "2027-01-02T13:54:15.727779+00:00"
   ]
  },
  "skips": {
@@ -12572,7 +12596,7 @@
   "Cloudflare": 3,
   "TechCrunch AI": 21,
   "Lobsters": 37,
-  "Tom's Hardware": 63,
+  "Tom's Hardware": 64,
   "ZDNet": 9,
   "9to5Mac": 30,
   "EFF": 4,
@@ -12618,7 +12642,7 @@
   "Cloudflare": "2026-12-11T15:05:05.262277+00:00",
   "TechCrunch AI": "2026-12-23T15:06:06.697859+00:00",
   "Lobsters": "2026-12-08T03:54:17.662216+00:00",
-  "Tom's Hardware": "2027-01-01T15:05:04.776112+00:00",
+  "Tom's Hardware": "2027-01-02T14:05:09.527381+00:00",
   "ZDNet": "2026-12-31T12:05:01.870101+00:00",
   "9to5Mac": "2027-01-02T06:05:20.332777+00:00",
   "EFF": "2026-12-23T03:10:21.961365+00:00",
@@ -12653,20 +12677,6 @@
   "Hacker News Feed": "2027-01-02T11:04:54.034163+00:00"
  },
  "posts": {
-  "280": {
-   "label": "Hacker News",
-   "pool": "viral",
-   "topics": [
-    "SECURITY",
-    "VULNERABILITY"
-   ],
-   "title": "شناسایی آسیب‌پذیری بحرانی RCE در درگاه ایمیل سیسکو",
-   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-   "at": "2026-12-10T01:54:08.590575+00:00",
-   "votes": {},
-   "message_id": 1887,
-   "chat_id": -1004399820759
-  },
   "281": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18261,8 +18271,21 @@
    "votes": {},
    "message_id": 2290,
    "chat_id": -1004399820759
+  },
+  "680": {
+   "label": "Tom's Hardware",
+   "pool": "editorial",
+   "topics": [
+    "AI"
+   ],
+   "title": "ابزار جدید FrostWire برای دانلود خودکار تورنت توسط ایجنت‌های هوش مصنوعی",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/limewire-offshoot-builds-a-bittorrent-client-for-ai-agents-defaults-to-searching-10-torrent-sites-including-the-pirate-bay-and-yts-leaving-copyright-checks-to-users",
+   "at": "2027-01-02T13:54:17.132288+00:00",
+   "votes": {},
+   "message_id": 2291,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 680,
+ "next_post_id": 681,
  "last_update_id": 276814760
 }
