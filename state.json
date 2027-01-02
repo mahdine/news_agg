@@ -1,9 +1,5 @@
 {
  "seen": [
-  "r8MRpfPbCQ4QpgZpcwmAdi",
-  "xPQAGaxnxP4ikbg3wUkWpV",
-  "hn:50349276",
-  "hn:50350004",
   "https://www.techspot.com/news/114429-reddit-tells-australian-court-isnt-social-media-site.html",
   "TheNextWeb=505bdf39c50df34959712d66507bac91",
   "qisyk8GScFrPtwp5FWsKuB",
@@ -2999,18 +2995,22 @@
   "https://www.techspot.com/news/115177-firefox-has-3-us-market-but-mozilla-made.html",
   "nESKfZHcuiYZKVNgSynYGd",
   "hn:51156787",
-  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n64babt63c2s"
+  "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n64babt63c2s",
+  "tg:hacker_news_feed/135474",
+  "69b494517533a770a21ec074",
+  "6b184e4d4bf8d97f31430e63",
+  "tg:hacker_news_feed/135476"
  ],
  "posted": {
-  "viral": 1277,
+  "viral": 1278,
   "editorial": 1276
  },
  "recent_labels": [
-  "9to5Mac",
   "GitHub Trending",
   "TechSpot",
   "Hacker News",
-  "Dan Luu"
+  "Dan Luu",
+  "Hacker News Feed"
  ],
  "last_digest": "2027-01-01",
  "history": [
@@ -4744,35 +4744,23 @@
     "PROGRAMMING"
    ],
    "at": "2027-01-02T09:54:11.148460+00:00"
+  },
+  {
+   "title": "شرایط استفاده جدید Grok برای استفاده از محتوای کاربران",
+   "url": "https://spacexsi.com/legal/terms-of-service",
+   "source": "SpaceX Super Intelligence",
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "score": 1.09,
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "at": "2027-01-02T11:04:54.034057+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "27.3",
-    "addresses",
-    "apple",
-    "back",
-    "brings",
-    "bug",
-    "exposing",
-    "failure",
-    "full",
-    "here",
-    "icloud",
-    "ios",
-    "iphone",
-    "notes",
-    "privacy",
-    "private",
-    "real",
-    "relay",
-    "release",
-    "returns"
-   ],
-   "at": "2026-12-15T15:04:55.466775+00:00",
-   "url": "thehackernews.com/2026/12/apple-ios-273-brings-back-icloud"
-  },
   {
    "sig": [
     "amid",
@@ -10113,25 +10101,23 @@
    ],
    "at": "2027-01-02T09:54:11.148460+00:00",
    "url": "bsky.app/profile/danluu.com/post/3n64babt63c2s"
+  },
+  {
+   "sig": [
+    "claims",
+    "grok",
+    "irrevocable",
+    "redistribute",
+    "reproduce",
+    "right",
+    "tou",
+    "work"
+   ],
+   "at": "2027-01-02T11:04:54.034057+00:00",
+   "url": "spacexsi.com/legal/terms-of-service"
   }
  ],
  "snapshots": {
-  "tg:hacker_news_feed/135228": [
-   178,
-   "2026-12-27T04:54:27.588278+00:00"
-  ],
-  "tg:hacker_news_feed/135231": [
-   158,
-   "2026-12-27T04:54:27.588278+00:00"
-  ],
-  "hn:51063954": [
-   321,
-   "2026-12-27T04:54:27.588278+00:00"
-  ],
-  "hn:51063915": [
-   96,
-   "2026-12-27T04:54:27.588278+00:00"
-  ],
   "hn:51063812": [
    629,
    "2026-12-27T04:54:27.588278+00:00"
@@ -12440,87 +12426,103 @@
    362,
    "2027-01-02T09:54:08.880812+00:00"
   ],
-  "gh:LadybirdBrowser/ladybird": [
-   161,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "gh:NVIDIA/SkillEvaluator": [
-   177,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "gh:hatchet-dev/hatchet": [
-   309,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "hn:51153477": [
-   210,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
   "hn:51153027": [
    396,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "tg:hacker_news_feed/135466": [
-   150,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "hn:51155182": [
-   614,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "tg:hacker_news_feed/135467": [
-   157,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "hn:51154626": [
-   152,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "hn:51155532": [
-   688,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "tg:hacker_news_feed/135469": [
-   172,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "tg:hacker_news_feed/135470": [
-   163,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "tg:hacker_news_feed/135471": [
-   152,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "hn:51153896": [
-   143,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "hn:51154987": [
-   105,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "lobsters:plbpv3": [
-   47,
-   "2027-01-02T09:54:08.880812+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n643inx7kc2e": [
-   48,
    "2027-01-02T09:54:08.880812+00:00"
   ],
   "at://did:plc:2mrgzk6xlemfv6yugn644xxy/app.bsky.feed.post/3n64babt63c2s": [
    22,
    "2027-01-02T09:54:08.880812+00:00"
   ],
-  "tg:hacker_news_feed/135474": [
+  "gh:LadybirdBrowser/ladybird": [
+   161,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "gh:NVIDIA/SkillEvaluator": [
+   177,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "gh:hatchet-dev/hatchet": [
+   309,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "hn:51153477": [
+   218,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "tg:hacker_news_feed/135466": [
+   150,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "hn:51155182": [
+   660,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "tg:hacker_news_feed/135467": [
    157,
-   "2027-01-02T09:54:08.880812+00:00"
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "hn:51154626": [
+   157,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "hn:51155532": [
+   742,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "tg:hacker_news_feed/135469": [
+   177,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "tg:hacker_news_feed/135470": [
+   163,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "tg:hacker_news_feed/135471": [
+   152,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "hn:51153896": [
+   162,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "hn:51154987": [
+   112,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "lobsters:plbpv3": [
+   54,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n643inx7kc2e": [
+   48,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "tg:hacker_news_feed/135474": [
+   159,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "hn:51157653": [
+   114,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "tg:hacker_news_feed/135476": [
+   154,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "gh:anefzaoui/misterdownloadmanager": [
+   383,
+   "2027-01-02T10:53:56.080796+00:00"
+  ],
+  "gh:storytold/craft-anything": [
+   848,
+   "2027-01-02T10:53:56.080796+00:00"
   ]
  },
  "skips": {
   "Tom's Hardware": 14,
   "Article 19": 2,
-  "Wired": 43,
+  "Wired": 45,
   "TechRadar": 13,
   "Lobsters": 11,
   "Hacker News": 99,
@@ -12542,7 +12544,7 @@
   "Engadget": 6,
   "antirez": 2,
   "The Verge": 3,
-  "Hacker News Feed": 76,
+  "Hacker News Feed": 77,
   "GitHub Trending": 4
  },
  "posts_by_label": {
@@ -12589,7 +12591,7 @@
   "Rest of World": 1,
   "LangChain Blog": 5,
   "GitHub Trending": 72,
-  "Hacker News Feed": 174
+  "Hacker News Feed": 175
  },
  "last_post": {
   "Engadget": "2027-01-01T18:05:04.899182+00:00",
@@ -12635,22 +12637,9 @@
   "Rest of World": "2026-11-09T08:53:50.184598+00:00",
   "LangChain Blog": "2026-12-21T16:07:09.508078+00:00",
   "GitHub Trending": "2027-01-02T07:05:00.094278+00:00",
-  "Hacker News Feed": "2027-01-02T05:05:21.686550+00:00"
+  "Hacker News Feed": "2027-01-02T11:04:54.034163+00:00"
  },
  "posts": {
-  "277": {
-   "label": "Hacker News Feed",
-   "pool": "viral",
-   "topics": [
-    "PROGRAMMING"
-   ],
-   "title": "آموزش مفاهیم ریاضی برای برنامه‌نویسی گرافیک و شیدرها",
-   "url": "https://fragcoord.xyz/t/tf1bv2g5",
-   "at": "2026-12-09T14:54:40.785284+00:00",
-   "votes": {},
-   "message_id": 1884,
-   "chat_id": -1004399820759
-  },
   "278": {
    "label": "Hacker News Feed",
    "pool": "viral",
@@ -18243,8 +18232,23 @@
    "votes": {},
    "message_id": 2287,
    "chat_id": -1004399820759
+  },
+  "677": {
+   "label": "Hacker News Feed",
+   "pool": "viral",
+   "topics": [
+    "AI",
+    "LLM",
+    "CHATBOT"
+   ],
+   "title": "شرایط استفاده جدید Grok برای استفاده از محتوای کاربران",
+   "url": "https://spacexsi.com/legal/terms-of-service",
+   "at": "2027-01-02T10:53:59.903097+00:00",
+   "votes": {},
+   "message_id": 2288,
+   "chat_id": -1004399820759
   }
  },
- "next_post_id": 677,
+ "next_post_id": 678,
  "last_update_id": 276814760
 }
